@@ -41,7 +41,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 
 ## Fase 1 — Korpus
 
-### [ ] TASK-02 · Normalisasi korpus
+### [x] TASK-02 · Normalisasi korpus
 **Dep:** 00
 - `rag/corpus/`: loader `data/documents/*.md`, join metadata `data/manifest.json` (stem nama file) & kategori `data/documents_by_type/`.
 - Implementasi normalisasi sesuai [DATA_CORPUS.md](DATA_CORPUS.md) § 3 (bersihkan, tabel → teks, rekonstruksi heading BAB/Bagian/Paragraf/Pasal, deteksi duplikat).

@@ -38,7 +38,7 @@ Normalisasi menghasilkan teks bersih + **heading hierarki yang konsisten**, dipa
    - Heading non-struktural lain (mis. `Dalam peraturan ini…`) → turunkan menjadi paragraf biasa.
    - Pembukaan (Menimbang … Menetapkan) → satu section `Pembukaan`.
    - Dokumen tanpa pola Pasal → pertahankan heading asli dengan level dinormalisasi (h1→`#`, h2→`##`).
-4. **Metadata dokumen**: `doc_id` (slug nama file), `title` (heading pertama / manifest), `category` (dari `documents_by_type`), `year` (regex tahun pada nama file/judul), `source_url` (manifest), `sha256`, `is_regulation` (punya ≥ 1 Pasal), `duplicate_of` (jika hash teks ternormalisasi ≈ sama, Jaccard 5-gram ≥ 0,9).
+4. **Metadata dokumen**: `doc_id` (slug nama file), `title` (heading pertama / manifest), `category` (dari `documents_by_type`), `year` (regex tahun pada nama file/judul), `source_url` (manifest), `sha256`, `is_regulation` (punya ≥ 1 Pasal), `duplicate_of` (jika hash teks ternormalisasi sama, atau Jaccard 5-gram ≥ 0,96; dua dokumen yang tahunnya sama-sama diketahui dan berbeda **tidak pernah** dianggap duplikat — lihat PRD D7).
 5. **Laporan QA**: jumlah dokumen per kategori, jumlah BAB/Pasal terdeteksi, dokumen yang gagal direkonstruksi, daftar duplikat → `artifacts/corpus/report.md`.
 
 Skema satu baris JSONL:
