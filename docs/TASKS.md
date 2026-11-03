@@ -56,7 +56,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 
 ## Fase 2 — Pipeline RAG
 
-### [ ] TASK-03 · Kontrak chunking & Recursive chunker
+### [x] TASK-03 · Kontrak chunking & Recursive chunker
 **Dep:** 02
 - `rag/chunking/base.py` (`Chunk`, `Chunker` Protocol, util token `tiktoken`, `chunk_id` deterministik, enrich metadata hierarki berbasis offset), `registry.py`.
 - `recursive.py` sesuai [RAG_PIPELINE.md](RAG_PIPELINE.md) § 2.1.

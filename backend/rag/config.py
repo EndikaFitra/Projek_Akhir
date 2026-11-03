@@ -40,6 +40,10 @@ class RAGConfig(BaseModel):
     manifest_path: Path = REPO_ROOT / "data" / "manifest.json"
     by_type_dir: Path = REPO_ROOT / "data" / "documents_by_type"
     artifacts_dir: Path = Field(default_factory=_default_artifacts_dir)
+    # Chunking (RAG_PIPELINE § 2, identical limits for all methods — § 2.4).
+    chunk_size: int = 512
+    chunk_overlap: int = 64
+    min_chunk_tokens: int = 32
 
     @property
     def corpus_dir(self) -> Path:
