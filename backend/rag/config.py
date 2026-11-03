@@ -22,6 +22,16 @@ def _default_artifacts_dir() -> Path:
     return path if path.is_absolute() else (BACKEND_DIR / path).resolve()
 
 
+def _default_embedding_model() -> str:
+    """Return `$EMBEDDING_MODEL` or ``BAAI/bge-m3``."""
+    return os.environ.get("EMBEDDING_MODEL", "").strip() or "BAAI/bge-m3"
+
+
+def _default_embedding_device() -> str:
+    """Return `$EMBEDDING_DEVICE` or ``cpu``."""
+    return os.environ.get("EMBEDDING_DEVICE", "").strip() or "cpu"
+
+
 class RAGConfig(BaseModel):
     """Paths and parameters for the offline RAG pipeline.
 
@@ -31,6 +41,15 @@ class RAGConfig(BaseModel):
         manifest_path: `data/manifest.json` with source metadata.
         by_type_dir: `data/documents_by_type/` whose folder names are the categories.
         artifacts_dir: Root directory for derived outputs.
+        chunk_size: Maximum chunk size in ``cl100k_base`` tokens (all methods).
+        chunk_overlap: Token overlap of recursive (sub-)splits.
+        min_chunk_tokens: Chunks below this size are merged into a neighbour.
+        embedding_model: Sentence-transformers model id (`$EMBEDDING_MODEL`).
+        embedding_device: Torch device for the embedder (`$EMBEDDING_DEVICE`).
+        embedding_batch_size: Encoding batch size.
+        semantic_breakpoint_type: `SemanticChunker` breakpoint threshold type.
+        semantic_breakpoint_amount: `SemanticChunker` breakpoint threshold amount.
+        semantic_buffer_size: Neighbouring sentences combined on each side before embedding.
     """
 
     model_config = ConfigDict(frozen=True)
@@ -44,6 +63,14 @@ class RAGConfig(BaseModel):
     chunk_size: int = 512
     chunk_overlap: int = 64
     min_chunk_tokens: int = 32
+    # Embedding (RAG_PIPELINE § 3) — shared by semantic chunking and retrieval.
+    embedding_model: str = Field(default_factory=_default_embedding_model)
+    embedding_device: str = Field(default_factory=_default_embedding_device)
+    embedding_batch_size: int = 32
+    # Semantic chunking (RAG_PIPELINE § 2.3).
+    semantic_breakpoint_type: str = "percentile"
+    semantic_breakpoint_amount: float = 95.0
+    semantic_buffer_size: int = 1
 
     @property
     def corpus_dir(self) -> Path:

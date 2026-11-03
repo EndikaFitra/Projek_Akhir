@@ -4,8 +4,10 @@ Usage::
 
     uv run python -m rag.cli normalize [--source PATH] [--manifest PATH]
                                        [--by-type PATH] [--out PATH]
+    uv run python -m rag.cli chunk [--method {recursive,hierarchical,semantic,all}]
+                                   [--corpus PATH] [--out PATH]
 
-Later tasks add `chunk`, `index`, `query` and `ingest` subcommands.
+Later tasks add `index`, `query` and `ingest` subcommands.
 """
 
 import argparse
@@ -50,6 +52,37 @@ def _cmd_normalize(args: argparse.Namespace) -> int:
     return 1 if result.failures else 0
 
 
+def _cmd_chunk(args: argparse.Namespace) -> int:
+    from rag.chunking import pipeline, registry
+
+    config = RAGConfig()
+    corpus_dir: Path = args.corpus if args.corpus is not None else config.corpus_dir
+    out_dir: Path = args.out if args.out is not None else config.artifacts_dir / "chunks"
+    methods = list(registry.METHODS) if args.method == "all" else [args.method]
+
+    documents = pipeline.load_corpus(corpus_dir)
+    print(f"Dokumen (non-duplikat): {len(documents)}")
+    results = []
+    for method in methods:
+        chunker = registry.get_chunker(method, config)
+        result = pipeline.chunk_corpus(documents, chunker, out_dir / f"{method}.jsonl", config)
+        results.append(result)
+        s = result.stats
+        print(
+            f"{method:<13} chunk={s.get('n_chunks', 0):>5}  mean={s.get('tokens_mean', 0)}"
+            f"  median={s.get('tokens_median', 0)}  p95={s.get('tokens_p95', 0)}"
+            f"  max={s.get('tokens_max', 0)}  <min={s.get('below_min', 0)}"
+            f"  gagal={len(result.failures)}  {result.seconds}s"
+        )
+        for doc_id, error in result.failures:
+            print(f"GAGAL {method} {doc_id}: {error}", file=sys.stderr)
+    manifest = pipeline.update_manifest(
+        out_dir, results, config, pipeline.corpus_digest(corpus_dir)
+    )
+    print(f"manifest: {manifest}")
+    return 1 if any(r.failures for r in results) else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Create the argument parser with all subcommands."""
     parser = argparse.ArgumentParser(prog="rag.cli", description="Pipeline RAG offline.")
@@ -63,6 +96,17 @@ def build_parser() -> argparse.ArgumentParser:
     normalize.add_argument("--by-type", type=_path, help="Direktori documents_by_type")
     normalize.add_argument("--out", type=_path, help="Direktori output (default artifacts/corpus)")
     normalize.set_defaults(handler=_cmd_normalize)
+
+    chunk = sub.add_parser("chunk", help="Chunking korpus → artifacts/chunks/{method}.jsonl")
+    chunk.add_argument(
+        "--method",
+        choices=["recursive", "hierarchical", "semantic", "all"],
+        default="all",
+        help="Metode chunking (default all)",
+    )
+    chunk.add_argument("--corpus", type=_path, help="Direktori korpus (default artifacts/corpus)")
+    chunk.add_argument("--out", type=_path, help="Direktori output (default artifacts/chunks)")
+    chunk.set_defaults(handler=_cmd_chunk)
     return parser
 
 

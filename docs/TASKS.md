@@ -68,7 +68,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - `rag/parsing/llamaparse.py`: PDF → markdown (async, timeout, retry); hasil masuk normalisasi yang sama.
 - **AC:** pada `peraturan-akademik-2024` tidak ada chunk yang berisi dua Pasal berbeda; setiap chunk punya `heading_path`; test LlamaParse di-mock; 1 test `slow` dengan PDF nyata dari `data/documents_by_type/`.
 
-### [ ] TASK-05 · Embedding & Semantic chunker
+### [x] TASK-05 · Embedding & Semantic chunker
+> Catatan: run semantic pada korpus penuh tertunda menunggu bge-m3 terunduh — lihat `docs/progress/TASK-05.md`.
 **Dep:** 03
 - `rag/embedding/embedder.py` (bge-m3, singleton, batch, normalize).
 - `semantic.py` sesuai § 2.3 (SemanticChunker + sentence splitter Indonesia + post-processing).
