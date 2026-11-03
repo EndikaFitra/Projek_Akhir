@@ -1,0 +1,92 @@
+# Desain Evaluasi & Eksperimen
+
+## 1. Pertanyaan Penelitian
+
+Bagaimana pengaruh metode chunking (Recursive, Hierarchical, Semantic) terhadap kualitas retrieval dan generasi jawaban chatbot RAG pada dokumen peraturan akademik berbahasa Indonesia, dan metode mana yang terbaik?
+
+## 2. Variabel
+
+| Jenis | Variabel |
+|---|---|
+| Bebas | Metode chunking: `recursive`, `hierarchical`, `semantic` |
+| Terikat | Context Precision, Context Recall, Faithfulness, Answer Correctness, Answer Relevancy, Semantic Similarity |
+| Terkontrol | Korpus ternormalisasi (`corpus_digest`), embedding `bge-m3`, hybrid BM25+dense+RRF (k=60, top 20/20 → 5), LLM generator + `temperature=0` + seed, prompt `PROMPT_VERSION`, dataset uji, judge LLM RAGAS, batas token chunk |
+
+## 3. Dataset Uji (`backend/eval/datasets/testset_v1.jsonl`)
+
+- **Target:** ≥ 100 pertanyaan (minimal 60), split **dev 20% / test 80%** (stratified per tipe).
+- **Sumber:** dokumen regulasi akademik (peraturan akademik 2024 prioritas, statuta, peraturan direktur kemahasiswaan, kode etik, pedoman/panduan, kalender akademik).
+- **Tipe & proporsi:**
+
+| Tipe | Deskripsi | Proporsi |
+|---|---|---|
+| `factual` | Satu fakta di satu Pasal/Ayat ("Berapa masa studi maksimal D4?") | 40% |
+| `procedural` | Langkah/prosedur ("Bagaimana mengajukan cuti akademik?") | 20% |
+| `multi_hop` | Gabungan ≥ 2 Pasal / dokumen | 20% |
+| `tabular` | Jawaban dari tabel (kalender, konversi nilai) | 10% |
+| `unanswerable` | Tidak ada di korpus — jawaban acuan = penolakan | 10% |
+
+- **Penyusunan:** draf dibuat dengan bantuan LLM (atau `ragas` testset generator) dari chunk dokumen sumber → **divalidasi & dikoreksi manual** oleh peneliti → kolom `validated=true`.
+- **Ground-truth context ditulis sebagai kutipan teks dokumen**, **bukan** chunk_id, agar netral terhadap metode chunking.
+
+```json
+{
+  "id": "Q001",
+  "split": "test",
+  "type": "factual",
+  "question": "Berapa batas maksimal masa studi untuk program Sarjana Terapan?",
+  "reference": "Masa studi program Sarjana Terapan paling lama 7 (tujuh) tahun akademik.",
+  "reference_contexts": ["Pasal 5 ... (teks kutipan asli dari dokumen) ..."],
+  "source_docs": ["peraturan-akademik-2024"],
+  "source_pasal": ["Pasal 5"],
+  "validated": true
+}
+```
+
+## 4. Metrik RAGAS
+
+| Metrik | Kelas RAGAS (verifikasi nama di versi terpasang) | Input | Tahap |
+|---|---|---|---|
+| Context Precision | `LLMContextPrecisionWithReference` | question, contexts, reference | Retrieval |
+| Context Recall | `LLMContextRecall` | question, contexts, reference | Retrieval |
+| Faithfulness | `Faithfulness` | question, answer, contexts | Generasi |
+| Answer Relevancy | `ResponseRelevancy` | question, answer (+ embeddings) | Generasi |
+| Answer Correctness | `AnswerCorrectness` | answer, reference | Generasi |
+| Semantic Similarity | `SemanticSimilarity` | answer, reference (+ embeddings) | Generasi |
+
+- **Judge LLM**: `EVAL_LLM_MODEL` (lebih kuat/berbeda dari generator), `temperature=0`. **Judge embeddings**: `bge-m3` (sama untuk ketiga metode).
+- Pertanyaan `unanswerable` dilaporkan terpisah (tingkat penolakan benar) karena metrik konteks tidak bermakna.
+- **Metrik tambahan non-LLM (pelengkap, murah, deterministik):** Hit@5 & MRR berbasis *string overlap* antara chunk ter-retrieve dan `reference_contexts` (token-F1 ≥ 0,5), latensi, jumlah token prompt.
+
+## 5. Prosedur Run (`python -m eval.run`)
+
+1. Validasi: `corpus_digest`, config, dan `testset` hash sama untuk semua metode; tolak run jika berbeda.
+2. Untuk setiap metode × setiap pertanyaan **test**: panggil `RAGPipeline.answer()` (query rewriting off) → simpan `responses_{method}.jsonl` (question, answer, contexts, latency, usage).
+3. Hitung RAGAS → `scores_{method}.csv` (per pertanyaan). Cache hasil judge untuk mencegah biaya ulang.
+4. Ulangi generasi **3 kali** (seed berbeda) bila anggaran memungkinkan; laporkan mean ± std.
+5. Agregasi → `summary.csv`, `summary.md`, grafik `bar_metrics.png`, `radar.png`, `boxplot_{metric}.png`.
+6. `run_manifest.json`: run_id, timestamp, git commit, versi paket, semua parameter, digest.
+
+Output: `artifacts/experiments/{run_id}/`.
+
+## 6. Analisis & Pemilihan Metode Terbaik
+
+1. Tabel skor rata-rata 6 metrik × 3 metode (+ std, + rincian per tipe pertanyaan).
+2. **Uji statistik**: Friedman test per metrik (data berpasangan per pertanyaan); jika signifikan (α = 0,05) lanjut Wilcoxon signed-rank berpasangan dengan koreksi Holm.
+3. **Aturan keputusan**:
+   - Skor gabungan = rata-rata tak berbobot 6 metrik.
+   - Metode terbaik = skor gabungan tertinggi. Jika selisih dengan peringkat 2 tidak signifikan, prioritas tie-break: **Faithfulness → Answer Correctness → Context Recall**.
+4. Bandingkan Faithfulness metode terbaik dengan baseline 0,69 (Rahman et al., 2025) — dengan catatan perbedaan korpus & dataset.
+5. Analisis kualitatif: ≥ 10 contoh kegagalan per metode (chunk terpotong, Pasal terpisah dari Ayat, dll.).
+6. Set `ACTIVE_CHUNKING_METHOD` ke metode terbaik dan catat di Changelog.
+
+## 7. Evaluasi Online (Produk)
+
+- Endpoint admin memicu evaluasi sampel N interaksi terakhir: Faithfulness & Answer Relevancy (tanpa reference) → tabel `evaluation_results` (`run_type="online"`).
+- Feedback 👍/👎 pengguna ditampilkan sebagai metrik pendukung.
+
+## 8. Changelog Variabel Terkontrol
+
+| Tanggal | Perubahan | Alasan | Run terdampak |
+|---|---|---|---|
+| — | — | — | — |
