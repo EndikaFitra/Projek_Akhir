@@ -62,7 +62,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - `recursive.py` sesuai [RAG_PIPELINE.md](RAG_PIPELINE.md) § 2.1.
 - **AC:** test — semua chunk ≤ 512 token; konkatenasi tanpa overlap mencakup seluruh teks; metadata `pasal` terisi untuk chunk di dalam Pasal.
 
-### [ ] TASK-04 · Hierarchical chunker + LlamaParse
+### [x] TASK-04 · Hierarchical chunker + LlamaParse
 **Dep:** 03
 - `hierarchical.py` sesuai § 2.2 (split header, sub-split > 512, merge < 32, contextual header, ekstraksi ayat).
 - `rag/parsing/llamaparse.py`: PDF → markdown (async, timeout, retry); hasil masuk normalisasi yang sama.

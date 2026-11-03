@@ -3,11 +3,13 @@
 from collections.abc import Callable
 
 from rag.chunking.base import Chunker
+from rag.chunking.hierarchical import HierarchicalChunker
 from rag.chunking.recursive import RecursiveChunker
 from rag.config import RAGConfig
 
 _FACTORIES: dict[str, Callable[[RAGConfig], Chunker]] = {
     "recursive": RecursiveChunker,
+    "hierarchical": HierarchicalChunker,
 }
 
 METHODS: tuple[str, ...] = ("recursive", "hierarchical", "semantic")
