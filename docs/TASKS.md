@@ -30,7 +30,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - `.env.example`, update `.gitignore` (`artifacts/`, `.env`, `node_modules/`, `data/venv/`, `*.db`, `hf_cache/`).
 - **AC:** `uv run pytest` & `pnpm test` jalan (0 test pun lulus); quality gate lulus pada repo kosong.
 
-### [ ] TASK-01 · Infrastruktur Docker & koneksi
+### [x] TASK-01 · Infrastruktur Docker & koneksi
 **Dep:** 00
 - `docker-compose.yml`: `postgres`, `chroma`, `backend`, `frontend` + volume ([TECH_STACK.md](TECH_STACK.md) § 4).
 - `app/core/config.py` (pydantic-settings), `app/db/session.py` (async engine), Alembic init (async), Chroma client factory.
