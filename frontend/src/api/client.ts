@@ -67,6 +67,28 @@ export function onUnauthorized(handler: (() => void) | null): void {
   unauthorizedHandler = handler
 }
 
+/** Announce a lost session to the app shell (used by the SSE client too). */
+export function notifyUnauthorized(): void {
+  unauthorizedHandler?.()
+}
+
+/** Current in-memory access token (null before login or after a failed refresh). */
+export function getAccessToken(): string | null {
+  return accessToken
+}
+
+/** Absolute URL for a v1 path, honouring `VITE_API_BASE_URL`. */
+export function apiUrl(path: string): string {
+  return `${API_BASE_URL}${path}`
+}
+
+/** Resolve an access token, refreshing once when the memory token is empty. */
+export async function ensureAccessToken(): Promise<string | null> {
+  if (accessToken) return accessToken
+  const session = await refreshSession()
+  return session?.access_token ?? null
+}
+
 async function parseError(response: Response): Promise<ApiError> {
   let body: unknown = null
   try {
@@ -82,6 +104,11 @@ async function parseError(response: Response): Promise<ApiError> {
     error?.message ?? (response.statusText || 'Permintaan gagal'),
     error?.details ?? null,
   )
+}
+
+/** Build an `ApiError` from a failed `Response` (uniform `{error:{...}}` body). */
+export function readApiError(response: Response): Promise<ApiError> {
+  return parseError(response)
 }
 
 /** Refresh the access token once; concurrent callers share the same request. */

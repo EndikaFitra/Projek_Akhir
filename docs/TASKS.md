@@ -180,7 +180,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - API client + generate tipe dari OpenAPI, React Query provider, router & guard, `AdminLayout` (sidebar) & `ChatLayout`, halaman Login, refresh token interceptor, toast, 404.
 - **AC:** login admin → `/admin`, user → `/chat`; akses rute admin oleh user → redirect; test login flow.
 
-### [ ] TASK-21 · User Chat Interface
+### [x] TASK-21 · User Chat Interface
 **Dep:** 20, 17
 - Sesuai [FRONTEND_SPEC.md](FRONTEND_SPEC.md) § 3: sidebar sesi, chat bubble, `useChatStream` (SSE + abort), markdown, badge & panel sitasi + dialog, feedback, empty state, responsif.
 - **AC:** streaming tampil token demi token; klik sitasi menampilkan teks sumber; riwayat sesi dapat dibuka/diganti nama/dihapus; test render sitasi.

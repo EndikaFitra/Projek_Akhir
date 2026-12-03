@@ -6,7 +6,11 @@ import { setupServer } from 'msw/node'
 import { clearSession, type UserRole } from '@/api/client'
 import App from '@/App'
 
-const server = setupServer()
+const server = setupServer(
+  http.get('*/api/v1/chat/sessions', () =>
+    HttpResponse.json({ items: [], total: 0, page: 1, size: 50 }),
+  ),
+)
 
 function tokenResponse(role: UserRole) {
   const isAdmin = role === 'admin'
@@ -64,7 +68,7 @@ describe('login flow', () => {
     await user.type(screen.getByLabelText('Password'), 'rahasia123')
     await user.click(screen.getByRole('button', { name: /masuk/i }))
 
-    expect(await screen.findByRole('heading', { name: 'Percakapan' })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: 'Percakapan baru' })).toBeInTheDocument()
     await waitFor(() => expect(window.location.pathname).toBe('/chat'))
   })
 
@@ -108,7 +112,7 @@ describe('route guards', () => {
     server.use(http.post('*/api/v1/auth/refresh', () => HttpResponse.json(tokenResponse('user'))))
     renderAt('/admin')
 
-    expect(await screen.findByRole('heading', { name: 'Percakapan' })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: 'Percakapan baru' })).toBeInTheDocument()
     await waitFor(() => expect(window.location.pathname).toBe('/chat'))
   })
 })
