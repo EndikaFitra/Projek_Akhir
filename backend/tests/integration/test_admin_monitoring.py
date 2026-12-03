@@ -325,12 +325,14 @@ def write_experiment(root: Path, run_key: str, summary: dict[str, Any]) -> Path:
 async def test_import_summary_creates_and_refreshes_a_run(
     api_client: AsyncClient, db_session: AsyncSession, tmp_path: Path
 ) -> None:
-    headers = await admin_headers(api_client, db_session)
     settings = Settings(
         _env_file=None,  # type: ignore[call-arg]
         ARTIFACTS_DIR=tmp_path / "artifacts",
     )
     app.dependency_overrides[get_settings] = lambda: settings
+    # Login must use the overridden settings so the token is signed with the
+    # same SECRET_KEY that the import endpoint will use to verify it.
+    headers = await admin_headers(api_client, db_session)
     write_experiment(
         settings.ARTIFACTS_DIR,
         "run-2026-12-01",
