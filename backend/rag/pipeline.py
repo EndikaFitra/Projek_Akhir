@@ -27,6 +27,22 @@ from rag.retrieval.hybrid import RetrievalResult, RetrievedChunk
 EventName = Literal["start", "token", "citations", "done", "error"]
 
 
+def serialize_contexts(contexts: Sequence[RetrievedChunk]) -> list[dict[str, Any]]:
+    """JSON-serializable retrieval log (persisted as `message_contexts` by the API)."""
+    return [
+        {
+            "chunk_id": chunk.chunk_id,
+            "doc_id": chunk.doc_id,
+            "text": chunk.text,
+            "metadata": dict(chunk.metadata),
+            "dense_rank": chunk.dense_rank,
+            "bm25_rank": chunk.bm25_rank,
+            "rrf_score": chunk.rrf_score,
+        }
+        for chunk in contexts
+    ]
+
+
 class Retriever(Protocol):
     """What the pipeline needs from a retriever."""
 
@@ -223,7 +239,11 @@ class RAGPipeline:
             contexts = retrieval.chunks
             yield StreamEvent(
                 "start",
-                {"rewritten_query": rewritten, "n_contexts": len(contexts)},
+                {
+                    "rewritten_query": rewritten,
+                    "n_contexts": len(contexts),
+                    "contexts": serialize_contexts(contexts),
+                },
             )
             if not contexts:
                 yield StreamEvent("token", {"delta": REFUSAL_ANSWER})

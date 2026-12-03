@@ -152,7 +152,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - CLI `python -m app.scripts.import_corpus` untuk impor massal 303 dokumen korpus ke DB + indeks (FR-DOC-7).
 - **AC:** unggah PDF uji → status berpindah hingga `ready`; hapus dokumen menghilangkan chunk dari Chroma & BM25; dokumen nonaktif tidak muncul di retrieval; error parsing → `failed` + pesan.
 
-### [ ] TASK-17 · Chat API + SSE
+### [x] TASK-17 · Chat API + SSE
+> Catatan: sesi, SSE `start/token/citations/done/error`, riwayat multi-turn, `message_contexts`, judul otomatis, feedback, rate limit 20/menit — lihat `docs/progress/TASK-17.md`.
 **Dep:** 14, 08
 - Sesi CRUD, kirim pesan → SSE (`start/token/citations/done/error`), query rewriting multi-turn, simpan messages + `message_contexts`, judul otomatis, feedback.
 - **AC:** test SSE dengan pipeline mock; user tidak dapat membaca sesi user lain (403/404); pesan error tersimpan dengan `status=error`; rate limit aktif.

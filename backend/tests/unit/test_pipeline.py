@@ -145,6 +145,8 @@ def test_astream_event_sequence() -> None:
 
     assert [e.event for e in events] == ["start", "token", "token", "citations", "done"]
     assert events[0].data["n_contexts"] == 1
+    assert events[0].data["contexts"][0]["chunk_id"] == "c1"
+    assert events[0].data["contexts"][0]["metadata"]["pasal"] == "Pasal 25"
     tokens = "".join(e.data["delta"] for e in events if e.event == "token")
     assert tokens == "Cuti diatur [1]."
     citations = events[3].data["citations"]
