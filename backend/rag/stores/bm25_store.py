@@ -177,7 +177,8 @@ class BM25Index:
 
         Returns:
             ``(chunk_id, score)`` pairs, highest score first, ties in ``chunk_ids`` order.
-            Chunks with a non-positive score are omitted.
+            Chunks with a zero score (no query term) are omitted; negative BM25 scores are
+            kept because ``rank_bm25`` gives them to terms present in most documents.
         """
         if k <= 0:
             return []
@@ -185,7 +186,7 @@ class BM25Index:
         hits = [
             (i, score)
             for i, score in enumerate(self.scores(query))
-            if score > 0 and (allowed_set is None or self.chunk_ids[i] in allowed_set)
+            if score != 0 and (allowed_set is None or self.chunk_ids[i] in allowed_set)
         ]
         hits.sort(key=lambda hit: (-hit[1], hit[0]))
         return [(self.chunk_ids[i], score) for i, score in hits[:k]]

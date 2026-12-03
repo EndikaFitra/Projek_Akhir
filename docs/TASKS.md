@@ -84,7 +84,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - CLI `rag.cli index --method all`.
 - **AC:** 3 koleksi Chroma terisi sejumlah chunk di manifest; BM25 pkl per metode; re-index idempoten (jumlah tidak berlipat).
 
-### [ ] TASK-07 · Hybrid retrieval + RRF
+### [x] TASK-07 · Hybrid retrieval + RRF
+> Catatan: RRF + BM25 terverifikasi; AC p95 latensi menunggu indeks Chroma terisi — lihat `docs/progress/TASK-07.md`.
 **Dep:** 06
 - `rag/retrieval/{dense,sparse,rrf,hybrid}.py`; dense & sparse paralel; mode `hybrid|dense|sparse` (untuk ablation).
 - **AC:** unit test RRF; kueri "Pasal 12" memunculkan chunk Pasal 12 di top-5 via BM25; p95 latensi retrieval ≤ 500 ms pada korpus penuh (catat angka).

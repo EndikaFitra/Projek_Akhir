@@ -91,6 +91,11 @@ class RAGConfig(BaseModel):
     chroma_batch_size: int = 256
     bm25_k1: float = 1.5
     bm25_b: float = 0.75
+    # Retrieval (RAG_PIPELINE § 6) — identical for all chunking methods.
+    retrieval_top_k_dense: int = 20
+    retrieval_top_k_sparse: int = 20
+    retrieval_final_k: int = 5
+    rrf_k: int = 60
 
     @property
     def corpus_dir(self) -> Path:
