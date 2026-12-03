@@ -92,6 +92,34 @@ uv run python -m eval.datasets.build_testset          # default menolak < 60 ite
 
 Output: `artifacts/experiments/{run_id}/`.
 
+### 5.1 Implementasi Runner (`eval/run.py`)
+
+```bash
+cd backend
+uv run python -m eval.run --split dev --methods recursive,hierarchical,semantic
+uv run python -m eval.run --split dev --methods recursive --limit 3 --no-judge  # smoke
+```
+
+- **Validasi variabel terkontrol.** `config.json` menyimpan digest test set, digest
+  korpus, hash chunk per metode, parameter chunking/embedding/retrieval/generation,
+  versi prompt, dan model judge. Run ulang dengan `--run-id` yang sama wajib identik;
+  bila berbeda runner berhenti (exit 2) tanpa menimpa hasil.
+- **Respons.** `responses_{method}.jsonl` menyimpan pertanyaan, jawaban, konteks
+  ter-retrieve (chunk_id + teks + metadata), latensi, token, dan prompt version.
+  Query rewriting selalu mati agar ketiga metode menerima pertanyaan yang sama.
+- **Resume.** Baris yang sudah berhasil dilewati; baris `error` dicoba ulang.
+  Skor judge di-cache di `judge_cache.jsonl` per (metrik, model, pertanyaan, jawaban,
+  konteks, referensi), sehingga run ulang tidak memanggil LLM lagi.
+- **Metrik.** Enam metrik RAGAS dari § 4 dihitung dengan `RAGASScorer` (instructor LLM
+  `EVAL_LLM_MODEL`, embedding `bge-m3`). Item `unanswerable` tidak diberi metrik
+  konteks; dilaporkan sebagai `refusal_rate`. Hit@5/MRR memakai token-F1 ≥ 0,5
+  antara chunk ter-retrieve dan `reference_contexts`.
+- **Output.** `scores_{method}.csv` (per pertanyaan), `summary_{method}.json`,
+  `summary.csv` (long-form), `summary.md`, dan `run_manifest.json` (git commit,
+  versi paket, konfigurasi, status). Statistik Friedman/Wilcoxon dan grafik
+  ditambahkan di TASK-12 (`eval/stats.py`, `eval/report.py`).
+
+
 ## 6. Analisis & Pemilihan Metode Terbaik
 
 1. Tabel skor rata-rata 6 metrik × 3 metode (+ std, + rincian per tipe pertanyaan).
@@ -113,4 +141,6 @@ Output: `artifacts/experiments/{run_id}/`.
 | Tanggal | Perubahan | Alasan | Run terdampak |
 |---|---|---|---|
 | 2026-12-03 | `ragas` 0.4.3 → 0.4.4 | 0.4.3 mengimpor `langchain_community.chat_models.vertexai` yang sudah dihapus di langchain-community 0.4.x sehingga RAGAS gagal dimuat; 0.4.4 tidak lagi mengimpor modul itu | Belum ada run final; evaluasi online TASK-18 memakai versi ini |
+| 2026-12-03 | Model judge `gpt-9-luna` → `gpt-6.2-sol` | `gpt-9-luna` tidak tersedia di router (404); `gpt-6.2-sol` tersedia dan berbeda dari generator `gpt-6-luna` | Draf TASK-09 memakai `gpt-6-luna`; run RAGAS memakai `gpt-6.2-sol` |
+| 2026-12-03 | Runner `eval/run.py` + cache judge | TASK-10; cache membuat resume tidak memanggil ulang LLM | Semua run eksperimen |
 | — | — | — | — |
