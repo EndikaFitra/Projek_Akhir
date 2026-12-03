@@ -5,16 +5,21 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from slowapi.errors import RateLimitExceeded
 
 from app.api.v1.router import api_router
 from app.core.config import get_settings
+from app.core.errors import ApiError, api_error_handler, rate_limit_handler
+from app.core.ratelimit import limiter
 from app.db.session import get_engine
+from app.services.startup import seed_admin_on_startup
 
 API_V1_PREFIX = "/api/v1"
 
 
 @asynccontextmanager
 async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    await seed_admin_on_startup()
     yield
     await get_engine().dispose()
 
@@ -38,6 +43,9 @@ def create_app() -> FastAPI:
         allow_methods=["*"],
         allow_headers=["*"],
     )
+    application.state.limiter = limiter
+    application.add_exception_handler(ApiError, api_error_handler)
+    application.add_exception_handler(RateLimitExceeded, rate_limit_handler)
     application.include_router(api_router, prefix=API_V1_PREFIX)
     return application
 

@@ -132,7 +132,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - ORM + Alembic migration untuk semua tabel di [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md).
 - **AC:** `alembic upgrade head` & `downgrade base` sukses di PostgreSQL; test migrasi.
 
-### [ ] TASK-14 · Autentikasi & RBAC
+### [x] TASK-14 · Autentikasi & RBAC
+> Catatan: JWT + rotasi refresh + rate limit + RBAC teruji pada PostgreSQL; seed admin idempoten — lihat `docs/progress/TASK-14.md`.
 **Dep:** 13
 - Login/refresh (rotasi)/logout/me/ubah password; Argon2; JWT; dependency `get_current_user`, `require_role("admin")`; rate limit login; seed admin dari env.
 - **AC:** test: login sukses/gagal, token kedaluwarsa → 401, user → `/admin/*` = 403, refresh token lama setelah rotasi ditolak.
