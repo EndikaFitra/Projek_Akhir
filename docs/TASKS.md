@@ -194,7 +194,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 **Dep:** 20, 15
 - **AC:** CRUD + reset password + validasi zod berfungsi.
 
-### [ ] TASK-24 · Admin — Dashboard, Log Percakapan
+### [x] TASK-24 · Admin — Dashboard, Log Percakapan
 **Dep:** 20, 18
 - **AC:** kartu statistik & grafik tampil; drawer detail percakapan menampilkan konteks + skor dense/BM25/RRF.
 

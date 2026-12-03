@@ -27,5 +27,7 @@ export default defineConfig({
     globals: true,
     setupFiles: ['./src/test/setup.ts'],
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
+    // Integration-style MSW tests (streams, upload dialogs) exceed the 5 s default.
+    testTimeout: 15_000,
   },
 })

@@ -1,7 +1,7 @@
 import { keepPreviousData, useQuery } from '@tanstack/react-query'
 
+import { getActiveChunkingMethod } from '@/api/admin'
 import {
-  getActiveChunkingMethod,
   getDocument,
   getJob,
   listChunks,

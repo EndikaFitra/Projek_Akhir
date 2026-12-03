@@ -6,6 +6,7 @@ import LoginPage from '@/features/auth/LoginPage'
 import HomeRedirect from '@/features/auth/HomeRedirect'
 import { RequireAuth } from '@/features/auth/RequireAuth'
 import ChatPage from '@/features/chat/ChatPage'
+import ConversationsPage from '@/features/conversations/ConversationsPage'
 import AdminDashboardPage from '@/features/dashboard/AdminDashboardPage'
 import DocumentDetailPage from '@/features/documents/DocumentDetailPage'
 import DocumentsPage from '@/features/documents/DocumentsPage'
@@ -34,15 +35,7 @@ export default function AppRoutes() {
           <Route path="documents" element={<DocumentsPage />} />
           <Route path="documents/:documentId" element={<DocumentDetailPage />} />
           <Route path="users" element={<UsersPage />} />
-          <Route
-            path="conversations"
-            element={
-              <PlaceholderPage
-                title="Log Percakapan"
-                description="Telusuri pertanyaan, jawaban, rating, dan konteks retrieval."
-              />
-            }
-          />
+          <Route path="conversations" element={<ConversationsPage />} />
           <Route
             path="evaluation"
             element={

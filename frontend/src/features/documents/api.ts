@@ -109,11 +109,3 @@ export function listChunks(documentId: string, filters: ChunkFilters): Promise<C
 export function getJob(jobId: string): Promise<IngestionJob> {
   return request<IngestionJob>(`/admin/jobs/${jobId}`)
 }
-
-export interface ChunkingSettings {
-  active_chunking_method: ChunkingMethod
-}
-
-export function getActiveChunkingMethod(): Promise<ChunkingSettings> {
-  return request<ChunkingSettings>('/admin/settings')
-}
