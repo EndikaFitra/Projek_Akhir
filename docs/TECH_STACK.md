@@ -118,6 +118,7 @@ EVAL_LLM_MODEL=gpt-4o
 | 2026-10-22 | `torch` diambil dari index PyTorch CPU (`[tool.uv.sources]`, `https://download.pytorch.org/whl/cpu`) | Menghindari unduhan CUDA multi-GB; default `EMBEDDING_DEVICE=cpu`. GPU: hapus source tersebut lalu `uv lock` |
 | 2026-10-22 | Grup `dev` & `eval` dijadikan `default-groups` uv | `uv sync` langsung memasang tooling + dependensi evaluasi |
 | 2026-10-22 | Versi terkunci (TASK-00): fastapi 0.159.1, sqlalchemy 2.1.6, chromadb 1.5.9, torch 2.14.1+cpu, langchain-core 1.6.13, ragas 0.4.3, sentence-transformers 6.2.0, transformers 5.20.2 | `langchain-core` 1.x & `ragas` 0.4.x adalah mayor baru — verifikasi API di dokumentasi resmi saat TASK-03+ / TASK-10 |
+| 2026-12-03 | `ragas` 0.4.3 → 0.4.4 | 0.4.3 gagal diimpor dengan langchain-community 0.4.x (`chat_models.vertexai` sudah dihapus); 0.4.4 menghapus impor tersebut |
 | 2026-10-22 | Frontend terkunci (TASK-00): react 19.3.1, vite 8.3.5, typescript 6.0.3, tailwindcss 4.3.3, react-router 7.18.4 (dipin `^7`; default pnpm sudah v8), vitest 5.0.5, zod 4.6.7, eslint 10 | React Router v7 sesuai spesifikasi |
 | 2026-10-22 | shadcn CLI v4 menambah `shadcn` (runtime: `index.css` meng-import `shadcn/tailwind.css`), `radix-ui`, `tw-animate-css`, `@fontsource-variable/geist`, `class-variance-authority`, `clsx`, `tailwind-merge` | Dependensi bawaan shadcn/ui; preset `nova`, base `radix`, warna `neutral` |
 | 2026-10-22 | `openapi-typescript` 7.13 hanya mendeklarasikan peer `typescript ^5` | Hanya peringatan peer; `gen:api` tidak terdampak |

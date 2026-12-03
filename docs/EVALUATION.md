@@ -89,4 +89,5 @@ Output: `artifacts/experiments/{run_id}/`.
 
 | Tanggal | Perubahan | Alasan | Run terdampak |
 |---|---|---|---|
+| 2026-12-03 | `ragas` 0.4.3 → 0.4.4 | 0.4.3 mengimpor `langchain_community.chat_models.vertexai` yang sudah dihapus di langchain-community 0.4.x sehingga RAGAS gagal dimuat; 0.4.4 tidak lagi mengimpor modul itu | Belum ada run final; evaluasi online TASK-18 memakai versi ini |
 | — | — | — | — |
