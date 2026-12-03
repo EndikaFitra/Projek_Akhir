@@ -39,3 +39,4 @@
   - Penanda enumerasi angka dibatasi maksimal 3 digit.
   - Kalimat yang diakhiri singkatan atau angka berpoin (misalnya "… Ibu." atau "… 5.") tidak dipecah. Ini *trade-off* agar tidak salah potong.
 - Chunk semantic yang hanya berisi heading bisa tetap < 32 token bila tidak ada tetangga yang bisa digabung.
+- **2026-12-03 — perbaikan OOM:** run semantic pertama terbunuh OOM saat memproses `5-tata-cara-penanganan-pelanggaran-etik-5-fix` (satu "kalimat" 8.039 token memberi padding batch 32 → RSS 5,5 GB). `Embedder` sekarang membatasi `max_seq_length` model ke 1.024 token dan memecah batch berdasarkan anggaran karakter (16.000) sehingga teks sangat panjang tidak lagi di-pad dengan puluhan kalimat pendek. Dokumen penyebab kini selesai dengan puncak RSS 2,35 GB (123 chunk, maks 512 token). Model dan vektor tidak berubah untuk chunk normal (< 512 token).

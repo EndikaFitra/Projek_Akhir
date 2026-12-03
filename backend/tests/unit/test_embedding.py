@@ -57,6 +57,33 @@ def test_empty_input_does_not_call_model() -> None:
     assert fake.calls == []
 
 
+def test_long_text_gets_its_own_batch() -> None:
+    fake = FakeModel()
+    emb = Embedder("m", "cpu", batch_size=32, model=fake)
+    texts = ["pendek"] * 31 + ["x" * 20_000]
+
+    out = emb.embed_documents(texts)
+
+    assert len(out) == 32
+    sizes = [len(call[0]) for call in fake.calls]
+    assert sum(sizes) == 32
+    assert max(sizes) < 32  # the 20k-char text is never padded against the short ones
+    assert any(call[0] == ["x" * 20_000] for call in fake.calls)
+    assert [t for call in fake.calls for t in call[0]][:31] == ["pendek"] * 31
+
+
+def test_max_seq_length_is_capped_on_load(monkeypatch: pytest.MonkeyPatch) -> None:
+    import sentence_transformers
+
+    class LengthModel(FakeModel):
+        max_seq_length = 8192
+
+    monkeypatch.setattr(sentence_transformers, "SentenceTransformer", lambda *a, **k: LengthModel())
+    emb = Embedder("org/model", "cpu")
+    emb.embed_query("x")
+    assert emb.model.max_seq_length == 1024  # type: ignore[attr-defined]
+
+
 def test_model_loaded_lazily(monkeypatch: pytest.MonkeyPatch) -> None:
     import sentence_transformers
 

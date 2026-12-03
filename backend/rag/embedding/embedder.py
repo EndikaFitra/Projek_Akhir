@@ -16,6 +16,13 @@ from rag.config import RAGConfig
 
 DEFAULT_MODEL = "BAAI/bge-m3"
 DEFAULT_DEVICE = "cpu"
+MAX_SEQ_TOKENS = 1024
+"""Tokenizer truncation limit. Chunks are <= 512 tokens, so this only affects malformed
+"sentences" (tables/paragraphs without punctuation) that would otherwise pad a whole batch."""
+
+MAX_BATCH_CHARS = 16_000
+"""Character budget per encode call (≈ 32 normal sentences); keeps one very long text from
+being padded against many short ones, which caused multi-GB activation spikes on CPU."""
 
 
 class EncoderModel(Protocol):
@@ -59,21 +66,45 @@ class Embedder(Embeddings):
             from sentence_transformers import SentenceTransformer
 
             model = SentenceTransformer(self.model_name, device=self.device)
+            # Cap the tokenizer length; SentenceTransformer pads every batch to the longest
+            # member, so a single 8k-token "sentence" used to blow up CPU memory.
+            current = getattr(model, "max_seq_length", None)
+            if isinstance(current, int) and current > MAX_SEQ_TOKENS:
+                model.max_seq_length = MAX_SEQ_TOKENS
             # `encode` has a richer, overloaded signature; the subset we use matches.
             self._model = cast(EncoderModel, model)
         return self._model
 
+    def _batches(self, texts: Sequence[str]) -> list[list[str]]:
+        """Split texts into order-preserving batches bounded by count and character budget."""
+        batches: list[list[str]] = []
+        batch: list[str] = []
+        chars = 0
+        for text in texts:
+            if batch and (len(batch) >= self.batch_size or chars + len(text) > MAX_BATCH_CHARS):
+                batches.append(batch)
+                batch = []
+                chars = 0
+            batch.append(text)
+            chars += len(text)
+        if batch:
+            batches.append(batch)
+        return batches
+
     def _encode(self, texts: Sequence[str]) -> list[list[float]]:
         if not texts:
             return []
-        vectors = self.model.encode(
-            list(texts),
-            batch_size=self.batch_size,
-            normalize_embeddings=True,
-            convert_to_numpy=True,
-            show_progress_bar=False,
-        )
-        return [[float(x) for x in row] for row in vectors]
+        vectors: list[list[float]] = []
+        for batch in self._batches(texts):
+            encoded = self.model.encode(
+                batch,
+                batch_size=self.batch_size,
+                normalize_embeddings=True,
+                convert_to_numpy=True,
+                show_progress_bar=False,
+            )
+            vectors.extend([float(x) for x in row] for row in encoded)
+        return vectors
 
     def embed_documents(self, texts: list[str]) -> list[list[float]]:
         """Embed documents (no prefix, L2-normalized).
