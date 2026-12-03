@@ -174,7 +174,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 
 ## Fase 5 — Frontend
 
-### [ ] TASK-20 · Fondasi frontend
+### [x] TASK-20 · Fondasi frontend
+> Catatan: API client + tipe OpenAPI, refresh interceptor, auth provider/guard, layout admin & chat, login, toast, 404, test login/guard — lihat `docs/progress/TASK-20.md`.
 **Dep:** 00, 19 (bisa mulai dengan mock msw)
 - API client + generate tipe dari OpenAPI, React Query provider, router & guard, `AdminLayout` (sidebar) & `ChatLayout`, halaman Login, refresh token interceptor, toast, 404.
 - **AC:** login admin → `/admin`, user → `/chat`; akses rute admin oleh user → redirect; test login flow.
