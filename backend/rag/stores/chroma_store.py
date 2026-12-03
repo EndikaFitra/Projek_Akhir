@@ -160,6 +160,29 @@ class ChromaStore:
             self.collection.delete(where=cast(Any, {"doc_id": {"$in": wanted}}))
         return len(wanted)
 
+    def ids_for_document(self, doc_id: str) -> list[str]:
+        """Chunk ids stored for one document."""
+        result = self.collection.get(where=cast(Any, {"doc_id": doc_id}), include=[])
+        return [str(i) for i in result["ids"]]
+
+    def set_document_active(self, doc_id: str, is_active: bool) -> int:
+        """Flip the ``is_active`` metadata flag of every vector of ``doc_id``.
+
+        Retrieval queries filter on ``is_active`` so deactivated documents disappear from
+        dense results without re-embedding.
+
+        Returns:
+            Number of vectors updated.
+        """
+        ids = self.ids_for_document(doc_id)
+        for start in range(0, len(ids), 1000):
+            batch = ids[start : start + 1000]
+            self.collection.update(
+                ids=batch,
+                metadatas=cast(Any, [{"is_active": is_active} for _ in batch]),
+            )
+        return len(ids)
+
     def delete_stale(self, keep_ids: IterableCollection[str]) -> int:
         """Delete vectors whose id is not in ``keep_ids`` (rebuild after corpus change)."""
         keep = set(keep_ids)

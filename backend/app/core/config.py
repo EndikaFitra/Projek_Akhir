@@ -52,6 +52,10 @@ class Settings(BaseSettings):
     EMBEDDING_DEVICE: str = "cpu"
     LLAMA_CLOUD_API_KEY: SecretStr = SecretStr("")
 
+    # Documents
+    UPLOAD_DIR: Path = Path("../artifacts/uploads")
+    MAX_UPLOAD_BYTES: int = 50 * 1024 * 1024
+
     # RAG
     ACTIVE_CHUNKING_METHOD: ChunkingMethod = "hierarchical"
     RETRIEVAL_TOP_K_DENSE: int = 20
@@ -77,6 +81,12 @@ class Settings(BaseSettings):
     @field_validator("ARTIFACTS_DIR", mode="after")
     @classmethod
     def _resolve_artifacts_dir(cls, value: Path) -> Path:
+        """Resolve relative paths against `backend/` so the result is independent of CWD."""
+        return value if value.is_absolute() else (BACKEND_DIR / value).resolve()
+
+    @field_validator("UPLOAD_DIR", mode="after")
+    @classmethod
+    def _resolve_upload_dir(cls, value: Path) -> Path:
         """Resolve relative paths against `backend/` so the result is independent of CWD."""
         return value if value.is_absolute() else (BACKEND_DIR / value).resolve()
 

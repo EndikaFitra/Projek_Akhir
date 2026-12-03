@@ -144,7 +144,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Endpoint [API_SPEC.md](API_SPEC.md) § 5.
 - **AC:** CRUD + filter + paginasi teruji; admin tidak dapat menonaktifkan/menurunkan dirinya sendiri; email duplikat → 409.
 
-### [ ] TASK-16 · Manajemen dokumen & ingestion job
+### [x] TASK-16 · Manajemen dokumen & ingestion job
+> Catatan: unggah/ganti/hapus/reindex/nonaktif + job progres + impor korpus teruji; Chroma & BM25 ikut berubah — lihat `docs/progress/TASK-16.md`.
 **Dep:** 14, 06
 - Upload (validasi MIME/ukuran/sha256), simpan file, buat `ingestion_jobs`, background worker: parse (LlamaParse jika PDF) → normalisasi → chunk → embed → Chroma → tabel `chunks` → rebuild BM25 → `ready`.
 - Update/ganti file/hapus/aktif-nonaktif/reindex/pratinjau chunk; status job.
