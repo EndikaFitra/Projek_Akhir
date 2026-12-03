@@ -126,7 +126,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 
 ## Fase 4 — Backend Aplikasi
 
-### [ ] TASK-13 · Model DB & migrasi
+### [x] TASK-13 · Model DB & migrasi
+> Catatan: 11 tabel + 7 enum; `alembic upgrade head` / `downgrade base` dan `alembic check` terverifikasi — lihat `docs/progress/TASK-13.md`.
 **Dep:** 01
 - ORM + Alembic migration untuk semua tabel di [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md).
 - **AC:** `alembic upgrade head` & `downgrade base` sukses di PostgreSQL; test migrasi.
