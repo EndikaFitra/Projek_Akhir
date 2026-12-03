@@ -213,7 +213,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Kuesioner UAT singkat (opsional, skala Likert/SUS) untuk mahasiswa.
 - **AC:** skenario lulus; hasil dicatat di `docs/progress/TASK-26.md`.
 
-### [ ] TASK-27 · Deployment
+### [x] TASK-27 · Deployment
 **Dep:** 26
 - Dockerfile produksi (backend multi-stage, frontend build → nginx), `docker compose -f docker-compose.prod.yml up`, healthcheck, seed admin, impor korpus.
 - **AC:** stack berjalan dari clean clone dengan `.env` saja.
