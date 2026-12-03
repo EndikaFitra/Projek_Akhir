@@ -21,6 +21,7 @@ from pathlib import Path
 
 from rag.config import RAGConfig
 from rag.corpus.build import build_corpus
+from rag.env import load_env
 
 Handler = Callable[[argparse.Namespace], int]
 
@@ -194,6 +195,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: Sequence[str] | None = None) -> int:
     """Run the CLI and return the process exit code."""
+    load_env()
     args = build_parser().parse_args(argv)
     handler: Handler = args.handler
     return handler(args)

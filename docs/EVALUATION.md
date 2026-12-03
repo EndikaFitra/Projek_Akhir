@@ -43,6 +43,29 @@ Bagaimana pengaruh metode chunking (Recursive, Hierarchical, Semantic) terhadap 
 }
 ```
 
+### 3.1 Tooling Draf & Validasi
+
+Draf dibuat otomatis dari kutipan verbatim (Pasal/bagian/tabel) dengan bantuan LLM,
+lalu divalidasi manusia. `reference_contexts` selalu disalin dari teks dokumen, bukan
+`chunk_id`, sehingga netral terhadap metode chunking.
+
+```bash
+cd backend
+uv run python -m eval.datasets.generate_draft --target 100 --model gpt-6-luna
+# Peneliti mengisi kolom validated=true pada artifacts/eval/draft/review.csv
+uv run python -m eval.datasets.build_testset          # default menolak < 60 item
+```
+
+- `review.csv` memakai JSON array untuk `reference_contexts`, `source_docs`, dan
+  `source_pasal`; alternatif pemisah `||` juga diterima.
+- Split dev/test stratifikasi per tipe dengan seed tetap (`--seed 42`,
+  `--dev-ratio 0.2`); gunakan `--keep-split` bila kolom `split` sudah diisi manual.
+- `build_testset` hanya menulis `eval/datasets/testset_v1.jsonl` bila ≥ 60 item
+  tervalidasi; `--allow-partial` tersedia untuk pratinjau.
+- Laporan proporsi: `artifacts/eval/draft/report.md` (draf) dan
+  `artifacts/eval/testset_report.md` (final).
+- Entry point `rag`/`eval` memuat `.env` otomatis (`rag.env.load_env`).
+
 ## 4. Metrik RAGAS
 
 | Metrik | Kelas RAGAS (verifikasi nama di versi terpasang) | Input | Tahap |
