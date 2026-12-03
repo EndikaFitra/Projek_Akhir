@@ -37,6 +37,21 @@ def _default_chroma_host() -> str:
     return os.environ.get("CHROMA_HOST", "").strip() or "localhost"
 
 
+def _default_llm_base_url() -> str:
+    """Return `$LLM_BASE_URL` or the OpenAI default."""
+    return os.environ.get("LLM_BASE_URL", "").strip() or "https://api.openai.com/v1"
+
+
+def _default_llm_api_key() -> str:
+    """Return `$LLM_API_KEY` (empty when unset)."""
+    return os.environ.get("LLM_API_KEY", "").strip()
+
+
+def _default_llm_model() -> str:
+    """Return `$LLM_MODEL` or ``gpt-4o-mini``."""
+    return os.environ.get("LLM_MODEL", "").strip() or "gpt-4o-mini"
+
+
 def _default_chroma_port() -> int:
     """Return `$CHROMA_PORT` or ``8001`` (docker compose maps 8001 → 8000)."""
     raw = os.environ.get("CHROMA_PORT", "").strip()
@@ -96,6 +111,12 @@ class RAGConfig(BaseModel):
     retrieval_top_k_sparse: int = 20
     retrieval_final_k: int = 5
     rrf_k: int = 60
+    # Generation (RAG_PIPELINE § 8-9).
+    llm_base_url: str = Field(default_factory=_default_llm_base_url)
+    llm_api_key: str = Field(default_factory=_default_llm_api_key)
+    llm_model: str = Field(default_factory=_default_llm_model)
+    llm_temperature: float = 0.0
+    llm_seed: int = 42
 
     @property
     def corpus_dir(self) -> Path:

@@ -90,7 +90,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - `rag/retrieval/{dense,sparse,rrf,hybrid}.py`; dense & sparse paralel; mode `hybrid|dense|sparse` (untuk ablation).
 - **AC:** unit test RRF; kueri "Pasal 12" memunculkan chunk Pasal 12 di top-5 via BM25; p95 latensi retrieval ≤ 500 ms pada korpus penuh (catat angka).
 
-### [ ] TASK-08 · Generasi, prompt, sitasi, `RAGPipeline`
+### [x] TASK-08 · Generasi, prompt, sitasi, `RAGPipeline`
+> Catatan: kode + test mock selesai; demo 5 pertanyaan nyata menunggu `LLM_API_KEY` dan indeks — lihat `docs/progress/TASK-08.md`.
 **Dep:** 07
 - `rag/generation/{prompts,llm,citation,rewriter}.py`, `rag/pipeline.py` (`answer()` & `astream()`), `RAGResult`.
 - CLI `rag.cli query`.

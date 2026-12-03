@@ -31,6 +31,7 @@ class RetrievedChunk:
     """One retrieved chunk with the ranks that produced its RRF score."""
 
     chunk_id: str
+    doc_id: str
     text: str
     metadata: dict[str, Any]
     dense_rank: int | None
@@ -150,6 +151,7 @@ class HybridRetriever:
             out.append(
                 RetrievedChunk(
                     chunk_id=chunk_id,
+                    doc_id=chunk.doc_id,
                     text=chunk.text,
                     metadata=dict(chunk.metadata),
                     dense_rank=dense_rank.get(chunk_id),

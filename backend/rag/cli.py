@@ -8,8 +8,10 @@ Usage::
                                    [--corpus PATH] [--out PATH]
     uv run python -m rag.cli index [--method {recursive,hierarchical,semantic,all}]
                                    [--chunks PATH] [--chroma-host HOST] [--chroma-port PORT]
+    uv run python -m rag.cli query [--method {recursive,hierarchical,semantic}]
+                                   [--mode {hybrid,dense,sparse}] "pertanyaan"
 
-Later tasks add `query` and `ingest` subcommands.
+Later tasks add `ingest` (admin upload) and the web API.
 """
 
 import argparse
@@ -112,6 +114,29 @@ def _cmd_index(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_query(args: argparse.Namespace) -> int:
+    from rag.generation.llm import MissingLLMKeyError, get_chat_model
+    from rag.pipeline import RAGPipeline
+    from rag.retrieval.hybrid import HybridRetriever
+
+    config = RAGConfig()
+    try:
+        retriever = HybridRetriever.from_artifacts(args.method, config)
+        llm = get_chat_model(config)
+    except (FileNotFoundError, MissingLLMKeyError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    pipeline = RAGPipeline(retriever, llm, method=args.method, mode=args.mode)
+    result = pipeline.answer(args.question)
+    print(result.answer)
+    for citation in result.citations:
+        parts = [citation.title or "", citation.pasal or "", citation.ayat or ""]
+        label = " ".join(part for part in parts if part)
+        print(f"[{citation.n}] {label}".rstrip())
+    print(f"latency_ms: {result.latency_ms}  usage: {result.usage}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Create the argument parser with all subcommands."""
     parser = argparse.ArgumentParser(prog="rag.cli", description="Pipeline RAG offline.")
@@ -148,6 +173,22 @@ def build_parser() -> argparse.ArgumentParser:
     index.add_argument("--chroma-host", help="Host Chroma (default $CHROMA_HOST / localhost)")
     index.add_argument("--chroma-port", type=int, help="Port Chroma (default $CHROMA_PORT / 8001)")
     index.set_defaults(handler=_cmd_index)
+
+    query = sub.add_parser("query", help="Uji cepat retrieval + generasi untuk satu pertanyaan")
+    query.add_argument("question", help="Pertanyaan pengguna")
+    query.add_argument(
+        "--method",
+        choices=["recursive", "hierarchical", "semantic"],
+        default="hierarchical",
+        help="Metode chunking (default hierarchical)",
+    )
+    query.add_argument(
+        "--mode",
+        choices=["hybrid", "dense", "sparse"],
+        default="hybrid",
+        help="Mode retrieval (default hybrid)",
+    )
+    query.set_defaults(handler=_cmd_query)
     return parser
 
 
