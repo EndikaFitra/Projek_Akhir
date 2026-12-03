@@ -65,6 +65,13 @@ class NotFoundError(ApiError):
         super().__init__(404, "NOT_FOUND", message)
 
 
+class ConflictError(ApiError):
+    """Business uniqueness conflict (duplicate email, sha256, ...)."""
+
+    def __init__(self, code: str, message: str, details: Any | None = None) -> None:
+        super().__init__(409, code, message, details)
+
+
 class InvalidPasswordError(ApiError):
     """Old password mismatch or a too-weak new password."""
 

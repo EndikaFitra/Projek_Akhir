@@ -138,7 +138,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Login/refresh (rotasi)/logout/me/ubah password; Argon2; JWT; dependency `get_current_user`, `require_role("admin")`; rate limit login; seed admin dari env.
 - **AC:** test: login sukses/gagal, token kedaluwarsa → 401, user → `/admin/*` = 403, refresh token lama setelah rotasi ditolak.
 
-### [ ] TASK-15 · Manajemen pengguna (admin)
+### [x] TASK-15 · Manajemen pengguna (admin)
+> Catatan: CRUD + filter + paginasi + guard self-service teruji pada PostgreSQL — lihat `docs/progress/TASK-15.md`.
 **Dep:** 14
 - Endpoint [API_SPEC.md](API_SPEC.md) § 5.
 - **AC:** CRUD + filter + paginasi teruji; admin tidak dapat menonaktifkan/menurunkan dirinya sendiri; email duplikat → 409.

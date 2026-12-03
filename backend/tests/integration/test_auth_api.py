@@ -12,7 +12,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.deps import get_current_user, require_role
 from app.core.config import Settings, get_settings
 from app.core.errors import ApiError, api_error_handler
-from app.core.ratelimit import limiter
 from app.core.security import (
     create_access_token,
     hash_password,
@@ -25,11 +24,6 @@ from app.repositories import refresh_tokens, users
 from app.services.auth import seed_admin
 
 PASSWORD = "rahasia123"
-
-
-@pytest.fixture(autouse=True)
-def _reset_rate_limiter() -> None:
-    limiter.reset()
 
 
 async def make_user(

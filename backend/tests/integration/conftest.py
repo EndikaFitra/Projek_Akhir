@@ -9,9 +9,16 @@ from httpx import ASGITransport, AsyncClient
 from sqlalchemy.engine import URL
 from sqlalchemy.ext.asyncio import AsyncSession, create_async_engine
 
+from app.core.ratelimit import limiter
 from app.db.session import get_db
 from app.main import app
 from tests.integration import dbutils
+
+
+@pytest.fixture(autouse=True)
+def _reset_rate_limiter() -> None:
+    """Keep per-test login attempts independent of earlier tests."""
+    limiter.reset()
 
 
 @pytest.fixture(scope="session")
