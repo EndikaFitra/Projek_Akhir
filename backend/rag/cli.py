@@ -6,8 +6,10 @@ Usage::
                                        [--by-type PATH] [--out PATH]
     uv run python -m rag.cli chunk [--method {recursive,hierarchical,semantic,all}]
                                    [--corpus PATH] [--out PATH]
+    uv run python -m rag.cli index [--method {recursive,hierarchical,semantic,all}]
+                                   [--chunks PATH] [--chroma-host HOST] [--chroma-port PORT]
 
-Later tasks add `index`, `query` and `ingest` subcommands.
+Later tasks add `query` and `ingest` subcommands.
 """
 
 import argparse
@@ -83,6 +85,33 @@ def _cmd_chunk(args: argparse.Namespace) -> int:
     return 1 if any(r.failures for r in results) else 0
 
 
+def _cmd_index(args: argparse.Namespace) -> int:
+    from rag.chunking import registry
+    from rag.indexing import pipeline
+
+    updates: dict[str, object] = {}
+    if args.chroma_host is not None:
+        updates["chroma_host"] = args.chroma_host
+    if args.chroma_port is not None:
+        updates["chroma_port"] = args.chroma_port
+    config = RAGConfig().model_copy(update=updates)
+    chunks_dir: Path = args.chunks if args.chunks is not None else config.chunks_dir
+    methods = list(registry.METHODS) if args.method == "all" else [args.method]
+
+    try:
+        results, manifest = pipeline.index_methods(methods, config=config, chunks_dir=chunks_dir)
+    except FileNotFoundError as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+    for r in results:
+        print(
+            f"{r.method:<13} chunk={r.n_chunks:>5}  chroma={r.n_chroma:>5}"
+            f"  bm25={r.n_bm25:>5}  hapus={r.n_deleted:>4}  {r.seconds}s"
+        )
+    print(f"manifest: {manifest}")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     """Create the argument parser with all subcommands."""
     parser = argparse.ArgumentParser(prog="rag.cli", description="Pipeline RAG offline.")
@@ -107,6 +136,18 @@ def build_parser() -> argparse.ArgumentParser:
     chunk.add_argument("--corpus", type=_path, help="Direktori korpus (default artifacts/corpus)")
     chunk.add_argument("--out", type=_path, help="Direktori output (default artifacts/chunks)")
     chunk.set_defaults(handler=_cmd_chunk)
+
+    index = sub.add_parser("index", help="Index chunk → Chroma (dense) + BM25 (sparse)")
+    index.add_argument(
+        "--method",
+        choices=["recursive", "hierarchical", "semantic", "all"],
+        default="all",
+        help="Metode chunking (default all)",
+    )
+    index.add_argument("--chunks", type=_path, help="Direktori chunks (default artifacts/chunks)")
+    index.add_argument("--chroma-host", help="Host Chroma (default $CHROMA_HOST / localhost)")
+    index.add_argument("--chroma-port", type=int, help="Port Chroma (default $CHROMA_PORT / 8001)")
+    index.set_defaults(handler=_cmd_index)
     return parser
 
 

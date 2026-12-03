@@ -140,5 +140,5 @@ class RAGResult:
 |---|---|
 | `normalize --source ../data/documents` | Buat `artifacts/corpus/documents.jsonl` + report |
 | `chunk --method {recursive,hierarchical,semantic,all}` | Tulis `artifacts/chunks/{method}.jsonl` + statistik |
-| `index --method …` | Embedding → Chroma, BM25 → pkl |
+| `index --method …` | Embedding → Chroma, BM25 → pkl, statistik → `artifacts/index/manifest.json` |
 | `query --method hierarchical "Bagaimana prosedur cuti akademik?"` | Uji cepat end-to-end |

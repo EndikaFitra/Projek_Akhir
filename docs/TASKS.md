@@ -76,7 +76,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - CLI `rag.cli chunk --method all` → `artifacts/chunks/{method}.jsonl` + `manifest.json` (statistik per metode).
 - **AC:** ketiga metode berjalan pada seluruh korpus; statistik tercatat; sentence splitter tidak memotong `Pasal 5 ayat (2)` atau `dll.` (unit test).
 
-### [ ] TASK-06 · Indexing dense (Chroma) & sparse (BM25)
+### [x] TASK-06 · Indexing dense (Chroma) & sparse (BM25)
+> Catatan: kode + test selesai; run indeks korpus penuh tertunda karena embedding CPU lambat — lihat `docs/progress/TASK-06.md`.
 **Dep:** 05, 01
 - `rag/stores/chroma_store.py` (upsert batch, delete by doc, query dengan filter `is_active`).
 - `rag/stores/bm25_store.py` + tokenizer Indonesia + stopwords; save/load pkl; rebuild.

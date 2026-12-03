@@ -32,6 +32,20 @@ def _default_embedding_device() -> str:
     return os.environ.get("EMBEDDING_DEVICE", "").strip() or "cpu"
 
 
+def _default_chroma_host() -> str:
+    """Return `$CHROMA_HOST` or ``localhost``."""
+    return os.environ.get("CHROMA_HOST", "").strip() or "localhost"
+
+
+def _default_chroma_port() -> int:
+    """Return `$CHROMA_PORT` or ``8001`` (docker compose maps 8001 → 8000)."""
+    raw = os.environ.get("CHROMA_PORT", "").strip()
+    try:
+        return int(raw) if raw else 8001
+    except ValueError:
+        return 8001
+
+
 class RAGConfig(BaseModel):
     """Paths and parameters for the offline RAG pipeline.
 
@@ -71,8 +85,29 @@ class RAGConfig(BaseModel):
     semantic_breakpoint_type: str = "percentile"
     semantic_breakpoint_amount: float = 95.0
     semantic_buffer_size: int = 1
+    # Indexing (RAG_PIPELINE § 4-5).
+    chroma_host: str = Field(default_factory=_default_chroma_host)
+    chroma_port: int = Field(default_factory=_default_chroma_port)
+    chroma_batch_size: int = 256
+    bm25_k1: float = 1.5
+    bm25_b: float = 0.75
 
     @property
     def corpus_dir(self) -> Path:
         """Default output directory of `rag.cli normalize`."""
         return self.artifacts_dir / "corpus"
+
+    @property
+    def chunks_dir(self) -> Path:
+        """Default output directory of `rag.cli chunk`."""
+        return self.artifacts_dir / "chunks"
+
+    @property
+    def bm25_dir(self) -> Path:
+        """Directory of the persisted BM25 indexes."""
+        return self.artifacts_dir / "bm25"
+
+    @property
+    def index_dir(self) -> Path:
+        """Directory of the indexing manifest."""
+        return self.artifacts_dir / "index"
