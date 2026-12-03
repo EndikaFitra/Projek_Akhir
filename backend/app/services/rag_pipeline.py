@@ -50,6 +50,8 @@ def rag_config(settings: Settings | None = None) -> RAGConfig:
         llm_api_key=cfg.LLM_API_KEY.get_secret_value(),
         llm_model=cfg.LLM_MODEL,
         llm_temperature=cfg.LLM_TEMPERATURE,
+        llm_timeout=cfg.LLM_TIMEOUT_SECONDS,
+        llm_max_retries=cfg.LLM_MAX_RETRIES,
     )
 
 

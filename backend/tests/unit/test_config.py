@@ -32,6 +32,7 @@ def test_defaults_match_env_example() -> None:
     assert s.CHROMA_PORT == 8001
     assert s.LLM_API_KEY.get_secret_value() == ""
     assert s.LLM_TEMPERATURE == 0.0
+    assert (s.LLM_TIMEOUT_SECONDS, s.LLM_MAX_RETRIES) == (60.0, 2)
     assert s.EMBEDDING_MODEL == "BAAI/bge-m3"
     assert s.ACTIVE_CHUNKING_METHOD == "hierarchical"
     assert (s.RETRIEVAL_TOP_K_DENSE, s.RETRIEVAL_TOP_K_SPARSE) == (20, 20)
@@ -61,11 +62,14 @@ def test_cors_origins_parsing(
 def test_env_overrides_and_types(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("CHROMA_PORT", "8000")
     monkeypatch.setenv("LLM_TEMPERATURE", "0.3")
+    monkeypatch.setenv("LLM_TIMEOUT_SECONDS", "12.5")
+    monkeypatch.setenv("LLM_MAX_RETRIES", "4")
     monkeypatch.setenv("ARTIFACTS_DIR", "/artifacts")
     monkeypatch.setenv("ACTIVE_CHUNKING_METHOD", "semantic")
     s = make_settings()
     assert s.CHROMA_PORT == 8000
     assert s.LLM_TEMPERATURE == 0.3
+    assert (s.LLM_TIMEOUT_SECONDS, s.LLM_MAX_RETRIES) == (12.5, 4)
     assert Path("/artifacts") == s.ARTIFACTS_DIR
     assert s.ACTIVE_CHUNKING_METHOD == "semantic"
 

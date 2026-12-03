@@ -118,6 +118,15 @@ def test_get_chat_model_with_key(monkeypatch: pytest.MonkeyPatch) -> None:
     assert model.model_name == "gpt-4o-mini"  # type: ignore[attr-defined]
 
 
+def test_get_chat_model_honours_timeout_and_retries(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setenv("LLM_API_KEY", "sk-test")
+    model = get_chat_model(RAGConfig(llm_timeout=15, llm_max_retries=3))
+    assert model.request_timeout == 15.0  # type: ignore[attr-defined]
+    assert model.max_retries == 3
+
+
 def test_extract_usage_variants() -> None:
     assert extract_usage(FakeMessage("x", {"input_tokens": 10, "output_tokens": 3})) == {
         "prompt_tokens": 10,

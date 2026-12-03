@@ -52,6 +52,24 @@ def _default_llm_model() -> str:
     return os.environ.get("LLM_MODEL", "").strip() or "gpt-4o-mini"
 
 
+def _default_llm_timeout() -> float:
+    """Return `$LLM_TIMEOUT_SECONDS` or ``60`` seconds."""
+    raw = os.environ.get("LLM_TIMEOUT_SECONDS", "").strip()
+    try:
+        return float(raw) if raw else 60.0
+    except ValueError:
+        return 60.0
+
+
+def _default_llm_max_retries() -> int:
+    """Return `$LLM_MAX_RETRIES` or ``2``."""
+    raw = os.environ.get("LLM_MAX_RETRIES", "").strip()
+    try:
+        return int(raw) if raw else 2
+    except ValueError:
+        return 2
+
+
 def _default_chroma_port() -> int:
     """Return `$CHROMA_PORT` or ``8001`` (docker compose maps 8001 → 8000)."""
     raw = os.environ.get("CHROMA_PORT", "").strip()
@@ -117,6 +135,8 @@ class RAGConfig(BaseModel):
     llm_model: str = Field(default_factory=_default_llm_model)
     llm_temperature: float = 0.0
     llm_seed: int = 42
+    llm_timeout: float = Field(default_factory=_default_llm_timeout)
+    llm_max_retries: int = Field(default_factory=_default_llm_max_retries)
 
     @property
     def corpus_dir(self) -> Path:

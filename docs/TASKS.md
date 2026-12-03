@@ -164,7 +164,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - `/admin/stats`, `/admin/conversations`, `/admin/evaluations` (+ import hasil eksperimen, evaluasi online background), `/admin/settings`.
 - **AC:** stats akurat terhadap data seed; import `summary` run eksperimen tampil di endpoint; evaluasi online menulis `evaluation_results`.
 
-### [ ] TASK-19 · Hardening backend
+### [x] TASK-19 · Hardening backend
+> Catatan: handler error seragam, CORS whitelist, request-id middleware + structlog JSON, timeout/retry LLM, ekspor `docs/openapi.json`, coverage `rag/` 96% — lihat `docs/progress/TASK-19.md`.
 **Dep:** 15–18
 - Exception handler seragam, CORS whitelist, request-id middleware, structlog JSON, timeout & retry LLM, ekspor `openapi.json`.
 - **AC:** semua error mengikuti format `{error:{code,message}}`; log memuat `request_id`; coverage `rag/` ≥ 70%.

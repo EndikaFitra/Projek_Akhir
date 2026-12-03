@@ -42,8 +42,8 @@ def get_chat_model(config: RAGConfig | None = None, *, streaming: bool = False) 
         temperature=cfg.llm_temperature,
         seed=cfg.llm_seed,
         streaming=streaming,
-        timeout=60,
-        max_retries=2,
+        timeout=cfg.llm_timeout,
+        max_retries=cfg.llm_max_retries,
     )
 
 

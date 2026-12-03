@@ -2,6 +2,8 @@
 
 - Base URL: `/api/v1`. JSON, `snake_case`. OpenAPI otomatis di `/docs` & `/openapi.json` (frontend generate tipe dari sini).
 - Auth: header `Authorization: Bearer <access_token>`.
+- Setiap respons memiliki header `X-Request-ID` (nilai dari klien dipakai ulang bila aman; jika tidak, dibuat UUID). Nilai ini juga muncul di log terstruktur dan pada `details.request_id` error 500.
+- Skema OpenAPI diekspor ke [`docs/openapi.json`](openapi.json) dengan `cd backend && uv run python -m app.openapi_export` (frontend dapat memakai berkas ini bila tidak menjalankan server).
 - Paginasi: `?page=1&size=20` → `{ "items": [...], "total": n, "page": 1, "size": 20 }`.
 - Error seragam:
 
@@ -19,6 +21,8 @@
 | 413 | File terlalu besar |
 | 422 | Validasi skema (Pydantic) |
 | 429 | Rate limit |
+
+Kode error yang selalu ada: `VALIDATION_ERROR` (422 dari Pydantic, `details` berisi daftar error), `NOT_FOUND`/`METHOD_NOT_ALLOWED`/`UNAUTHORIZED`/`FORBIDDEN` (dari framework), `RATE_LIMITED` (429), dan `INTERNAL_ERROR` (500 tak terduga, `details.request_id` menunjuk log terkait). Endpoint yang memakai `ApiError` tetap memakai kode spesifiknya.
 
 ## 1. Health
 | Method | Path | Auth | Keterangan |
