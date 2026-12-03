@@ -198,7 +198,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 **Dep:** 20, 18
 - **AC:** kartu statistik & grafik tampil; drawer detail percakapan menampilkan konteks + skor dense/BM25/RRF.
 
-### [ ] TASK-25 · Admin — Halaman Evaluasi
+### [x] TASK-25 · Admin — Halaman Evaluasi
 **Dep:** 20, 18, 12
 - Tabel 3×6 dengan sorotan, bar & radar chart, trigger evaluasi online, pengaturan metode aktif.
 - **AC:** data run eksperimen final tampil sama dengan `summary.md`.

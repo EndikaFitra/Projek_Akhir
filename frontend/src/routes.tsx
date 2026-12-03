@@ -1,7 +1,6 @@
 import { Route, Routes } from 'react-router'
 
 import NotFoundPage from '@/components/NotFoundPage'
-import { PlaceholderPage } from '@/components/PlaceholderPage'
 import LoginPage from '@/features/auth/LoginPage'
 import HomeRedirect from '@/features/auth/HomeRedirect'
 import { RequireAuth } from '@/features/auth/RequireAuth'
@@ -10,6 +9,7 @@ import ConversationsPage from '@/features/conversations/ConversationsPage'
 import AdminDashboardPage from '@/features/dashboard/AdminDashboardPage'
 import DocumentDetailPage from '@/features/documents/DocumentDetailPage'
 import DocumentsPage from '@/features/documents/DocumentsPage'
+import EvaluationPage from '@/features/evaluation/EvaluationPage'
 import UsersPage from '@/features/users/UsersPage'
 import AdminLayout from '@/layouts/AdminLayout'
 import ChatLayout from '@/layouts/ChatLayout'
@@ -36,15 +36,7 @@ export default function AppRoutes() {
           <Route path="documents/:documentId" element={<DocumentDetailPage />} />
           <Route path="users" element={<UsersPage />} />
           <Route path="conversations" element={<ConversationsPage />} />
-          <Route
-            path="evaluation"
-            element={
-              <PlaceholderPage
-                title="Evaluasi"
-                description="Bandingkan metode chunking dan jalankan evaluasi online."
-              />
-            }
-          />
+          <Route path="evaluation" element={<EvaluationPage />} />
         </Route>
       </Route>
 
