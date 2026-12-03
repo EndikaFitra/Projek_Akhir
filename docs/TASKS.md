@@ -185,7 +185,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Sesuai [FRONTEND_SPEC.md](FRONTEND_SPEC.md) § 3: sidebar sesi, chat bubble, `useChatStream` (SSE + abort), markdown, badge & panel sitasi + dialog, feedback, empty state, responsif.
 - **AC:** streaming tampil token demi token; klik sitasi menampilkan teks sumber; riwayat sesi dapat dibuka/diganti nama/dihapus; test render sitasi.
 
-### [ ] TASK-22 · Admin — Manajemen Dokumen
+### [x] TASK-22 · Admin — Manajemen Dokumen
 **Dep:** 20, 16
 - Tabel + filter + dialog unggah (pilih metode chunking) + polling status + aksi + halaman detail/pratinjau chunk.
 - **AC:** alur unggah → `ready` terlihat di UI tanpa reload; hapus dengan konfirmasi.

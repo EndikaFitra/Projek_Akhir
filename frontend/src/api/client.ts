@@ -152,7 +152,8 @@ export interface RequestOptions {
 
 async function send<T>(path: string, options: RequestOptions, allowRefresh: boolean): Promise<T> {
   const headers = new Headers(options.headers)
-  if (options.body !== undefined) headers.set('Content-Type', 'application/json')
+  const isFormData = options.body instanceof FormData
+  if (options.body !== undefined && !isFormData) headers.set('Content-Type', 'application/json')
   if (options.auth !== false && accessToken) {
     headers.set('Authorization', `Bearer ${accessToken}`)
   }
@@ -160,7 +161,12 @@ async function send<T>(path: string, options: RequestOptions, allowRefresh: bool
   const response = await fetch(`${API_BASE_URL}${path}`, {
     method: options.method ?? (options.body === undefined ? 'GET' : 'POST'),
     headers,
-    body: options.body === undefined ? undefined : JSON.stringify(options.body),
+    body:
+      options.body === undefined
+        ? undefined
+        : isFormData
+          ? (options.body as FormData)
+          : JSON.stringify(options.body),
     signal: options.signal,
   })
 

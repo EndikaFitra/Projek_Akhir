@@ -7,6 +7,8 @@ import HomeRedirect from '@/features/auth/HomeRedirect'
 import { RequireAuth } from '@/features/auth/RequireAuth'
 import ChatPage from '@/features/chat/ChatPage'
 import AdminDashboardPage from '@/features/dashboard/AdminDashboardPage'
+import DocumentDetailPage from '@/features/documents/DocumentDetailPage'
+import DocumentsPage from '@/features/documents/DocumentsPage'
 import AdminLayout from '@/layouts/AdminLayout'
 import ChatLayout from '@/layouts/ChatLayout'
 
@@ -28,24 +30,8 @@ export default function AppRoutes() {
       <Route element={<RequireAuth roles={[...adminRoles]} />}>
         <Route path="/admin" element={<AdminLayout />}>
           <Route index element={<AdminDashboardPage />} />
-          <Route
-            path="documents"
-            element={
-              <PlaceholderPage
-                title="Dokumen"
-                description="Kelola dokumen sumber dan pantau proses ingestion."
-              />
-            }
-          />
-          <Route
-            path="documents/:documentId"
-            element={
-              <PlaceholderPage
-                title="Detail Dokumen"
-                description="Metadata, riwayat job, dan pratinjau chunk."
-              />
-            }
-          />
+          <Route path="documents" element={<DocumentsPage />} />
+          <Route path="documents/:documentId" element={<DocumentDetailPage />} />
           <Route
             path="users"
             element={
