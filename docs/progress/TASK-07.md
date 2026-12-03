@@ -12,7 +12,7 @@
 | `rag/retrieval/hybrid.py` | `HybridRetriever`: dense top-20 + BM25 top-20 → RRF → `final_k=5`. Mode `hybrid` (default), `dense`, `sparse` untuk ablation. `search()` sinkron dan `asearch()` asinkron (keduanya paralel lewat `run_in_executor` + `asyncio.gather`). Mengembalikan `RetrievalResult(chunks, latency_ms{dense, sparse, fuse, total}, mode)`; tiap `RetrievedChunk` membawa `text`, `metadata`, `dense_rank`, `bm25_rank`, `rrf_score`. `from_artifacts(method)` memuat chunks + pkl BM25 + store Chroma + embedder, dan gagal jelas bila indeks belum ada |
 | `rag/config.py` | `retrieval_top_k_dense=20`, `retrieval_top_k_sparse=20`, `retrieval_final_k=5`, `rrf_k=60` (sama untuk ketiga metode) |
 | `rag/stores/bm25_store.py` | Perbaikan: `search` tidak lagi membuang skor negatif. `rank_bm25.BM25Okapi` memberi IDF negatif untuk kata yang muncul di >50% dokumen; dengan filter lama, kueri seperti `cuti` bisa mengembalikan hasil kosong. Skor 0 (tidak ada term yang cocok) tetap dibuang |
-| Test | `test_rrf.py` (6), `test_retrieval.py` (14: dense, sparse, AC "Pasal 12" pada korpus mainan, fusion, final_k, mode ablation, async = sync, mode tidak dikenal, indeks belum ada). `integration/test_retrieval_real.py` (`slow`): AC "Pasal 12" via BM25 pada korpus nyata + p95 latensi hybrid |
+| Test | `test_rrf.py` (6), `test_retrieval.py` (11: dense, sparse, AC "Pasal 12" pada korpus mainan, fusion, final_k, mode ablation, async = sync, mode tidak dikenal, indeks belum ada). `integration/test_retrieval_real.py` (`slow`): AC "Pasal 12" via BM25 pada korpus nyata + p95 latensi hybrid |
 
 ## Hasil
 
