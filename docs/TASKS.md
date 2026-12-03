@@ -190,7 +190,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Tabel + filter + dialog unggah (pilih metode chunking) + polling status + aksi + halaman detail/pratinjau chunk.
 - **AC:** alur unggah → `ready` terlihat di UI tanpa reload; hapus dengan konfirmasi.
 
-### [ ] TASK-23 · Admin — Manajemen Pengguna
+### [x] TASK-23 · Admin — Manajemen Pengguna
 **Dep:** 20, 15
 - **AC:** CRUD + reset password + validasi zod berfungsi.
 

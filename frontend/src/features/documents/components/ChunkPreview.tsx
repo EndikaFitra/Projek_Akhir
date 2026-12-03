@@ -3,7 +3,7 @@ import { ChevronDown, ChevronUp } from 'lucide-react'
 
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
-import { Pagination } from '@/features/documents/components/Pagination'
+import { Pagination } from '@/components/Pagination'
 import { useDocumentChunks } from '@/features/documents/hooks'
 import type { ChunkingMethod, DocumentChunk } from '@/features/documents/types'
 import { cn } from '@/lib/utils'

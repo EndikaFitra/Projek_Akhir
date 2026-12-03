@@ -9,6 +9,7 @@ import ChatPage from '@/features/chat/ChatPage'
 import AdminDashboardPage from '@/features/dashboard/AdminDashboardPage'
 import DocumentDetailPage from '@/features/documents/DocumentDetailPage'
 import DocumentsPage from '@/features/documents/DocumentsPage'
+import UsersPage from '@/features/users/UsersPage'
 import AdminLayout from '@/layouts/AdminLayout'
 import ChatLayout from '@/layouts/ChatLayout'
 
@@ -32,15 +33,7 @@ export default function AppRoutes() {
           <Route index element={<AdminDashboardPage />} />
           <Route path="documents" element={<DocumentsPage />} />
           <Route path="documents/:documentId" element={<DocumentDetailPage />} />
-          <Route
-            path="users"
-            element={
-              <PlaceholderPage
-                title="Pengguna"
-                description="Kelola akun, peran, dan reset password."
-              />
-            }
-          />
+          <Route path="users" element={<UsersPage />} />
           <Route
             path="conversations"
             element={

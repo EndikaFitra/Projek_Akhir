@@ -12,7 +12,7 @@ import {
   TableRow,
 } from '@/components/ui/table'
 import { DocumentStatusBadge } from '@/features/documents/components/DocumentStatusBadge'
-import { Pagination } from '@/features/documents/components/Pagination'
+import { Pagination } from '@/components/Pagination'
 import { formatDateTime, methodLabel } from '@/features/documents/format'
 import type { DocumentOut } from '@/features/documents/types'
 
