@@ -101,8 +101,11 @@ async def create_message(
     status: MessageStatus = MessageStatus.COMPLETE,
     chunking_method: str | None = None,
     model: str | None = None,
+    latency_ms: dict[str, Any] | None = None,
+    usage: dict[str, Any] | None = None,
 ) -> Message:
     """Insert a message row."""
+    now = utcnow()
     message = Message(
         session_id=session_id,
         role=role,
@@ -110,6 +113,10 @@ async def create_message(
         status=status,
         chunking_method=chunking_method,
         model=model,
+        latency_ms=latency_ms,
+        usage=usage,
+        created_at=now,
+        updated_at=now,
     )
     session.add(message)
     await session.flush()

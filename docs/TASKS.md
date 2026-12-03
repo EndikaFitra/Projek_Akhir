@@ -158,7 +158,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Sesi CRUD, kirim pesan → SSE (`start/token/citations/done/error`), query rewriting multi-turn, simpan messages + `message_contexts`, judul otomatis, feedback.
 - **AC:** test SSE dengan pipeline mock; user tidak dapat membaca sesi user lain (403/404); pesan error tersimpan dengan `status=error`; rate limit aktif.
 
-### [ ] TASK-18 · Admin monitoring & evaluasi API
+### [x] TASK-18 · Admin monitoring & evaluasi API
+> Catatan: stats, log percakapan + detail konteks, import summary eksperimen, evaluasi online (RAGAS, runner injectable), dan settings metode aktif — lihat `docs/progress/TASK-18.md`.
 **Dep:** 17, 10
 - `/admin/stats`, `/admin/conversations`, `/admin/evaluations` (+ import hasil eksperimen, evaluasi online background), `/admin/settings`.
 - **AC:** stats akurat terhadap data seed; import `summary` run eksperimen tampil di endpoint; evaluasi online menulis `evaluation_results`.

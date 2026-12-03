@@ -16,6 +16,7 @@ from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from starlette.concurrency import run_in_threadpool
 
+from app.core import runtime
 from app.core.config import ChunkingMethod, Settings, get_settings
 from app.core.errors import ApiError
 from app.models.document import Chunk, Document
@@ -186,9 +187,9 @@ def _load_or_build_bm25(
 
 
 def active_method(settings: Settings | None = None) -> ChunkMethod:
-    """Chunking method selected by `ACTIVE_CHUNKING_METHOD`."""
+    """Effective chunking method (admin override, else `ACTIVE_CHUNKING_METHOD`)."""
     cfg: ChunkingMethod = (settings or get_settings()).ACTIVE_CHUNKING_METHOD
-    return ChunkMethod(cfg)
+    return runtime.active_method(cfg)
 
 
 @lru_cache

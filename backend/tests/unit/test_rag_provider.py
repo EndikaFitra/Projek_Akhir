@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+from app.core import runtime
 from app.core.config import Settings
 from app.models.enums import ChunkMethod
 from app.services.rag_pipeline import _load_or_build_bm25, active_method, rag_config
@@ -54,6 +55,14 @@ def test_active_method_follows_the_setting(tmp_path: Path) -> None:
     assert (
         active_method(settings(tmp_path, ACTIVE_CHUNKING_METHOD="semantic")) is ChunkMethod.SEMANTIC
     )
+
+
+def test_runtime_override_wins_over_the_environment(tmp_path: Path) -> None:
+    runtime.set_active_method(ChunkMethod.SEMANTIC)
+    try:
+        assert active_method(settings(tmp_path)) is ChunkMethod.SEMANTIC
+    finally:
+        runtime.reset()
 
 
 def test_bm25_is_built_once_then_loaded_from_disk(tmp_path: Path) -> None:
