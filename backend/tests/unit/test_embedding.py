@@ -37,9 +37,12 @@ def test_embed_documents_uses_batch_and_normalization() -> None:
     assert all(isinstance(x, float) for v in out for x in v)
     assert pytest.approx(sum(x * x for x in out[0])) == 1.0
     texts, kwargs = fake.calls[0]
-    assert texts == ["satu", "dua"]  # no prefix
+    assert sorted(texts) == ["dua", "satu"]  # no prefix; batches are length-sorted
     assert kwargs["batch_size"] == 7
     assert kwargs["normalize_embeddings"] is True
+    # Vectors are returned in input order even though the batch was length-sorted.
+    assert out[0] == emb.embed_query("satu")
+    assert out[1] == emb.embed_query("dua")
 
 
 def test_embed_query_and_dimension() -> None:
@@ -70,6 +73,17 @@ def test_long_text_gets_its_own_batch() -> None:
     assert max(sizes) < 32  # the 20k-char text is never padded against the short ones
     assert any(call[0] == ["x" * 20_000] for call in fake.calls)
     assert [t for call in fake.calls for t in call[0]][:31] == ["pendek"] * 31
+
+
+def test_batches_are_length_sorted_but_output_order_is_input_order() -> None:
+    fake = FakeModel()
+    emb = Embedder("m", "cpu", batch_size=2, model=fake)
+    texts = ["aaaaaaaa", "b", "cccccccccccc", "dd"]
+    out = emb.embed_documents(texts)
+
+    sent = [t for call in fake.calls for t in call[0]]
+    assert sent == ["b", "dd", "aaaaaaaa", "cccccccccccc"]  # sorted by length, stable
+    assert [v for v in out] == [emb._encode([t])[0] for t in texts]  # original order kept
 
 
 def test_max_seq_length_is_capped_on_load(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -131,7 +145,9 @@ def test_config_defaults(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("EMBEDDING_DEVICE", raising=False)
     cfg = RAGConfig()
     assert cfg.embedding_model == embedder_mod.DEFAULT_MODEL == "BAAI/bge-m3"
-    assert cfg.embedding_device == "cpu"
+    import torch
+
+    assert cfg.embedding_device == ("cuda" if torch.cuda.is_available() else "cpu")
     assert cfg.embedding_batch_size == 32
     assert cfg.semantic_breakpoint_type == "percentile"
     assert cfg.semantic_breakpoint_amount == 95.0

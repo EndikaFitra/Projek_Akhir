@@ -61,14 +61,8 @@ dev = [
 
 [tool.uv]
 default-groups = ["dev", "eval"]
-
-[tool.uv.sources]
-torch = [{ index = "pytorch-cpu" }]
-
-[[tool.uv.index]]
-name = "pytorch-cpu"
-url = "https://download.pytorch.org/whl/cpu"
-explicit = true
+# Pick CUDA wheels when an NVIDIA driver is present, CPU otherwise (uv preview).
+torch-backend = "auto"
 
 [tool.ruff]
 line-length = 100

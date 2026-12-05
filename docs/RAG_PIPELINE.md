@@ -59,6 +59,7 @@ Registrasi via `rag/chunking/registry.py` → `get_chunker(name, config)`.
 ## 3. Embedding
 
 - Model: `BAAI/bge-m3` (dense, 1024 dim), `normalize_embeddings=True`, batch 32.
+- Perangkat: `EMBEDDING_DEVICE` (`cuda`/`cpu`); default di kode = `cuda` bila tersedia. Batch diurutkan menurut panjang teks lalu dikembalikan ke urutan input, karena encoder mem-pad setiap batch ke teks terpanjang — pengurutan panjang memangkas waktu ±30% tanpa mengubah vektor.
 - Singleton per proses; cache model di volume `hf_cache`.
 - Teks dokumen & kueri tidak memakai prefix (bge-m3 tidak memerlukannya). Jika model diganti ke keluarga E5, tambahkan prefix `query: ` / `passage: `.
 

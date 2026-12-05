@@ -28,8 +28,15 @@ def _default_embedding_model() -> str:
 
 
 def _default_embedding_device() -> str:
-    """Return `$EMBEDDING_DEVICE` or ``cpu``."""
-    return os.environ.get("EMBEDDING_DEVICE", "").strip() or "cpu"
+    """Return `$EMBEDDING_DEVICE`, else ``cuda`` when available, else ``cpu``."""
+    raw = os.environ.get("EMBEDDING_DEVICE", "").strip()
+    if raw:
+        return raw
+    try:
+        import torch
+    except ImportError:
+        return "cpu"
+    return "cuda" if torch.cuda.is_available() else "cpu"
 
 
 def _default_chroma_host() -> str:

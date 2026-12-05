@@ -75,18 +75,26 @@ class Embedder(Embeddings):
             self._model = cast(EncoderModel, model)
         return self._model
 
-    def _batches(self, texts: Sequence[str]) -> list[list[str]]:
-        """Split texts into order-preserving batches bounded by count and character budget."""
-        batches: list[list[str]] = []
-        batch: list[str] = []
+    def _batches(self, lengths: Sequence[int]) -> list[list[int]]:
+        """Group indices into batches bounded by count and character budget.
+
+        Indices are ordered by increasing text length so a batch holds texts of similar
+        length: the encoder pads every batch to its longest member, so mixing short
+        sentences with a long one wastes most of the compute. Callers restore the
+        original order from the returned indices.
+        """
+        order = sorted(range(len(lengths)), key=lambda i: lengths[i])
+        batches: list[list[int]] = []
+        batch: list[int] = []
         chars = 0
-        for text in texts:
-            if batch and (len(batch) >= self.batch_size or chars + len(text) > MAX_BATCH_CHARS):
+        for index in order:
+            size = lengths[index]
+            if batch and (len(batch) >= self.batch_size or chars + size > MAX_BATCH_CHARS):
                 batches.append(batch)
                 batch = []
                 chars = 0
-            batch.append(text)
-            chars += len(text)
+            batch.append(index)
+            chars += size
         if batch:
             batches.append(batch)
         return batches
@@ -94,16 +102,17 @@ class Embedder(Embeddings):
     def _encode(self, texts: Sequence[str]) -> list[list[float]]:
         if not texts:
             return []
-        vectors: list[list[float]] = []
-        for batch in self._batches(texts):
+        vectors: list[list[float]] = [[] for _ in texts]
+        for batch in self._batches([len(t) for t in texts]):
             encoded = self.model.encode(
-                batch,
+                [texts[i] for i in batch],
                 batch_size=self.batch_size,
                 normalize_embeddings=True,
                 convert_to_numpy=True,
                 show_progress_bar=False,
             )
-            vectors.extend([float(x) for x in row] for row in encoded)
+            for index, row in zip(batch, encoded, strict=True):
+                vectors[index] = [float(x) for x in row]
         return vectors
 
     def embed_documents(self, texts: list[str]) -> list[list[float]]:

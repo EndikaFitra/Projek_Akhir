@@ -33,7 +33,7 @@
 | Streaming | `sse-starlette` | SSE untuk jawaban |
 | RAG | `langchain-core`, `langchain-text-splitters`, `langchain-experimental` (SemanticChunker), `langchain-openai`, `langchain-huggingface` | |
 | Vector | `chromadb` (client) | `HttpClient` ke server |
-| Embedding | `sentence-transformers`, `torch` | CPU ok; GPU opsional |
+| Embedding | `sentence-transformers`, `torch` | `torch-backend = "auto"`: wheel CUDA bila driver NVIDIA terdeteksi, CPU bila tidak; `EMBEDDING_DEVICE` menimpa deteksi |
 | Sparse | `rank-bm25` | |
 | Parsing | `llama-cloud-services` (LlamaParse) | Butuh `LLAMA_CLOUD_API_KEY` |
 | Tokenizer | `tiktoken` | Hitung token untuk ukuran chunk & biaya |
@@ -116,6 +116,7 @@ EVAL_LLM_MODEL=gpt-4o
 | Tanggal | Perubahan | Alasan |
 |---|---|---|
 | 2026-10-22 | `torch` diambil dari index PyTorch CPU (`[tool.uv.sources]`, `https://download.pytorch.org/whl/cpu`) | Menghindari unduhan CUDA multi-GB; default `EMBEDDING_DEVICE=cpu`. GPU: hapus source tersebut lalu `uv lock` |
+| 2026-12-05 | `torch` CPU → `torch-backend = "auto"` (CUDA 13 pada mesin ini) | Semantic chunking/embedding CPU butuh >5 jam; GPU memotong waktu secara signifikan. `auto` tetap memakai CPU di mesin tanpa NVIDIA. `EMBEDDING_DEVICE` tetap bisa menimpa |
 | 2026-10-22 | Grup `dev` & `eval` dijadikan `default-groups` uv | `uv sync` langsung memasang tooling + dependensi evaluasi |
 | 2026-10-22 | Versi terkunci (TASK-00): fastapi 0.159.1, sqlalchemy 2.1.6, chromadb 1.5.9, torch 2.14.1+cpu, langchain-core 1.6.13, ragas 0.4.3, sentence-transformers 6.2.0, transformers 5.20.2 | `langchain-core` 1.x & `ragas` 0.4.x adalah mayor baru — verifikasi API di dokumentasi resmi saat TASK-03+ / TASK-10 |
 | 2026-12-03 | `ragas` 0.4.3 → 0.4.4 | 0.4.3 gagal diimpor dengan langchain-community 0.4.x (`chat_models.vertexai` sudah dihapus); 0.4.4 menghapus impor tersebut |

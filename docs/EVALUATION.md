@@ -143,4 +143,5 @@ uv run python -m eval.run --split dev --methods recursive --limit 3 --no-judge  
 | 2026-12-03 | `ragas` 0.4.3 → 0.4.4 | 0.4.3 mengimpor `langchain_community.chat_models.vertexai` yang sudah dihapus di langchain-community 0.4.x sehingga RAGAS gagal dimuat; 0.4.4 tidak lagi mengimpor modul itu | Belum ada run final; evaluasi online TASK-18 memakai versi ini |
 | 2026-12-03 | Model judge `gpt-9-luna` → `gpt-6.2-sol` | `gpt-9-luna` tidak tersedia di router (404); `gpt-6.2-sol` tersedia dan berbeda dari generator `gpt-6-luna` | Draf TASK-09 memakai `gpt-6-luna`; run RAGAS memakai `gpt-6.2-sol` |
 | 2026-12-03 | Runner `eval/run.py` + cache judge | TASK-10; cache membuat resume tidak memanggil ulang LLM | Semua run eksperimen |
+| 2026-12-05 | Embedding dihitung di GPU (`EMBEDDING_DEVICE=cuda`, CUDA 13, fp32); batch encoder diurutkan menurut panjang teks | Semantic chunking di CPU butuh >5 jam; pengurutan panjang memangkas padding tanpa mengubah vektor (masking), perbedaan hanya noise float | Belum ada run final; chunk recursive/hierarchical tidak terpengaruh (tidak memakai embedding) |
 | — | — | — | — |
