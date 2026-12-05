@@ -1,6 +1,6 @@
 # TASK-08 · Generasi, prompt, sitasi, `RAGPipeline`
 
-**Status:** kode selesai; demo LLM nyata **tertunda** (API key kosong, indeks dense belum siap) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03
+**Status:** selesai — demo 5 pertanyaan nyata pada indeks penuh (termasuk penolakan) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-05
 
 ## Ringkasan
 
@@ -22,14 +22,26 @@
 - `SYSTEM_PROMPT` dicetak dan dibandingkan dengan RAG_PIPELINE § 8: identik (6 baris).
 - Unit test sitasi: `[2]` sebelum `[1]` tetap dipertahankan urutannya, duplikat dan nomor di luar rentang dibuang, `chunk_id`/`doc_id`/`pasal`/`ayat` terisi.
 
+### Demo 5 pertanyaan nyata (2026-12-05)
+
+Dijalankan dengan `uv run python -m rag.cli query --method hierarchical "..."` pada indeks penuh (4823 chunk), LLM `gpt-6-luna` lewat router.
+
+| # | Pertanyaan | Hasil | Sitasi |
+|---|---|---|---|
+| 1 | Bagaimana prosedur pengajuan cuti akademik bagi mahasiswa? | 6 langkah prosedur (tertulis ke Direktur ≤4 minggu sebelum semester berakhir, persetujuan Kaprodi, izin Direktur, 1 semester, maks 2 kali) | `[1]` Peraturan Akademik 2024, Pasal 31 ayat (1) |
+| 2 | Apa saja syarat kelulusan program sarjana di PENS? | Lulus semua MK, 3 SKEM, PEPT ≥450, IPK ≥2,0 | `[1]` Pasal 30 ayat (1); `[5]` Pedoman SKEM Reguler |
+| 3 | Siapa presiden Prancis? | **Penolakan baku** persis `REFUSAL_ANSWER` | — |
+| 4 | Berapa SKS maksimal yang boleh diambil mahasiswa dengan IPK 3.5? | Penolakan baku + penjelasan bahwa dokumen hanya mengatur syarat kelulusan/predikat, bukan batas SKS | `[2]` Pasal 30 ayat (2) |
+| 5 | Apa sanksi bagi mahasiswa yang melakukan pelanggaran akademik? | 8 tingkat sanksi (peringatan → pencabutan status permanen) + mekanisme Tim Khusus | `[3]` Pasal 34 ayat (1); `[4]` Peraturan Akademik 2023 Pasal 37 ayat (1) |
+
+- **AC "penolakan baku untuk pertanyaan di luar korpus" terpenuhi** (baris 3, tanpa sitasi karena LLM tidak mengutip konteks).
+- Baris 4 menunjukkan perilaku yang diinginkan: retrieval selalu mengembalikan 5 chunk, tetapi model menolak menjawab dan menjelaskan alasannya alih-alih mengarang batas SKS.
+- Baris 5 mengutip dua tahun peraturan sekaligus; model menyebut 2024 sebagai yang terbaru. Ini konsekuensi korpus yang memuat versi 2023 dan 2024 — bukan bug sitasi, tetapi perlu diperhatikan saat menilai faithfulness.
+- Latensi CLI 22–173 s per pertanyaan; angka ini **bukan** latensi retrieval (CLI memuat model bge-m3 + Chroma + BM25 dari nol setiap proses). Latensi retrieval terukur terpisah: p95 54 ms (TASK-07). Lonjakan 173 s pada baris 4 adalah latensi router LLM, bukan pipeline.
+
 ## Keterbatasan / Pekerjaan tertunda
 
-- **Demo 5 pertanyaan nyata belum dijalankan**: `LLM_API_KEY` masih kosong, dan indeks dense belum dibuat. Setelah keduanya siap:
-  ```bash
-  cd backend
-  uv run python -m rag.cli query --method hierarchical "Bagaimana prosedur cuti akademik?"
-  ```
-  Simpan 5 pertanyaan + jawaban + sitasi ke progress ini (atau `docs/progress/TASK-08-demo.md`).
-- **AC "pertanyaan di luar korpus menghasilkan penolakan baku"** baru diuji dengan konteks kosong (tanpa LLM). Dengan korpus nyata, retrieval selalu mengembalikan 5 chunk, jadi penolakan bergantung pada kepatuhan LLM terhadap aturan prompt 2. Uji dengan "Siapa presiden Prancis?" saat key tersedia.
+- Demo dijalankan pada metode `hierarchical` saja (metode aktif sementara). Perbandingan kualitas jawaban antar metode adalah pekerjaan TASK-10.
+- Latensi generasi bergantung pada router LLM dan sangat bervariasi (12–164 s pada 5 kueri yang sama). Untuk eksperimen, latensi generasi tidak dipakai sebagai metrik RAGAS; yang dilaporkan hanya latensi retrieval.
 - Event `start` pipeline hanya berisi `rewritten_query`/`n_contexts`; `message_id`/`session_id` ditambahkan lapisan API (TASK-13).
 - Query rewriting diuji dengan LLM palsu; perilaku nyata (dan biaya latensi) perlu diverifikasi saat key tersedia.

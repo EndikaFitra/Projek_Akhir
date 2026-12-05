@@ -91,7 +91,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - **AC:** unit test RRF; kueri "Pasal 12" memunculkan chunk Pasal 12 di top-5 via BM25; p95 latensi retrieval ≤ 500 ms pada korpus penuh (catat angka).
 
 ### [x] TASK-08 · Generasi, prompt, sitasi, `RAGPipeline`
-> Catatan: kode + test mock selesai; demo 5 pertanyaan nyata menunggu `LLM_API_KEY` dan indeks — lihat `docs/progress/TASK-08.md`.
+> Demo 5 pertanyaan nyata selesai, termasuk penolakan baku — lihat `docs/progress/TASK-08.md`.
 **Dep:** 07
 - `rag/generation/{prompts,llm,citation,rewriter}.py`, `rag/pipeline.py` (`answer()` & `astream()`), `RAGResult`.
 - CLI `rag.cli query`.
