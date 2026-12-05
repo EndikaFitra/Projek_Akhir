@@ -77,7 +77,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - **AC:** ketiga metode berjalan pada seluruh korpus; statistik tercatat; sentence splitter tidak memotong `Pasal 5 ayat (2)` atau `dll.` (unit test).
 
 ### [x] TASK-06 · Indexing dense (Chroma) & sparse (BM25)
-> Catatan: kode + test selesai; run indeks korpus penuh tertunda karena embedding CPU lambat — lihat `docs/progress/TASK-06.md`.
+> Indeks penuh terisi (3031/4823/3804) dan re-index idempoten — lihat `docs/progress/TASK-06.md`.
 **Dep:** 05, 01
 - `rag/stores/chroma_store.py` (upsert batch, delete by doc, query dengan filter `is_active`).
 - `rag/stores/bm25_store.py` + tokenizer Indonesia + stopwords; save/load pkl; rebuild.
@@ -85,7 +85,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - **AC:** 3 koleksi Chroma terisi sejumlah chunk di manifest; BM25 pkl per metode; re-index idempoten (jumlah tidak berlipat).
 
 ### [x] TASK-07 · Hybrid retrieval + RRF
-> Catatan: RRF + BM25 terverifikasi; AC p95 latensi menunggu indeks Chroma terisi — lihat `docs/progress/TASK-07.md`.
+> AC p95 latensi terukur pada korpus penuh: 54 ms — lihat `docs/progress/TASK-07.md`.
 **Dep:** 06
 - `rag/retrieval/{dense,sparse,rrf,hybrid}.py`; dense & sparse paralel; mode `hybrid|dense|sparse` (untuk ablation).
 - **AC:** unit test RRF; kueri "Pasal 12" memunculkan chunk Pasal 12 di top-5 via BM25; p95 latensi retrieval ≤ 500 ms pada korpus penuh (catat angka).

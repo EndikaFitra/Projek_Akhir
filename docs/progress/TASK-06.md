@@ -1,6 +1,6 @@
 # TASK-06 · Indexing dense (Chroma) & sparse (BM25)
 
-**Status:** kode selesai, run korpus penuh **tertunda** (embedding CPU lambat) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03
+**Status:** selesai — ketiga indeks terisi dan re-index idempoten · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-05
 
 ## Ringkasan
 
@@ -21,13 +21,15 @@
 
 ## Keterbatasan / Pekerjaan tertunda
 
-- **AC "3 koleksi Chroma terisi sejumlah chunk di manifest" belum dijalankan pada korpus penuh.** Embedding bge-m3 di CPU ±1 dokumen/menit untuk chunking semantic; total tiga metode diperkirakan beberapa jam. Setelah run selesai, jalankan:
-  ```bash
-  cd backend
-  uv run python -m rag.cli chunk --method semantic      # bila semantic.jsonl belum ada
-  uv run python -m rag.cli index --method all
-  ```
-  Lalu periksa `artifacts/index/manifest.json` (`n_chunks == n_chroma == n_bm25` per metode) dan ulangi `index` sekali untuk membuktikan `n_deleted=0` dan jumlah tidak berlipat.
+- **AC terpenuhi (2026-12-05, GPU).** `uv run python -m rag.cli index --method all`:
+
+  | Metode | chunk | chroma | bm25 | hapus | durasi |
+  |---|---|---|---|---|---|
+  | recursive | 3031 | 3031 | 3031 | 0 | 260,8 s |
+  | hierarchical | 4823 | 4823 | 4823 | 0 | 351,9 s |
+  | semantic | 3804 | 3804 | 3804 | 0 | 294,9 s |
+
+  Diverifikasi ulang lewat HTTP Chroma: `chunks_recursive=3031`, `chunks_hierarchical=4823`, `chunks_semantic=3804`. Re-index `--method recursive` menghasilkan `hapus=0` dan jumlah tetap 3031 (idempoten).
 - Metadata vektor belum memuat `document_uuid` karena tabel `documents` (Postgres) baru ada di TASK-08; saat ini identitas dokumen memakai `doc_id` (slug). Tambahkan saat mirror `chunks`/`documents` dibuat.
 - `is_active` selalu `true` saat ingest. Penonaktifan dokumen (admin) perlu `collection.update(metadatas=...)` dan belum diimplementasikan di task ini.
 - `build_index` menolak korpus tanpa token yang tersisa setelah stopword atau dengan `chunk_id` duplikat (`ValueError`) — lebih baik gagal jelas daripada BM25 membagi nol.

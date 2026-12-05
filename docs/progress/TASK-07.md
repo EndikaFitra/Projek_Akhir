@@ -1,6 +1,6 @@
 # TASK-07 · Hybrid retrieval + RRF
 
-**Status:** kode selesai; AC latency korpus penuh **tertunda** (indeks dense belum dibuat) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03
+**Status:** selesai — AC latency terukur pada korpus penuh (p95 54 ms) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-05
 
 ## Ringkasan
 
@@ -24,10 +24,5 @@
 
 ## Keterbatasan / Pekerjaan tertunda
 
-- **AC p95 latensi ≤ 500 ms belum diukur** karena koleksi Chroma belum terisi (menunggu `rag.cli index --method all`; embedding CPU ±4 jam untuk chunking semantic). Setelah indeks siap:
-  ```bash
-  cd backend
-  uv run pytest -m slow tests/integration/test_retrieval_real.py -q -s
-  ```
-  Test mencetak `mean` dan `p95` latensi hybrid (20 kueri setelah warm-up) dan gagal bila p95 > 500 ms.
+- **AC terpenuhi.** `uv run pytest -m slow` pada 2026-12-05 (indeks penuh, 11.658 chunk): `retrieval latency: mean=49ms p95=54ms` untuk hybrid (20 kueri setelah warm-up), jauh di bawah ambang 500 ms. 3 test `slow` lulus, 1 di-skip (`LLAMA_CLOUD_API_KEY` tidak di-set).
 - `RetrievedChunk.metadata` berasal dari chunks JSONL, bukan dari Chroma; keduanya identik saat ingest. Bila metadata di Chroma diubah (mis. `is_active=false`), sumber kebenaran tetap metadata Chroma dan retrieval TASK-08 perlu mengambil metadata dari store.
