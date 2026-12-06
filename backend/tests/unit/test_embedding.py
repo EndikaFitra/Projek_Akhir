@@ -152,3 +152,30 @@ def test_config_defaults(monkeypatch: pytest.MonkeyPatch) -> None:
     assert cfg.semantic_breakpoint_type == "percentile"
     assert cfg.semantic_breakpoint_amount == 95.0
     assert cfg.semantic_buffer_size == 1
+
+
+def test_concurrent_encode_calls_are_serialized() -> None:
+    import threading
+    import time
+
+    class SlowModel(FakeModel):
+        def __init__(self) -> None:
+            super().__init__()
+            self.active = 0
+            self.max_active = 0
+
+        def encode(self, sentences: list[str], **kwargs: Any) -> np.ndarray:
+            self.active += 1
+            self.max_active = max(self.max_active, self.active)
+            time.sleep(0.02)
+            self.active -= 1
+            return super().encode(sentences, **kwargs)
+
+    fake = SlowModel()
+    emb = Embedder("m", "cuda", batch_size=8, model=fake)
+    threads = [threading.Thread(target=emb.embed_documents, args=(["a", "bb"],)) for _ in range(4)]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    assert fake.max_active == 1  # one forward pass at a time, never overlapping

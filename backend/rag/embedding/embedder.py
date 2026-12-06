@@ -6,6 +6,7 @@ size. The model is loaded lazily on first use; `get_embedder` returns one cached
 per ``(model, device, batch_size)`` so the model is loaded at most once per process.
 """
 
+import threading
 from collections.abc import Sequence
 from functools import lru_cache
 from typing import Any, Protocol, cast
@@ -58,6 +59,10 @@ class Embedder(Embeddings):
         self.device = device
         self.batch_size = batch_size
         self._model = model
+        self._lock = threading.Lock()
+        """One `encode` at a time. The runner evaluates methods in parallel threads, and
+        concurrent forward passes each allocate their own activation buffer — enough to
+        exhaust a 6 GB card. Serialising costs little: encoding is a small share of a run."""
 
     @property
     def model(self) -> EncoderModel:
@@ -103,16 +108,17 @@ class Embedder(Embeddings):
         if not texts:
             return []
         vectors: list[list[float]] = [[] for _ in texts]
-        for batch in self._batches([len(t) for t in texts]):
-            encoded = self.model.encode(
-                [texts[i] for i in batch],
-                batch_size=self.batch_size,
-                normalize_embeddings=True,
-                convert_to_numpy=True,
-                show_progress_bar=False,
-            )
-            for index, row in zip(batch, encoded, strict=True):
-                vectors[index] = [float(x) for x in row]
+        with self._lock:
+            for batch in self._batches([len(t) for t in texts]):
+                encoded = self.model.encode(
+                    [texts[i] for i in batch],
+                    batch_size=self.batch_size,
+                    normalize_embeddings=True,
+                    convert_to_numpy=True,
+                    show_progress_bar=False,
+                )
+                for index, row in zip(batch, encoded, strict=True):
+                    vectors[index] = [float(x) for x in row]
         return vectors
 
     def embed_documents(self, texts: list[str]) -> list[list[float]]:
