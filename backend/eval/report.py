@@ -370,7 +370,10 @@ def build(
             "",
             f"- Run: {', '.join(str(path) for path in run_dirs)}",
             f"- Metode: {', '.join(methods)}",
-            f"- Item dinilai per metode: {analysis['summaries'][methods[0]]['n_scored']}",
+            "- Item dinilai per metode: "
+            + ", ".join(
+                f"`{method}` {analysis['summaries'][method]['n_scored']}" for method in methods
+            ),
             "",
             "## Tabel Utama",
             "",
