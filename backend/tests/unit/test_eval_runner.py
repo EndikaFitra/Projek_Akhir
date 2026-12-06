@@ -10,7 +10,14 @@ import pytest
 from eval.cache import JudgeCache, cache_key
 from eval.datasets.schema import QuestionItem, QuestionType, Split
 from eval.metrics import is_refusal, retrieval_metrics, token_f1
-from eval.runner import run_generation, run_judging, summarize, write_scores, write_summary_md
+from eval.runner import (
+    run_generation,
+    run_judging,
+    summarize,
+    wide_summary,
+    write_scores,
+    write_summary_md,
+)
 from eval.testset import filter_split, load_documents
 from eval.testset import testset_digest as file_digest
 from rag.generation.prompts import REFUSAL_ANSWER
@@ -281,6 +288,59 @@ def test_summary_and_report_files(tmp_path: Path) -> None:
     md_path = tmp_path / "summary.md"
     write_summary_md(md_path, [summary])
     assert "recursive" in md_path.read_text(encoding="utf-8")
+
+
+def test_wide_summary_matches_admin_import_shape() -> None:
+    """`summary.json` must satisfy app.services.evaluations.parse_summary_json."""
+    rows: list[dict[str, Any]] = [
+        {
+            "id": "Q001",
+            "type": "factual",
+            "split": "test",
+            "context_precision": 0.8,
+            "context_recall": 0.6,
+            "faithfulness": 0.9,
+            "answer_relevancy": 0.7,
+            "answer_correctness": 0.5,
+            "semantic_similarity": 0.4,
+            "hit_at_5": 1.0,
+            "mrr": 0.5,
+            "refusal_correct": None,
+            "latency_retrieval_ms": 1,
+            "latency_generation_ms": 2,
+            "latency_total_ms": 3,
+            "prompt_tokens": 10,
+            "completion_tokens": 5,
+            "metric_errors": {},
+        },
+        {
+            "id": "Q002",
+            "type": "unanswerable",
+            "split": "test",
+            "context_precision": None,
+            "context_recall": None,
+            "faithfulness": None,
+            "answer_relevancy": None,
+            "answer_correctness": None,
+            "semantic_similarity": None,
+            "hit_at_5": 0.0,
+            "mrr": 0.0,
+            "refusal_correct": 1.0,
+            "latency_retrieval_ms": 1,
+            "latency_generation_ms": 2,
+            "latency_total_ms": 3,
+            "prompt_tokens": 10,
+            "completion_tokens": 5,
+            "metric_errors": {},
+        },
+    ]
+    table = wide_summary([summarize("recursive", rows)])
+
+    assert table["recursive"]["faithfulness"] == pytest.approx(0.9)
+    assert table["recursive"]["refusal_rate"] == pytest.approx(1.0)
+    assert table["recursive"]["hit_at_5"] == pytest.approx(1.0)
+    # The admin parser only accepts numbers, so every value must be a float.
+    assert all(isinstance(value, float) for value in table["recursive"].values())
 
 
 def test_load_testset_requires_validated_items(tmp_path: Path) -> None:

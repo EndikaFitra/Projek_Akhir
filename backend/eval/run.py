@@ -36,6 +36,7 @@ from eval.runner import (
     run_generation,
     run_judging,
     summarize,
+    wide_summary,
     write_scores,
     write_summary,
     write_summary_csv,
@@ -70,6 +71,7 @@ class RunPaths:
     config: Path
     manifest: Path
     summary_csv: Path
+    summary_json: Path
     summary_md: Path
 
     @classmethod
@@ -82,6 +84,7 @@ class RunPaths:
             config=run_dir / "config.json",
             manifest=run_dir / "run_manifest.json",
             summary_csv=run_dir / "summary.csv",
+            summary_json=run_dir / "summary.json",
             summary_md=run_dir / "summary.md",
         )
 
@@ -224,9 +227,12 @@ def _manifest(
     started: float,
     status: str,
 ) -> dict[str, Any]:
+    finished = datetime.now(UTC)
     return {
         "run_id": run_id,
-        "created_at": datetime.now(UTC).isoformat(timespec="seconds"),
+        "created_at": finished.isoformat(timespec="seconds"),
+        "timestamp": finished.isoformat(timespec="seconds"),
+        "finished_at": finished.isoformat(timespec="seconds"),
         "status": status,
         "git_commit": _git_commit(config.repo_root),
         "packages": _package_versions(),
@@ -349,6 +355,10 @@ async def execute(args: argparse.Namespace) -> int:
     if summaries:
         write_summary_csv(paths.summary_csv, summaries)
         write_summary_md(paths.summary_md, summaries)
+        paths.summary_json.write_text(
+            json.dumps(wide_summary(summaries), indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
 
     status = "completed"
     missing_any = any(per_method.get(method, {}).get("missing") for method in args.methods)

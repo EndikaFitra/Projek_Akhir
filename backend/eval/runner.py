@@ -408,6 +408,31 @@ def write_summary(path: Path, summary: dict[str, Any]) -> None:
     path.write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def wide_summary(summaries: Sequence[dict[str, Any]]) -> dict[str, dict[str, float]]:
+    """Wide ``{method: {metric: mean}}`` table for the admin evaluation UI.
+
+    This is the shape ``app.services.evaluations.load_summary`` reads from
+    ``artifacts/experiments/{run}/summary.json`` (TASK-25 import).
+    """
+    table: dict[str, dict[str, float]] = {}
+    for summary in summaries:
+        method = str(summary["method"])
+        scores: dict[str, float] = {}
+        for name in METRIC_NAMES:
+            mean = summary["metrics"].get(name, {}).get("mean")
+            if mean is not None:
+                scores[name] = float(mean)
+        for key, value in (
+            ("hit_at_5", summary["retrieval"].get("hit_at_5")),
+            ("mrr", summary["retrieval"].get("mrr")),
+            ("refusal_rate", summary.get("refusal_rate")),
+        ):
+            if value is not None:
+                scores[key] = float(value)
+        table[method] = scores
+    return table
+
+
 def write_summary_csv(path: Path, summaries: Sequence[dict[str, Any]]) -> None:
     """Write the long-form summary table."""
     rows = summary_table(summaries)
