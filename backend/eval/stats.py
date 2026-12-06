@@ -380,27 +380,34 @@ def _fmt_p(value: float | None) -> str:
     return "<0,001" if value < 0.001 else f"{value:.3f}"
 
 
-def markdown(analysis: dict[str, Any]) -> str:
-    """Render the statistical analysis as a markdown section."""
+def markdown(analysis: dict[str, Any], *, include_scores: bool = True) -> str:
+    """Render the statistical analysis as a markdown section.
+
+    ``include_scores=False`` drops the metric table, for reports that already
+    print it (``eval.report`` assembles its own main table).
+    """
     methods: list[str] = list(analysis["methods"])
     summaries: dict[str, dict[str, Any]] = analysis["summaries"]
-    lines = [
-        "## Perbandingan Metode",
-        "",
-        "| Metode | " + " | ".join(METRIC_NAMES) + " | Gabungan | n |",
-        "|---|" + "---:|" * (len(METRIC_NAMES) + 2),
-    ]
-    for method in methods:
-        summary = summaries[method]
-        cells = [
-            f"{_fmt(summary['metrics'][name])} ± {_fmt(summary['metric_std'][name])}"
-            for name in METRIC_NAMES
-        ]
-        lines.append(
-            f"| `{method}` | "
-            + " | ".join(cells)
-            + f" | **{_fmt(summary['composite'])}** | {summary['n_scored']} |"
+    lines = ["## Perbandingan Metode", ""]
+    if include_scores:
+        lines.extend(
+            [
+                "| Metode | " + " | ".join(METRIC_NAMES) + " | Gabungan | n |",
+                "|---|" + "---:|" * (len(METRIC_NAMES) + 2),
+            ]
         )
+        for method in methods:
+            summary = summaries[method]
+            cells = [
+                f"{_fmt(summary['metrics'][name])} ± {_fmt(summary['metric_std'][name])}"
+                for name in METRIC_NAMES
+            ]
+            lines.append(
+                f"| `{method}` | "
+                + " | ".join(cells)
+                + f" | **{_fmt(summary['composite'])}** | {summary['n_scored']} |"
+            )
+        lines.append("")
 
     lines.extend(
         [

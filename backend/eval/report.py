@@ -380,7 +380,7 @@ def build(
             "",
             *type_lines,
             "",
-            stats_module.markdown(analysis),
+            stats_module.markdown(analysis, include_scores=False),
             "",
             "## Gambar",
             "",
