@@ -112,7 +112,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - `eval/run.py`: validasi variabel terkontrol, generate respons per metode, hitung 6 metrik RAGAS, metrik tambahan (Hit@5, MRR, latensi), cache judge, `run_manifest.json`.
 - **AC:** run pada dev set berhasil untuk 3 metode; output lengkap di `artifacts/experiments/{run_id}/`; run dapat di-resume tanpa memanggil ulang LLM untuk item yang sudah ada.
 
-### [ ] TASK-11 · Tuning (opsional) pada dev set
+### [x] TASK-11 · Tuning (opsional) pada dev set
+> Dilewati secara sadar: parameter default dibekukan dan identik untuk ketiga metode — lihat [EVALUATION.md](EVALUATION.md) § 8 Changelog 2026-12-06.
 **Dep:** 10
 - Grid kecil & anggaran sama per metode (mis. chunk_size {256, 512}, overlap {0, 64}, semantic percentile {90, 95}). Pilih konfigurasi terbaik per metode berdasarkan skor gabungan dev.
 - **AC:** tabel tuning tersimpan; konfigurasi final dibekukan dan dicatat di Changelog [EVALUATION.md](EVALUATION.md).
