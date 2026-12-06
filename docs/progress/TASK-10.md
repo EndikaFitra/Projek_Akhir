@@ -51,9 +51,44 @@ Output di `artifacts/experiments/{run_id}/`:
 
 ## Keterbatasan / belum selesai
 
-- **AC run dev 3 metode belum terpenuhi.** `backend/eval/datasets/testset_v1.jsonl` belum ada karena review TASK-09 belum selesai.
-- **Indeks Chroma belum siap.** `chunks_hierarchical` berisi 0 vektor; `artifacts/index/manifest.json` belum ada. `rag.cli index` harus dijalankan setelah semantic chunking selesai.
-- Semantic chunking masih berjalan; runner tidak bisa membandingkan 3 metode sebelum indeks lengkap.
+- **AC run dev 3 metode masih menunggu dataset final.** `backend/eval/datasets/testset_v1.jsonl` belum ada karena review TASK-09 belum selesai. Prasyarat lain sudah siap: ketiga indeks terisi (3031/4823/3804) dan runner sudah diuji end-to-end (lihat § Verifikasi di bawah).
 - `--no-judge` hanya untuk smoke; ringkasan tanpa metrik RAGAS tidak boleh dilaporkan sebagai hasil eksperimen.
 - Statistik Friedman/Wilcoxon dan grafik baru dibuat di TASK-12.
 - Model judge harus mendukung structured output (instructor + `response_format` JSON); router yang menolak JSON mode akan mencatat `metric_errors` per item.
+
+## Verifikasi end-to-end (2026-12-05)
+
+Prasyarat yang sebelumnya menahan task ini kini terpenuhi: ketiga koleksi Chroma terisi, BM25 pkl ada, dan router LLM menjawab.
+
+Test set sementara dibuat dari `artifacts/eval/draft/review.csv` dengan semua baris ditandai `validated=true`, ditulis ke `/tmp` (bukan ke repo), hanya untuk menguji runner. Hasilnya **tidak boleh** dilaporkan sebagai hasil eksperimen.
+
+### 1. `--no-judge` (3 metode × 3 item dev)
+
+```
+[recursive]    respons=3 skor=3 gagal_generate=0 gagal_judge=0
+[hierarchical] respons=3 skor=3 gagal_generate=0 gagal_judge=0
+[semantic]     respons=3 skor=3 gagal_generate=0 gagal_judge=0
+Status: completed
+```
+
+Hit@5 / MRR keluar (mis. `hierarchical` Hit@5 1.000, MRR 0.528), kolom RAGAS kosong sesuai rancangan. Semua artefak terbentuk: `config.json`, `responses_*.jsonl`, `scores_*.csv`, `summary*.{json,csv,md}`, `run_manifest.json`.
+
+### 2. Run ber-judge (`hierarchical`, 2 item)
+
+| context_precision | context_recall | faithfulness | answer_relevancy | answer_correctness | semantic_similarity |
+|---:|---:|---:|---:|---:|---:|
+| 0.902 | 1.000 | 0.800 | 0.799 | 0.454 | 0.617 |
+
+`gagal_judge=0` — keenam metrik terisi lewat `gpt-6.2-sol`.
+
+### 3. Resume idempoten
+
+Menjalankan ulang perintah yang sama selesai dalam 11 s (vs beberapa menit), `responses_hierarchical.jsonl` **identik byte-per-byte** (`diff -q` → sama). LLM generasi dan judge tidak dipanggil ulang.
+
+### Perbaikan yang ditemukan saat verifikasi
+
+Run pertama gagal total: `CUDA out of memory` pada **setiap** item ketiga metode. Penyebabnya `--concurrency 3` menjalankan tiga metode paralel, dan tiap forward pass mengalokasikan buffer aktivasi sendiri di GPU 6 GB. `Embedder._encode` sekarang dilindungi `threading.Lock` (satu encode sekaligus) — lihat commit `fix(rag): serialize embedder encode calls`. Setelah itu ketiga metode selesai tanpa error.
+
+### Quality gate
+
+`ruff` + `format` + `mypy` bersih; `pytest` **472 passed, 4 deselected**.
