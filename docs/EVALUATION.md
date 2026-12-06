@@ -119,6 +119,48 @@ uv run python -m eval.run --split dev --methods recursive --limit 3 --no-judge  
   versi paket, konfigurasi, status). Statistik Friedman/Wilcoxon dan grafik
   ditambahkan di TASK-12 (`eval/stats.py`, `eval/report.py`).
 
+### 5.2 Analisis Statistik (`eval/stats.py`)
+
+```bash
+cd backend
+uv run python -m eval.stats --run-dir ../artifacts/experiments/{run_id}
+# beberapa seed: ulangi --run-dir untuk setiap run, skor dirata-rata per (metode, item)
+```
+
+- **Input.** `scores_{method}.csv`; bila beberapa `--run-dir` diberikan, setiap
+  metrik dirata-rata per `(metode, item)` sebelum diuji, sehingga unit analisis
+  tetap pertanyaan (bukan run).
+- **Uji.** Friedman per metrik (blok berpasangan = item yang punya skor di semua
+  metode), lalu Wilcoxon signed-rank dua sisi untuk setiap pasangan metode dengan
+  koreksi Holm. Guard: Friedman butuh ≥ 3 metode dan ≥ 2 blok, Wilcoxon dengan
+  semua selisih nol menghasilkan p = 1.
+- **Skor gabungan.** Rata-rata tak berbobot 6 metrik per item; item dengan metrik
+  tidak lengkap dikeluarkan dari uji gabungan.
+- **Keputusan.** Metode dengan skor gabungan tertinggi. Jika ada metode lain yang
+  tidak kalah signifikan (Wilcoxon-Holm α = 0,05), tie-break memakai
+  Faithfulness → Answer Correctness → Context Recall.
+- **Output.** `stats.json` (semua angka) dan `stats.md` (tabel + keputusan).
+  Baseline pembanding dapat diubah dengan `--baseline-faithfulness` (default 0,69).
+
+### 5.3 Laporan (`eval/report.py`)
+
+```bash
+cd backend
+uv run python -m eval.report --run-dir ../artifacts/experiments/{run_id} --out ../docs/results
+```
+
+- **Tabel.** `tables/summary.{md,csv}` (6 metrik ± std × 3 metode + gabungan) dan
+  `tables/per_type.{md,csv}` (rincian per tipe pertanyaan).
+- **Grafik.** `figures/bar.png` (batang per metrik), `figures/radar.png` (profil
+  metrik), `figures/boxplot.png` (sebaran skor gabungan per pertanyaan). Backend
+  `Agg`, aman dijalankan tanpa display.
+- **Kegagalan.** `failures.md` memuat 10 item skor terendah per metode (di luar
+  `unanswerable`) beserta jawaban, referensi, dan metriknya untuk analisis
+  kualitatif § 6 butir 5.
+- **Ringkasan.** `summary.md` menggabungkan tabel, statistik § 5.2, gambar, dan
+  contoh kegagalan; juga ditulis `summary.json` untuk konsumsi aplikasi.
+
+
 
 ## 6. Analisis & Pemilihan Metode Terbaik
 

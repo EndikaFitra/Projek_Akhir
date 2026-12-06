@@ -269,6 +269,43 @@ def write_scores(path: Path, rows: Sequence[ScoreRow]) -> None:
             writer.writerow(rendered)
 
 
+_NUMERIC_SCORE_COLUMNS: frozenset[str] = frozenset(SCORE_COLUMNS) - {
+    "id",
+    "type",
+    "split",
+    "metric_errors",
+}
+
+
+def _parse_score_value(value: str | None) -> float | None:
+    if value is None or value.strip() in {"", "None", "null"}:
+        return None
+    try:
+        return float(value)
+    except ValueError:
+        return None
+
+
+def read_scores(path: Path) -> list[ScoreRow]:
+    """Read a per-question score CSV, restoring numeric and error columns."""
+    if not path.is_file():
+        return []
+    rows: list[ScoreRow] = []
+    with path.open(encoding="utf-8", newline="") as handle:
+        for raw in csv.DictReader(handle):
+            row: ScoreRow = {}
+            for key, value in raw.items():
+                if key in _NUMERIC_SCORE_COLUMNS:
+                    row[key] = _parse_score_value(value)
+                elif key == "metric_errors":
+                    parsed: Any = json.loads(value) if value else {}
+                    row[key] = parsed if isinstance(parsed, dict) else {}
+                else:
+                    row[key] = value
+            rows.append(row)
+    return rows
+
+
 def _metric_values(rows: Iterable[ScoreRow], metric: str) -> list[float]:
     values: list[float] = []
     for row in rows:
