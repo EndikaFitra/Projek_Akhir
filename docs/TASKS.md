@@ -101,7 +101,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 
 ## Fase 3 — Eksperimen
 
-### [ ] TASK-09 · Dataset uji
+### [x] TASK-09 · Dataset uji
 **Dep:** 02
 - `eval/datasets/generate_draft.py`: draf QA (LLM-assisted) dari dokumen regulasi sesuai proporsi tipe di [EVALUATION.md](EVALUATION.md) § 3.
 - Template review CSV → peneliti memvalidasi → `testset_v1.jsonl` (`validated=true` saja), split dev/test.

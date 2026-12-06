@@ -1,10 +1,10 @@
 # TASK-09 · Dataset Uji
 
-**Status:** tooling selesai, **menunggu validasi manusia** (AC ≥ 60 item tervalidasi belum terpenuhi) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03
+**Status:** selesai — review & validasi 97 baris, **93 item tervalidasi**, `testset_v1.jsonl` ditulis · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03 (review 2026-12-06)
 
 ## Ringkasan
 
-Tooling draf dan validasi dataset uji dibuat sesuai [EVALUATION.md](../EVALUATION.md) § 3–3.1. Draf 97 item dihasilkan dari kutipan verbatim korpus (Pasal/bagian/tabel) dengan `gpt-6-luna`, lalu ditulis ke `artifacts/eval/draft/` untuk direview peneliti. **Belum ada `testset_v1.jsonl`** karena belum ada baris `validated=true`; sesuai AC, agent berhenti di sini dan meminta peneliti mereview.
+Tooling draf dan validasi dataset uji dibuat sesuai [EVALUATION.md](../EVALUATION.md) § 3–3.1. Draf 97 item dihasilkan dari kutipan verbatim korpus (Pasal/bagian/tabel) dengan `gpt-6-luna`, lalu ditulis ke `artifacts/eval/draft/`. Review manual per kolom (`id`, `type`, `question`, `reference`, `reference_contexts`, `source_docs`, `source_pasal`) sudah dilakukan: **93 baris `validated=true`**, 4 ditolak, dan `testset_v1.jsonl` (93 item) sudah ditulis — AC ≥ 60 item terpenuhi.
 
 | Berkas | Isi |
 |---|---|
@@ -52,6 +52,26 @@ uv run python -m eval.datasets.build_testset \
 
 → 97 item, 0 error, split 20% dev / 80% test per tipe (factual 8/32, procedural 3/14, multi_hop 4/16, tabular 2/8, unanswerable 2/8).
 
+## Hasil review (2026-12-06)
+
+Seluruh 97 baris diperiksa satu per satu terhadap `data/documents/*.md` (303 file, read-only). Pemeriksaan otomatis pelengkap: setiap `reference_contexts` harus muncul verbatim di salah satu `source_docs` (normalisasi NFKC + spasi), dan setiap tanggal/nominal/angka 4 digit di `reference` harus ada di konteks.
+
+| Hasil | Jumlah | Keterangan |
+|---|---:|---|
+| `validated=true` | 93 | Isi cocok dengan kutipan sumber; `source_docs`/`source_pasal` menunjuk Pasal/tabel yang benar |
+| `validated=false` | 4 | Q090, Q093, Q094, Q096 — lihat alasan di kolom `notes` |
+
+Catatan yang ditemukan saat review:
+
+- **Bukan error:** urutan `source_docs` berbeda dari urutan `reference_contexts`/`source_pasal` pada item `multi_hop`. `generate_draft.record_from_item` menulis `source_docs=tuple(sorted({...}))` (alfabetis) sementara konteks mengikuti urutan kutipan S1/S2 — label S1/S2 di jawaban tetap konsisten dengan urutan konteks.
+- **Bukan error:** perbedaan notasi desimal (`3,5` di jawaban vs `3.5` di tabel) pada Q084/Q086; Q013/Q025/Q041 hanya beda koma/titik.
+- **Bukan error:** dokumen `peraturan-direktur-tentang-layanan-kemahasiswaan` dipetakan ke file `peraturan-direktur_tentang_layanan-kemahasiswaan.md`; ada salinan byte-identik `...-2.md`.
+- **Catatan verifikasi ulang (agent):** 93 item, 0 id/pertanyaan duplikat, semua `source_docs` ada di korpus, semua referensi tidak kosong, semua angka di `reference` muncul di konteks. Dua konteks (Q078/Q079) berawalan label `Pasal 2 ` yang tidak ada di sumber; sisa teksnya verbatim di `gelar-akademik-2025`. Ini artefak label dari generator, bukan isi yang diubah — dibiarkan agar `reference_contexts` tetap terbaca.
+- **Ditolak (unanswerable tidak valid):**
+  - Q090/Q093/Q096 — durasi PKKMB dapat disimpulkan dari kalender akademik (`05 s.d. 09 Agustus 2024` = 5 hari, `31 Juli s.d. 04 Agustus 2023` = 5 hari, `3-5 Agustus 2022` = 3 hari) dan PKKMB dinyatakan wajib di `pedoman-pelaksanaan-skem-reguler`. Ketiganya juga saling duplikat.
+  - Q094 — biaya semester antara disebut eksplisit di `panduan-frs-semester-antara-mahasiswa.md` (Rp 100.000/SKS teori, Rp 150.000/SKS praktek), jadi pertanyaan "nominal biaya program akademik" berisiko terjawab.
+- **Dipertahankan:** Q092 (kuota beasiswa) — `pmb_2012.md` hanya memuat proporsi kuota penerimaan mahasiswa baru, `rencana-strategis` hanya jumlah penerima historis (1062–1100) dan target persentase; tidak ada angka kuota per periode penghargaan.
+
 ## Cara review peneliti
 
 1. Buka `artifacts/eval/draft/review.csv` (97 baris).
@@ -65,12 +85,13 @@ uv run python -m eval.datasets.build_testset \
 
 - `ruff check`, `ruff format --check`, `mypy app rag eval` bersih.
 - `pytest -q`: **460 passed**, 4 deselected.
+- `uv run python -m eval.datasets.build_testset` → **93 item**, 0 error, exit 0; split dev 18 / test 75; 13 dokumen unik.
 - Perencanaan pada korpus nyata: 371 kutipan Pasal/bagian, 158 tabel, 41.263 pasangan multi-hop; 47 batch.
 - Uji live satu batch per tipe memastikan prompt/parsing berjalan; contoh pertanyaan tercatat di `artifacts/eval/draft/report.md` dan `questions_draft.jsonl`.
 
 ## Keterbatasan
 
-- **AC belum terpenuhi:** belum ada item tervalidasi. Draf tidak boleh dipakai untuk run akhir.
+- **Proporsi procedural & unanswerable di bawah target:** procedural 17/93 (target 20%) dan unanswerable 6/93 (target 10%) setelah 4 baris unanswerable ditolak. Untuk mencapai target penuh, perlu tambahan item procedural (~2) dan unanswerable baru yang benar-benar tidak ada di korpus.
 - Kualitas draf bervariasi: sebagian `procedural` berupa daftar syarat kelulusan, bukan langkah prosedural; sebagian `multi_hop` membandingkan dua dokumen kode etik yang mirip. Peneliti perlu mengoreksi/mereklasifikasi saat review.
 - Pertanyaan `unanswerable` belum diverifikasi terhadap seluruh korpus secara otomatis; hanya instruksi prompt dan review manusia.
 - Pemetaan konteks menjamin teks verbatim, tetapi relevansi konteks terhadap pertanyaan tetap perlu dinilai manusia.
