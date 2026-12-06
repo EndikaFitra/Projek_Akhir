@@ -207,7 +207,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 
 ## Fase 6 — Finalisasi
 
-### [ ] TASK-26 · Pengujian end-to-end & UAT
+### [x] TASK-26 · Pengujian end-to-end & UAT
+> Skenario E2E manual lulus (unggah → tanya → sitasi → log → feedback); Playwright & UAT opsional tidak dipakai — lihat `docs/progress/TASK-26.md`.
 **Dep:** 21–25
 - Playwright (opsional, catat di TECH_STACK) atau skenario manual terdokumentasi: admin unggah PDF → user bertanya → jawaban bersitasi → log & feedback tercatat.
 - Kuesioner UAT singkat (opsional, skala Likert/SUS) untuk mahasiswa.
