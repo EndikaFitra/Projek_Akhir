@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import asyncio
 import math
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from typing import Any, Protocol
 
@@ -28,6 +28,7 @@ from ragas.metrics.collections import (
 )
 
 from eval.datasets.schema import QuestionItem, QuestionType
+from eval.retry import retry_transient
 from rag.config import RAGConfig
 from rag.embedding.embedder import Embedder, get_embedder
 
@@ -135,9 +136,16 @@ class RagasScorer:
             semantic_similarity=SemanticSimilarity(embeddings=embeddings),
         )
 
-    async def _value(self, name: str, awaitable: Any, failures: list[str]) -> float | None:
+    async def _value(
+        self, name: str, operation: Callable[[], Any], failures: list[str]
+    ) -> float | None:
+        """Score one metric, retrying transient router failures.
+
+        ``operation`` is a zero-argument factory so each retry issues a fresh
+        request instead of re-awaiting a coroutine that already failed.
+        """
         try:
-            result = await awaitable
+            result = await retry_transient(operation)
         except Exception as exc:
             failures.append(f"{name}: {type(exc).__name__}: {exc}")
             return None
@@ -156,7 +164,7 @@ class RagasScorer:
         failures: list[str] = []
         values["context_precision"] = await self._value(
             "context_precision",
-            self.context_precision.ascore(
+            lambda: self.context_precision.ascore(
                 user_input=item.question,
                 reference=item.reference,
                 retrieved_contexts=context_list,
@@ -165,7 +173,7 @@ class RagasScorer:
         )
         values["context_recall"] = await self._value(
             "context_recall",
-            self.context_recall.ascore(
+            lambda: self.context_recall.ascore(
                 user_input=item.question,
                 retrieved_contexts=context_list,
                 reference=item.reference,
@@ -174,7 +182,7 @@ class RagasScorer:
         )
         values["faithfulness"] = await self._value(
             "faithfulness",
-            self.faithfulness.ascore(
+            lambda: self.faithfulness.ascore(
                 user_input=item.question,
                 response=answer,
                 retrieved_contexts=context_list,
@@ -183,19 +191,19 @@ class RagasScorer:
         )
         values["answer_relevancy"] = await self._value(
             "answer_relevancy",
-            self.answer_relevancy.ascore(user_input=item.question, response=answer),
+            lambda: self.answer_relevancy.ascore(user_input=item.question, response=answer),
             failures,
         )
         values["answer_correctness"] = await self._value(
             "answer_correctness",
-            self.answer_correctness.ascore(
+            lambda: self.answer_correctness.ascore(
                 user_input=item.question, response=answer, reference=item.reference
             ),
             failures,
         )
         values["semantic_similarity"] = await self._value(
             "semantic_similarity",
-            self.semantic_similarity.ascore(reference=item.reference, response=answer),
+            lambda: self.semantic_similarity.ascore(reference=item.reference, response=answer),
             failures,
         )
         errors = {failure.split(":", 1)[0]: failure for failure in failures}

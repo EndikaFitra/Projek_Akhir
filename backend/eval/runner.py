@@ -19,6 +19,7 @@ from eval.cache import JudgeCache, cache_key
 from eval.datasets.schema import QuestionItem, QuestionType
 from eval.judge import METRIC_NAMES, MetricScorer
 from eval.metrics import is_refusal, mean_std, percentile, retrieval_metrics
+from eval.retry import retry_transient
 from rag.pipeline import RAGResult, serialize_contexts
 
 ResponseRecord = dict[str, Any]
@@ -137,7 +138,7 @@ async def run_generation(
     async def generate(item: QuestionItem) -> None:
         async with semaphore:
             try:
-                result = await pipeline.aanswer(item.question)
+                result = await retry_transient(lambda: pipeline.aanswer(item.question))
                 record = _response_record(item, result)
             except Exception as exc:
                 record = {
