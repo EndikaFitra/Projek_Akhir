@@ -181,12 +181,42 @@ def test_decide_best_uses_tie_break_when_not_significant() -> None:
     assert outcome["method"] == "b"
     assert outcome["tied"] == ["b"]
 
-    # Not significant: both stay tied and the documented tie-break decides.
+    # Not significant: only rank 1 and rank 2 stay tied and the documented
+    # tie-break decides.
     outcome = stats_module.decide_best(
         summaries, [{"left": "a", "right": "b", "significant": False, "median_diff": 0.05}]
     )
     assert outcome["method"] == "a"
     assert outcome["tied"] == ["a", "b"]
+
+
+def test_tie_break_never_promotes_a_lower_ranked_method() -> None:
+    """§ 6 compares the leader with rank 2 only, not with every method."""
+    summaries = {
+        "recursive": {
+            "metrics": {"faithfulness": 0.70, "answer_correctness": 0.60, "context_recall": 0.80},
+            "composite": 0.772,
+        },
+        "hierarchical": {
+            "metrics": {"faithfulness": 0.96, "answer_correctness": 0.58, "context_recall": 0.78},
+            "composite": 0.759,
+        },
+        "semantic": {
+            "metrics": {"faithfulness": 0.99, "answer_correctness": 0.99, "context_recall": 0.99},
+            "composite": 0.400,
+        },
+    }
+    pairs = [
+        {"left": "recursive", "right": "hierarchical", "significant": False, "median_diff": 0.01},
+        {"left": "recursive", "right": "semantic", "significant": False, "median_diff": 0.3},
+        {"left": "hierarchical", "right": "semantic", "significant": False, "median_diff": 0.3},
+    ]
+
+    outcome = stats_module.decide_best(summaries, pairs)
+
+    assert outcome["method"] == "hierarchical"  # better faithfulness than rank 1
+    assert outcome["tied"] == ["hierarchical", "recursive"]
+    assert "semantic" not in outcome["tied"]
 
 
 def test_markdown_contains_tables_and_decision() -> None:

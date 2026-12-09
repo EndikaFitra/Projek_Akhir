@@ -286,42 +286,48 @@ def decide_best(
         # No comparable pair (single method or untestable data): rank only.
         return {"method": top, "reason": "skor gabungan tertinggi", "tied": [top]}
 
-    significantly_worse: set[str] = set()
-    for pair in composite_pairs:
-        if not pair["significant"] or pair["left"] == pair["right"]:
-            continue
-        diff = pair["median_diff"] or 0.0
-        if diff == 0:
-            continue
-        # median_diff is median(left - right).
-        worse, better = (pair["left"], pair["right"]) if diff < 0 else (pair["right"], pair["left"])
-        if better == top:
-            significantly_worse.add(worse)
-        elif worse == top:
-            # The leader loses a significant comparison: it is not the winner.
-            significantly_worse.add(top)
+    if len(ranked) == 1:
+        return {"method": top, "reason": "satu-satunya metode", "tied": [top]}
 
-    tied = [method for method in ranked if method not in significantly_worse]
-    if not tied:
+    runner_up = ranked[1]
+    outcome = next(
+        (pair for pair in composite_pairs if {pair["left"], pair["right"]} == {top, runner_up}),
+        None,
+    )
+    if outcome is None:
         return {"method": top, "reason": "skor gabungan tertinggi", "tied": [top]}
-    if len(tied) == 1:
-        reason = (
-            "skor gabungan tertinggi dan berbeda signifikan"
-            if tied[0] == top
-            else "satu-satunya metode yang tidak kalah signifikan"
-        )
-        return {"method": tied[0], "reason": reason, "tied": tied}
 
+    diff = outcome["median_diff"] or 0.0
+    # median_diff is median(left - right); map it to top vs runner-up.
+    top_minus_runner = diff if outcome["left"] == top else -diff
+    if outcome["significant"] and top_minus_runner < 0:
+        # The leader loses the direct comparison: rank 2 wins.
+        return {
+            "method": runner_up,
+            "reason": "berbeda signifikan dari peringkat 1",
+            "tied": [runner_up],
+        }
+    if outcome["significant"]:
+        return {
+            "method": top,
+            "reason": "skor gabungan tertinggi dan berbeda signifikan",
+            "tied": [top],
+        }
+
+    # Not significant against rank 2: the documented tie-break decides between
+    # exactly these two, so a lower-ranked method cannot win on one metric.
     def key(method: str) -> tuple[float, ...]:
         return (
             *(summaries[method]["metrics"].get(name) or 0.0 for name in TIE_BREAK_METRICS),
             summaries[method]["composite"] or 0.0,
         )
 
+    tied = [top, runner_up]
     chosen = max(tied, key=key)
     return {
         "method": chosen,
-        "reason": "seri statistik; tie-break Faithfulness -> Answer Correctness -> Context Recall",
+        "reason": "seri statistik dengan peringkat 2; tie-break "
+        "Faithfulness -> Answer Correctness -> Context Recall",
         "tied": sorted(tied, key=key, reverse=True),
     }
 
