@@ -245,6 +245,16 @@ def _corpus_document(document: Document, markdown: str) -> CorpusDocument:
     )
 
 
+def _pg_text(value: str) -> str:
+    """Drop NUL bytes, which PostgreSQL rejects in ``text`` columns.
+
+    One corpus file (`rencana-strategis-pens-2020-2024.md`) is a PDF conversion
+    that kept 0x00 bytes; chunking preserves them, so an insert would fail with
+    ``invalid byte sequence for encoding "UTF8": 0x00``.
+    """
+    return value.replace("\x00", "")
+
+
 def _chunk_row(chunk: RagChunk, document_id: uuid.UUID, method: ChunkMethod) -> Chunk:
     meta: dict[str, Any] = chunk.metadata
     heading = meta.get("heading_path")
@@ -255,12 +265,12 @@ def _chunk_row(chunk: RagChunk, document_id: uuid.UUID, method: ChunkMethod) -> 
         document_id=document_id,
         method=method,
         index=int(chunk.index),
-        text=chunk.text,
+        text=_pg_text(chunk.text),
         n_tokens=int(meta.get("n_tokens") or 0),
-        heading_path=heading if isinstance(heading, str) else None,
-        bab=meta.get("bab") if isinstance(meta.get("bab"), str) else None,
-        pasal=meta.get("pasal") if isinstance(meta.get("pasal"), str) else None,
-        ayat=meta.get("ayat") if isinstance(meta.get("ayat"), str) else None,
+        heading_path=_pg_text(heading) if isinstance(heading, str) else None,
+        bab=_pg_text(str(meta["bab"])) if isinstance(meta.get("bab"), str) else None,
+        pasal=_pg_text(str(meta["pasal"])) if isinstance(meta.get("pasal"), str) else None,
+        ayat=_pg_text(str(meta["ayat"])) if isinstance(meta.get("ayat"), str) else None,
     )
 
 

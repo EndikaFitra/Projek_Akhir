@@ -3,7 +3,7 @@
 import pytest
 
 from app.core.errors import ApiError
-from app.services.ingestion import slugify, validate_upload
+from app.services.ingestion import _pg_text, slugify, validate_upload
 
 MAX = 1024
 
@@ -40,3 +40,9 @@ def test_validate_rejects_oversized_file() -> None:
 def test_slugify_normalizes_titles() -> None:
     assert slugify("SK Rektor No. 12/2024") == "sk-rektor-no-12-2024"
     assert slugify("  ...  ") == "dokumen"
+
+
+def test_pg_text_drops_nul_bytes() -> None:
+    """PostgreSQL rejects 0x00 in text columns (one corpus PDF kept them)."""
+    assert _pg_text("BAB I\x00 Ketentuan") == "BAB I Ketentuan"
+    assert _pg_text("tanpa nul") == "tanpa nul"
