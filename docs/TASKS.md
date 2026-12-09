@@ -107,7 +107,7 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Template review CSV → peneliti memvalidasi → `testset_v1.jsonl` (`validated=true` saja), split dev/test.
 - **AC:** ≥ 60 (target 100) item tervalidasi, skema valid (pydantic), proporsi tipe dilaporkan. **Butuh validasi manusia — agent menyiapkan draf & tooling, lalu berhenti dan minta peneliti mereview.**
 
-### [ ] TASK-10 · Runner eksperimen & metrik RAGAS
+### [x] TASK-10 · Runner eksperimen & metrik RAGAS
 **Dep:** 08, 09
 - `eval/run.py`: validasi variabel terkontrol, generate respons per metode, hitung 6 metrik RAGAS, metrik tambahan (Hit@5, MRR, latensi), cache judge, `run_manifest.json`.
 - **AC:** run pada dev set berhasil untuk 3 metode; output lengkap di `artifacts/experiments/{run_id}/`; run dapat di-resume tanpa memanggil ulang LLM untuk item yang sudah ada.
