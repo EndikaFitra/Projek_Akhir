@@ -1,4 +1,5 @@
 import type { components } from '@/api/schema'
+import { parseLatency, type MessageLatency } from '@/lib/latency'
 
 export type SessionOut = components['schemas']['SessionOut']
 export type SessionDetail = components['schemas']['SessionDetail']
@@ -28,6 +29,10 @@ export interface ChatMessage {
   citations: Citation[]
   feedback: FeedbackOut | null
   created_at: string
+  latency_ms?: MessageLatency | null
+  rewritten_query?: string | null
+  /** Monotonic client timestamp (`performance.now()`) while a turn is streaming. */
+  started_at?: number
   /** Client-side failure message for streams that ended without a `done` event. */
   error?: string
 }
@@ -47,6 +52,8 @@ export function toChatMessages(messages: ServerMessage[]): ChatMessage[] {
     citations: (message.citations ?? []) as unknown as Citation[],
     feedback: message.feedback ?? null,
     created_at: message.created_at,
+    latency_ms: parseLatency(message.latency_ms),
+    rewritten_query: message.rewritten_query ?? null,
     error:
       message.status === 'error'
         ? 'Jawaban ini gagal diselesaikan. Silakan ajukan ulang.'

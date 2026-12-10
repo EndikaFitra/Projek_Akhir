@@ -13,6 +13,7 @@ import { useChatStream } from '@/features/chat/hooks/useChatStream'
 import { createSession, getSession, sendFeedback } from '@/features/chat/api'
 import { sessionTitle } from '@/features/chat/format'
 import { toChatMessages, type ChatMessage, type SessionDetail } from '@/features/chat/types'
+import { parseLatency } from '@/lib/latency'
 
 function localId(): string {
   if (typeof crypto !== 'undefined' && 'randomUUID' in crypto) return crypto.randomUUID()
@@ -47,10 +48,34 @@ export default function ChatPage() {
       return
     }
     if (!sessionQuery.data) return
-    if (loadedSession.current === sessionId) return
-    loadedSession.current = sessionId
-    setMessages(toChatMessages(sessionQuery.data.messages ?? []))
-  }, [sessionId, sessionQuery.data])
+    if (loadedSession.current !== sessionId) {
+      loadedSession.current = sessionId
+      setMessages(toChatMessages(sessionQuery.data.messages ?? []))
+      return
+    }
+    if (streaming) return
+    const serverMessages = sessionQuery.data.messages ?? []
+    if (serverMessages.length === 0) return
+    const byId = new Map(serverMessages.map((item) => [item.id, item]))
+    setMessages((current) => {
+      let changed = false
+      const next = current.map((message) => {
+        const server = byId.get(message.id)
+        if (!server) return message
+        const nextRewritten = server.rewritten_query ?? null
+        const nextLatency = message.latency_ms ?? parseLatency(server.latency_ms)
+        if (
+          message.rewritten_query === nextRewritten &&
+          message.latency_ms === nextLatency
+        ) {
+          return message
+        }
+        changed = true
+        return { ...message, rewritten_query: nextRewritten, latency_ms: nextLatency }
+      })
+      return changed ? next : current
+    })
+  }, [sessionId, sessionQuery.data, streaming])
 
   useEffect(() => {
     const error = sessionQuery.error
@@ -96,6 +121,7 @@ export default function ChatPage() {
       const activeSessionId = targetId
       const localAssistantId = `local-assistant-${localId()}`
       const now = new Date().toISOString()
+      const startedAt = performance.now()
       setMessages((current) => [
         ...current,
         {
@@ -115,6 +141,9 @@ export default function ChatPage() {
           citations: [],
           feedback: null,
           created_at: now,
+          latency_ms: null,
+          rewritten_query: null,
+          started_at: startedAt,
         },
       ])
 
@@ -140,15 +169,22 @@ export default function ChatPage() {
           onToken: (delta) =>
             patchAssistant((message) => ({ ...message, content: message.content + delta })),
           onCitations: (citations) => patchAssistant((message) => ({ ...message, citations })),
-          onDone: () => {
+          onDone: ({ latencyMs }) => {
             settled = true
-            patchAssistant((message) => ({ ...message, status: 'complete' }))
+            patchAssistant((message) => ({
+              ...message,
+              status: 'complete',
+              latency_ms: parseLatency(latencyMs),
+              started_at: undefined,
+            }))
           },
           onError: (error) => {
             settled = true
             patchAssistant((message) => ({
               ...message,
               status: 'error',
+              latency_ms: null,
+              started_at: undefined,
               error: error.message,
             }))
             show({
@@ -161,11 +197,18 @@ export default function ChatPage() {
 
         if (result.aborted) {
           settled = true
-          patchAssistant((message) => ({ ...message, status: 'stopped' }))
+          patchAssistant((message) => ({
+            ...message,
+            status: 'stopped',
+            latency_ms: null,
+            started_at: undefined,
+          }))
         } else if (!settled) {
           patchAssistant((message) => ({
             ...message,
             status: 'error',
+            latency_ms: null,
+            started_at: undefined,
             error: 'Koneksi terputus sebelum jawaban selesai.',
           }))
         }
@@ -173,6 +216,8 @@ export default function ChatPage() {
         patchAssistant((message) => ({
           ...message,
           status: 'error',
+          latency_ms: null,
+          started_at: undefined,
           error: errorMessage(error),
         }))
         show({

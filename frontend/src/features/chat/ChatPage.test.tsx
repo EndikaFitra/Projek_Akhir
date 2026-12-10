@@ -95,5 +95,84 @@ describe('ChatPage streaming', () => {
     expect(postedContent).toBe('Apa aturan cuti akademik?')
     expect(await screen.findByRole('button', { name: 'Lihat sumber 1' })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Jawaban membantu' })).toBeInTheDocument()
+    expect(screen.getByText('120 ms')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Waktu proses/ })).not.toBeInTheDocument()
+  })
+
+  it('shows expandable stage latency received from the SSE done event', async () => {
+    const user = userEvent.setup()
+    server.use(
+      http.post('*/api/v1/chat/sessions/session-1/messages', () => {
+        const frames: Array<[string, Record<string, unknown>]> = [
+          ['start', { message_id: 'msg-2', session_id: 'session-1' }],
+          ['token', { delta: 'Jawaban lengkap.' }],
+          ['citations', { citations: [] }],
+          [
+            'done',
+            { message_id: 'msg-2', latency_ms: { retrieval: 210, generation: 3400, total: 3650 } },
+          ],
+        ]
+        const encoder = new TextEncoder()
+        const stream = new ReadableStream<Uint8Array>({
+          start(controller) {
+            for (const [event, data] of frames) {
+              controller.enqueue(
+                encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`),
+              )
+            }
+            controller.close()
+          },
+        })
+        return new HttpResponse(stream, { headers: { 'Content-Type': 'text/event-stream' } })
+      }),
+    )
+    renderChatPage()
+
+    expect(await screen.findByText('Ada yang ingin ditanyakan?')).toBeInTheDocument()
+    await user.type(screen.getByLabelText('Pertanyaan'), 'Apa batas masa studi?')
+    await user.keyboard('{Enter}')
+
+    const trigger = await screen.findByRole('button', { name: 'Waktu proses 3,7 dtk' })
+    await user.click(trigger)
+    expect(screen.getByText('Pencarian dokumen')).toBeInTheDocument()
+    expect(screen.getByText('210 ms')).toBeInTheDocument()
+    expect(screen.getByText('Penyusunan jawaban')).toBeInTheDocument()
+    expect(screen.getByText('3,4 dtk')).toBeInTheDocument()
+  })
+
+  it('displays persisted latency breakdown including query rewrite for reloaded sessions', async () => {
+    const user = userEvent.setup()
+    server.use(
+      http.get('*/api/v1/chat/sessions/session-1', () =>
+        HttpResponse.json({
+          ...session,
+          messages: [
+            {
+              id: 'msg-hist',
+              role: 'assistant',
+              content: 'Prosedur cuti tercantum pada Pasal 25.',
+              status: 'complete',
+              rewritten_query: 'prosedur cuti akademik',
+              citations: [],
+              chunking_method: 'hierarchical',
+              model: 'gpt-4o-mini',
+              latency_ms: { retrieval: 200, generation: 3400, total: 5000 },
+              created_at: '2026-12-03T09:05:00Z',
+              feedback: null,
+            },
+          ],
+        }),
+      ),
+    )
+    renderChatPage()
+
+    const trigger = await screen.findByRole('button', { name: 'Waktu proses 5,0 dtk' })
+    await user.click(trigger)
+    expect(screen.getByText('Penulisan ulang query')).toBeInTheDocument()
+    expect(screen.getByText('1,4 dtk')).toBeInTheDocument()
+    expect(screen.getByText('Pencarian dokumen')).toBeInTheDocument()
+    expect(screen.getByText('200 ms')).toBeInTheDocument()
+    expect(screen.getByText('Penyusunan jawaban')).toBeInTheDocument()
+    expect(screen.getByText('3,4 dtk')).toBeInTheDocument()
   })
 })

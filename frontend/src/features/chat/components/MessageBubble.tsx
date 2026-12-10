@@ -1,10 +1,15 @@
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { Bot, Check, CircleAlert, Copy, ThumbsDown, ThumbsUp, User } from 'lucide-react'
 
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 import { CitationPanel } from '@/features/chat/components/CitationPanel'
+import {
+  LatencyBadge,
+  LatencyBreakdownPanel,
+  StreamingLatencyIndicator,
+} from '@/features/chat/components/LatencyIndicator'
 import { MarkdownAnswer } from '@/features/chat/components/MarkdownAnswer'
 import type { ChatMessage, Citation } from '@/features/chat/types'
 
@@ -15,24 +20,6 @@ interface MessageBubbleProps {
   feedbackBusy: boolean
 }
 
-function TypingIndicator() {
-  return (
-    <span
-      className="flex items-center gap-1 py-1"
-      role="status"
-      aria-label="Asisten menyusun jawaban"
-    >
-      {[0, 150, 300].map((delay) => (
-        <span
-          key={delay}
-          className="size-1.5 animate-bounce rounded-full bg-muted-foreground/70"
-          style={{ animationDelay: `${delay}ms` }}
-        />
-      ))}
-    </span>
-  )
-}
-
 export function MessageBubble({
   message,
   onCitationClick,
@@ -40,6 +27,8 @@ export function MessageBubble({
   feedbackBusy,
 }: MessageBubbleProps) {
   const [copied, setCopied] = useState(false)
+  const [latencyOpen, setLatencyOpen] = useState(false)
+  const latencyPanelId = useId()
   const isUser = message.role === 'user'
   const isLocal = message.id.startsWith('local-')
   const canReact = !isUser && !isLocal && message.status === 'complete'
@@ -87,7 +76,7 @@ export function MessageBubble({
               onCitationClick={onCitationClick}
             />
           ) : message.status === 'streaming' ? (
-            <TypingIndicator />
+            <StreamingLatencyIndicator startedAt={message.started_at} phase="processing" />
           ) : null}
 
           {message.status === 'streaming' && message.content.length > 0 && (
@@ -117,42 +106,72 @@ export function MessageBubble({
           )}
         </div>
 
+        {message.status === 'streaming' && message.content.length > 0 && (
+          <StreamingLatencyIndicator startedAt={message.started_at} phase="generating" />
+        )}
+
         <CitationPanel citations={message.citations} onCitationClick={onCitationClick} />
 
         {canReact && (
-          <div className="flex items-center gap-1">
-            <Button
-              variant={rating === 1 ? 'secondary' : 'ghost'}
-              size="icon-sm"
-              aria-label="Jawaban membantu"
-              aria-pressed={rating === 1}
-              disabled={feedbackBusy}
-              onClick={() => onFeedback(message.id, 1)}
-            >
-              <ThumbsUp className="size-3.5" aria-hidden="true" />
-            </Button>
-            <Button
-              variant={rating === -1 ? 'secondary' : 'ghost'}
-              size="icon-sm"
-              aria-label="Jawaban kurang membantu"
-              aria-pressed={rating === -1}
-              disabled={feedbackBusy}
-              onClick={() => onFeedback(message.id, -1)}
-            >
-              <ThumbsDown className="size-3.5" aria-hidden="true" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon-sm"
-              aria-label="Salin jawaban"
-              onClick={() => void handleCopy()}
-            >
-              {copied ? (
-                <Check className="size-3.5 text-emerald-600" aria-hidden="true" />
-              ) : (
-                <Copy className="size-3.5" aria-hidden="true" />
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center gap-1">
+              <Button
+                variant={rating === 1 ? 'secondary' : 'ghost'}
+                size="icon-sm"
+                aria-label="Jawaban membantu"
+                aria-pressed={rating === 1}
+                disabled={feedbackBusy}
+                onClick={() => onFeedback(message.id, 1)}
+              >
+                <ThumbsUp className="size-3.5" aria-hidden="true" />
+              </Button>
+              <Button
+                variant={rating === -1 ? 'secondary' : 'ghost'}
+                size="icon-sm"
+                aria-label="Jawaban kurang membantu"
+                aria-pressed={rating === -1}
+                disabled={feedbackBusy}
+                onClick={() => onFeedback(message.id, -1)}
+              >
+                <ThumbsDown className="size-3.5" aria-hidden="true" />
+              </Button>
+              <Button
+                variant="ghost"
+                size="icon-sm"
+                aria-label="Salin jawaban"
+                onClick={() => void handleCopy()}
+              >
+                {copied ? (
+                  <Check className="size-3.5 text-emerald-600" aria-hidden="true" />
+                ) : (
+                  <Copy className="size-3.5" aria-hidden="true" />
+                )}
+              </Button>
+              {message.latency_ms && (
+                <>
+                  <span
+                    className="px-1 text-xs text-muted-foreground/60"
+                    aria-hidden="true"
+                  >
+                    ·
+                  </span>
+                  <LatencyBadge
+                    latency={message.latency_ms}
+                    rewrittenQuery={message.rewritten_query}
+                    open={latencyOpen}
+                    onToggle={() => setLatencyOpen((prev) => !prev)}
+                    panelId={latencyPanelId}
+                  />
+                </>
               )}
-            </Button>
+            </div>
+            {latencyOpen && message.latency_ms && (
+              <LatencyBreakdownPanel
+                id={latencyPanelId}
+                latency={message.latency_ms}
+                rewrittenQuery={message.rewritten_query}
+              />
+            )}
           </div>
         )}
       </div>

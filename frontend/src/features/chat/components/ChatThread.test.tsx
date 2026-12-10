@@ -82,4 +82,84 @@ describe('ChatThread citations', () => {
     await user.click(screen.getByRole('button', { name: 'Jawaban membantu' }))
     expect(onFeedback).toHaveBeenCalledWith('msg-1', 1)
   })
+
+  it('shows completed latency badge and expands stage breakdown on click', async () => {
+    const user = userEvent.setup()
+    render(
+      <ChatThread
+        messages={[
+          {
+            ...assistantMessage,
+            latency_ms: { retrieval: 210, generation: 3400, total: 3650 },
+            rewritten_query: null,
+          },
+        ]}
+        streaming={false}
+        feedbackBusyId={null}
+        onFeedback={noop}
+      />,
+    )
+
+    const toggle = screen.getByRole('button', { name: 'Waktu proses 3,7 dtk' })
+    await user.click(toggle)
+
+    expect(screen.getByText('Pencarian dokumen')).toBeInTheDocument()
+    expect(screen.getByText('210 ms')).toBeInTheDocument()
+    expect(screen.getByText('Penyusunan jawaban')).toBeInTheDocument()
+    expect(screen.getByText('3,4 dtk')).toBeInTheDocument()
+  })
+
+  it('shows processing and generating live indicators while streaming', () => {
+    const { rerender } = render(
+      <ChatThread
+        messages={[
+          {
+            ...assistantMessage,
+            content: '',
+            status: 'streaming',
+            citations: [],
+            started_at: performance.now(),
+          },
+        ]}
+        streaming
+        feedbackBusyId={null}
+        onFeedback={noop}
+      />,
+    )
+    expect(screen.getByRole('status')).toHaveTextContent(/Memproses…/)
+
+    rerender(
+      <ChatThread
+        messages={[
+          {
+            ...assistantMessage,
+            content: 'Cuti akademik...',
+            status: 'streaming',
+            citations: [],
+            started_at: performance.now(),
+          },
+        ]}
+        streaming
+        feedbackBusyId={null}
+        onFeedback={noop}
+      />,
+    )
+    expect(screen.getByRole('status')).toHaveTextContent(/Menyusun jawaban…/)
+  })
+
+  it('hides latency indicator on stopped or error assistant messages', () => {
+    render(
+      <ChatThread
+        messages={[
+          { ...assistantMessage, id: 'msg-stop', status: 'stopped', latency_ms: null },
+          { ...assistantMessage, id: 'msg-err', status: 'error', latency_ms: null },
+        ]}
+        streaming={false}
+        feedbackBusyId={null}
+        onFeedback={noop}
+      />,
+    )
+    expect(screen.queryByRole('button', { name: /Waktu proses/ })).not.toBeInTheDocument()
+    expect(screen.queryByRole('status')).not.toBeInTheDocument()
+  })
 })
