@@ -7,11 +7,17 @@ import { cn } from '@/lib/utils'
 
 interface StreamingLatencyIndicatorProps {
   startedAt?: number
+  elapsedMs?: number
   phase: 'processing' | 'generating'
 }
 
-export function StreamingLatencyIndicator({ startedAt, phase }: StreamingLatencyIndicatorProps) {
-  const elapsed = useElapsedMs(true, startedAt)
+export function StreamingLatencyIndicator({
+  startedAt,
+  elapsedMs,
+  phase,
+}: StreamingLatencyIndicatorProps) {
+  const internalElapsed = useElapsedMs(elapsedMs === undefined, startedAt)
+  const elapsed = elapsedMs ?? internalElapsed
   const isProcessing = phase === 'processing'
 
   return (
@@ -20,15 +26,15 @@ export function StreamingLatencyIndicator({ startedAt, phase }: StreamingLatency
         'inline-flex items-center gap-1.5 text-xs text-muted-foreground',
         isProcessing && 'py-0.5',
       )}
-      role="status"
-      aria-label={isProcessing ? 'Asisten memproses jawaban' : 'Asisten menyusun jawaban'}
     >
       <Timer
         className={cn('size-3.5 shrink-0', isProcessing && 'animate-pulse text-primary')}
         aria-hidden="true"
       />
-      <span>{isProcessing ? 'Memproses…' : 'Menyusun jawaban…'}</span>
-      <span className="tabular-nums">{formatLatency(elapsed)}</span>
+      <span role="status">{isProcessing ? 'Memproses…' : 'Menyusun jawaban…'}</span>
+      <span className="tabular-nums" aria-hidden="true">
+        {formatLatency(elapsed)}
+      </span>
     </span>
   )
 }

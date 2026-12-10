@@ -50,8 +50,24 @@ describe('useElapsedMs', () => {
     rerender({ active: true, startedAt: start2 })
     expect(result.current).toBe(0)
 
+    act(() => {
+      vi.advanceTimersByTime(350)
+    })
+    expect(result.current).toBeGreaterThanOrEqual(300)
+    expect(result.current).toBeLessThan(1000)
+
     unmount()
     expect(clearSpy).toHaveBeenCalled()
     clearSpy.mockRestore()
+  })
+
+  it('initializes immediately from a past startedAt without flashing 0', () => {
+    act(() => {
+      vi.advanceTimersByTime(2000)
+    })
+    const pastStart = performance.now() - 1800
+    const { result } = renderHook(() => useElapsedMs(true, pastStart))
+
+    expect(result.current).toBeGreaterThanOrEqual(1800)
   })
 })

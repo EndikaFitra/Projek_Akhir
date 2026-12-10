@@ -10,6 +10,7 @@ import {
   LatencyBreakdownPanel,
   StreamingLatencyIndicator,
 } from '@/features/chat/components/LatencyIndicator'
+import { useElapsedMs } from '@/features/chat/hooks/useElapsedMs'
 import { MarkdownAnswer } from '@/features/chat/components/MarkdownAnswer'
 import type { ChatMessage, Citation } from '@/features/chat/types'
 
@@ -30,6 +31,10 @@ export function MessageBubble({
   const [latencyOpen, setLatencyOpen] = useState(false)
   const latencyPanelId = useId()
   const isUser = message.role === 'user'
+  const streamingElapsed = useElapsedMs(
+    !isUser && message.status === 'streaming',
+    message.started_at,
+  )
   const isLocal = message.id.startsWith('local-')
   const canReact = !isUser && !isLocal && message.status === 'complete'
   const rating = message.feedback?.rating
@@ -76,7 +81,7 @@ export function MessageBubble({
               onCitationClick={onCitationClick}
             />
           ) : message.status === 'streaming' ? (
-            <StreamingLatencyIndicator startedAt={message.started_at} phase="processing" />
+            <StreamingLatencyIndicator elapsedMs={streamingElapsed} phase="processing" />
           ) : null}
 
           {message.status === 'streaming' && message.content.length > 0 && (
@@ -107,7 +112,7 @@ export function MessageBubble({
         </div>
 
         {message.status === 'streaming' && message.content.length > 0 && (
-          <StreamingLatencyIndicator startedAt={message.started_at} phase="generating" />
+          <StreamingLatencyIndicator elapsedMs={streamingElapsed} phase="generating" />
         )}
 
         <CitationPanel citations={message.citations} onCitationClick={onCitationClick} />

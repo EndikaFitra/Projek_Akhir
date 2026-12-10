@@ -8,7 +8,7 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog'
 import { formatDateTime, methodLabel } from '@/features/documents/format'
-import { conversationRoleLabel, latencyTotal } from '@/features/conversations/format'
+import { conversationRoleLabel } from '@/features/conversations/format'
 import { useConversationDetail } from '@/features/conversations/hooks'
 import type { ConversationContext } from '@/features/conversations/types'
 import { buildLatencyBreakdown, formatLatency, parseLatency } from '@/lib/latency'
@@ -56,8 +56,8 @@ interface ConversationDrawerProps {
 export function ConversationDrawer({ messageId, onClose }: ConversationDrawerProps) {
   const detailQuery = useConversationDetail(messageId)
   const detail = detailQuery.data
-  const latency = detail ? latencyTotal(detail.message.latency_ms) : null
   const parsedLatency = detail ? parseLatency(detail.message.latency_ms) : null
+  const latency = parsedLatency ? Math.round(parsedLatency.total) : null
   const latencyBreakdown = parsedLatency
     ? buildLatencyBreakdown(parsedLatency, detail?.message.rewritten_query).filter(
         (item) => item.key !== 'total',

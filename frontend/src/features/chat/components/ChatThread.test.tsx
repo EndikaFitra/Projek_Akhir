@@ -1,5 +1,6 @@
-import { render, screen, within } from '@testing-library/react'
+import { act, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import { vi } from 'vitest'
 
 import { ChatThread } from './ChatThread'
 import type { ChatMessage, Citation } from '@/features/chat/types'
@@ -161,5 +162,55 @@ describe('ChatThread citations', () => {
     )
     expect(screen.queryByRole('button', { name: /Waktu proses/ })).not.toBeInTheDocument()
     expect(screen.queryByRole('status')).not.toBeInTheDocument()
+  })
+
+  it('preserves elapsed timer across processing to generating transition without flashing 0 ms', () => {
+    vi.useFakeTimers()
+    try {
+      const startedAt = performance.now()
+      const { rerender } = render(
+        <ChatThread
+          messages={[
+            {
+              ...assistantMessage,
+              content: '',
+              status: 'streaming',
+              citations: [],
+              started_at: startedAt,
+            },
+          ]}
+          streaming
+          feedbackBusyId={null}
+          onFeedback={noop}
+        />,
+      )
+
+      act(() => {
+        vi.advanceTimersByTime(1800)
+      })
+      expect(screen.getByText('1,8 dtk')).toBeInTheDocument()
+
+      rerender(
+        <ChatThread
+          messages={[
+            {
+              ...assistantMessage,
+              content: 'Cuti akademik diatur...',
+              status: 'streaming',
+              citations: [],
+              started_at: startedAt,
+            },
+          ]}
+          streaming
+          feedbackBusyId={null}
+          onFeedback={noop}
+        />,
+      )
+      expect(screen.getByRole('status')).toHaveTextContent('Menyusun jawaban…')
+      expect(screen.getByText('1,8 dtk')).toBeInTheDocument()
+      expect(screen.queryByText('0 ms')).not.toBeInTheDocument()
+    } finally {
+      vi.useRealTimers()
+    }
   })
 })

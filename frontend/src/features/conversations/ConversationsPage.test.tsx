@@ -137,6 +137,30 @@ describe('ConversationsPage', () => {
     expect(within(dialog).getByText('3,4 dtk')).toBeInTheDocument()
   })
 
+  it('falls back to dash when drawer latency total is negative or malformed', async () => {
+    const user = userEvent.setup()
+    server.use(
+      http.get('*/api/v1/admin/conversations/msg-a', () =>
+        HttpResponse.json({
+          ...detail,
+          message: {
+            ...assistantMessage,
+            latency_ms: { total: -5, retrieval: 100 },
+          },
+        }),
+      ),
+    )
+    renderConversationsPage()
+
+    expect(await screen.findByText('Apa aturan cuti akademik?')).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Detail pesan msg-a' }))
+
+    const dialog = await screen.findByRole('dialog')
+    expect(within(dialog).getByText('Latensi —')).toBeInTheDocument()
+    expect(within(dialog).queryByText(/Latensi -5/)).not.toBeInTheDocument()
+    expect(within(dialog).queryByText('Pencarian dokumen')).not.toBeInTheDocument()
+  })
+
   it('sends the rating filter to the server', async () => {
     const user = userEvent.setup()
     renderConversationsPage()

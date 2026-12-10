@@ -40,13 +40,15 @@ function BadgeHarness({
 
 describe('LatencyIndicator', () => {
   it('renders Indonesian status text for processing and generating phases', () => {
-    const { rerender } = render(
-      <StreamingLatencyIndicator startedAt={performance.now()} phase="processing" />,
-    )
-    expect(screen.getByRole('status')).toHaveTextContent(/Memproses…/)
+    const { rerender } = render(<StreamingLatencyIndicator elapsedMs={1800} phase="processing" />)
+    expect(screen.getByRole('status')).toHaveTextContent('Memproses…')
+    expect(screen.getByRole('status')).not.toHaveTextContent(/1,8 dtk/)
+    expect(screen.getByText('1,8 dtk')).toBeInTheDocument()
 
-    rerender(<StreamingLatencyIndicator startedAt={performance.now()} phase="generating" />)
-    expect(screen.getByRole('status')).toHaveTextContent(/Menyusun jawaban…/)
+    rerender(<StreamingLatencyIndicator elapsedMs={2400} phase="generating" />)
+    expect(screen.getByRole('status')).toHaveTextContent('Menyusun jawaban…')
+    expect(screen.getByRole('status')).not.toHaveTextContent(/2,4 dtk/)
+    expect(screen.getByText('2,4 dtk')).toBeInTheDocument()
   })
 
   it('toggles breakdown panel when stage latencies exist', async () => {

@@ -175,4 +175,66 @@ describe('ChatPage streaming', () => {
     expect(screen.getByText('Penyusunan jawaban')).toBeInTheDocument()
     expect(screen.getByText('3,4 dtk')).toBeInTheDocument()
   })
+
+  it('merges rewritten_query from post-stream session refetch without reload', async () => {
+    const user = userEvent.setup()
+    let getCount = 0
+    server.use(
+      http.get('*/api/v1/chat/sessions/session-1', () => {
+        getCount += 1
+        if (getCount === 1) return HttpResponse.json(session)
+        return HttpResponse.json({
+          ...session,
+          messages: [
+            {
+              id: 'msg-2',
+              role: 'assistant',
+              content: 'Jawaban lanjutan.',
+              status: 'complete',
+              rewritten_query: 'prosedur cuti akademik',
+              citations: [],
+              chunking_method: 'hierarchical',
+              model: 'gpt-4o-mini',
+              latency_ms: { retrieval: 200, generation: 3400, total: 5000 },
+              created_at: '2026-12-03T09:05:00Z',
+              feedback: null,
+            },
+          ],
+        })
+      }),
+      http.post('*/api/v1/chat/sessions/session-1/messages', () => {
+        const frames: Array<[string, Record<string, unknown>]> = [
+          ['start', { message_id: 'msg-2', session_id: 'session-1' }],
+          ['token', { delta: 'Jawaban lanjutan.' }],
+          ['citations', { citations: [] }],
+          [
+            'done',
+            { message_id: 'msg-2', latency_ms: { retrieval: 200, generation: 3400, total: 5000 } },
+          ],
+        ]
+        const encoder = new TextEncoder()
+        const stream = new ReadableStream<Uint8Array>({
+          start(controller) {
+            for (const [event, data] of frames) {
+              controller.enqueue(
+                encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`),
+              )
+            }
+            controller.close()
+          },
+        })
+        return new HttpResponse(stream, { headers: { 'Content-Type': 'text/event-stream' } })
+      }),
+    )
+    renderChatPage()
+
+    expect(await screen.findByText('Ada yang ingin ditanyakan?')).toBeInTheDocument()
+    await user.type(screen.getByLabelText('Pertanyaan'), 'Bagaimana prosedurnya?')
+    await user.keyboard('{Enter}')
+
+    const trigger = await screen.findByRole('button', { name: 'Waktu proses 5,0 dtk' })
+    await user.click(trigger)
+    expect(await screen.findByText('Penulisan ulang query')).toBeInTheDocument()
+    expect(screen.getByText('1,4 dtk')).toBeInTheDocument()
+  })
 })
