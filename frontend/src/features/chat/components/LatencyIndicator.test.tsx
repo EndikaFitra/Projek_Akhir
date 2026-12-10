@@ -51,9 +51,7 @@ describe('LatencyIndicator', () => {
 
   it('toggles breakdown panel when stage latencies exist', async () => {
     const user = userEvent.setup()
-    render(
-      <BadgeHarness latency={{ retrieval: 210, generation: 3400, total: 3650 }} />,
-    )
+    render(<BadgeHarness latency={{ retrieval: 210, generation: 3400, total: 3650 }} />)
 
     const trigger = screen.getByRole('button', { name: /Waktu proses 3,7 dtk/ })
     expect(trigger).toHaveAttribute('aria-expanded', 'false')

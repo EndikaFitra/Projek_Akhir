@@ -10,10 +10,7 @@ interface StreamingLatencyIndicatorProps {
   phase: 'processing' | 'generating'
 }
 
-export function StreamingLatencyIndicator({
-  startedAt,
-  phase,
-}: StreamingLatencyIndicatorProps) {
+export function StreamingLatencyIndicator({ startedAt, phase }: StreamingLatencyIndicatorProps) {
   const elapsed = useElapsedMs(true, startedAt)
   const isProcessing = phase === 'processing'
 
@@ -90,11 +87,7 @@ interface LatencyBreakdownPanelProps {
   rewrittenQuery?: string | null
 }
 
-export function LatencyBreakdownPanel({
-  id,
-  latency,
-  rewrittenQuery,
-}: LatencyBreakdownPanelProps) {
+export function LatencyBreakdownPanel({ id, latency, rewrittenQuery }: LatencyBreakdownPanelProps) {
   const breakdown = buildLatencyBreakdown(latency, rewrittenQuery)
   if (breakdown.length === 0) return null
 

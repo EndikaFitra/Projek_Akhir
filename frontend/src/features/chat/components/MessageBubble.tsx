@@ -149,10 +149,7 @@ export function MessageBubble({
               </Button>
               {message.latency_ms && (
                 <>
-                  <span
-                    className="px-1 text-xs text-muted-foreground/60"
-                    aria-hidden="true"
-                  >
+                  <span className="px-1 text-xs text-muted-foreground/60" aria-hidden="true">
                     ·
                   </span>
                   <LatencyBadge

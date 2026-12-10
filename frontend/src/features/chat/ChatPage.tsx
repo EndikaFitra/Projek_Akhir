@@ -64,10 +64,7 @@ export default function ChatPage() {
         if (!server) return message
         const nextRewritten = server.rewritten_query ?? null
         const nextLatency = message.latency_ms ?? parseLatency(server.latency_ms)
-        if (
-          message.rewritten_query === nextRewritten &&
-          message.latency_ms === nextLatency
-        ) {
+        if (message.rewritten_query === nextRewritten && message.latency_ms === nextLatency) {
           return message
         }
         changed = true

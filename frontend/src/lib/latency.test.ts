@@ -51,9 +51,7 @@ describe('buildLatencyBreakdown', () => {
   })
 
   it('builds retrieval, generation, and total rows without rewrite when single-turn', () => {
-    expect(
-      buildLatencyBreakdown({ retrieval: 210, generation: 3400, total: 3650 }, null),
-    ).toEqual([
+    expect(buildLatencyBreakdown({ retrieval: 210, generation: 3400, total: 3650 }, null)).toEqual([
       { key: 'retrieval', label: 'Pencarian dokumen', ms: 210 },
       { key: 'generation', label: 'Penyusunan jawaban', ms: 3400 },
       { key: 'total', label: 'Total', ms: 3650 },
