@@ -62,6 +62,11 @@ Package manager: **uv**. Background job: `FastAPI BackgroundTasks` + tabel statu
 
 Package manager: **pnpm**, Node 22 LTS ke atas.
 
+> **Playwright (opsional, di luar dependency proyek).** `scripts/screenshots.py`
+> memakai Playwright yang dipasang di venv terpisah untuk mengambil tangkapan layar
+> `docs/screenshots/`. Tidak ditambahkan ke `pyproject.toml`/`package.json` karena
+> hanya alat dokumentasi, bukan bagian pipeline atau CI.
+
 ## 4. Infrastruktur
 
 | Service | Image | Port |

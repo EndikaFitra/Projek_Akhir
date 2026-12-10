@@ -24,19 +24,22 @@ viewport 1440×900 @2× DPR sehingga gambar beresolusi 2880×1800.
 ```bash
 # 1. Infrastruktur + backend + frontend
 docker compose up -d postgres chroma
-cd backend && uv run alembic upgrade head && uv run fastapi run app/main.py --port 8080
-cd frontend && pnpm dev            # proxy /api diarahkan ke :8080
+cd backend && uv run alembic upgrade head && uv run fastapi dev app/main.py   # :8000
+cd frontend && pnpm dev                                                       # :5173
 
 # 2. Korpus + akun demo
 cd backend && uv run python -m app.scripts.import_corpus --method hierarchical
 #    admin dibuat otomatis dari ADMIN_EMAIL/ADMIN_PASSWORD saat startup
 #    user demo: mahasiswa.demo@pens.ac.id / demo-mahasiswa-2026
+#    halaman evaluasi perlu run offline diimpor lebih dulu:
+#    POST /api/v1/admin/evaluations/import  {"run_key": "dev-2026-12-06"}
 
-# 3. Tangkap layar (Playwright, Chromium sistem)
-python /tmp/opencode/pw/shots.py docs/screenshots
+# 3. Pasang Playwright sekali (venv terpisah agar backend tetap bersih)
+python -m venv /tmp/pw-venv && /tmp/pw-venv/bin/pip install playwright
+
+# 4. Tangkap layar
+/tmp/pw-venv/bin/python scripts/screenshots.py docs/screenshots
 ```
 
-Skrip memakai `google-chrome-stable`; sesuaikan `executable_path` bila memakai
-Chromium bawaan Playwright. Halaman evaluasi hanya menampilkan data setelah run
-offline diimpor (`POST /api/v1/admin/evaluations/import`, `run_key` = nama
-direktori di `artifacts/experiments/`).
+Skrip memakai `google-chrome-stable` (override lewat `CHROME_PATH`) dan menghormati
+`FRONTEND_URL`, `DEMO_EMAIL`, `DEMO_PASSWORD`; kredensial admin dibaca dari `.env`.

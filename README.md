@@ -113,22 +113,25 @@ cd backend && uv sync
 # 1. Normalisasi korpus → artifacts/corpus/documents.jsonl
 uv run python -m rag.cli normalize --source ../data/documents
 
-# 2. Chunking + embedding + indeks untuk ketiga metode
+# 2. Chunking korpus → artifacts/chunks/{method}.jsonl
+uv run python -m rag.cli chunk --method all
+
+# 3. Embedding + indeks (Chroma dense + BM25 sparse) untuk ketiga metode
 uv run python -m rag.cli index --method all
 
-# 3. (opsional) Uji cepat pipeline dengan satu pertanyaan
+# 4. (opsional) Uji cepat pipeline dengan satu pertanyaan
 uv run python -m rag.cli query "Berapa batas SKS semester 5?"
 
-# 4. Dataset uji: draf → review manual → testset_v1.jsonl
+# 5. Dataset uji: draf → review manual → testset_v1.jsonl
 uv run python -m eval.datasets.generate_draft      # draf QA (LLM-assisted)
 #    peneliti memvalidasi artifacts/eval/draft/review.csv (kolom validated=true)
 uv run python -m eval.datasets.build_testset       # tulis eval/datasets/testset_v1.jsonl
 
-# 5. Run eksperimen (dev lalu test)
+# 6. Run eksperimen (dev lalu test)
 uv run python -m eval.run --split dev  --methods recursive,hierarchical,semantic
 uv run python -m eval.run --split test --methods recursive,hierarchical,semantic
 
-# 6. Analisis statistik + laporan
+# 7. Analisis statistik + laporan
 uv run python -m eval.stats  --run-dir ../artifacts/experiments/{run_id}
 uv run python -m eval.report --run-dir ../artifacts/experiments/{run_id} --out ../docs/results
 ```
@@ -136,6 +139,24 @@ uv run python -m eval.report --run-dir ../artifacts/experiments/{run_id} --out .
 Keluaran run: `artifacts/experiments/{run_id}/` berisi `responses_{method}.jsonl`,
 `scores_{method}.csv`, `summary.*`, `judge_cache.jsonl`, dan `run_manifest.json`.
 Laporan akhir (tabel + grafik + contoh kegagalan) ditulis ke `docs/results/`.
+
+### Hasil run final
+
+Run `test-2026-12-09`: 75 item test × 3 metode, tanpa kegagalan generate/judge.
+Metode terbaik **`hierarchical`** — faithfulness 0,859 vs baseline 0,69 (+0,169).
+Skor gabungan `recursive` paling tinggi (0,758 vs 0,734) tetapi tidak berbeda
+signifikan, sehingga tie-break Faithfulness → Answer Correctness → Context Recall
+(docs/EVALUATION.md § 6) memilih `hierarchical`.
+
+| Metode | Faithfulness | Ans Correctness | Ctx Recall | Ctx Precision | Ans Relevancy | Sem Similarity | Gabungan |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `recursive` | 0,745 | 0,580 | 0,811 | 0,806 | 0,824 | 0,783 | **0,758** |
+| `hierarchical` | **0,859** | 0,557 | 0,731 | 0,750 | 0,732 | 0,775 | 0,734 |
+| `semantic` | 0,736 | 0,548 | 0,731 | 0,776 | 0,752 | 0,776 | 0,720 |
+
+Tabel lengkap, uji Friedman/Wilcoxon, grafik, dan contoh kegagalan:
+[`docs/results/summary.md`](docs/results/summary.md). Rincian pelaksanaan:
+[`docs/progress/TASK-12.md`](docs/progress/TASK-12.md).
 
 > **Variabel terkontrol.** Model embedding, LLM generator, parameter retrieval,
 > prompt, dan test set identik untuk ketiga metode. Runner menolak run yang
@@ -200,3 +221,16 @@ Peta lengkap: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) § 3.
 | [`docs/API_SPEC.md`](docs/API_SPEC.md) | kontrak REST API |
 | [`docs/TASKS.md`](docs/TASKS.md) | backlog & status tiap task |
 | [`docs/results/`](docs/results/) | tabel & grafik hasil eksperimen |
+| [`docs/screenshots/`](docs/screenshots/) | tangkapan layar UI untuk buku PA |
+
+## 9. Tangkapan Layar
+
+`docs/screenshots/` memuat 11 layar aplikasi (login, dashboard, dokumen, detail
+dokumen, pengguna, log percakapan, evaluasi, chat kosong/streaming/jawaban/sitasi)
+pada viewport 1440×900 @2×. Daftar isi dan cara mengambil ulang ada di
+[`docs/screenshots/README.md`](docs/screenshots/README.md).
+
+| Admin | Pengguna |
+|---|---|
+| ![Dashboard admin](docs/screenshots/02-admin-dashboard.png) | ![Chat dengan sitasi](docs/screenshots/10-chat-answer.png) |
+| ![Evaluasi metode chunking](docs/screenshots/06-admin-evaluation.png) | ![Panel sumber](docs/screenshots/11-chat-citation.png) |

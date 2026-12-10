@@ -221,7 +221,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Dockerfile produksi (backend multi-stage, frontend build → nginx), `docker compose -f docker-compose.prod.yml up`, healthcheck, seed admin, impor korpus.
 - **AC:** stack berjalan dari clean clone dengan `.env` saja.
 
-### [ ] TASK-28 · Dokumentasi akhir
+### [x] TASK-28 · Dokumentasi akhir
+> README final (setup, arsitektur, reproduksi, hasil run final), `docs/results/`, `docs/screenshots/` + `scripts/screenshots.py` — lihat `docs/progress/TASK-28.md`.
 **Dep:** 27
 - `README.md` root (setup, arsitektur, cara reproduksi eksperimen), screenshot UI untuk buku PA, ekspor tabel/grafik eksperimen ke `docs/results/`.
 - **AC:** pihak lain dapat mereproduksi eksperimen & menjalankan aplikasi hanya dengan README.
