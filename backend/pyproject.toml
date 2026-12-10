@@ -1,0 +1,94 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "RAG chatbot for higher-education academic regulations (PENS final project)"
+readme = "README.md"
+authors = [{ name = "Endik Fitra", email = "endikfitra10@gmail.com" }]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Web
+    "fastapi[standard]>=0.115",
+    "uvicorn>=0.34",
+    # Config
+    "pydantic>=2",
+    "pydantic-settings>=2",
+    # ORM / migrations
+    "sqlalchemy>=2",
+    "asyncpg>=0.30",
+    "alembic>=1.14",
+    # Auth
+    "pyjwt>=2.10",
+    "pwdlib[argon2]>=0.2",
+    # Upload / rate limit / streaming
+    "python-multipart>=0.0.20",
+    "slowapi>=0.1.9",
+    "sse-starlette>=2.2",
+    # RAG
+    "langchain-core>=0.3",
+    "langchain-text-splitters>=0.3",
+    "langchain-experimental>=0.3",
+    "langchain-openai>=0.3",
+    "langchain-huggingface>=0.1",
+    # Vector store / embedding / sparse
+    "chromadb>=1.0",
+    "sentence-transformers>=3.3",
+    "torch>=2.4",
+    "rank-bm25>=0.2.2",
+    # Parsing / tokenizer / logging
+    "llama-cloud-services>=0.6",
+    "tiktoken>=0.8",
+    "structlog>=24.4",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+eval = [
+    "ragas>=0.4.4",
+    "datasets>=3",
+    "pandas>=2.2",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+]
+dev = [
+    "ruff>=0.8",
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=6",
+    "httpx>=0.28",
+    "factory-boy>=3.3",
+]
+
+[tool.uv]
+default-groups = ["dev", "eval"]
+# Pick CUDA wheels when an NVIDIA driver is present, CPU otherwise (uv preview).
+torch-backend = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv", "alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "ASYNC", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "rag", "eval"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["app", "rag", "eval"]
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["rag.*", "eval.*"]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = '-m "not slow" --strict-markers'
+markers = [
+    "slow: requires real models/APIs, excluded by default",
+]

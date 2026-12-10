@@ -1,0 +1,119 @@
+# Production stack: nginx-served SPA + FastAPI + PostgreSQL + ChromaDB.
+#
+#   cp .env.example .env    # fill SECRET_KEY, ADMIN_*, LLM_API_KEY
+#   docker compose -f docker-compose.prod.yml up -d --build
+#   docker compose -f docker-compose.prod.yml run --rm corpus   # import markdown corpus
+#
+# Only the frontend (default :8080) and the backend on loopback are exposed.
+name: ${COMPOSE_PROJECT_NAME:-pens-rag-prod}
+
+x-backend-env: &backend-env
+  APP_ENV: production
+  DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-rag}:${POSTGRES_PASSWORD:-rag}@postgres:5432/${POSTGRES_DB:-rag}
+  CHROMA_HOST: chroma
+  CHROMA_PORT: "8000"
+  ARTIFACTS_DIR: /artifacts
+  UPLOAD_DIR: /artifacts/uploads
+  CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-rag}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rag}
+      POSTGRES_DB: ${POSTGRES_DB:-rag}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  chroma:
+    image: chromadb/chroma:1.5.9
+    environment:
+      ANONYMIZED_TELEMETRY: "FALSE"
+    volumes:
+      - chromadata:/data
+    healthcheck:
+      test:
+        - CMD
+        - bash
+        - -c
+        - >-
+          exec 3<>/dev/tcp/127.0.0.1/8000 &&
+          printf 'GET /api/v2/heartbeat HTTP/1.0\r\nHost: localhost\r\n\r\n' >&3 &&
+          timeout 3 head -n 1 <&3 | grep -q ' 200'
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+    env_file:
+      - path: .env
+        required: false
+    environment: *backend-env
+    ports:
+      # Loopback only: the SPA reaches the API through nginx.
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - ./artifacts:/artifacts
+      - ./data:/data:ro
+      - hf_cache:/root/.cache/huggingface
+    depends_on:
+      postgres:
+        condition: service_healthy
+      chroma:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/ >/dev/null || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+  # One-shot corpus import (FR-DOC-7). Embedding all 303 documents takes a while.
+  #   docker compose -f docker-compose.prod.yml run --rm corpus
+  #   IMPORT_METHOD=all docker compose ... run --rm corpus
+  corpus:
+    build:
+      context: ./backend
+    profiles: ["init"]
+    env_file:
+      - path: .env
+        required: false
+    environment: *backend-env
+    command: ["python", "-m", "app.scripts.import_corpus", "--method", "${IMPORT_METHOD:-hierarchical}"]
+    volumes:
+      - ./artifacts:/artifacts
+      - ./data:/data:ro
+      - hf_cache:/root/.cache/huggingface
+    depends_on:
+      postgres:
+        condition: service_healthy
+      chroma:
+        condition: service_healthy
+    restart: "no"
+
+volumes:
+  pgdata:
+  chromadata:
+  hf_cache:

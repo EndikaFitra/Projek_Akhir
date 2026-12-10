@@ -1,0 +1,46 @@
+import { Route, Routes } from 'react-router'
+
+import NotFoundPage from '@/components/NotFoundPage'
+import LoginPage from '@/features/auth/LoginPage'
+import HomeRedirect from '@/features/auth/HomeRedirect'
+import { RequireAuth } from '@/features/auth/RequireAuth'
+import ChatPage from '@/features/chat/ChatPage'
+import ConversationsPage from '@/features/conversations/ConversationsPage'
+import AdminDashboardPage from '@/features/dashboard/AdminDashboardPage'
+import DocumentDetailPage from '@/features/documents/DocumentDetailPage'
+import DocumentsPage from '@/features/documents/DocumentsPage'
+import EvaluationPage from '@/features/evaluation/EvaluationPage'
+import UsersPage from '@/features/users/UsersPage'
+import AdminLayout from '@/layouts/AdminLayout'
+import ChatLayout from '@/layouts/ChatLayout'
+
+const adminRoles = ['admin'] as const
+
+export default function AppRoutes() {
+  return (
+    <Routes>
+      <Route path="/login" element={<LoginPage />} />
+      <Route path="/" element={<HomeRedirect />} />
+
+      <Route element={<RequireAuth />}>
+        <Route path="/chat" element={<ChatLayout />}>
+          <Route index element={<ChatPage />} />
+          <Route path=":sessionId" element={<ChatPage />} />
+        </Route>
+      </Route>
+
+      <Route element={<RequireAuth roles={[...adminRoles]} />}>
+        <Route path="/admin" element={<AdminLayout />}>
+          <Route index element={<AdminDashboardPage />} />
+          <Route path="documents" element={<DocumentsPage />} />
+          <Route path="documents/:documentId" element={<DocumentDetailPage />} />
+          <Route path="users" element={<UsersPage />} />
+          <Route path="conversations" element={<ConversationsPage />} />
+          <Route path="evaluation" element={<EvaluationPage />} />
+        </Route>
+      </Route>
+
+      <Route path="*" element={<NotFoundPage />} />
+    </Routes>
+  )
+}
