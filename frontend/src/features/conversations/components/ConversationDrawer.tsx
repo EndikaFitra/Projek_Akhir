@@ -11,6 +11,7 @@ import { formatDateTime, methodLabel } from '@/features/documents/format'
 import { conversationRoleLabel, latencyTotal } from '@/features/conversations/format'
 import { useConversationDetail } from '@/features/conversations/hooks'
 import type { ConversationContext } from '@/features/conversations/types'
+import { buildLatencyBreakdown, formatLatency, parseLatency } from '@/lib/latency'
 
 function ContextCard({ context }: { context: ConversationContext }) {
   return (
@@ -56,6 +57,12 @@ export function ConversationDrawer({ messageId, onClose }: ConversationDrawerPro
   const detailQuery = useConversationDetail(messageId)
   const detail = detailQuery.data
   const latency = detail ? latencyTotal(detail.message.latency_ms) : null
+  const parsedLatency = detail ? parseLatency(detail.message.latency_ms) : null
+  const latencyBreakdown = parsedLatency
+    ? buildLatencyBreakdown(parsedLatency, detail?.message.rewritten_query).filter(
+        (item) => item.key !== 'total',
+      )
+    : []
 
   return (
     <Dialog open onOpenChange={(open) => !open && onClose()}>
@@ -98,6 +105,19 @@ export function ConversationDrawer({ messageId, onClose }: ConversationDrawerPro
                   </Badge>
                 )}
               </div>
+
+              {latencyBreakdown.length > 0 && (
+                <dl className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
+                  {latencyBreakdown.map((item) => (
+                    <div key={item.key} className="flex items-center gap-1.5">
+                      <dt>{item.label}</dt>
+                      <dd className="font-medium text-foreground tabular-nums">
+                        {formatLatency(item.ms)}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
 
               <section className="space-y-1.5">
                 <h3 className="text-sm font-semibold">Pertanyaan</h3>

@@ -104,6 +104,37 @@ describe('ConversationsPage', () => {
     expect(within(dialog).getByText('2', { selector: 'dd' })).toBeInTheDocument()
     expect(within(dialog).getByText('5', { selector: 'dd' })).toBeInTheDocument()
     expect(within(dialog).getByText('0.0328')).toBeInTheDocument()
+    expect(within(dialog).getByText('Latensi 1200 ms')).toBeInTheDocument()
+    expect(within(dialog).getByText('Pencarian dokumen')).toBeInTheDocument()
+    expect(within(dialog).getByText('300 ms')).toBeInTheDocument()
+    expect(within(dialog).queryByText('Penulisan ulang query')).not.toBeInTheDocument()
+  })
+
+  it('shows retrieval and generation breakdown in the conversation drawer', async () => {
+    const user = userEvent.setup()
+    server.use(
+      http.get('*/api/v1/admin/conversations/msg-a', () =>
+        HttpResponse.json({
+          ...detail,
+          message: {
+            ...assistantMessage,
+            rewritten_query: null,
+            latency_ms: { total: 3650, retrieval: 210, generation: 3400 },
+          },
+        }),
+      ),
+    )
+    renderConversationsPage()
+
+    expect(await screen.findByText('Apa aturan cuti akademik?')).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Detail pesan msg-a' }))
+
+    const dialog = await screen.findByRole('dialog')
+    expect(within(dialog).getByText('Latensi 3650 ms')).toBeInTheDocument()
+    expect(within(dialog).getByText('Pencarian dokumen')).toBeInTheDocument()
+    expect(within(dialog).getByText('210 ms')).toBeInTheDocument()
+    expect(within(dialog).getByText('Penyusunan jawaban')).toBeInTheDocument()
+    expect(within(dialog).getByText('3,4 dtk')).toBeInTheDocument()
   })
 
   it('sends the rating filter to the server', async () => {
