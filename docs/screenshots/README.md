@@ -12,7 +12,7 @@ viewport 1440×900 @2× DPR sehingga gambar beresolusi 2880×1800.
 | `03-admin-documents.png` | `/admin/documents` | Tabel dokumen: judul, kategori, tahun, metode chunking, jumlah chunk, status ingestion, aksi |
 | `04-admin-users.png` | `/admin/users` | Manajemen pengguna: daftar akun, peran, status aktif, reset password |
 | `05-admin-conversations.png` | `/admin/conversations` | Log percakapan pengguna beserta rating feedback |
-| `06-admin-evaluation.png` | `/admin/evaluation` | Perbandingan metode chunking: tabel 3×6 metrik, bar & radar chart, pemilih metode aktif, impor run offline, evaluasi online |
+| `06-admin-evaluation.png` | `/admin/evaluation` | Perbandingan metode chunking dari run final `test-2026-12-09`: matriks 3×6 + sorotan nilai terbaik + skor gabungan, bar & radar chart, pemilih metode aktif, impor run offline, evaluasi online |
 | `07-admin-document-detail.png` | `/admin/documents/{id}` | Detail dokumen (halaman penuh): metadata, progres ingestion, daftar chunk |
 | `08-chat-empty.png` | `/chat` | Keadaan awal chat: sapaan, contoh pertanyaan, kotak input |
 | `09-chat-streaming.png` | `/chat` | Jawaban sedang di-stream (indikator proses) |
@@ -32,7 +32,7 @@ cd backend && uv run python -m app.scripts.import_corpus --method hierarchical
 #    admin dibuat otomatis dari ADMIN_EMAIL/ADMIN_PASSWORD saat startup
 #    user demo: mahasiswa.demo@pens.ac.id / demo-mahasiswa-2026
 #    halaman evaluasi perlu run offline diimpor lebih dulu:
-#    POST /api/v1/admin/evaluations/import  {"run_key": "dev-2026-12-06"}
+#    POST /api/v1/admin/evaluations/import  {"run_key": "test-2026-12-09"}
 
 # 3. Pasang Playwright sekali (venv terpisah agar backend tetap bersih)
 python -m venv /tmp/pw-venv && /tmp/pw-venv/bin/pip install playwright

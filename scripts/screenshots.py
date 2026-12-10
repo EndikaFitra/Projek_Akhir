@@ -123,16 +123,20 @@ def main() -> int:
             executable_path=CHROME,
             args=["--no-sandbox", "--force-color-profile=srgb"],
         )
-        context = browser.new_context(
-            viewport={"width": 1440, "height": 900}, device_scale_factor=2
-        )
-        page = context.new_page()
+        viewport = {"width": 1440, "height": 900}
 
-        page.goto(f"{FRONTEND}/login", wait_until="networkidle")
-        shot(page, "01-login")
+        # Separate contexts: an authenticated admin is redirected away from /login,
+        # so the demo user needs its own session.
+        admin = browser.new_context(viewport=viewport, device_scale_factor=2)
+        admin_page = admin.new_page()
+        admin_page.goto(f"{FRONTEND}/login", wait_until="networkidle")
+        shot(admin_page, "01-login")
+        admin_shots(admin_page)
+        admin.close()
 
-        admin_shots(page)
-        chat_shots(page)
+        user = browser.new_context(viewport=viewport, device_scale_factor=2)
+        chat_shots(user.new_page())
+        user.close()
 
         browser.close()
     print("done", OUT)

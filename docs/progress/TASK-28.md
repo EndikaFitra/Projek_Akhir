@@ -44,7 +44,7 @@ berbeda signifikan (Wilcoxon-Holm p = 0,654).
 ## Tangkapan layar
 
 Diambil dari build development dengan korpus penuh terimpor (263 dokumen, 4.823 chunk
-metode `hierarchical`) dan run `dev-2026-12-06` diimpor ke halaman evaluasi.
+metode `hierarchical`) dan run final `test-2026-12-09` diimpor ke halaman evaluasi.
 Viewport 1440×900 @2× (gambar 2880×1800). Layar: login, dashboard, dokumen, detail
 dokumen, pengguna, log percakapan, evaluasi, chat kosong, streaming, jawaban, sitasi.
 
@@ -66,8 +66,10 @@ pipeline/CI) — dicatat di `docs/TECH_STACK.md` § 3.
 
 ## Keterbatasan
 
-- Screenshot memakai data development (korpus penuh + run `dev-2026-12-06` pada
-  halaman evaluasi), bukan stack produksi; tampilan identik karena SPA yang sama.
+- Screenshot memakai stack development (korpus penuh) dengan run final
+  `test-2026-12-09` diimpor ke halaman evaluasi; tampilan identik dengan stack
+  produksi karena SPA yang sama. Angka di halaman evaluasi diverifikasi sama
+  dengan `docs/results/summary.md` (lihat `docs/progress/TASK-25.md`).
 - Skrip butuh Chrome/Chromium sistem (`CHROME_PATH`) dan server dev yang berjalan;
   tidak dijalankan otomatis di CI.
 - `docs/results/` menyimpan `summary.md` dengan path run relatif

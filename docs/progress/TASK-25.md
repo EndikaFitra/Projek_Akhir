@@ -1,6 +1,7 @@
 # TASK-25 · Admin — Halaman Evaluasi
 
-**Status:** selesai (verifikasi data run final tertunda) · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03
+**Status:** selesai · **Branch:** `feat/TASK-05-semantic` · **Tanggal:** 2026-12-03
+**Verifikasi data run final:** 2026-12-10 (lihat bawah).
 
 ## Ringkasan
 
@@ -75,7 +76,20 @@ Login admin → `/admin/evaluation`. Impor run memerlukan folder di `backend/art
 
 ## Keterbatasan
 
-- **Verifikasi AC “data run final sama dengan `summary.md`” belum dapat dilakukan**: belum ada artefak eksperimen final di `artifacts/experiments/` karena chunking semantic masih berjalan dan run RAGAS belum dijalankan. Halaman sudah diuji dengan `summary` sintetis yang bentuknya sama dengan keluaran impor. Verifikasi angka final tertunda ke TASK-28 setelah eksperimen nyata selesai.
+- ~~**Verifikasi AC "data run final sama dengan `summary.md`" belum dapat dilakukan**~~ —
+  **sudah diverifikasi 2026-12-10.** Run `test-2026-12-09` diimpor lewat
+  `POST /api/v1/admin/evaluations/import` dan halaman menampilkan angka yang identik
+  dengan `docs/results/summary.md`:
+
+  | Metode | CtxPrec | CtxRec | Faith | AnsRel | AnsCorr | SemSim | Gabungan |
+  |---|---:|---:|---:|---:|---:|---:|---:|
+  | Recursive | 0,806 | 0,811 | 0,745 | 0,824 | 0,580 | 0,783 | 0,758 |
+  | Hierarchical | 0,750 | 0,731 | **0,859** | 0,732 | 0,557 | 0,775 | 0,734 |
+  | Semantic | 0,776 | 0,731 | 0,736 | 0,752 | 0,548 | 0,776 | 0,720 |
+
+  Sorotan "(terbaik)" muncul pada sel yang sama seperti di laporan; `mrr`, `hit_at_5`,
+  dan `refusal_rate` juga tampil sebagai kolom tambahan. Screenshot terbaru:
+  `docs/screenshots/06-admin-evaluation.png`.
 - Evaluasi online hanya menyimpan Faithfulness & Answer Relevancy (sesuai `docs/EVALUATION.md` § 7); matriks untuk run online karena itu hanya berisi satu metode dan dua kolom terisi.
 - Tidak ada penghapusan run, ekspor CSV, atau perbandingan dua run bersamaan; pemilihan run bersifat tunggal.
 - Grafik memakai data ringkasan saja; belum ada boxplot/error bar per pertanyaan atau uji Friedman/Wilcoxon di UI (masih di `eval/run`).
