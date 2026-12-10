@@ -173,6 +173,26 @@ uv run python -m eval.report --run-dir ../artifacts/experiments/{run_id} --out .
 5. Analisis kualitatif: ≥ 10 contoh kegagalan per metode (chunk terpotong, Pasal terpisah dari Ayat, dll.).
 6. Set `ACTIVE_CHUNKING_METHOD` ke metode terbaik dan catat di Changelog.
 
+### 6.1 Hasil Run Final (`test-2026-12-09`)
+
+Run: 75 item test × 3 metode, 1 seed, `gagal_generate=0` & `gagal_judge=0`.
+Tabel lengkap, uji statistik, grafik, dan contoh kegagalan ada di
+[`docs/results/`](results/); rincian pelaksanaan di
+[`docs/progress/TASK-12.md`](progress/TASK-12.md).
+
+| Metode | Faithfulness | Ans Correctness | Ctx Recall | Ctx Precision | Ans Relevancy | Sem Similarity | Gabungan |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `recursive` | 0,745 | 0,580 | 0,811 | 0,806 | 0,824 | 0,783 | **0,758** |
+| `hierarchical` | **0,859** | 0,557 | 0,731 | 0,750 | 0,732 | 0,775 | 0,734 |
+| `semantic` | 0,736 | 0,548 | 0,731 | 0,776 | 0,752 | 0,776 | 0,720 |
+
+Friedman: signifikan untuk `faithfulness` (p<0,001) dan `answer_relevancy` (p=0,042);
+skor gabungan tidak signifikan (p=0,202) dan ketiga pasangan Wilcoxon-Holm tidak
+berbeda. Karena peringkat 1 (`recursive`) tidak berbeda signifikan dari peringkat 2,
+tie-break § 6 butir 3 dipakai dan memilih **`hierarchical`** (faithfulness 0,859 vs
+0,745). Faithfulness metode terbaik 0,859 vs baseline 0,69 → Δ +0,169 (korpus &
+dataset berbeda, hanya indikasi).
+
 ## 7. Evaluasi Online (Produk)
 
 - Endpoint admin memicu evaluasi sampel N interaksi terakhir: Faithfulness & Answer Relevancy (tanpa reference) → tabel `evaluation_results` (`run_type="online"`).
@@ -187,4 +207,5 @@ uv run python -m eval.report --run-dir ../artifacts/experiments/{run_id} --out .
 | 2026-12-03 | Runner `eval/run.py` + cache judge | TASK-10; cache membuat resume tidak memanggil ulang LLM | Semua run eksperimen |
 | 2026-12-05 | Embedding dihitung di GPU (`EMBEDDING_DEVICE=cuda`, CUDA 13, fp32); batch encoder diurutkan menurut panjang teks | Semantic chunking di CPU butuh >5 jam; pengurutan panjang memangkas padding tanpa mengubah vektor (masking), perbedaan hanya noise float | Belum ada run final; chunk recursive/hierarchical tidak terpengaruh (tidak memakai embedding) |
 | 2026-12-06 | TASK-11 (tuning hyperparameter per metode) **dilewati** | Opsional di backlog. Tuning per metode akan mengubah variabel terkontrol per metode sehingga perbandingan tidak lagi memakai parameter identik; anggaran lebih baik dialokasikan ke run test set 3 metode. Parameter default dibekukan: recursive/hierarchical `chunk_size=512`, `overlap=64`; semantic `percentile=95` (lihat `docs/RAG_PIPELINE.md` § 3). | Run dev & test 2026-12-06 memakai parameter default |
-| — | — | — | — |
+| 2026-12-09 | Retry transien pada panggilan LLM (`eval/retry.py`) | Router OpenAI-compatible sempat membalas `503 temporarily overloaded upstream`; satu spike membuang satu item generate/judge. Hanya error transien (5xx/429/timeout) yang diulang (4 percobaan, backoff 15–120 s). Model, prompt, temperature, seed, dan retrieval **tidak berubah**. | Run `test-2026-12-09` (resume) |
+| 2026-12-09 | Run test hanya **1 seed** (bukan 3) | § 5 butir 4 menyarankan 3 seed "bila anggaran memungkinkan"; judge ±2 menit/item (6 metrik serial) dan run penuh ±8 jam dengan 503 intermiten. Std yang dilaporkan adalah sebaran antar pertanyaan. | Run `test-2026-12-09` |

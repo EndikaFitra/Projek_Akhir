@@ -118,7 +118,8 @@ Kerjakan berurutan. Kolom **Dep** = task yang harus selesai dulu. Setelah selesa
 - Grid kecil & anggaran sama per metode (mis. chunk_size {256, 512}, overlap {0, 64}, semantic percentile {90, 95}). Pilih konfigurasi terbaik per metode berdasarkan skor gabungan dev.
 - **AC:** tabel tuning tersimpan; konfigurasi final dibekukan dan dicatat di Changelog [EVALUATION.md](EVALUATION.md).
 
-### [ ] TASK-12 · Run final, analisis statistik, pemilihan metode
+### [x] TASK-12 · Run final, analisis statistik, pemilihan metode
+> Run `test-2026-12-09`: 75 item × 3 metode, `gagal_*=0`; metode terbaik `hierarchical` (faithfulness 0,859 vs baseline 0,69, tie-break § 6). Satu seed karena anggaran waktu — lihat `docs/progress/TASK-12.md`.
 **Dep:** 10 (11 jika dikerjakan)
 - Run test set (3× seed bila anggaran cukup); `eval/stats.py` (Friedman + Wilcoxon-Holm); `eval/report.py` (tabel markdown/CSV, grafik bar/radar/boxplot, rincian per tipe, contoh kegagalan).
 - **AC:** `summary.md` berisi tabel 3×6 + p-value + metode terbaik sesuai aturan § 6; `ACTIVE_CHUNKING_METHOD` diperbarui; perbandingan dengan baseline faithfulness 0,69.
