@@ -63,7 +63,7 @@ Tabel pesan (waktu, pengguna, pertanyaan, rating, latensi). Detail drawer: rewri
 - Tabel perbandingan 3 metode × 6 metrik (sorot nilai tertinggi per kolom) + skor gabungan.
 - Grouped bar chart & radar chart (recharts).
 - Tombol "Jalankan Evaluasi Online" (input ukuran sampel) + riwayat run.
-- Pengaturan metode chunking aktif (dengan konfirmasi; mengubahnya mengganti koleksi retrieval).
+- Pengaturan metode chunking aktif (dengan konfirmasi; mengubahnya mengganti koleksi retrieval). Metode yang belum memiliki indeks untuk dokumen aktif ditandai "belum diindeks" dan tidak dapat dipilih.
 
 ## 5. Struktur & Pola Kode
 - Feature-based folder (`src/features/<feature>/{components,hooks,api.ts,types.ts}`).

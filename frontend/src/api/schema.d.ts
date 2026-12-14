@@ -699,6 +699,11 @@ export interface components {
          */
         ChunkingSettings: {
             active_chunking_method: components["schemas"]["ChunkMethod"];
+            /**
+             * Available Methods
+             * @description Metode yang memiliki chunk pada dokumen aktif
+             */
+            available_methods: components["schemas"]["ChunkMethod"][];
         };
         /**
          * ChunkingSettingsUpdate

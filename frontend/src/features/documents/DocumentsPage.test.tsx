@@ -44,7 +44,10 @@ let deleteCalls = 0
 
 const server = setupServer(
   http.get('*/api/v1/admin/settings', () =>
-    HttpResponse.json({ active_chunking_method: 'hierarchical' }),
+    HttpResponse.json({
+      active_chunking_method: 'hierarchical',
+      available_methods: ['hierarchical'],
+    }),
   ),
   http.get('*/api/v1/admin/documents', () => {
     if (deleted) {

@@ -2335,11 +2335,20 @@
         "properties": {
           "active_chunking_method": {
             "$ref": "#/components/schemas/ChunkMethod"
+          },
+          "available_methods": {
+            "items": {
+              "$ref": "#/components/schemas/ChunkMethod"
+            },
+            "type": "array",
+            "title": "Available Methods",
+            "description": "Metode yang memiliki chunk pada dokumen aktif"
           }
         },
         "type": "object",
         "required": [
-          "active_chunking_method"
+          "active_chunking_method",
+          "available_methods"
         ],
         "title": "ChunkingSettings",
         "description": "`/admin/settings` payload."

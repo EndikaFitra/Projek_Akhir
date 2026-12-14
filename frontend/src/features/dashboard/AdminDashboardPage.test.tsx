@@ -26,7 +26,10 @@ const stats = {
 const server = setupServer(
   http.get('*/api/v1/admin/stats', () => HttpResponse.json(stats)),
   http.get('*/api/v1/admin/settings', () =>
-    HttpResponse.json({ active_chunking_method: 'hierarchical' }),
+    HttpResponse.json({
+      active_chunking_method: 'hierarchical',
+      available_methods: ['hierarchical'],
+    }),
   ),
 )
 

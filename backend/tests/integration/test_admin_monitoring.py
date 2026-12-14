@@ -52,6 +52,7 @@ async def seed_document(
     *,
     key: str,
     n_chunks: int,
+    method: ChunkMethod = ChunkMethod.HIERARCHICAL,
     is_active: bool = True,
 ) -> Document:
     document = Document(
@@ -62,7 +63,7 @@ async def seed_document(
         source_type=SourceType.CORPUS_MD,
         file_path=f"data/documents/{key}.md",
         sha256=(key * 64)[:64],
-        chunking_method=ChunkMethod.HIERARCHICAL,
+        chunking_method=method,
         status=DocumentStatus.READY,
         is_active=is_active,
         chunk_count=n_chunks,
@@ -71,12 +72,12 @@ async def seed_document(
     await document_repo.replace_chunks(
         session,
         document.id,
-        ChunkMethod.HIERARCHICAL,
+        method,
         [
             Chunk(
                 id=f"{key}-{index}",
                 document_id=document.id,
-                method=ChunkMethod.HIERARCHICAL,
+                method=method,
                 index=index,
                 text=f"Pasal {index + 1} teks {key}",
                 n_tokens=10,
@@ -264,21 +265,48 @@ async def test_conversation_detail_for_assistant_and_user_message(
 async def test_settings_read_and_switch_active_method(
     api_client: AsyncClient, db_session: AsyncSession
 ) -> None:
+    await seed_document(db_session, key="hier-doc", n_chunks=2)
+    await seed_document(db_session, key="semantic-doc", n_chunks=1, method=ChunkMethod.SEMANTIC)
+    await seed_document(
+        db_session,
+        key="inactive-recursive",
+        n_chunks=1,
+        method=ChunkMethod.RECURSIVE,
+        is_active=False,
+    )
     headers = await admin_headers(api_client, db_session)
 
     initial = await api_client.get("/api/v1/admin/settings", headers=headers)
     switched = await api_client.patch(
         "/api/v1/admin/settings", headers=headers, json={"active_chunking_method": "semantic"}
     )
+    rejected = await api_client.patch(
+        "/api/v1/admin/settings", headers=headers, json={"active_chunking_method": "recursive"}
+    )
     refreshed = await api_client.get("/api/v1/admin/settings", headers=headers)
     invalid = await api_client.patch(
         "/api/v1/admin/settings", headers=headers, json={"active_chunking_method": "lain"}
     )
 
-    assert initial.json() == {"active_chunking_method": "hierarchical"}
+    assert initial.json() == {
+        "active_chunking_method": "hierarchical",
+        "available_methods": ["hierarchical", "semantic"],
+    }
     assert switched.status_code == 200
-    assert switched.json() == {"active_chunking_method": "semantic"}
-    assert refreshed.json() == {"active_chunking_method": "semantic"}
+    assert switched.json() == {
+        "active_chunking_method": "semantic",
+        "available_methods": ["hierarchical", "semantic"],
+    }
+    assert rejected.status_code == 409
+    assert rejected.json()["error"]["code"] == "METHOD_NOT_INDEXED"
+    assert rejected.json()["error"]["details"]["available_methods"] == [
+        "hierarchical",
+        "semantic",
+    ]
+    assert refreshed.json() == {
+        "active_chunking_method": "semantic",
+        "available_methods": ["hierarchical", "semantic"],
+    }
     assert invalid.status_code == 422
 
 

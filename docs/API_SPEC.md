@@ -104,4 +104,4 @@ Pesan user disimpan sebelum streaming; pesan assistant disimpan saat `done` (ata
 | GET | `/admin/evaluations/{id}` | Ringkasan + hasil per metode/metrik |
 | POST | `/admin/evaluations/online` | `{sample_size}` → 202, evaluasi Faithfulness & Answer Relevancy |
 | POST | `/admin/evaluations/import` | `{run_key}` → impor `artifacts/experiments/{run_key}/summary` |
-| GET | `/admin/settings` / PATCH | `{active_chunking_method}` (baca/ubah metode aktif) |
+| GET | `/admin/settings` / PATCH | `{active_chunking_method, available_methods:[…]}` (baca/ubah metode aktif; PATCH 409 `METHOD_NOT_INDEXED` bila metode belum punya chunk pada dokumen aktif) |
