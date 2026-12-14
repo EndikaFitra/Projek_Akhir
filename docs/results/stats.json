@@ -1,0 +1,374 @@
+{
+  "methods": [
+    "recursive",
+    "hierarchical",
+    "semantic"
+  ],
+  "alpha": 0.05,
+  "tie_break": [
+    "faithfulness",
+    "answer_correctness",
+    "context_recall"
+  ],
+  "summaries": {
+    "recursive": {
+      "n_items": 75,
+      "n_answerable": 70,
+      "n_scored": 70,
+      "metrics": {
+        "context_precision": 0.805773809484312,
+        "context_recall": 0.8107142857142857,
+        "faithfulness": 0.7446105236966581,
+        "answer_relevancy": 0.8235205115555309,
+        "answer_correctness": 0.5797318880455234,
+        "semantic_similarity": 0.7826197595450854
+      },
+      "metric_std": {
+        "context_precision": 0.3025621596666748,
+        "context_recall": 0.35833794755242526,
+        "faithfulness": 0.2459020922565724,
+        "answer_relevancy": 0.17471268271831825,
+        "answer_correctness": 0.227835174504864,
+        "semantic_similarity": 0.09933430828743081
+      },
+      "composite": 0.7578284630068992,
+      "composite_std": 0.1471920467217887
+    },
+    "hierarchical": {
+      "n_items": 75,
+      "n_answerable": 70,
+      "n_scored": 70,
+      "metrics": {
+        "context_precision": 0.7500992063114407,
+        "context_recall": 0.7314285714285714,
+        "faithfulness": 0.8590494029779744,
+        "answer_relevancy": 0.7323604286772375,
+        "answer_correctness": 0.5566078382566406,
+        "semantic_similarity": 0.7753682949180936
+      },
+      "metric_std": {
+        "context_precision": 0.3642528174575911,
+        "context_recall": 0.423081469230957,
+        "faithfulness": 0.1984478423421253,
+        "answer_relevancy": 0.29747015746030014,
+        "answer_correctness": 0.26107099113061755,
+        "semantic_similarity": 0.10127661596403446
+      },
+      "composite": 0.7341522904283263,
+      "composite_std": 0.21838382465867284
+    },
+    "semantic": {
+      "n_items": 75,
+      "n_answerable": 70,
+      "n_scored": 70,
+      "metrics": {
+        "context_precision": 0.7763492063094928,
+        "context_recall": 0.7305442176870749,
+        "faithfulness": 0.7360112976610101,
+        "answer_relevancy": 0.7516118072758399,
+        "answer_correctness": 0.5479862259019002,
+        "semantic_similarity": 0.7763930274972365
+      },
+      "metric_std": {
+        "context_precision": 0.340896810423965,
+        "context_recall": 0.41428015580315797,
+        "faithfulness": 0.22930373767659837,
+        "answer_relevancy": 0.2814340592072672,
+        "answer_correctness": 0.2499273298841457,
+        "semantic_similarity": 0.1138698670837975
+      },
+      "composite": 0.7198159637220923,
+      "composite_std": 0.20195748662978663
+    }
+  },
+  "friedman": {
+    "context_precision": {
+      "statistic": 1.5576036866358691,
+      "p_value": 0.45895558270134207,
+      "n": 70,
+      "k": 3
+    },
+    "context_recall": {
+      "statistic": 3.5555555555553537,
+      "p_value": 0.16901331540608314,
+      "n": 70,
+      "k": 3
+    },
+    "faithfulness": {
+      "statistic": 21.159817351598114,
+      "p_value": 2.5421668023711627e-05,
+      "n": 70,
+      "k": 3
+    },
+    "answer_relevancy": {
+      "statistic": 6.339483394833905,
+      "p_value": 0.04201444894264671,
+      "n": 70,
+      "k": 3
+    },
+    "answer_correctness": {
+      "statistic": 2.257142857142867,
+      "p_value": 0.32349506228564723,
+      "n": 70,
+      "k": 3
+    },
+    "semantic_similarity": {
+      "statistic": 0.1999999999999318,
+      "p_value": 0.9048374180359905,
+      "n": 70,
+      "k": 3
+    },
+    "composite": {
+      "statistic": 3.199999999999932,
+      "p_value": 0.20189651799466232,
+      "n": 70,
+      "k": 3
+    }
+  },
+  "pairwise": [
+    {
+      "metric": "context_precision",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 610.5,
+      "p_value": 0.25564325250035536,
+      "p_adjusted": 0.7669297575010661,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "context_precision",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 601.0,
+      "p_value": 0.5610951613199933,
+      "p_adjusted": 0.8613343723624316,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "context_precision",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 626.5,
+      "p_value": 0.4306671861812158,
+      "p_adjusted": 0.8613343723624316,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "context_recall",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 28.0,
+      "p_value": 0.06545237534488431,
+      "p_adjusted": 0.13898465784328293,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "context_recall",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 17.5,
+      "p_value": 0.04632821928109431,
+      "p_adjusted": 0.13898465784328293,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "context_recall",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 56.0,
+      "p_value": 0.8140988239613143,
+      "p_adjusted": 0.8140988239613143,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "faithfulness",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 299.5,
+      "p_value": 0.000378720615151493,
+      "p_adjusted": 0.000757441230302986,
+      "median_diff": -0.023076923076923106,
+      "significant": true
+    },
+    {
+      "metric": "faithfulness",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 756.0,
+      "p_value": 0.7317929126186122,
+      "p_adjusted": 0.7317929126186122,
+      "median_diff": 0.0,
+      "significant": false
+    },
+    {
+      "metric": "faithfulness",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 251.5,
+      "p_value": 0.00011388937204377133,
+      "p_adjusted": 0.000341668116131314,
+      "median_diff": 0.05882352941176472,
+      "significant": true
+    },
+    {
+      "metric": "answer_relevancy",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 825.0,
+      "p_value": 0.049826928521994635,
+      "p_adjusted": 0.09965385704398927,
+      "median_diff": 0.0077493931021968,
+      "significant": false
+    },
+    {
+      "metric": "answer_relevancy",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 818.0,
+      "p_value": 0.030069363194273974,
+      "p_adjusted": 0.09020808958282192,
+      "median_diff": 0.02615946033470573,
+      "significant": false
+    },
+    {
+      "metric": "answer_relevancy",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 1071.0,
+      "p_value": 0.6710029550508212,
+      "p_adjusted": 0.6710029550508212,
+      "median_diff": 0.007313792699169763,
+      "significant": false
+    },
+    {
+      "metric": "answer_correctness",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 1036.0,
+      "p_value": 0.22686433286922736,
+      "p_adjusted": 0.6154685110425013,
+      "median_diff": 0.0071713070826349146,
+      "significant": false
+    },
+    {
+      "metric": "answer_correctness",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 1026.0,
+      "p_value": 0.20515617034750044,
+      "p_adjusted": 0.6154685110425013,
+      "median_diff": 0.004067154018534691,
+      "significant": false
+    },
+    {
+      "metric": "answer_correctness",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 1136.0,
+      "p_value": 0.5331153548237779,
+      "p_adjusted": 0.6154685110425013,
+      "median_diff": 0.0023976035041290977,
+      "significant": false
+    },
+    {
+      "metric": "semantic_similarity",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 1183.0,
+      "p_value": 0.7276863336458279,
+      "p_adjusted": 1.0,
+      "median_diff": 0.0004230433761600594,
+      "significant": false
+    },
+    {
+      "metric": "semantic_similarity",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 1121.0,
+      "p_value": 0.4770593321070953,
+      "p_adjusted": 1.0,
+      "median_diff": 0.000829225722464022,
+      "significant": false
+    },
+    {
+      "metric": "semantic_similarity",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 1165.0,
+      "p_value": 0.6501569571269716,
+      "p_adjusted": 1.0,
+      "median_diff": 0.0006122125848063709,
+      "significant": false
+    },
+    {
+      "metric": "composite",
+      "left": "recursive",
+      "right": "hierarchical",
+      "n": 70,
+      "statistic": 1166.0,
+      "p_value": 0.6543755173087965,
+      "p_adjusted": 0.6543755173087965,
+      "median_diff": -0.00903355260539973,
+      "significant": false
+    },
+    {
+      "metric": "composite",
+      "left": "recursive",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 909.0,
+      "p_value": 0.05097348758793176,
+      "p_adjusted": 0.15292046276379528,
+      "median_diff": 0.009653807387114521,
+      "significant": false
+    },
+    {
+      "metric": "composite",
+      "left": "hierarchical",
+      "right": "semantic",
+      "n": 70,
+      "statistic": 1000.0,
+      "p_value": 0.15585404022229604,
+      "p_adjusted": 0.3117080804445921,
+      "median_diff": 0.018770165738101086,
+      "significant": false
+    }
+  ],
+  "best": {
+    "method": "hierarchical",
+    "reason": "seri statistik dengan peringkat 2; tie-break Faithfulness -> Answer Correctness -> Context Recall",
+    "tied": [
+      "hierarchical",
+      "recursive"
+    ]
+  },
+  "baseline": {
+    "faithfulness": 0.69,
+    "best_faithfulness": 0.8590494029779744,
+    "delta": 0.16904940297797444
+  }
+}

@@ -218,3 +218,14 @@ __marimo__/
 .streamlit/secrets.toml
 
 data/documents.zip
+
+# --- Project (TASK-00) ---
+artifacts/
+.env
+.env.*
+!.env.example
+node_modules/
+data/venv/
+*.db
+*.db.bak
+hf_cache/
