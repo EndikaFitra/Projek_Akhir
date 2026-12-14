@@ -1,0 +1,429 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-267",
+  "source_path": "data/documents_extracted/output_09_formulir/form-drop-frs.zip",
+  "source_sha256": "99d4e6ba30cf79ad49ed2861af2b1e926ea0a5d8b86e39e036a63150bf4e7a15",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "d83338d5b4582d710707f67c74f65e629a84adbdac2623a0db656283df03a7bf",
+      "member": "images/page_0_table_0.jpg",
+      "size": 118827,
+      "sha256": "1f31086ef9e49fa04c33669c72c7c8164137f0a20663e3dd19d225130598b63f"
+    },
+    {
+      "id": "beb657e417091a4534f1143d9958c305bf47750015d55de47b5a2709687a261b",
+      "member": "images/page_0_table_image_0_1.jpg",
+      "size": 7119,
+      "sha256": "9ae3f76cd3db2b41214f6a5760f15086c20424e5ffc42fb1ba8aa78f00da2780"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "4c350a2099737dd9a611c6469a0f60fd877e97fdc026652f0d1246577e4dd40f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.109,
+        0.049,
+        0.907,
+        0.195
+      ],
+      "raw_text": "<table><tr><td rowspan=\"4\"><img src=\"images/page_0_table_image_0_1.jpg\"/>FM.BAK-18</td><td>FORM MUTU SUB BAGIAN AKADEMIK DAN KEMAHASISWAAN</td><td>No. Identifikasi</td><td>FM.BAK-18</td></tr><tr><td rowspan=\"2\">SURAT PERMOHONAN PENGHAPUSAN/DROP FRS MATA KULIAH</td><td>No. Revisi</td><td>-</td></tr><tr><td>Tanggal Terbit</td><td>10-01-2023</td></tr><tr><td>Area : Mahasiswa PENS</td><td>Halaman</td><td></td></tr></table>",
+      "normalized_text": "FM.BAK-18 FORM MUTU SUB BAGIAN AKADEMIK DAN KEMAHASISWAAN No. Identifikasi FM.BAK-18 SURAT PERMOHONAN PENGHAPUSAN/DROP FRS MATA KULIAH No. Revisi - Tanggal Terbit 10-01-2023 Area : Mahasiswa PENS Halaman ",
+      "offset_start": 0,
+      "offset_end": 204,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "FM.BAK-18",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FORM MUTU SUB BAGIAN AKADEMIK DAN KEMAHASISWAAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Identifikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FM.BAK-18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SURAT PERMOHONAN PENGHAPUSAN/DROP FRS MATA KULIAH",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Revisi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Tanggal Terbit",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10-01-2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Area : Mahasiswa PENS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Halaman",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"4\">FM.BAK-18</td><td>FORM MUTU SUB BAGIAN AKADEMIK DAN KEMAHASISWAAN</td><td>No. Identifikasi</td><td>FM.BAK-18</td></tr><tr><td rowspan=\"2\">SURAT PERMOHONAN PENGHAPUSAN/DROP FRS MATA KULIAH</td><td>No. Revisi</td><td>-</td></tr><tr><td>Tanggal Terbit</td><td>10-01-2023</td></tr><tr><td>Area : Mahasiswa PENS</td><td>Halaman</td><td></td></tr></table>"
+      },
+      "asset_refs": [
+        "d83338d5b4582d710707f67c74f65e629a84adbdac2623a0db656283df03a7bf"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "181474b4b3c1f8a24c489045ad267fa913e56775a41e923d5465e8e239bfd0af",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.115,
+        0.244,
+        0.453,
+        0.313
+      ],
+      "raw_text": "Yth.\nWakil Direktur Bidang Akademik\nKampus PENS Jalan Raya ITS, Sukolilo\nSurabaya",
+      "normalized_text": "Yth. Wakil Direktur Bidang Akademik Kampus PENS Jalan Raya ITS, Sukolilo Surabaya",
+      "offset_start": 205,
+      "offset_end": 286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c6a79e8581abb3880aba0d573a07b85a4fc300a19876248663049ed73769638",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.605,
+        0.228,
+        0.904,
+        0.248
+      ],
+      "raw_text": "Surabaya, ............",
+      "normalized_text": "Surabaya, ............",
+      "offset_start": 287,
+      "offset_end": 309,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82ef92de122d6fc9276bf64921a98b6733cfd619e3e12cdc66933e84074d854f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.116,
+        0.343,
+        0.769,
+        0.428
+      ],
+      "raw_text": "Yang bertanda tangan di bawah ini :\nNama : ............\nNRP : ............\nJurusan/Prodi : ............\nNomor Telp/HP : ............",
+      "normalized_text": "Yang bertanda tangan di bawah ini : Nama : ............ NRP : ............ Jurusan/Prodi : ............ Nomor Telp/HP : ............",
+      "offset_start": 310,
+      "offset_end": 442,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "746d0561b0804130f0fd146102c39e706af0908ef2ec342ec181e4a9e114fa34",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.44,
+        0.899,
+        0.461
+      ],
+      "raw_text": "Menyampaikan usulan Penghapusan/Drop FRS Semeter ....",
+      "normalized_text": "Menyampaikan usulan Penghapusan/Drop FRS Semeter ....",
+      "offset_start": 443,
+      "offset_end": 496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc747a02e02d1007a8bb660d57733080bc2e8b69ee33a8a5f196182f4407c80d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.474,
+        0.655,
+        0.493
+      ],
+      "raw_text": "Tahun Akademik .... Mata Kuliah :",
+      "normalized_text": "Tahun Akademik .... Mata Kuliah :",
+      "offset_start": 497,
+      "offset_end": 530,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9a9109ef5b4765d27e7dda5bc8dd8d71e999fa2ed82208ec10fb6193052825d9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.572,
+        0.686,
+        0.592
+      ],
+      "raw_text": "Demikian surat permohonan Saya dan atas perhatiannya terima kasih.",
+      "normalized_text": "Demikian surat permohonan Saya dan atas perhatiannya terima kasih.",
+      "offset_start": 531,
+      "offset_end": 597,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5b768301c380fa4727ea3d3cbb397755cef9dc9427d370bc374450d2a643dbf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.621,
+        0.342,
+        0.657
+      ],
+      "raw_text": "Pertimbangan Wali Kelas : Disetujui/ditolak \\*)",
+      "normalized_text": "Pertimbangan Wali Kelas : Disetujui/ditolak \\*)",
+      "offset_start": 598,
+      "offset_end": 645,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff354f40997a6ae011baac1b07cf53208a49995165c78f9c73538f097c0208cc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.672,
+        0.622,
+        0.787,
+        0.641
+      ],
+      "raw_text": "Hormat saya,",
+      "normalized_text": "Hormat saya,",
+      "offset_start": 646,
+      "offset_end": 658,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e1f5818debc353e007fc6b4cc1640d75f8b069c67428a7e8f38b4935bbcd274",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.687,
+        0.364,
+        0.721
+      ],
+      "raw_text": "(...........)\nNIP. ...........",
+      "normalized_text": "(...........) NIP. ...........",
+      "offset_start": 659,
+      "offset_end": 689,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e37f1a23fc6e101980746497ccadefa944aa09090ff19b3b37cd314cb812c08f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.6,
+        0.686,
+        0.862,
+        0.721
+      ],
+      "raw_text": "(...........)\nNRP. ...........",
+      "normalized_text": "(...........) NRP. ...........",
+      "offset_start": 690,
+      "offset_end": 720,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7fe816c7689ee7f9542058dea91763a91d6d4a39300b6a53aa34f27eb83c7a66",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.419,
+        0.737,
+        0.602,
+        0.773
+      ],
+      "raw_text": "Mengetahui :\nKetua Program Studi,",
+      "normalized_text": "Mengetahui : Ketua Program Studi,",
+      "offset_start": 721,
+      "offset_end": 754,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f629588efedc999156c2b9117498c80530a727573fbb2ed0f00fbf0f4161cfbb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.387,
+        0.802,
+        0.633,
+        0.836
+      ],
+      "raw_text": "(...........)\nNIP. ...........",
+      "normalized_text": "(...........) NIP. ...........",
+      "offset_start": 755,
+      "offset_end": 785,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f7cb85b72392e02af26129f600f58f39713b81ed3dabb698d0bbd4110ddbca80",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.848,
+        0.285,
+        0.879
+      ],
+      "raw_text": "Tembusan :  \n1. Kepala Departemen",
+      "normalized_text": "Tembusan : 1. Kepala Departemen",
+      "offset_start": 786,
+      "offset_end": 817,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "131ff4d3f9d72b2229fe1646b14e419bc700b7ec3f5a10c02c9809422eebf0ac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.729,
+        0.875,
+        0.903,
+        0.893
+      ],
+      "raw_text": "\\*) coret yang tidak perlu",
+      "normalized_text": "\\*) coret yang tidak perlu",
+      "offset_start": 818,
+      "offset_end": 844,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

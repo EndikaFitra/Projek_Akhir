@@ -1,0 +1,1215 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-102",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/akreditasi-s2-teknik-elektro-3.zip",
+  "source_sha256": "a611e2b96492a40c6f4a0eaefb838414a1b47fb627fc9166d55ff0bad24dbfb7",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "14fb308b50a3c11960dd111a5c26117540547d024d94d335b85e83a70b49af71",
+      "member": "images/page_2_image_5.jpg",
+      "size": 47570,
+      "sha256": "657c2dbff325a10ac13215e86313cbc9bb6ec357e1ead5753d9c5c2d4fdac50c"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "37b56ee281e217df9a839b5c52eb364def7abaa9eae4e2e0e0244da1689b2af8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.432,
+        0.075,
+        0.583,
+        0.133
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a4db250c203c2ffe1b40426058f646601569956e86e14fa58e28f690b6012d47",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.449,
+        0.134,
+        0.566,
+        0.155
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac1c62cda07bf13da47794a1657bb79ec10dfb06a8ca4c231dc4baf7fe9ef1de",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.242,
+        0.155,
+        0.784,
+        0.188
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 8,
+      "offset_end": 60,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c33f46d8552a998f051518316da600a7ddcb6a13cb7b0f0878b96f6694eac62",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "NOMOR : 64/SK/BAN-PT/Akred/M/I/2018"
+      ],
+      "bbox": [
+        0.293,
+        0.2,
+        0.734,
+        0.218
+      ],
+      "raw_text": "NOMOR : 64/SK/BAN-PT/Akred/M/I/2018",
+      "normalized_text": "NOMOR : 64/SK/BAN-PT/Akred/M/I/2018",
+      "offset_start": 61,
+      "offset_end": 96,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fad6c59855623a0a7c02fcec3a44d831fe2b32a825bdba38c2f5b9519b6b133f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "TENTANG"
+      ],
+      "bbox": [
+        0.46,
+        0.23,
+        0.565,
+        0.247
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 97,
+      "offset_end": 104,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "76301041c25c95e421c99eebaf5021228e186aab3a8eb5fb6e4997ba4997d446",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA"
+      ],
+      "bbox": [
+        0.182,
+        0.26,
+        0.844,
+        0.308
+      ],
+      "raw_text": "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "offset_start": 105,
+      "offset_end": 249,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f9ea772824c33d3c0ce5e755b54b0270e3919dc54aa2e975a55017d55bb4455",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.239,
+        0.32,
+        0.782,
+        0.337
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 250,
+      "offset_end": 292,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "538100a6a7984d10a5061b7c681281c58a6c502af5ea364479b8a98f2e5cd163",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.123,
+        0.349,
+        0.245,
+        0.366
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 293,
+      "offset_end": 302,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "52009df4a62905e2e338ff9a4332a0432d1d7c985d19915eebd0972e98f7f6fd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.315,
+        0.351,
+        0.883,
+        0.429
+      ],
+      "raw_text": ": a. bahwa sesuai ketentuan Pasal 33 ayat (6) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, program studi wajib diakreditasi ulang pada saat jangka waktu akreditasinya berakhir;",
+      "normalized_text": ": a. bahwa sesuai ketentuan Pasal 33 ayat (6) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, program studi wajib diakreditasi ulang pada saat jangka waktu akreditasinya berakhir;",
+      "offset_start": 303,
+      "offset_end": 514,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c0df74fb72ffec26ec25067798903e19a0c92616d8ae249598c38fa06a403a0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.339,
+        0.441,
+        0.882,
+        0.52
+      ],
+      "raw_text": "b. bahwa sesuai ketentuan Pasal 55 ayat (5) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, akreditasi program studi sebagai bentuk akuntabilitas publik dilakukan oleh lembaga akreditasi mandiri;",
+      "normalized_text": "b. bahwa sesuai ketentuan Pasal 55 ayat (5) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, akreditasi program studi sebagai bentuk akuntabilitas publik dilakukan oleh lembaga akreditasi mandiri;",
+      "offset_start": 515,
+      "offset_end": 742,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "893af1cce6a0d5a593eb354de27184a51184cd859279fe6acde6a281f8654a2e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.338,
+        0.532,
+        0.882,
+        0.628
+      ],
+      "raw_text": "c. bahwa sesuai ketentuan Pasal 95 Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, sebelum terbentuknya lembaga akreditasi mandiri, akreditasi program studi dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "c. bahwa sesuai ketentuan Pasal 95 Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, sebelum terbentuknya lembaga akreditasi mandiri, akreditasi program studi dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 743,
+      "offset_end": 990,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2bbf51c611389325dd601b58b79cd7efc401110480641644e6d6c3c66cb011c4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.338,
+        0.638,
+        0.881,
+        0.749
+      ],
+      "raw_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya.",
+      "normalized_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya.",
+      "offset_start": 991,
+      "offset_end": 1304,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2dc3b6d82caac6503611de8dbb6c3c801872bf6fe06a39f1548d74df7be03703",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.121,
+        0.76,
+        0.228,
+        0.778
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1305,
+      "offset_end": 1314,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9690c25d7825c8ff29dc600493eca129487d9a1116e3946421d739dc28e6fa0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.314,
+        0.761,
+        0.881,
+        0.84
+      ],
+      "raw_text": "1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 1315,
+      "offset_end": 1492,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "052c3481fdff8dddf29463c2f0f3ddf2b68abb68096e5741d215d9eb40ecabb4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.335,
+        0.853,
+        0.879,
+        0.917
+      ],
+      "raw_text": "2. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "2. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1493,
+      "offset_end": 1636,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9c5a60fa8a7bc8a744f5efbbf2075091ed6616a5c0728fe15309723a76bd580f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.499,
+        0.043,
+        0.517,
+        0.056
+      ],
+      "raw_text": "-2-",
+      "normalized_text": "-2-",
+      "offset_start": 1637,
+      "offset_end": 1640,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "10cb25df006428bdfad173026242b0d01eb39a56529c5a60e6f39b6342276f56",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.115,
+        0.449,
+        0.241,
+        0.466
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1641,
+      "offset_end": 1651,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b8a29cead16f683c77e5da61ae5c304bf4e652b26e4d5a4d5a4b29c1064d8b6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.114,
+        0.556,
+        0.217,
+        0.572
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 1652,
+      "offset_end": 1659,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ea39808befe7e613a69c9c7a92f66d481268de31c7b52fde3e3f6727e5f138ea",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.113,
+        0.66,
+        0.192,
+        0.676
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 1660,
+      "offset_end": 1665,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf64827cbca6c029e6645d2a5acb35b1b5faaf11df4def62dd2282e199bcb291",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.113,
+        0.736,
+        0.195,
+        0.752
+      ],
+      "raw_text": "KETIGA",
+      "normalized_text": "KETIGA",
+      "offset_start": 1666,
+      "offset_end": 1672,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c78e4beba2edd247911793b7dbda469a997f68b572e80ad0c7adb0cafcfe698",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.338,
+        0.073,
+        0.874,
+        0.138
+      ],
+      "raw_text": "3. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 32 Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 32 Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "offset_start": 1673,
+      "offset_end": 1827,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e4bc5184edad2a8421be44066a8ecf7ca01af026fbf3485ff8894cc708d3e261",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.336,
+        0.148,
+        0.873,
+        0.259
+      ],
+      "raw_text": "4. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 284/M/KPT/2017 tentang Perubahan atas Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 328/M/KPT/2016 tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "normalized_text": "4. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 284/M/KPT/2017 tentang Perubahan atas Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 328/M/KPT/2016 tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "offset_start": 1828,
+      "offset_end": 2103,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02573f4ee8f12cf9dfbd56a0a3f0dd198989456961cc1bf6a7dc144e5ac16d79",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.334,
+        0.269,
+        0.87,
+        0.407
+      ],
+      "raw_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 321/M/KPT/2017 tentang Perubahan atas Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "normalized_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 321/M/KPT/2017 tentang Perubahan atas Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "offset_start": 2104,
+      "offset_end": 2460,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4d7101869eb415ce2b8191ae35c8f1735e4f73db85df950c5853759abfaa24c9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.542,
+        0.422,
+        0.698,
+        0.438
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2461,
+      "offset_end": 2471,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "239cfe1de889cb6f0973e5211f1eb5b13dc072e1b080cd6ce7d663912eec887f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.37,
+        0.451,
+        0.867,
+        0.545
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "offset_start": 2472,
+      "offset_end": 2677,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2949f090d568c934ffc29144bdf32c3f52ff7714d5a4f6c49113468997b09b6c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.37,
+        0.558,
+        0.865,
+        0.619
+      ],
+      "raw_text": "Menetapkan Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya sebagai berikut:",
+      "normalized_text": "Menetapkan Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya sebagai berikut:",
+      "offset_start": 2678,
+      "offset_end": 2850,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "786d4ba409a40edb933a7c64c5e3be904c384655222e48b2a9e29adfcc4d9e8a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.372,
+        0.618,
+        0.786,
+        0.635
+      ],
+      "raw_text": "a. Status Akreditasi : Terakreditasi;",
+      "normalized_text": "a. Status Akreditasi : Terakreditasi;",
+      "offset_start": 2851,
+      "offset_end": 2888,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "173fc5b04513d9bf1fc926b5f573423399f5b3974949c74f2e729b05aed4e6e8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.371,
+        0.633,
+        0.842,
+        0.65
+      ],
+      "raw_text": "b. Peringkat Terakreditasi : A dengan Nilai 363.",
+      "normalized_text": "b. Peringkat Terakreditasi : A dengan Nilai 363.",
+      "offset_start": 2889,
+      "offset_end": 2937,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fbcef27a1a0b94d22bef7f473f98d71f217c0b4b5d5539093da602131861fe60",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.369,
+        0.662,
+        0.864,
+        0.726
+      ],
+      "raw_text": "Status Akreditasi dan Peringkat Terakreditasi sebagaimana dimaksud dalam diktum PERTAMA berlaku selama 5 (lima) tahun terhitung mulai tanggal Keputusan ini ditetapkan.",
+      "normalized_text": "Status Akreditasi dan Peringkat Terakreditasi sebagaimana dimaksud dalam diktum PERTAMA berlaku selama 5 (lima) tahun terhitung mulai tanggal Keputusan ini ditetapkan.",
+      "offset_start": 2938,
+      "offset_end": 3105,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6bc5b46707a8a2b15a514df028f5b701332d1fb96c217cf398d6b9c919edd24f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.305,
+        0.737,
+        0.864,
+        0.832
+      ],
+      "raw_text": ": Status Akreditasi dan Peringkat Terakreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi tersebut terbukti tidak lagi memenuhi syarat Status Akreditasi dan Peringkat Terakreditasi.",
+      "normalized_text": ": Status Akreditasi dan Peringkat Terakreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi tersebut terbukti tidak lagi memenuhi syarat Status Akreditasi dan Peringkat Terakreditasi.",
+      "offset_start": 3106,
+      "offset_end": 3371,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b80676e728a42d21cd6096e33c76265127790698f7e3cf3c6a7e7623d8904d8d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.496,
+        0.045,
+        0.513,
+        0.058
+      ],
+      "raw_text": "-3-",
+      "normalized_text": "-3-",
+      "offset_start": 3372,
+      "offset_end": 3375,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "93c7e55817b32da4fe945028cb3247f03a560d0a3c297af25a815a664b13cf9f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.087,
+        0.226,
+        0.103
+      ],
+      "raw_text": "KEEMPAT",
+      "normalized_text": "KEEMPAT",
+      "offset_start": 3376,
+      "offset_end": 3383,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc95df83f0bcedb8e67a99e8be7052372aaf6301ba03261697a374db8bebae67",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.378,
+        0.089,
+        0.871,
+        0.122
+      ],
+      "raw_text": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 3384,
+      "offset_end": 3436,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bad09393f94b4b3e48cf20222675b8aaf2fb13caaf38b7fa0fa4cf050f431e3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.377,
+        0.135,
+        0.665,
+        0.169
+      ],
+      "raw_text": "Ditetapkan di Jakarta pada tanggal 3 Januari 2018",
+      "normalized_text": "Ditetapkan di Jakarta pada tanggal 3 Januari 2018",
+      "offset_start": 3437,
+      "offset_end": 3486,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ea2fe764631a547741bf7ee934f09df32ae4eeb43941d02fe3c317e74831589a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.376,
+        0.181,
+        0.91,
+        0.213
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "offset_start": 3487,
+      "offset_end": 3555,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b020644cc5b1b7cd06dc84cf0dfc7b84af73a169ef8c5d381de223d7908437b7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.282,
+        0.211,
+        0.542,
+        0.305
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3556,
+      "offset_end": 3556,
+      "table": null,
+      "asset_refs": [
+        "14fb308b50a3c11960dd111a5c26117540547d024d94d335b85e83a70b49af71"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3cf23ef37e2a12278c4c3deb34752688a4339a96c3164349fc7b40138188d847",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.137,
+        0.315,
+        0.478,
+        0.333
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth :",
+      "normalized_text": "Salinan disampaikan kepada Yth :",
+      "offset_start": 3557,
+      "offset_end": 3589,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b2e8ac50613d54d77f3d797e0d91928258b42f32f45260675ddeb6443a859677",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.138,
+        0.345,
+        0.643,
+        0.365
+      ],
+      "raw_text": "1. Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "1. Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3590,
+      "offset_end": 3640,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9643e410dd4d0afd5475f55bc7061b4b14ba56c8c921e13688d0516bfd107e69",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.135,
+        0.376,
+        0.822,
+        0.395
+      ],
+      "raw_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "normalized_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "offset_start": 3641,
+      "offset_end": 3705,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f62cebffbec61578609d74219a0744b48a05559405177912ce69fae2c40634d8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.135,
+        0.405,
+        0.521,
+        0.424
+      ],
+      "raw_text": "3. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "3. Kepala Badan Kepegawaian Negara",
+      "offset_start": 3706,
+      "offset_end": 3740,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "df1b6be61573f754b12d61c284444979d444e8894b6d63f66d156de0bef823e5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.135,
+        0.436,
+        0.851,
+        0.47
+      ],
+      "raw_text": "4. Direktur Jenderal Pembelajaran dan Kemahasiswaan - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "4. Direktur Jenderal Pembelajaran dan Kemahasiswaan - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3741,
+      "offset_end": 3846,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da2c446e418be31a672cc16b25e75306f11a15ea1a0cb4386b77dd9e03adad6e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.134,
+        0.481,
+        0.884,
+        0.518
+      ],
+      "raw_text": "5. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "5. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3847,
+      "offset_end": 3984,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ab5ec60eb3a70aff010fe18382449e59a7060b9e661d161845c72040d235c58f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.134,
+        0.527,
+        0.789,
+        0.56
+      ],
+      "raw_text": "6. Koordinator Koordinasi Perguruan Tinggi Swasta Wilayah yang bersangkutan",
+      "normalized_text": "6. Koordinator Koordinasi Perguruan Tinggi Swasta Wilayah yang bersangkutan",
+      "offset_start": 3985,
+      "offset_end": 4060,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "19d0cee6702617e43678f82e5376a29428c9cafb6efd1eaa48182e5d857ee628",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.133,
+        0.572,
+        0.771,
+        0.592
+      ],
+      "raw_text": "7. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "normalized_text": "7. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "offset_start": 4061,
+      "offset_end": 4120,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "465ce4a871ca52ce4807513376242427ae2bfb3adbbc8a6628eb01037dafb29b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Q"
+      ],
+      "bbox": [
+        0.745,
+        0.426,
+        0.861,
+        0.578
+      ],
+      "raw_text": "Q",
+      "normalized_text": "Q",
+      "offset_start": 4121,
+      "offset_end": 4122,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5e840c47b1580cc7b025a6a8932900b71d807820488510acc4d5ae261bb0cf9e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.702,
+        0.45,
+        0.74,
+        0.552
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 4123,
+      "offset_end": 4129,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1664ca648700602e7bc785f4d51295766be9696a527f5f3edf0d7c6dd9dd5c22",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.642,
+        0.278,
+        0.703,
+        0.711
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 4130,
+      "offset_end": 4151,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ed3901a6bce160eca1b8b491c2de0c6ff43ab28945b59ef1db444d9472e68151",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.599,
+        0.277,
+        0.638,
+        0.709
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 4152,
+      "offset_end": 4194,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c664c4f7297aff737ada1e94395f1cbda3c4418ad41f53c73c96b0a836d0773f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.384,
+        0.243,
+        0.444,
+        0.702
+      ],
+      "raw_text": "Sertifikat akreditasi ini berlaku 5 (lima) tahun\nsejak tanggal 3 - Januari - 2018 sampai dengan 3 - Januari - 2023.",
+      "normalized_text": "Sertifikat akreditasi ini berlaku 5 (lima) tahun sejak tanggal 3 - Januari - 2018 sampai dengan 3 - Januari - 2023.",
+      "offset_start": 4195,
+      "offset_end": 4310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d6627c4aee63336c462fd7028ec27de326a82b18a8d93eb3412fa6699a766bf",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.181,
+        0.659,
+        0.239,
+        0.846
+      ],
+      "raw_text": "Prof. T. Basaruddin\nDirektur Dewan Eksekutif",
+      "normalized_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "offset_start": 4311,
+      "offset_end": 4355,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -43,18 +43,18 @@ export function DocumentsTable({
 }: DocumentsTableProps) {
   return (
     <div className="overflow-hidden rounded-lg border bg-card">
-      <Table>
+      <Table className="min-w-[57rem] table-fixed">
         <TableHeader>
           <TableRow>
             <TableHead>Judul</TableHead>
-            <TableHead>Kategori</TableHead>
-            <TableHead>Tahun</TableHead>
-            <TableHead>Metode</TableHead>
-            <TableHead className="text-right">Chunk</TableHead>
-            <TableHead>Status</TableHead>
-            <TableHead>Aktif</TableHead>
-            <TableHead>Diperbarui</TableHead>
-            <TableHead className="text-right">Aksi</TableHead>
+            <TableHead className="w-[7.5rem]">Kategori</TableHead>
+            <TableHead className="w-[3.5rem]">Tahun</TableHead>
+            <TableHead className="w-[6.5rem]">Metode</TableHead>
+            <TableHead className="w-[4.25rem] text-right">Chunk</TableHead>
+            <TableHead className="w-[7rem]">Status</TableHead>
+            <TableHead className="w-[3.75rem]">Aktif</TableHead>
+            <TableHead className="w-[9rem]">Diperbarui</TableHead>
+            <TableHead className="w-[9.25rem] text-right">Aksi</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -67,18 +67,24 @@ export function DocumentsTable({
           ) : (
             documents.map((document) => (
               <TableRow key={document.id}>
-                <TableCell className="max-w-[18rem]">
+                <TableCell>
                   <Link
                     to={`/admin/documents/${document.id}`}
-                    className="truncate font-medium hover:underline"
+                    title={document.title}
+                    className="block truncate font-medium hover:underline"
                   >
                     {document.title}
                   </Link>
-                  <p className="truncate font-mono text-xs text-muted-foreground">
+                  <p
+                    className="truncate font-mono text-xs text-muted-foreground"
+                    title={document.title}
+                  >
                     {document.doc_key}
                   </p>
                 </TableCell>
-                <TableCell className="whitespace-nowrap">{document.category ?? '—'}</TableCell>
+                <TableCell className="truncate" title={document.category ?? undefined}>
+                  {document.category ?? '—'}
+                </TableCell>
                 <TableCell className="whitespace-nowrap">{document.year ?? '—'}</TableCell>
                 <TableCell className="whitespace-nowrap">
                   {methodLabel(document.chunking_method)}

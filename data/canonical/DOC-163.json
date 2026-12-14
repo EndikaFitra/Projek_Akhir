@@ -1,0 +1,1673 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-163",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-elka-d4-27-mei-2010-27-mei-2015.zip",
+  "source_sha256": "33d69a3396eb8052d0afdda4287b47efa54d6d883c87c02fb48a4c712b47c8d1",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "dbbdb735b0bcab3065c61d29d71597672499dcca825bb322b8921f71bfefc0a2",
+      "member": "images/page_2_image_12.jpg",
+      "size": 64470,
+      "sha256": "4f20f5e699000515b9e582a71fc514434e96ceab2fac599a5af0a9acdc3b3c43"
+    },
+    {
+      "id": "556c701528ef4638b6992ed535b62c2afda511c3e825c2ae628e8bc41df2ecc2",
+      "member": "images/page_4_table_3.jpg",
+      "size": 210987,
+      "sha256": "646a0b3c0c9a6ccc004fa4910c068e4a1040e37c2c7d85351ad15420dcd22c6f"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "66874c3efe4fcb848f9837a5be8dd28567d2c4449b09cab8ac18c2165a4412e8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.426,
+        0.065,
+        0.563,
+        0.123
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82708218bfbfd18b13880336a85d73abe630b5776a311eabca1cec30b0919a1e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.444,
+        0.127,
+        0.542,
+        0.153
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c48f12a866e38f8fd569022918bafcd45ebe600b3e9f1c0be7cfa94810fa3f8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.209,
+        0.182,
+        0.769,
+        0.346
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "offset_start": 8,
+      "offset_end": 204,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6087a71ea99021086b5881e67c660b25603eb69b9f8f16556c168c3b770ffe7b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,"
+      ],
+      "bbox": [
+        0.274,
+        0.381,
+        0.701,
+        0.4
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "offset_start": 205,
+      "offset_end": 248,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3039d0b53e61e578943f380c9c4510f9bbb48419ce83e56660cff83ffc9d5715",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.075,
+        0.429,
+        0.17,
+        0.448
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 249,
+      "offset_end": 258,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b8c24c40dff162ec2edb4ecc16ddf5bba981406923dbe1d71b8701393be0aca",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.214,
+        0.43,
+        0.901,
+        0.549
+      ],
+      "raw_text": ": a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan status, peringkat, dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi yang telah mengajukan permohonan akreditasi dan permohonannya telah diproses Badan Akreditasi Nasional Perguruan Tinggi sesuai dengan ketentuan yang berlaku;",
+      "normalized_text": ": a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan status, peringkat, dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi yang telah mengajukan permohonan akreditasi dan permohonannya telah diproses Badan Akreditasi Nasional Perguruan Tinggi sesuai dengan ketentuan yang berlaku;",
+      "offset_start": 259,
+      "offset_end": 605,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d5da6f31f56d1300a56d1f5161894c7b8fd3c8567fcd6ce79015e24cfe0d1eb8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.226,
+        0.56,
+        0.901,
+        0.679
+      ],
+      "raw_text": "b. bahwa status, peringkat dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi sebagaimana dimaksudkan dalam huruf a, perlu ditetapkan dalam Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi tentang Status, Peringkat, dan Hasil Akreditasi Program Diploma di Perguruan Tinggi;",
+      "normalized_text": "b. bahwa status, peringkat dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi sebagaimana dimaksudkan dalam huruf a, perlu ditetapkan dalam Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi tentang Status, Peringkat, dan Hasil Akreditasi Program Diploma di Perguruan Tinggi;",
+      "offset_start": 606,
+      "offset_end": 937,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "12e73dd5581f223b3a4534b1fe358202e429e5b356dbfaf78eb1bdf9316e6db1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.072,
+        0.713,
+        0.159,
+        0.732
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 938,
+      "offset_end": 947,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ea5eb4314546430687db7a4ae43c1418883da0c7bb69e68c0eb36b3edf3213c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.211,
+        0.714,
+        0.899,
+        0.784
+      ],
+      "raw_text": ":1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78 Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "normalized_text": ":1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78 Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "offset_start": 948,
+      "offset_end": 1133,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8eeb2ae4db31de99fded7aad664b714950547d19cedc76a7e4c7dc7291dc597d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.215,
+        0.794,
+        0.898,
+        0.839
+      ],
+      "raw_text": "2. Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (Lembaran Negara RI Tahun 2005 Nomor 157);",
+      "normalized_text": "2. Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (Lembaran Negara RI Tahun 2005 Nomor 157);",
+      "offset_start": 1134,
+      "offset_end": 1236,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "abe48e37cbb6b70986a2af1c965b8c2602f9521fb6adcc4c1dbb01ec9e08aa16",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.085,
+        0.794,
+        0.209,
+        0.814
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 1237,
+      "offset_end": 1250,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9f8a1f4594a8e6169adae75a47ef8e38df5115b0719d9d425f8645cf257e57d1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.227,
+        0.086,
+        0.912,
+        0.156
+      ],
+      "raw_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "normalized_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "offset_start": 1251,
+      "offset_end": 1463,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "24d6b0cde263986ba87f498bca06e9384559a4c627681f1eb9bbc0a71a5ee3b7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.227,
+        0.166,
+        0.911,
+        0.211
+      ],
+      "raw_text": "4. Peraturan Pemerintah Republik Indonesia Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan ( Lembaran Negara Republik Indonesia Tahun 2010 Nomor 19 )",
+      "normalized_text": "4. Peraturan Pemerintah Republik Indonesia Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan ( Lembaran Negara Republik Indonesia Tahun 2010 Nomor 19 )",
+      "offset_start": 1464,
+      "offset_end": 1614,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e7981fd50c9e7e477a8f30f5996dc6738c73978078bbd586a2f071fb38d378b8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.227,
+        0.222,
+        0.911,
+        0.267
+      ],
+      "raw_text": "5. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara RI Tahun 2010 Nomor 23);",
+      "normalized_text": "5. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara RI Tahun 2010 Nomor 23);",
+      "offset_start": 1615,
+      "offset_end": 1770,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ea03b8273c139ac3d87bb7f9957b45d99a33b5cca80bc1e0ce834910fa854ed",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.227,
+        0.278,
+        0.912,
+        0.323
+      ],
+      "raw_text": "6. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 28 Tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "6. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 28 Tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1771,
+      "offset_end": 1902,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f71ed255f2892d372d25a5d6ce455c3c7b2268478ad433af30805bab38ab8512",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.227,
+        0.334,
+        0.912,
+        0.427
+      ],
+      "raw_text": "7. Keputusan Menteri Pendidikan Nasional Republik Indonesia Nomor 064/P/2006 tentang Pengangkatan Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal;",
+      "normalized_text": "7. Keputusan Menteri Pendidikan Nasional Republik Indonesia Nomor 064/P/2006 tentang Pengangkatan Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal;",
+      "offset_start": 1903,
+      "offset_end": 2148,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "03241ad8adb71c98c7c064a62153411eeb1024b51b5ef61d451a5068f2ea87bd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.228,
+        0.438,
+        0.912,
+        0.484
+      ],
+      "raw_text": "8. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 30 Tahun 2009 tentang Penyelenggaraan Program Studi Di Luar Domisili Perguruan Tinggi;",
+      "normalized_text": "8. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 30 Tahun 2009 tentang Penyelenggaraan Program Studi Di Luar Domisili Perguruan Tinggi;",
+      "offset_start": 2149,
+      "offset_end": 2301,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d4a3442a54e4c7285456e487e22ef0bcfe01a3dab10d9b73a8021097ea68044",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.228,
+        0.494,
+        0.912,
+        0.54
+      ],
+      "raw_text": "9. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 63 Tahun 2009 tentang Sistem Penjaminan Mutu Pendidikan;",
+      "normalized_text": "9. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 63 Tahun 2009 tentang Sistem Penjaminan Mutu Pendidikan;",
+      "offset_start": 2302,
+      "offset_end": 2424,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c56f961f649fb6a7561ba502c209bad2a19444ea9f2fa04d7d265c2395f677a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.55,
+        0.914,
+        0.621
+      ],
+      "raw_text": "10. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 6 tahun 2010 tentang Perubahan Atas Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "10. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 6 tahun 2010 tentang Perubahan Atas Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 2425,
+      "offset_end": 2637,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8bd4e16cb4c6ee5325cf04ecf447835cded145830833c3b31088794997c4a9ca",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.63,
+        0.914,
+        0.677
+      ],
+      "raw_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/V/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "normalized_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/V/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "offset_start": 2638,
+      "offset_end": 2778,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "84f570d5838d002fa68306a4740eb034c4784598e3f10be6e65497b42642fad7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.231,
+        0.686,
+        0.915,
+        0.758
+      ],
+      "raw_text": "12. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/V/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "normalized_text": "12. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/V/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "offset_start": 2779,
+      "offset_end": 2985,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf1cee98b4941c57dd404056015c49c2f0d78d02cd2513f4328132c09c5fa477",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.224,
+        0.791,
+        0.916,
+        0.839
+      ],
+      "raw_text": ": Hasil Keputusan rapat paripurna Badan Akreditasi Nasional Perguruan Tinggi tanggal 27 Mei 2010",
+      "normalized_text": ": Hasil Keputusan rapat paripurna Badan Akreditasi Nasional Perguruan Tinggi tanggal 27 Mei 2010",
+      "offset_start": 2986,
+      "offset_end": 3082,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "67e6e739285da9745448c57d1b6a0acdd490e37a5fbe23bf74bc6001c2555829",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.437,
+        0.084,
+        0.569,
+        0.102
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 3083,
+      "offset_end": 3095,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b77f2d7fafbe696d453832cdfe3108f28336af4f692c14773e45fcbb9dfdf011",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.088,
+        0.116,
+        0.24,
+        0.135
+      ],
+      "raw_text": "Menetapkan :",
+      "normalized_text": "Menetapkan :",
+      "offset_start": 3096,
+      "offset_end": 3108,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1e0b77a4a493a3f4685da767665870dbf976b33e9c83f028f7019208a8f7def1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.086,
+        0.146,
+        0.918,
+        0.217
+      ],
+      "raw_text": "PERTAMA : Status, peringkat, dan nilai program studi untuk program pendidikan diploma sebagaimana tercantum pada Lampiran I Keputusan ini, ditetapkan sebagai hasil penilaian Badan Akreditasi Nasional Perguruan Tinggi tahun 2010.",
+      "normalized_text": "PERTAMA : Status, peringkat, dan nilai program studi untuk program pendidikan diploma sebagaimana tercantum pada Lampiran I Keputusan ini, ditetapkan sebagai hasil penilaian Badan Akreditasi Nasional Perguruan Tinggi tahun 2010.",
+      "offset_start": 3109,
+      "offset_end": 3337,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b15e826605f87b4ad40d296a7d8112067c06e3327d044bf828267b99113268a6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.086,
+        0.226,
+        0.918,
+        0.273
+      ],
+      "raw_text": "KEDUA : Status, peringkat, dan nilai akreditasi dalam Keputusan ini berlaku selama 5 (lima) tahun.",
+      "normalized_text": "KEDUA : Status, peringkat, dan nilai akreditasi dalam Keputusan ini berlaku selama 5 (lima) tahun.",
+      "offset_start": 3338,
+      "offset_end": 3436,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "75fd2005298cf56ccc6fa1942047138a4cd0f10b060bf7d06d17ab9badc4574a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.086,
+        0.283,
+        0.918,
+        0.354
+      ],
+      "raw_text": "KETIGA : Bagi program studi yang mengajukan akreditasi ulang berlaku status, peringkat, dan nilai akreditasi yang ditetapkan pada keputusan ini sehingga status, peringkat dan nilai hasil akreditasi terdahulu tidak berlaku.",
+      "normalized_text": "KETIGA : Bagi program studi yang mengajukan akreditasi ulang berlaku status, peringkat, dan nilai akreditasi yang ditetapkan pada keputusan ini sehingga status, peringkat dan nilai hasil akreditasi terdahulu tidak berlaku.",
+      "offset_start": 3437,
+      "offset_end": 3659,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "03348b5f2b24bdd7f562af4ba4c4766528b2db75c996b8ca6e638c16e5ad46fd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.086,
+        0.363,
+        0.918,
+        0.434
+      ],
+      "raw_text": "KEEMPAT : Keputusan ini hanya berlaku bagi program studi yang data dan informasinya dilaporkan dalam evaluasi diri, borang program studi dan borang unit pengelola program studi terlampir.",
+      "normalized_text": "KEEMPAT : Keputusan ini hanya berlaku bagi program studi yang data dan informasinya dilaporkan dalam evaluasi diri, borang program studi dan borang unit pengelola program studi terlampir.",
+      "offset_start": 3660,
+      "offset_end": 3847,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f5bde6a0b2e70d00b941048a2c929b32e21bb2172ffab4f95c6eeecf3c9a6e7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.087,
+        0.444,
+        0.919,
+        0.538
+      ],
+      "raw_text": "KELIMA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, hukum dan perundang-undangan yang menjadi acuan pengambilan keputusan ini.",
+      "normalized_text": "KELIMA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, hukum dan perundang-undangan yang menjadi acuan pengambilan keputusan ini.",
+      "offset_start": 3848,
+      "offset_end": 4091,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59ec0178da557db2f401aff1445721ea22b13e6b31b6fdd1f6985a5454806208",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.088,
+        0.548,
+        0.919,
+        0.595
+      ],
+      "raw_text": "KEENAM : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "KEENAM : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 4092,
+      "offset_end": 4200,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f9b196ae426345853f1a66fddc93448af76c24cba020af17f2fb85ad78b47c2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.088,
+        0.605,
+        0.685,
+        0.626
+      ],
+      "raw_text": "KETUJUH : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "normalized_text": "KETUJUH : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "offset_start": 4201,
+      "offset_end": 4264,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51e0cac3582f23e142ed139dfbac78d6936935056b270fc5d6f1186082e1f347",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.474,
+        0.654,
+        0.645,
+        0.674
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 4265,
+      "offset_end": 4286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c18eecadf8fe0d0b64adc4100f860dfa7c161ba11d42c87ed496378dcae401fc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.473,
+        0.677,
+        0.676,
+        0.699
+      ],
+      "raw_text": "pada tanggal 27 Mei 2010",
+      "normalized_text": "pada tanggal 27 Mei 2010",
+      "offset_start": 4287,
+      "offset_end": 4311,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b956252fb7abed41cd8b034e46da34a1efec7c3bba30d9460f70e0a33632053",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.474,
+        0.708,
+        0.732,
+        0.754
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL\nPERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 4312,
+      "offset_end": 4354,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "763cfb3c11e17de20da0a463eab7ae0b498be304c62b9fd5a974eaf51ba0e71c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.296,
+        0.737,
+        0.586,
+        0.832
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4355,
+      "offset_end": 4355,
+      "table": null,
+      "asset_refs": [
+        "dbbdb735b0bcab3065c61d29d71597672499dcca825bb322b8921f71bfefc0a2"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "280288c0c2f8026069ba510a6de828c66034d18075843d511968a6eb5e4c8041",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.474,
+        0.759,
+        0.541,
+        0.779
+      ],
+      "raw_text": "KETUA,",
+      "normalized_text": "KETUA,",
+      "offset_start": 4356,
+      "offset_end": 4362,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ebac783e94e8c4fff1a2eeac04e4c9410937c69cee60378085565ab4d499bd25",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.478,
+        0.829,
+        0.65,
+        0.848
+      ],
+      "raw_text": "KAMANTO SUNARTO",
+      "normalized_text": "KAMANTO SUNARTO",
+      "offset_start": 4363,
+      "offset_end": 4378,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b66a7adc3f33f3867923632487700212c81f7f243e7f14932126292cb8857c26",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.079,
+        0.085,
+        0.347,
+        0.104
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth.:",
+      "normalized_text": "Salinan disampaikan kepada Yth.:",
+      "offset_start": 4379,
+      "offset_end": 4411,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28afed80b13ef07cbbdbd36272f6877c11cc636b6d1f3dfe1b87577de3b3aa7a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.079,
+        0.116,
+        0.295,
+        0.135
+      ],
+      "raw_text": "1. Ketua Komisi X DPR RI",
+      "normalized_text": "1. Ketua Komisi X DPR RI",
+      "offset_start": 4412,
+      "offset_end": 4436,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9069cff8515ecbf20b2ac063f610506ad6c9f0ed69a108e9178f64836900e03",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.078,
+        0.148,
+        0.337,
+        0.167
+      ],
+      "raw_text": "2. Menteri Pendidikan Nasional",
+      "normalized_text": "2. Menteri Pendidikan Nasional",
+      "offset_start": 4437,
+      "offset_end": 4467,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "487bf2d377a25492401fb6f62143c2894b04f10ae0ed404a2b931b8c76c6cabf",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.079,
+        0.179,
+        0.232,
+        0.198
+      ],
+      "raw_text": "3. Menteri Agama",
+      "normalized_text": "3. Menteri Agama",
+      "offset_start": 4468,
+      "offset_end": 4484,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e44dc7871022fe23ec772fa1d998509f666ae4b5f40d597b05ce87285ada12b9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.078,
+        0.211,
+        0.607,
+        0.23
+      ],
+      "raw_text": "4. Menteri Pendayagunaan Aparatur Negara & Reformasi Birokrasi",
+      "normalized_text": "4. Menteri Pendayagunaan Aparatur Negara & Reformasi Birokrasi",
+      "offset_start": 4485,
+      "offset_end": 4547,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62778817707b4d92f4a1dd6ccc0ad72319e9aa274ca5ed2bab7b5584fb5ed090",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.078,
+        0.243,
+        0.392,
+        0.262
+      ],
+      "raw_text": "5. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "5. Kepala Badan Kepegawaian Negara",
+      "offset_start": 4548,
+      "offset_end": 4582,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b826d14b583a7e6560adb7e4cb812b7e83ecc147fb7f8c1dfc367a793dd899c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.078,
+        0.274,
+        0.53,
+        0.293
+      ],
+      "raw_text": "6. Sekretaris Jenderal Kementerian Pendidikan Nasional",
+      "normalized_text": "6. Sekretaris Jenderal Kementerian Pendidikan Nasional",
+      "offset_start": 4583,
+      "offset_end": 4637,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3bbcfc35178c0dc2b8a4f277dea6e971ad242a99e193123c6afed896c415d5bc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.078,
+        0.306,
+        0.526,
+        0.325
+      ],
+      "raw_text": "7. Inspektur Jenderal Kementerian Pendidikan Nasional",
+      "normalized_text": "7. Inspektur Jenderal Kementerian Pendidikan Nasional",
+      "offset_start": 4638,
+      "offset_end": 4691,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2618e49fe769c64ac8c8692c0c3bcb3cb186a8f6df7db30bd30751512be054d9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.077,
+        0.337,
+        0.657,
+        0.357
+      ],
+      "raw_text": "8. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional",
+      "normalized_text": "8. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional",
+      "offset_start": 4692,
+      "offset_end": 4762,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc171055473fb0d440b6092fe8e84e8b940de52138e317a68fcddd7881d1f215",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.077,
+        0.37,
+        0.605,
+        0.389
+      ],
+      "raw_text": "9. Direktur Jenderal Pendidikan Agama Islam Kementerian Agama",
+      "normalized_text": "9. Direktur Jenderal Pendidikan Agama Islam Kementerian Agama",
+      "offset_start": 4763,
+      "offset_end": 4824,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "233e6f33fe3401a8e74e6fcc00e03a1aff1fe6504c5cef975209b59322894613",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.079,
+        0.401,
+        0.336,
+        0.419
+      ],
+      "raw_text": "10. Para Koordinator KOPERTIS",
+      "normalized_text": "10. Para Koordinator KOPERTIS",
+      "offset_start": 4825,
+      "offset_end": 4854,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e4b069a0b7148de06d18587e628567a6a5ae01998aa6dfd247d8ddb204e4ede7",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.078,
+        0.433,
+        0.245,
+        0.451
+      ],
+      "raw_text": "11. Pimpinan APTISI",
+      "normalized_text": "11. Pimpinan APTISI",
+      "offset_start": 4855,
+      "offset_end": 4874,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9769a4dcb2035961a2ac52921cdd8f1a5257a53c6d5dbb04061159c0a7a26fd",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.077,
+        0.464,
+        0.677,
+        0.484
+      ],
+      "raw_text": "12. Para Pimpinan Perguruan Tinggi Negeri, Swasta, Agama, dan Kedinasan.",
+      "normalized_text": "12. Para Pimpinan Perguruan Tinggi Negeri, Swasta, Agama, dan Kedinasan.",
+      "offset_start": 4875,
+      "offset_end": 4947,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "774542f7beed1e79cb280522d258163ed077ff49cdc72b54c00c7e40a2140676",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.112,
+        0.083,
+        0.885,
+        0.153
+      ],
+      "raw_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi atas Program Studi yang memiliki ijin operasional sah dari Departemen Pendidikan Nasional dan Departemen lain\nNomor : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010\nTanggal : 27 Mei 2010",
+      "normalized_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi atas Program Studi yang memiliki ijin operasional sah dari Departemen Pendidikan Nasional dan Departemen lain Nomor : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 Tanggal : 27 Mei 2010",
+      "offset_start": 4948,
+      "offset_end": 5184,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc01e4147a54001be5aaef00b57d11fcac0043d805ff52581a597aade1fbab03",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.431,
+        0.162,
+        0.511,
+        0.176
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 5185,
+      "offset_end": 5192,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "133457d1de2213bca4fd52d103117065088a2a097ddc2f8e8e4e6fd359bd60eb",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.215,
+        0.183,
+        0.739,
+        0.212
+      ],
+      "raw_text": "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI",
+      "normalized_text": "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI",
+      "offset_start": 5193,
+      "offset_end": 5299,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6bcb50fc0b7b85d6ff3cba116bdbbc687abf3784884d5803308edda2146b205c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.11,
+        0.226,
+        0.937,
+        0.375
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>04</td><td>Sekolah Tinggi Pariwisata Bandung, Bandung</td><td>I</td><td>Manajemen Bisnis Perjalanan</td><td>372</td><td>A</td><td>27-05-2015</td></tr><tr><td>2</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>I</td><td>Teknik Elektronika</td><td>368</td><td>A</td><td>27-05-2015</td></tr><tr><td>3</td><td>11</td><td>Politeknik Samarinda, Samarinda</td><td>I</td><td>Rekayasa Jalan dan Jembatan.</td><td>239</td><td>C</td><td>27-05-2015</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 1 04 Sekolah Tinggi Pariwisata Bandung, Bandung I Manajemen Bisnis Perjalanan 372 A 27-05-2015 2 07 Politeknik Elektronika Negeri Surabaya, Surabaya I Teknik Elektronika 368 A 27-05-2015 3 11 Politeknik Samarinda, Samarinda I Rekayasa Jalan dan Jembatan. 239 C 27-05-2015",
+      "offset_start": 5300,
+      "offset_end": 5653,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Pariwisata Bandung, Bandung",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "I",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Bisnis Perjalanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "372",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-05-2015",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "I",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "368",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-05-2015",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Samarinda, Samarinda",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "I",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rekayasa Jalan dan Jembatan.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "239",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-05-2015",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>04</td><td>Sekolah Tinggi Pariwisata Bandung, Bandung</td><td>I</td><td>Manajemen Bisnis Perjalanan</td><td>372</td><td>A</td><td>27-05-2015</td></tr><tr><td>2</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>I</td><td>Teknik Elektronika</td><td>368</td><td>A</td><td>27-05-2015</td></tr><tr><td>3</td><td>11</td><td>Politeknik Samarinda, Samarinda</td><td>I</td><td>Rekayasa Jalan dan Jembatan.</td><td>239</td><td>C</td><td>27-05-2015</td></tr></table>"
+      },
+      "asset_refs": [
+        "556c701528ef4638b6992ed535b62c2afda511c3e825c2ae628e8bc41df2ecc2"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3f1f0e82aab48a2fbdbd66faffc050f721817ffd04a667df84672b2dab6f5a26",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.282,
+        0.387,
+        0.773,
+        0.482
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi\nKetua,\nKamanto Sunarto",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi Ketua, Kamanto Sunarto",
+      "offset_start": 5654,
+      "offset_end": 5719,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "472264d777e960353c1c39fad51f61030ed1a66c4b62c50965f2aa36a9a5f2df",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.11,
+        0.943,
+        0.703,
+        0.957
+      ],
+      "raw_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300; D (Tidak Terakreditasi) : <200",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300; D (Tidak Terakreditasi) : <200",
+      "offset_start": 5720,
+      "offset_end": 5827,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c1f319da59c894ec91d6afd548106cbe689d1112b1c62637c45d25f8b852dfc",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.831,
+        0.943,
+        0.91,
+        0.957
+      ],
+      "raw_text": "Hal. 1 dari 1",
+      "normalized_text": "Hal. 1 dari 1",
+      "offset_start": 5828,
+      "offset_end": 5841,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c381dbde8bdf7eac8afd89284b90eafdb74d4de932e3e89142a7288ad2d9a6c",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "En-PT"
+      ],
+      "bbox": [
+        0.728,
+        0.44,
+        0.877,
+        0.579
+      ],
+      "raw_text": "En-PT",
+      "normalized_text": "En-PT",
+      "offset_start": 5842,
+      "offset_end": 5847,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4cd775e0cd5ac426b4b0873e1473ebddc94b07d455c14b2eb9322dfafb727c4e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.652,
+        0.307,
+        0.717,
+        0.721
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 5848,
+      "offset_end": 5869,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3b335342633489f49c6d9347ad79c04425dbf82602df3d7f76d5168d1d22b8c",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/BAN-PT/Ak-VII/Dpl-IV/V/2010 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.528,
+        0.144,
+        0.621,
+        0.876
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi Republik Indonesia\nBerdasarkan Keputusan BAN-PT No. 002/BAN-PT/Ak-VII/Dpl-IV/V/2010, menyatakan bahwa Program Studi\nDiploma-Empat Teknik Elektronika, Politeknik Elektronika Negeri Surabaya, Surabaya, terakreditasi dengan",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi Republik Indonesia Berdasarkan Keputusan BAN-PT No. 002/BAN-PT/Ak-VII/Dpl-IV/V/2010, menyatakan bahwa Program Studi Diploma-Empat Teknik Elektronika, Politeknik Elektronika Negeri Surabaya, Surabaya, terakreditasi dengan",
+      "offset_start": 5870,
+      "offset_end": 6133,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,1239 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-299",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/revisi-kalender-akademik-tahun-akademik-2025-2026.zip",
+  "source_sha256": "dcc18d6280faffe89df4ae3390e59e0713627c9fd5aecf2cddbe0f2b0be29b09",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "cc99c3b47f9c9cf2f25efc16f3de7859f7277eaaadd022784ad37f2a57b0685b",
+      "member": "images/page_0_table_9.jpg",
+      "size": 666430,
+      "sha256": "2358b1517c093c96768b7ede37ca991c632b1c1c57fadba7cbc8f1600c8eb296"
+    },
+    {
+      "id": "cdccedab3cfa47171d96a9a4b6fcf04dfd29a07e4a22dd403c1f9c7cb5a48b2f",
+      "member": "images/page_1_table_1.jpg",
+      "size": 597543,
+      "sha256": "b62190b640569edb71781aa651baa750cd37dd28fbf371b117227e0341d29aff"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ccd90f749673cf55f8c247cf8c3dd3eff957dcf7e51d5422aef28a20b182bb95",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.063,
+        0.043,
+        0.212,
+        0.136
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ef1da1eaa239b088ec89e3cd41fc6a88b2e61576f7e04dcb5837531b109dca9f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.306,
+        0.029,
+        0.863,
+        0.07
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI",
+      "offset_start": 5,
+      "offset_end": 56,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "747adaed1219a5e5c90c64c1dad8339c563649fa66df3e05d1ce378263ec0c54",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.266,
+        0.075,
+        0.902,
+        0.098
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 57,
+      "offset_end": 95,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57d2602446be427cf1a59126f466fc8833031046e2230af57749645eff8a16d3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.346,
+        0.101,
+        0.819,
+        0.155
+      ],
+      "raw_text": "Jalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 96,
+      "offset_end": 247,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9492fc31e9c280ce3842437d91bc156927aed37a951fbeb714892d6799f21f86",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.336,
+        0.158,
+        0.666,
+        0.189
+      ],
+      "raw_text": "PENGUMUMAN Nomor : 1513/DST/PL14/PK.00/V/2026",
+      "normalized_text": "PENGUMUMAN Nomor : 1513/DST/PL14/PK.00/V/2026",
+      "offset_start": 248,
+      "offset_end": 293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a6ddf5b081c36b52489549a6d5f06c073170154ef0a02ff79812413f623cbda7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.292,
+        0.195,
+        0.707,
+        0.251
+      ],
+      "raw_text": "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026",
+      "normalized_text": "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026",
+      "offset_start": 294,
+      "offset_end": 408,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "818d36be3c588ba5b8fff70d62502643894a8d1f95713970db1c175e7a17faad",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.075,
+        0.259,
+        0.921,
+        0.301
+      ],
+      "raw_text": "Memperhatikan Keputusan Direktur Politeknik Elektronika Negeri Surabaya Nomor 6/PL14/PK.00.01/VI/2025, tanggal 06 Juni 2025 tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2025/2026.",
+      "normalized_text": "Memperhatikan Keputusan Direktur Politeknik Elektronika Negeri Surabaya Nomor 6/PL14/PK.00.01/VI/2025, tanggal 06 Juni 2025 tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2025/2026.",
+      "offset_start": 409,
+      "offset_end": 623,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e384a2b074546c6dcb45f2afefde79ec7cf3659058ad072b755d3fdfe3562b1c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.075,
+        0.306,
+        0.919,
+        0.34
+      ],
+      "raw_text": "Bahwa untuk memperlancar pelaksanaan kegiatan akademik Semester Genap Tahun Akademik 2025/2026 di lingkungan Politeknik Elektronika Negeri Surabaya, terdapat perubahan pada Kalender Akademik sebagai berikut :",
+      "normalized_text": "Bahwa untuk memperlancar pelaksanaan kegiatan akademik Semester Genap Tahun Akademik 2025/2026 di lingkungan Politeknik Elektronika Negeri Surabaya, terdapat perubahan pada Kalender Akademik sebagai berikut :",
+      "offset_start": 624,
+      "offset_end": 832,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc05a910e7395d8d8cb679c63cce829aa8c21f385c0ccffd745931b4b896be7c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.076,
+        0.34,
+        0.29,
+        0.355
+      ],
+      "raw_text": "Kalender Akademik Awal :",
+      "normalized_text": "Kalender Akademik Awal :",
+      "offset_start": 833,
+      "offset_end": 857,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "005ec4a0167fb05151d2c809a6847c32ac3a501788d2369c08cf748be0536b09",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.069,
+        0.36,
+        0.913,
+        0.904
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL(BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"15\">5</td><td colspan=\"2\">JUNI 2026</td></tr><tr><td>02 s.d. 06 Juni 2026</td><td>Pekan 14 : Ujian Akhir Semester (UAS)</td></tr><tr><td>09 s.d. 13 Juni 2026</td><td>Pekan 15 : Pekan Evaluasi Mata Kuliah</td></tr><tr><td>18 s.d. 20 Juni 2026</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>16 s.d. 20 Juni 2026</td><td>Nilai di umumkan (di lihatkan ke publik) termasuk UP</td></tr><tr><td>23 Juni 2026</td><td>Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td>23 s.d. 26 Juni 2026</td><td>Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>23 Juni s.d. 07 November 2026</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>24 s.d. 27 Juni 2026</td><td>Ujian PA, PA 1 dan SPPA</td></tr><tr><td>24 s.d. 27 Juni 2026</td><td>Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026</td></tr><tr><td>26 Juni 2026</td><td>Batas Nilai PA, PA1 dan SPPA</td></tr><tr><td>26 Juni 2026</td><td>Senat : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td>30 Juni s.d. 15 Agustus 2026</td><td>Perkuliahan Semester Antara Genap 2025/2026</td></tr><tr><td rowspan=\"5\">6</td><td colspan=\"2\">JULI 2026</td></tr><tr><td>08 s.d. 09 Juli 2026</td><td>Final Project Competisi (FPC) dan Batas Nilai PA</td></tr><tr><td>14 Juli 2026</td><td>Rabid. 1 : Yudisium Semester Genap 2025/2026</td></tr><tr><td>14 Juli s.d. 08 Agustus 2026</td><td>Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027</td></tr><tr><td>17 Juli 2026</td><td>Senat : Yudisium Semester Genap 2025/2026</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2026/2027</td></tr><tr><td rowspan=\"8\">1</td><td colspan=\"2\">AGUSTUS 2026</td></tr><tr><td>11 s.d. 15 Agustus 2026</td><td>Perwalian dan Pengisian FRS Semester Gasal 2026/2027</td></tr><tr><td>15 Agustus 2026</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>18 Agustus 2026</td><td>Rabid 1 : Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2026</td><td>Senat : Semester Antara Genap 2025/2026PENS</td></tr><tr><td>22 Agustus 2026</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>25 Agustus 2026</td><td>Awal Kuliah Semester Gasal 2026/2027</td></tr><tr><td>25 s.d. 29 Agustus 2026</td><td>Pekan 1 : Semester Gasal 2026/2027</td></tr></table>",
+      "normalized_text": "NO JADWAL(BULAN/TANGGAL) KEGIATAN 5 JUNI 2026 02 s.d. 06 Juni 2026 Pekan 14 : Ujian Akhir Semester (UAS) 09 s.d. 13 Juni 2026 Pekan 15 : Pekan Evaluasi Mata Kuliah 18 s.d. 20 Juni 2026 Seminar Kerja Praktek 5 bulan 20 Juni 2026 Batas Nilai Seminar Kerja Praktek 5 bulan 20 Juni 2026 Nilai ditutup pukul 23.59 WIB 16 s.d. 20 Juni 2026 Nilai di umumkan (di lihatkan ke publik) termasuk UP 23 Juni 2026 Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026 23 s.d. 26 Juni 2026 Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2) 23 Juni s.d. 07 November 2026 Kerja Praktek 5 bulan 24 s.d. 27 Juni 2026 Ujian PA, PA 1 dan SPPA 24 s.d. 27 Juni 2026 Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026 26 Juni 2026 Batas Nilai PA, PA1 dan SPPA 26 Juni 2026 Senat : Hasil Pembelajaran Semester Genap 2025/2026 30 Juni s.d. 15 Agustus 2026 Perkuliahan Semester Antara Genap 2025/2026 6 JULI 2026 08 s.d. 09 Juli 2026 Final Project Competisi (FPC) dan Batas Nilai PA 14 Juli 2026 Rabid. 1 : Yudisium Semester Genap 2025/2026 14 Juli s.d. 08 Agustus 2026 Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027 17 Juli 2026 Senat : Yudisium Semester Genap 2025/2026 SEMESTER GASAL 2026/2027 1 AGUSTUS 2026 11 s.d. 15 Agustus 2026 Perwalian dan Pengisian FRS Semester Gasal 2026/2027 15 Agustus 2026 Nilai Semester Antara ditutup pukul 23.59 WIB 18 Agustus 2026 Rabid 1 : Semester Antara Genap 2025/2026 20 Agustus 2026 Senat : Semester Antara Genap 2025/2026PENS 22 Agustus 2026 Penerimaan Senat untuk mahasiswa Baru 25 Agustus 2026 Awal Kuliah Semester Gasal 2026/2027 25 s.d. 29 Agustus 2026 Pekan 1 : Semester Gasal 2026/2027",
+      "offset_start": 858,
+      "offset_end": 2518,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL(BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 15,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JUNI 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d. 06 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 14 : Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 s.d. 13 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 15 : Pekan Evaluasi Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 s.d. 20 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 s.d. 20 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai di umumkan (di lihatkan ke publik) termasuk UP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 s.d. 26 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juni s.d. 07 November 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 s.d. 27 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PA, PA 1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 s.d. 27 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai PA, PA1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Juni s.d. 15 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perkuliahan Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JULI 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d. 09 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Final Project Competisi (FPC) dan Batas Nilai PA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Yudisium Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Juli s.d. 08 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Yudisium Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2026/2027",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 s.d. 15 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Semester Antara ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Semester Antara Genap 2025/2026PENS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penerimaan Senat untuk mahasiswa Baru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 s.d. 29 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 : Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL(BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"15\">5</td><td colspan=\"2\">JUNI 2026</td></tr><tr><td>02 s.d. 06 Juni 2026</td><td>Pekan 14 : Ujian Akhir Semester (UAS)</td></tr><tr><td>09 s.d. 13 Juni 2026</td><td>Pekan 15 : Pekan Evaluasi Mata Kuliah</td></tr><tr><td>18 s.d. 20 Juni 2026</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>16 s.d. 20 Juni 2026</td><td>Nilai di umumkan (di lihatkan ke publik) termasuk UP</td></tr><tr><td>23 Juni 2026</td><td>Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td>23 s.d. 26 Juni 2026</td><td>Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>23 Juni s.d. 07 November 2026</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>24 s.d. 27 Juni 2026</td><td>Ujian PA, PA 1 dan SPPA</td></tr><tr><td>24 s.d. 27 Juni 2026</td><td>Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026</td></tr><tr><td>26 Juni 2026</td><td>Batas Nilai PA, PA1 dan SPPA</td></tr><tr><td>26 Juni 2026</td><td>Senat : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td>30 Juni s.d. 15 Agustus 2026</td><td>Perkuliahan Semester Antara Genap 2025/2026</td></tr><tr><td rowspan=\"5\">6</td><td colspan=\"2\">JULI 2026</td></tr><tr><td>08 s.d. 09 Juli 2026</td><td>Final Project Competisi (FPC) dan Batas Nilai PA</td></tr><tr><td>14 Juli 2026</td><td>Rabid. 1 : Yudisium Semester Genap 2025/2026</td></tr><tr><td>14 Juli s.d. 08 Agustus 2026</td><td>Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027</td></tr><tr><td>17 Juli 2026</td><td>Senat : Yudisium Semester Genap 2025/2026</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2026/2027</td></tr><tr><td rowspan=\"8\">1</td><td colspan=\"2\">AGUSTUS 2026</td></tr><tr><td>11 s.d. 15 Agustus 2026</td><td>Perwalian dan Pengisian FRS Semester Gasal 2026/2027</td></tr><tr><td>15 Agustus 2026</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>18 Agustus 2026</td><td>Rabid 1 : Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2026</td><td>Senat : Semester Antara Genap 2025/2026PENS</td></tr><tr><td>22 Agustus 2026</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>25 Agustus 2026</td><td>Awal Kuliah Semester Gasal 2026/2027</td></tr><tr><td>25 s.d. 29 Agustus 2026</td><td>Pekan 1 : Semester Gasal 2026/2027</td></tr></table>"
+      },
+      "asset_refs": [
+        "cc99c3b47f9c9cf2f25efc16f3de7859f7277eaaadd022784ad37f2a57b0685b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ae3ee7d33bc4d9a0a3ef9a564b91f5b2ce762f0e6c6d2059ea19f4ca24a5ecb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.046,
+        0.914,
+        0.263,
+        0.933
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 2519,
+      "offset_end": 2539,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e1e8f786c39926719a59a4ec40cede4f211e5e7ca91c2c4a4309765816162b7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.795,
+        0.924,
+        0.846,
+        0.941
+      ],
+      "raw_text": "BLU",
+      "normalized_text": "BLU",
+      "offset_start": 2540,
+      "offset_end": 2543,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "984b7fea728a2a7717c16cd0868652a78540dbace1965f4fe69b14f15ce83a88",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.081,
+        0.102,
+        0.921,
+        0.647
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL(BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"13\">5</td><td colspan=\"2\">JUNI 2026</td></tr><tr><td>02 s.d. 08 Juni 2026</td><td>Pekan 14 : Ujian Akhir Semester (UAS)</td></tr><tr><td>08 s.d. 12 Juni 2026</td><td>Pekan 15 : Pekan Evaluasi Mata Kuliah</td></tr><tr><td>15 s.d. 19 Juni 2026</td><td>Nilai di umumkan (di lihatkan ke publik) termasuk UP</td></tr><tr><td>17 s.d. 19 Juni 2026</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>23 Juni 2026</td><td>Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td>22 s.d. 26 Juni 2026</td><td>Ujian PA, PA 1 dan SPPA</td></tr><tr><td>22 Juni s.d. 07 November 2026</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>29 Juni s.d. 03 Juli 2026</td><td>Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>24 s.d. 27 Juni 2026</td><td>Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026</td></tr><tr><td>26 Juni 2026</td><td>Senat : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td rowspan=\"7\">6</td><td colspan=\"2\">JULI 2026</td></tr><tr><td>06 Juli 2026</td><td>Batas Nilai PA, PA1 dan SPPA</td></tr><tr><td>06 Juli s.d. 14 Agustus 2026</td><td>Perkuliahan Semester Antara Genap 2025/2026</td></tr><tr><td>08 s.d. 09 Juli 2026</td><td>Final Project Competisi (FPC) dan Batas Nilai PA</td></tr><tr><td>20 Juli 2026</td><td>Rabid. 1 : Yudisium Semester Genap 2025/2026</td></tr><tr><td>13 Juli s.d. 07 Agustus 2026</td><td>Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027</td></tr><tr><td>23 Juli 2026</td><td>Senat : Yudisium Semester Genap 2025/2026</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2026/2027</td></tr><tr><td rowspan=\"8\">1</td><td colspan=\"2\">AGUSTUS 2026</td></tr><tr><td>10 s.d. 14 Agustus 2026</td><td>Perwalian dan Pengisian FRS Semester Gasal 2026/2027</td></tr><tr><td>15 Agustus 2026</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>18 Agustus 2026</td><td>Rabid 1 : Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2026</td><td>Senat : Semester Antara Genap 2025/2026PENS</td></tr><tr><td>21 Agustus 2026</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>24 Agustus 2026</td><td>Awal Kuliah Semester Gasal 2026/2027</td></tr><tr><td>25 s.d. 29 Agustus 2026</td><td>Pekan 1 : Semester Gasal 2026/2027</td></tr></table>",
+      "normalized_text": "NO JADWAL(BULAN/TANGGAL) KEGIATAN 5 JUNI 2026 02 s.d. 08 Juni 2026 Pekan 14 : Ujian Akhir Semester (UAS) 08 s.d. 12 Juni 2026 Pekan 15 : Pekan Evaluasi Mata Kuliah 15 s.d. 19 Juni 2026 Nilai di umumkan (di lihatkan ke publik) termasuk UP 17 s.d. 19 Juni 2026 Seminar Kerja Praktek 5 bulan 20 Juni 2026 Batas Nilai Seminar Kerja Praktek 5 bulan 20 Juni 2026 Nilai ditutup pukul 23.59 WIB 23 Juni 2026 Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026 22 s.d. 26 Juni 2026 Ujian PA, PA 1 dan SPPA 22 Juni s.d. 07 November 2026 Kerja Praktek 5 bulan 29 Juni s.d. 03 Juli 2026 Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2) 24 s.d. 27 Juni 2026 Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026 26 Juni 2026 Senat : Hasil Pembelajaran Semester Genap 2025/2026 6 JULI 2026 06 Juli 2026 Batas Nilai PA, PA1 dan SPPA 06 Juli s.d. 14 Agustus 2026 Perkuliahan Semester Antara Genap 2025/2026 08 s.d. 09 Juli 2026 Final Project Competisi (FPC) dan Batas Nilai PA 20 Juli 2026 Rabid. 1 : Yudisium Semester Genap 2025/2026 13 Juli s.d. 07 Agustus 2026 Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027 23 Juli 2026 Senat : Yudisium Semester Genap 2025/2026 SEMESTER GASAL 2026/2027 1 AGUSTUS 2026 10 s.d. 14 Agustus 2026 Perwalian dan Pengisian FRS Semester Gasal 2026/2027 15 Agustus 2026 Nilai Semester Antara ditutup pukul 23.59 WIB 18 Agustus 2026 Rabid 1 : Semester Antara Genap 2025/2026 20 Agustus 2026 Senat : Semester Antara Genap 2025/2026PENS 21 Agustus 2026 Penerimaan Senat untuk mahasiswa Baru 24 Agustus 2026 Awal Kuliah Semester Gasal 2026/2027 25 s.d. 29 Agustus 2026 Pekan 1 : Semester Gasal 2026/2027",
+      "offset_start": 2544,
+      "offset_end": 4209,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL(BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 13,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JUNI 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d. 08 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 14 : Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d. 12 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 15 : Pekan Evaluasi Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 s.d. 19 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai di umumkan (di lihatkan ke publik) termasuk UP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 s.d. 19 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 s.d. 26 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PA, PA 1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Juni s.d. 07 November 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 Juni s.d. 03 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 s.d. 27 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JULI 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai PA, PA1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 Juli s.d. 14 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perkuliahan Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d. 09 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Final Project Competisi (FPC) dan Batas Nilai PA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Yudisium Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13 Juli s.d. 07 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Yudisium Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2026/2027",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 s.d. 14 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Semester Antara ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Semester Antara Genap 2025/2026PENS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penerimaan Senat untuk mahasiswa Baru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 s.d. 29 Agustus 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 : Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL(BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"13\">5</td><td colspan=\"2\">JUNI 2026</td></tr><tr><td>02 s.d. 08 Juni 2026</td><td>Pekan 14 : Ujian Akhir Semester (UAS)</td></tr><tr><td>08 s.d. 12 Juni 2026</td><td>Pekan 15 : Pekan Evaluasi Mata Kuliah</td></tr><tr><td>15 s.d. 19 Juni 2026</td><td>Nilai di umumkan (di lihatkan ke publik) termasuk UP</td></tr><tr><td>17 s.d. 19 Juni 2026</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>20 Juni 2026</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>23 Juni 2026</td><td>Rabid 1 : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td>22 s.d. 26 Juni 2026</td><td>Ujian PA, PA 1 dan SPPA</td></tr><tr><td>22 Juni s.d. 07 November 2026</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>29 Juni s.d. 03 Juli 2026</td><td>Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>24 s.d. 27 Juni 2026</td><td>Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026</td></tr><tr><td>26 Juni 2026</td><td>Senat : Hasil Pembelajaran Semester Genap 2025/2026</td></tr><tr><td rowspan=\"7\">6</td><td colspan=\"2\">JULI 2026</td></tr><tr><td>06 Juli 2026</td><td>Batas Nilai PA, PA1 dan SPPA</td></tr><tr><td>06 Juli s.d. 14 Agustus 2026</td><td>Perkuliahan Semester Antara Genap 2025/2026</td></tr><tr><td>08 s.d. 09 Juli 2026</td><td>Final Project Competisi (FPC) dan Batas Nilai PA</td></tr><tr><td>20 Juli 2026</td><td>Rabid. 1 : Yudisium Semester Genap 2025/2026</td></tr><tr><td>13 Juli s.d. 07 Agustus 2026</td><td>Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027</td></tr><tr><td>23 Juli 2026</td><td>Senat : Yudisium Semester Genap 2025/2026</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2026/2027</td></tr><tr><td rowspan=\"8\">1</td><td colspan=\"2\">AGUSTUS 2026</td></tr><tr><td>10 s.d. 14 Agustus 2026</td><td>Perwalian dan Pengisian FRS Semester Gasal 2026/2027</td></tr><tr><td>15 Agustus 2026</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>18 Agustus 2026</td><td>Rabid 1 : Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2026</td><td>Senat : Semester Antara Genap 2025/2026PENS</td></tr><tr><td>21 Agustus 2026</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>24 Agustus 2026</td><td>Awal Kuliah Semester Gasal 2026/2027</td></tr><tr><td>25 s.d. 29 Agustus 2026</td><td>Pekan 1 : Semester Gasal 2026/2027</td></tr></table>"
+      },
+      "asset_refs": [
+        "cdccedab3cfa47171d96a9a4b6fcf04dfd29a07e4a22dd403c1f9c7cb5a48b2f"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc52c1e814f64c72e789478698e718aa76f5b63d0085910e9e4d0c60d9354c02",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.528,
+        0.701,
+        0.704,
+        0.715
+      ],
+      "raw_text": "Surabaya, 11 Mei 2026",
+      "normalized_text": "Surabaya, 11 Mei 2026",
+      "offset_start": 4210,
+      "offset_end": 4231,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "70bd14109da1d57bb0b888f416af4097fe3e9457c7e5f633c7642c2411635aa4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.528,
+        0.715,
+        0.783,
+        0.731
+      ],
+      "raw_text": "Wakil Direktur Bidang Akademik,",
+      "normalized_text": "Wakil Direktur Bidang Akademik,",
+      "offset_start": 4232,
+      "offset_end": 4263,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "16bec5c72f4910efdb2ecb44bc7f8c8cdc984c4d0e08408e6f0abd3caa095e56",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2025/2026"
+      ],
+      "bbox": [
+        0.517,
+        0.767,
+        0.902,
+        0.796
+      ],
+      "raw_text": "Prof. Moch. Zen Samsono Hadi, S.T., M.Sc., Ph.D.\nNIP. 197412252003121003",
+      "normalized_text": "Prof. Moch. Zen Samsono Hadi, S.T., M.Sc., Ph.D. NIP. 197412252003121003",
+      "offset_start": 4264,
+      "offset_end": 4336,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

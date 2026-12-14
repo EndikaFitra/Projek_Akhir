@@ -1,0 +1,415 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-270",
+  "source_path": "data/documents_extracted/output_09_formulir/format-surat-pernyataan-penerima-kipk.zip",
+  "source_sha256": "ff0b0409763a038149c3db7157be44795a9488154cc215205907065aba7a5649",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "0fc087f77224714502d376be9565df73cda6ef820ef6c8b1b758c9bbee73c803",
+      "member": "images/page_0_table_2.jpg",
+      "size": 54760,
+      "sha256": "f5d2871acda43ddaeab0694d9ac26f956f03041eb902e6739e7f3f5a1687856b"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "46f3465efbd7238a4f3443b02a5a8f03ac69d1ebb5685e4f3be1d5f04c316b3d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.404,
+        0.059,
+        0.625,
+        0.076
+      ],
+      "raw_text": "SURAT PERNYATAAN",
+      "normalized_text": "SURAT PERNYATAAN",
+      "offset_start": 0,
+      "offset_end": 16,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "312c5a40c6808f3624391e6c5cd09b025fd83d2971dc99a9d04bc01abdc63e7b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.096,
+        0.456,
+        0.116
+      ],
+      "raw_text": "Saya yang bertanda tangan di bawah ini :",
+      "normalized_text": "Saya yang bertanda tangan di bawah ini :",
+      "offset_start": 17,
+      "offset_end": 57,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "880e129f3cee130b1cca5ea5650762dee42c2420437c3a1083e4093a4de3dbda",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.143,
+        0.125,
+        0.883,
+        0.244
+      ],
+      "raw_text": "| NAMA | .................... |\n| --- | --- |\n| NIM | .................... |\n| Program Studi | .................... |\n| Alamat | .................... |\n|  | .................... |",
+      "normalized_text": "| NAMA | .................... | | --- | --- | | NIM | .................... | | Program Studi | .................... | | Alamat | .................... | | | .................... |",
+      "offset_start": 58,
+      "offset_end": 236,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "NAMA",
+              "...................."
+            ]
+          },
+          {
+            "cells": [
+              "NIM",
+              "...................."
+            ]
+          },
+          {
+            "cells": [
+              "Program Studi",
+              "...................."
+            ]
+          },
+          {
+            "cells": [
+              "Alamat",
+              "...................."
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "...................."
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "0fc087f77224714502d376be9565df73cda6ef820ef6c8b1b758c9bbee73c803"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b04befb26efc3a6cafae71b89b14a24fd2c2a53e9a62a8a2b0d81e978371c9dd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.115,
+        0.258,
+        0.881,
+        0.316
+      ],
+      "raw_text": "Dengan ini menyatakan bahwa saya telah menerima bantuan beasiswa ……, sehubungan dengan pernyataan ini, saya bertanggung jawab penuh atas penggunaan beasiswa yang saya terima sebagai berikut.",
+      "normalized_text": "Dengan ini menyatakan bahwa saya telah menerima bantuan beasiswa ……, sehubungan dengan pernyataan ini, saya bertanggung jawab penuh atas penggunaan beasiswa yang saya terima sebagai berikut.",
+      "offset_start": 237,
+      "offset_end": 427,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "27773b20964be1cef840e56decd03e7fef77b531d77d9969df38e8b098d34bc7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.147,
+        0.316,
+        0.881,
+        0.352
+      ],
+      "raw_text": "1. Menjunjung tinggi Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan UUD 1945;",
+      "normalized_text": "1. Menjunjung tinggi Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan UUD 1945;",
+      "offset_start": 428,
+      "offset_end": 524,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f284c3db62bcedda34de1c00080e688a3708000af9b61c34e7dcfdafe7c0e424",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.353,
+        0.881,
+        0.391
+      ],
+      "raw_text": "2. Akan menjaga nama baik Almamater Politeknik Elektronika Negeri Surabaya (PENS) dan tidak akan menyalahgunakan untuk kepentingan pribadi atau golongan;",
+      "normalized_text": "2. Akan menjaga nama baik Almamater Politeknik Elektronika Negeri Surabaya (PENS) dan tidak akan menyalahgunakan untuk kepentingan pribadi atau golongan;",
+      "offset_start": 525,
+      "offset_end": 678,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc5975e47144f9654271499bb0de3f3c2e8b2caf562dedd9938fa2abe0c4e101",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.391,
+        0.881,
+        0.427
+      ],
+      "raw_text": "3. Menjalani perkuliahan dan aktivitas akademik dalam jangka waktu pemberian beasiswa.",
+      "normalized_text": "3. Menjalani perkuliahan dan aktivitas akademik dalam jangka waktu pemberian beasiswa.",
+      "offset_start": 679,
+      "offset_end": 765,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1eb62fadd061911e0381af65e606fb3d2f6ec73d97b571c72232208dea3f7803",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.428,
+        0.883,
+        0.503
+      ],
+      "raw_text": "4. Mematuhi Peraturan Akademik Politeknik Elektronika Negeri Surabaya (PENS) Tahun 2024 sebagaimana disebutkan dalam Bab VI tentang Tata Tertib pada Pasal 20 perihal Kedisiplinan, Pasal 21 perihal Ketidakhadiran dan Pasal 22 perihal Tidak Hadir Tanpa Ijin.",
+      "normalized_text": "4. Mematuhi Peraturan Akademik Politeknik Elektronika Negeri Surabaya (PENS) Tahun 2024 sebagaimana disebutkan dalam Bab VI tentang Tata Tertib pada Pasal 20 perihal Kedisiplinan, Pasal 21 perihal Ketidakhadiran dan Pasal 22 perihal Tidak Hadir Tanpa Ijin.",
+      "offset_start": 766,
+      "offset_end": 1022,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ec4221c1c822b551e0dade2b84a65b29999a0a3de487cfa3438e397c08c58a2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.504,
+        0.881,
+        0.541
+      ],
+      "raw_text": "5. Bersedia selalu meningkatkan prestasi akademik dengan dibuktikan nilai Indeks Prestasi Komulatif (IPK) diatas 2.50.",
+      "normalized_text": "5. Bersedia selalu meningkatkan prestasi akademik dengan dibuktikan nilai Indeks Prestasi Komulatif (IPK) diatas 2.50.",
+      "offset_start": 1023,
+      "offset_end": 1141,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7185eccb3ee6561ff12317bd36c2d5c2a2e311bd915723152e850b57da9f4f75",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.541,
+        0.882,
+        0.597
+      ],
+      "raw_text": "6. Menyelesaikan studi dengan jangka waktu pemberian beasiswa selama 6 (enam) Semester bagi mahasiswa Diploma 3 dan selama 8 (delapan) Semester bagi mahasiswa Sarjana Terapan (D4).",
+      "normalized_text": "6. Menyelesaikan studi dengan jangka waktu pemberian beasiswa selama 6 (enam) Semester bagi mahasiswa Diploma 3 dan selama 8 (delapan) Semester bagi mahasiswa Sarjana Terapan (D4).",
+      "offset_start": 1142,
+      "offset_end": 1322,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9e2eb7f8937b2e1122cb2efa7b54535adb354b43cd17304937efbb9edb4f0f39",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.598,
+        0.795,
+        0.617
+      ],
+      "raw_text": "7. Tidak menikah selama masa studi dengan menerima beasiswa sampai lulus.",
+      "normalized_text": "7. Tidak menikah selama masa studi dengan menerima beasiswa sampai lulus.",
+      "offset_start": 1323,
+      "offset_end": 1396,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "019e9b738bc0c0e801b9d407ecc4d2405b11b5626d0472a648f4bfd5be84fa94",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.146,
+        0.617,
+        0.848,
+        0.636
+      ],
+      "raw_text": "8. Mematuhi dan taat kepada ketentuan dari Politeknik Elektronika Negeri Surabaya.",
+      "normalized_text": "8. Mematuhi dan taat kepada ketentuan dari Politeknik Elektronika Negeri Surabaya.",
+      "offset_start": 1397,
+      "offset_end": 1479,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77de930031413c4a12da957be404610d681bc85ff11cccb3cdd1468b323f41ec",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.115,
+        0.655,
+        0.883,
+        0.731
+      ],
+      "raw_text": "Apabila melanggar salah satu poin diatas, maka bersedia mendapatkan Sanksi berupa pencabutan pemberian Beasiswa, dan apabila dikemudian hari ditemukan, tidak layak sebagai penerima beasiswa maka bersedia dicabut statusnya sebagai penerima beasiswa dan mengembalikan beasiswa yang telah diterima.",
+      "normalized_text": "Apabila melanggar salah satu poin diatas, maka bersedia mendapatkan Sanksi berupa pencabutan pemberian Beasiswa, dan apabila dikemudian hari ditemukan, tidak layak sebagai penerima beasiswa maka bersedia dicabut statusnya sebagai penerima beasiswa dan mengembalikan beasiswa yang telah diterima.",
+      "offset_start": 1480,
+      "offset_end": 1775,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44d6977302f65dc3adc55ba116528b9e83ac847828fec720a691b2c47dc31eee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.516,
+        0.742,
+        0.815,
+        0.759
+      ],
+      "raw_text": "Surabaya,........ ..2024",
+      "normalized_text": "Surabaya,........ ..2024",
+      "offset_start": 1776,
+      "offset_end": 1800,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0576e111d842af6db550df2476b0943c261a9a31a3d60cdc8884ef0feff78a00",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.586,
+        0.761,
+        0.745,
+        0.779
+      ],
+      "raw_text": "Yang Menyatakan,",
+      "normalized_text": "Yang Menyatakan,",
+      "offset_start": 1801,
+      "offset_end": 1817,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f4035658d9585d4d0586378668f6bc78ff0bd08cb1a27558c4a130db49bd14cb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.537,
+        0.796,
+        0.602,
+        0.831
+      ],
+      "raw_text": "Materai 10000",
+      "normalized_text": "Materai 10000",
+      "offset_start": 1818,
+      "offset_end": 1831,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b2bf498cd3741fb94ee90d05f3246d19960c149c0ec4d2c64fa4883414683e38",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_footnote",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.912,
+        0.62,
+        0.929
+      ],
+      "raw_text": "\\*) Diisi dengan jenis Beasiswa : KIP Kuliah / Afirmasi Pendidikan Tinggi (ADik)",
+      "normalized_text": "\\*) Diisi dengan jenis Beasiswa : KIP Kuliah / Afirmasi Pendidikan Tinggi (ADik)",
+      "offset_start": 1832,
+      "offset_end": 1912,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

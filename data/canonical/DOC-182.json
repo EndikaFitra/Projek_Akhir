@@ -1,0 +1,796 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-182",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-s2-teknik-informatika-dan-komputer-2023.zip",
+  "source_sha256": "49f2b577acbf6c36274e8d7c5c79bca7b347f3eb48873e478e11b9e1c2d45410",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [],
+  "blocks": [
+    {
+      "id": "20a55faa0e14fbcfc9a8b38f646a4eaff43c740ee244453071a9821b8b88d150",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.123,
+        0.074,
+        0.192,
+        0.116
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3740284249e4ba63c1707ba851255765aa26207f28af9b1c01406018b8d71a94",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.421,
+        0.069,
+        0.566,
+        0.122
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1,
+      "offset_end": 1,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ab09497deeede95ce973d810d0a38d5c6747fe20c74d492e94a4415f5cb0901",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.448,
+        0.124,
+        0.538,
+        0.142
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 2,
+      "offset_end": 8,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9bad3d83d2637457e74067fa10eb696ed7ae0f6aecb1dafeecdc7a92c519db18",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.234,
+        0.157,
+        0.766,
+        0.204
+      ],
+      "raw_text": "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 9,
+      "offset_end": 92,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2a177e8665ad5743f418cf0658fdba2f3b35d52689f256e1f0aff16b6704c66",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "NOMOR : 2035/SK/BAN-PT/Ak/M/V/2023"
+      ],
+      "bbox": [
+        0.283,
+        0.218,
+        0.715,
+        0.234
+      ],
+      "raw_text": "NOMOR : 2035/SK/BAN-PT/Ak/M/V/2023",
+      "normalized_text": "NOMOR : 2035/SK/BAN-PT/Ak/M/V/2023",
+      "offset_start": 93,
+      "offset_end": 127,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "33adac1cb4073ab1f00ec94baa89f631e8b47e0aa60aa5feb82bae23c5956fbf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.447,
+        0.249,
+        0.551,
+        0.264
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 128,
+      "offset_end": 135,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "42cbe56691b6ed80d37d62c41759766e1005b4b2f7d87361ec0982e2a2899bde",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA"
+      ],
+      "bbox": [
+        0.113,
+        0.279,
+        0.885,
+        0.326
+      ],
+      "raw_text": "PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA",
+      "normalized_text": "PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA",
+      "offset_start": 136,
+      "offset_end": 278,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "53fac925a7d329b9f5fd165802fd0b56ef18987bd38a048b64461f3af93a0248",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.233,
+        0.34,
+        0.766,
+        0.372
+      ],
+      "raw_text": "DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 279,
+      "offset_end": 346,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f275379393e1d8606edb30d1ac620abe855d6b3a57fc8c28b5cb25d4f734408f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.116,
+        0.387,
+        0.238,
+        0.403
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 347,
+      "offset_end": 356,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "913854748e2c67b35936eb4ab6c5865180fb20478a0058ada30bb413b58f68bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.275,
+        0.387,
+        0.883,
+        0.445
+      ],
+      "raw_text": ": a. bahwa untuk mewujudkan kepastian dan keadilan hukum, maka perlu ditetapkan Status Peringkat Akreditasi Program Studi yang mengajukan permohonan akreditasi;",
+      "normalized_text": ": a. bahwa untuk mewujudkan kepastian dan keadilan hukum, maka perlu ditetapkan Status Peringkat Akreditasi Program Studi yang mengajukan permohonan akreditasi;",
+      "offset_start": 357,
+      "offset_end": 517,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "00fade1f6c0f8a0fff80c9b8784db8249f5e0a93a55e18e65e05bdb05ce4bd74",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.287,
+        0.448,
+        0.884,
+        0.55
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Keputusan Direktur Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi tentang Peringkat Akreditasi Program Studi Teknik Informatika dan Komputer pada program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya.",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Keputusan Direktur Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi tentang Peringkat Akreditasi Program Studi Teknik Informatika dan Komputer pada program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya.",
+      "offset_start": 518,
+      "offset_end": 834,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6f6f5acb8367851e184344a95d571ff266a66b504c04d0db956b1fb7bc6181c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.117,
+        0.571,
+        0.224,
+        0.587
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 835,
+      "offset_end": 844,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "136bdcdb1a9f0183dbea69b4b54661c56e146bb091a3fc9fb77cf71934a27854",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.57,
+        0.883,
+        0.629
+      ],
+      "raw_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 845,
+      "offset_end": 1024,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f2740ecb285644413164d06d862c78e272534e2de0364f6496f4128593d8aecf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.288,
+        0.632,
+        0.883,
+        0.69
+      ],
+      "raw_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 47);",
+      "normalized_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 47);",
+      "offset_start": 1025,
+      "offset_end": 1189,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "89531d66f8ed7875d22a99038d662b47de60126b1ee45701a1c9d2adf928b782",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.288,
+        0.693,
+        0.883,
+        0.751
+      ],
+      "raw_text": "3. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 49);",
+      "normalized_text": "3. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 49);",
+      "offset_start": 1190,
+      "offset_end": 1365,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "27ed8a8a16b0040e60d5b287c36060a432a85a60ec7258a95c0a95b0e71e4c2d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.288,
+        0.754,
+        0.883,
+        0.827
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "normalized_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "offset_start": 1366,
+      "offset_end": 1619,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0467d8a987dc31be7656018bfbbf215dc7f249688d795bc6b3c640c7679d4fe7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.288,
+        0.829,
+        0.883,
+        0.888
+      ],
+      "raw_text": "5. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 380/P/2021 Tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode 2021-2026;",
+      "normalized_text": "5. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 380/P/2021 Tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode 2021-2026;",
+      "offset_start": 1620,
+      "offset_end": 1815,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d013a50e742316d82095a5acbfa2b5c3d8d6d971fd64e3bbe6723524333b2141",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.287,
+        0.072,
+        0.883,
+        0.132
+      ],
+      "raw_text": "6. Peraturan Badan Akreditasi Nasional Perguruan Tinggi Nomor 1 Tahun 2022 tentang Mekanisme Akreditasi untuk Akreditasi yang Dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "6. Peraturan Badan Akreditasi Nasional Perguruan Tinggi Nomor 1 Tahun 2022 tentang Mekanisme Akreditasi untuk Akreditasi yang Dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1816,
+      "offset_end": 2000,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "321c04c786adc9cb4f6bead1975617e1daef3b9b827ac282a45ab84084c10adf",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.115,
+        0.151,
+        0.882,
+        0.197
+      ],
+      "raw_text": "Memperhatikan : 1. Ketentuan Pasal 4 Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "normalized_text": "Memperhatikan : 1. Ketentuan Pasal 4 Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "offset_start": 2001,
+      "offset_end": 2155,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "872924cf995caa65e70dc92d64fbccf2b6a2d6ebfce02044efa4824416a84011",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.287,
+        0.198,
+        0.883,
+        0.259
+      ],
+      "raw_text": "2. Keputusan Rapat Pleno Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Tanggal 30 Mei 2023 Tentang Penetapan Status Peringkat Akreditasi Program Studi dan/atau Perguruan Tinggi.",
+      "normalized_text": "2. Keputusan Rapat Pleno Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Tanggal 30 Mei 2023 Tentang Penetapan Status Peringkat Akreditasi Program Studi dan/atau Perguruan Tinggi.",
+      "offset_start": 2156,
+      "offset_end": 2346,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d9e85258e5c69227f3b4cf75b745ced77caafdeba509a1028e772b7e867c5dc4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.422,
+        0.272,
+        0.577,
+        0.287
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2347,
+      "offset_end": 2357,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7b02486822c632d8a006add6652911ae285c4e5c154c605a48b895707e6f9baa",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.115,
+        0.302,
+        0.884,
+        0.39
+      ],
+      "raw_text": "Menetapkan : KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA.",
+      "normalized_text": "Menetapkan : KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA.",
+      "offset_start": 2358,
+      "offset_end": 2600,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2c5cfdf1db011f3e7ad4d92ddca2cad4da8857f368ee066006f25ea37eac57e7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.115,
+        0.392,
+        0.884,
+        0.452
+      ],
+      "raw_text": "KESATU : Menetapkan peringkat akreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya dengan status peringkat akreditasi Baik Sekali dan Nilai 351.",
+      "normalized_text": "KESATU : Menetapkan peringkat akreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya dengan status peringkat akreditasi Baik Sekali dan Nilai 351.",
+      "offset_start": 2601,
+      "offset_end": 2825,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ef699b1f0720209188a16a807dbf71119b4cb1668727728d87577047aaa2b1a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.115,
+        0.454,
+        0.882,
+        0.499
+      ],
+      "raw_text": "KEDUA : Peringkat akreditasi Program Studi sebagaimana dimaksud dalam Diktum KESATU berlaku dari tanggal 30 Mei 2023 sampai dengan tanggal 30 Mei 2028.",
+      "normalized_text": "KEDUA : Peringkat akreditasi Program Studi sebagaimana dimaksud dalam Diktum KESATU berlaku dari tanggal 30 Mei 2023 sampai dengan tanggal 30 Mei 2028.",
+      "offset_start": 2826,
+      "offset_end": 2977,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da7c3340a46497a8ae5e87c9aa0cd3682571d135eee675558413b2045daa151b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.116,
+        0.5,
+        0.884,
+        0.603
+      ],
+      "raw_text": "KETIGA : Peringkat akreditasi Program Studi sebagaimana dimaksud dalam Diktum KESATU dapat dicabut sebelum masa berlakunya berakhir sebagaimana dimaksud dalam Diktum KEDUA, apabila Program Studi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya terbukti tidak memenuhi syarat peringkat akreditasi.",
+      "normalized_text": "KETIGA : Peringkat akreditasi Program Studi sebagaimana dimaksud dalam Diktum KESATU dapat dicabut sebelum masa berlakunya berakhir sebagaimana dimaksud dalam Diktum KEDUA, apabila Program Studi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya terbukti tidak memenuhi syarat peringkat akreditasi.",
+      "offset_start": 2978,
+      "offset_end": 3347,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7ab075e32b6e823a2484730944728733c21864083b11c0ee4ca60cbdc41c1dc0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEEMPAT"
+      ],
+      "bbox": [
+        0.118,
+        0.605,
+        0.222,
+        0.619
+      ],
+      "raw_text": "KEEMPAT",
+      "normalized_text": "KEEMPAT",
+      "offset_start": 3348,
+      "offset_end": 3355,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e20ecc6bd5620b3e5070ffcfb7ffe817b650bdf55751302de36ae6ef4ec22b45",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEEMPAT"
+      ],
+      "bbox": [
+        0.245,
+        0.605,
+        0.88,
+        0.706
+      ],
+      "raw_text": ": Pada saat Keputusan Badan Akreditasi Nasional ini mulai berlaku, Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 2763/SK/BAN-PT/Ak-PPJ/M/IV/2022 tentang Status Peringkat Akreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya, dicabut dan dinyatakan tidak berlaku.",
+      "normalized_text": ": Pada saat Keputusan Badan Akreditasi Nasional ini mulai berlaku, Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 2763/SK/BAN-PT/Ak-PPJ/M/IV/2022 tentang Status Peringkat Akreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya, Kota Surabaya, dicabut dan dinyatakan tidak berlaku.",
+      "offset_start": 3356,
+      "offset_end": 3710,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1659fb1fe0ca283026650a118cd1980bf303529019522873a2d2354e8de4d54b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.117,
+        0.709,
+        0.202,
+        0.724
+      ],
+      "raw_text": "KELIMA",
+      "normalized_text": "KELIMA",
+      "offset_start": 3711,
+      "offset_end": 3717,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7071434e7b705fda2d1c57cf5d2927a25a6d6f5614e5c2d1d8078051b992ed9c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.234,
+        0.709,
+        0.884,
+        0.739
+      ],
+      "raw_text": ": Keputusan Badan Akreditasi Nasional Perguruan Tinggi ini mulai berlaku pada tanggal 30 Mei 2023.",
+      "normalized_text": ": Keputusan Badan Akreditasi Nasional Perguruan Tinggi ini mulai berlaku pada tanggal 30 Mei 2023.",
+      "offset_start": 3718,
+      "offset_end": 3816,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8bd9919664e2ccc0b83486974f085d906dc51a6e16eaaa554517f1e4c4d3983c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.349,
+        0.755,
+        0.572,
+        0.772
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 3817,
+      "offset_end": 3838,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f10b1bb2546b2bfd3948094e0b14d4ac4b7af0d21a3a44f8debf5215507e452",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.349,
+        0.774,
+        0.61,
+        0.79
+      ],
+      "raw_text": "pada tanggal 30 Mei 2023",
+      "normalized_text": "pada tanggal 30 Mei 2023",
+      "offset_start": 3839,
+      "offset_end": 3863,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cc00ed69cbf0d08dc705503ad0d91d3f0549bac157d2d2db7f060beb7cae751c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.349,
+        0.791,
+        0.881,
+        0.826
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "offset_start": 3864,
+      "offset_end": 3932,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eaf2c2362cc967c879774baaab5dbe19faee7ec21f89afa3defb48db057b781e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "SURAT KEPUTUSAN DIREKTUR DEWAN EKSEKUTIF BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.351,
+        0.902,
+        0.618,
+        0.917
+      ],
+      "raw_text": "Prof. Ari Purbayanto, Ph.D.",
+      "normalized_text": "Prof. Ari Purbayanto, Ph.D.",
+      "offset_start": 3933,
+      "offset_end": 3960,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

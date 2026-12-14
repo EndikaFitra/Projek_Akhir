@@ -1,0 +1,2867 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-072",
+  "source_path": "data/documents_extracted/output_04_peraturan_direktur/gelar-ijazah.zip",
+  "source_sha256": "baedb4d3d26d0b94a0041ddd3d62a3860e1f4771cc46ea370c442c1cc47e4e49",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "a804ea3d27505e2dd7233703df8084137d2153ff2f4b8cb5a8959e26fa5e1649",
+      "member": "images/page_2_table_12.jpg",
+      "size": 138770,
+      "sha256": "bf4324fd2b45184936e63345693e194e9a84410dd424623c80c6e72419227d4e"
+    },
+    {
+      "id": "3bfe427bd772af685b4c3bebe243eb297a87e823953bc39bf950ab08c2f1c035",
+      "member": "images/page_2_table_3.jpg",
+      "size": 273236,
+      "sha256": "1c185de953083d6b0197c7827311a70b06b1589e2eb2ef1f6090ee47f47131e7"
+    },
+    {
+      "id": "42f7cb55f959afa33ef9d06a73dc263a9ddf1e084f9d0ef05969678fa08d9c97",
+      "member": "images/page_3_image_15.jpg",
+      "size": 72232,
+      "sha256": "8e504e5d0d725333ee0f4ffadcff2d7e25dc87bd0e687a1cdb465382b1c1f310"
+    },
+    {
+      "id": "918323cd082ea5ae0ed62a8895caef7390e50de540cb03c05161b8d3669db905",
+      "member": "images/page_3_table_0.jpg",
+      "size": 312676,
+      "sha256": "53ea614d0a971c1a8ef5bf6a4b0997f01e80a2e38739d559e3140a59ddeb4a82"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "3fdc7e531b39cde71cdd1562bd92cc37af936ef10e4591a5adc8cbeb82c3b7ee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.099,
+        0.033,
+        0.244,
+        0.126
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f7e58252c6005caf467c85eb0751487397c8406f37fa78a6d138fea0f71bcbb8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.3,
+        0.039,
+        0.871,
+        0.125
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo Surabaya 60111\nTelepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114\nLaman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo Surabaya 60111 Telepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114 Laman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 249,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ba4f1d52d156bae886e5b9c3995d51ddc244c56ba05b5e07a56d929ae121bb78",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.121,
+        0.141,
+        0.214,
+        0.155
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 250,
+      "offset_end": 257,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d2462b7bcfcb6ba1802c8400c85693cd23c22921c94a199485e80f0efcfffba8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.162,
+        0.169,
+        0.856,
+        0.242
+      ],
+      "raw_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 258,
+      "offset_end": 434,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23d1c96f9ddd4e3c7013c08993eb249c83a55175f3272bdf20bca2741c4f2643",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.223,
+        0.255,
+        0.795,
+        0.269
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 435,
+      "offset_end": 482,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6550d5bb2cf2c82af1368ab4ed5438922797841a37a5b2894282f4cd66613e0d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.111,
+        0.283,
+        0.226,
+        0.299
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 483,
+      "offset_end": 492,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9d691743f8c51d74c89bca367ace83609d1ceb1958a98b270eda39c857eb73e0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.249,
+        0.283,
+        0.906,
+        0.327
+      ],
+      "raw_text": ": a. bahwa mahasiswa yang telah menyelesaikan pendidikan akademik vokasi harus diberikan gelar sesuai dengan program studi yang diikutinya;",
+      "normalized_text": ": a. bahwa mahasiswa yang telah menyelesaikan pendidikan akademik vokasi harus diberikan gelar sesuai dengan program studi yang diikutinya;",
+      "offset_start": 493,
+      "offset_end": 632,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9d5c9c7d743fcb2c4c46439f9ff47ae323029aacf492cc661adb9ebade0291d1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.271,
+        0.326,
+        0.906,
+        0.369
+      ],
+      "raw_text": "b. bahwa penetapan gelar akademik vokasi oleh Direktur setelah mendapatkan pertimbangan senat PENS dengan memperhatikan peraturan perundang-undangan yang berlaku;",
+      "normalized_text": "b. bahwa penetapan gelar akademik vokasi oleh Direktur setelah mendapatkan pertimbangan senat PENS dengan memperhatikan peraturan perundang-undangan yang berlaku;",
+      "offset_start": 633,
+      "offset_end": 795,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c58b867ff419d3ddd668f254d019d0ef72a5e8fe03d3d6947d9ced0b8000b062",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.271,
+        0.369,
+        0.906,
+        0.413
+      ],
+      "raw_text": "c. bahwa sesuai huruf a dan huruf b tersebut diatas perlu diterbitkan Peraturan Direktur PENS tentang Gelar Akademik Vokasi Bagi Lulusan Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "c. bahwa sesuai huruf a dan huruf b tersebut diatas perlu diterbitkan Peraturan Direktur PENS tentang Gelar Akademik Vokasi Bagi Lulusan Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 796,
+      "offset_end": 972,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "14ee61c281a6fde3402a45dcecf6dc736bffb28bcd8015074556faaeab706181",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.109,
+        0.425,
+        0.212,
+        0.441
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 973,
+      "offset_end": 982,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d66a070a417b59d1a4ea2862059fb8a6883f69edb27795d72f712befac164fbc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.249,
+        0.424,
+        0.905,
+        0.453
+      ],
+      "raw_text": ": 1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "normalized_text": ": 1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "offset_start": 983,
+      "offset_end": 1057,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5be737dd4876d11f12934d5bb3d64aa52c6e82c48d495537c5ea474f3cf28c9b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.27,
+        0.453,
+        0.905,
+        0.481
+      ],
+      "raw_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 1058,
+      "offset_end": 1121,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9f1d32bb4fed40c53cee55937e52c934710139d0d25ce01a5b6c2a8e384a3655",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.27,
+        0.481,
+        0.906,
+        0.511
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan Dan Penyelenggaraan Pendidikan;",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan Dan Penyelenggaraan Pendidikan;",
+      "offset_start": 1122,
+      "offset_end": 1217,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25836c14aa3c505ab6d66f4c48d3ab4f79591cb630c09ccd78ef47cda657a2d5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.51,
+        0.905,
+        0.553
+      ],
+      "raw_text": "4. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "normalized_text": "4. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "offset_start": 1218,
+      "offset_end": 1337,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f253013c7ef9a95b8d9d838fff633130441bfdb9aa9565548fe45198931fafb6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.552,
+        0.905,
+        0.594
+      ],
+      "raw_text": "5. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standart Nasional Pendidikan Tinggi;",
+      "normalized_text": "5. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standart Nasional Pendidikan Tinggi;",
+      "offset_start": 1338,
+      "offset_end": 1463,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0415adf2401bda44824dcb3dcfa6e1e4f26cd1da120583187e5adb6721b070ed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.594,
+        0.905,
+        0.637
+      ],
+      "raw_text": "6. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 63 Tahun 2016 tentang Gelar Dan Tata Cara Penulisan Gelar Di Perguruan Tinggi;",
+      "normalized_text": "6. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 63 Tahun 2016 tentang Gelar Dan Tata Cara Penulisan Gelar Di Perguruan Tinggi;",
+      "offset_start": 1464,
+      "offset_end": 1609,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6302743dc533fdb0e8942e2e5b1a513909bdb63055d0579c2e5359ad39c95b34",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.637,
+        0.904,
+        0.694
+      ],
+      "raw_text": "7. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 59 Tahun 2018 tentang Ijazah, Sertifikat Kompetensi, Sertifikat Profesi, Gelar, Dan Tata Cara Penulisan Gelar di Perguruan Tinggi;",
+      "normalized_text": "7. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 59 Tahun 2018 tentang Ijazah, Sertifikat Kompetensi, Sertifikat Profesi, Gelar, Dan Tata Cara Penulisan Gelar di Perguruan Tinggi;",
+      "offset_start": 1610,
+      "offset_end": 1807,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9874492e957dd52f8cd0d24ff658196ad7f989cafe7d4d17ccd313c8bf0eda71",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.693,
+        0.904,
+        0.736
+      ],
+      "raw_text": "8. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 257 Tahun 2017 tentang Nama Program Studi Pada Perguruan Tinggi;",
+      "normalized_text": "8. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 257 Tahun 2017 tentang Nama Program Studi Pada Perguruan Tinggi;",
+      "offset_start": 1808,
+      "offset_end": 1939,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f9436cd6ffd571457cff08f90db480f21a04bd81e6d96d2d50d88814c9fe104",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.268,
+        0.736,
+        0.904,
+        0.764
+      ],
+      "raw_text": "9. Peraturan Direktur Politeknik Elektronika Negeri Surabaya Nomor 3856.01 Tahun 2018 tentang Peraturan Akademik;",
+      "normalized_text": "9. Peraturan Direktur Politeknik Elektronika Negeri Surabaya Nomor 3856.01 Tahun 2018 tentang Peraturan Akademik;",
+      "offset_start": 1940,
+      "offset_end": 2053,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ceef3a331f940e172aabd96a3703e6baf9dfdc299a3975b4910c8ac3c8e01ea",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.764,
+        0.904,
+        0.808
+      ],
+      "raw_text": "10. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "10. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 2054,
+      "offset_end": 2206,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5bf79cc9937b6d8635fbd83dd9c41fa654146c996d978a82b575047607409b9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.424,
+        0.82,
+        0.584,
+        0.835
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 2207,
+      "offset_end": 2219,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1691332a6938b9e58bc47f7f4e0efa58312ce9eafb0bea16891a95294548997e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.106,
+        0.849,
+        0.225,
+        0.865
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 2220,
+      "offset_end": 2230,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e7cd86f6a8fa3db126775aedfbfe1a2511a6b152b1d78140ddcd391f63b3f2e5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA."
+      ],
+      "bbox": [
+        0.246,
+        0.847,
+        0.902,
+        0.892
+      ],
+      "raw_text": ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA.",
+      "normalized_text": ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA.",
+      "offset_start": 2231,
+      "offset_end": 2384,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3237ee0a30355d9f31215b54c2adda795ddeb40c3d1c36c1377d7ab679b184c5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA."
+      ],
+      "bbox": [
+        0.812,
+        0.906,
+        0.872,
+        0.92
+      ],
+      "raw_text": "BAB I",
+      "normalized_text": "BAB I",
+      "offset_start": 2385,
+      "offset_end": 2390,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "87e5aa082f2b075230164b386b3b53bd73b46662d13df4086650efb7b1230c46",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0038/PL14/AK/2019 TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR AKADEMIK VOKASI BAGI LULUSAN TAHUN 2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA."
+      ],
+      "bbox": [
+        0.482,
+        0.016,
+        0.539,
+        0.025
+      ],
+      "raw_text": "DAD 1",
+      "normalized_text": "DAD 1",
+      "offset_start": 2391,
+      "offset_end": 2396,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "514a3ad8a856a50802ca2bea406eadc83d8fa4be1ac6ccd74cd4a0d3f8ab1e5c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KETENTUAN UMUM"
+      ],
+      "bbox": [
+        0.413,
+        0.025,
+        0.607,
+        0.04
+      ],
+      "raw_text": "KETENTUAN UMUM",
+      "normalized_text": "KETENTUAN UMUM",
+      "offset_start": 2397,
+      "offset_end": 2411,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "61942f3de9406c87ef2d1b17ec6554b2be3fe088d0fc29d0f1b0ba8dfcb1e2ae",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.471,
+        0.071,
+        0.548,
+        0.085
+      ],
+      "raw_text": "Pasal 1",
+      "normalized_text": "Pasal 1",
+      "offset_start": 2412,
+      "offset_end": 2419,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f4ff31d926b602b8249d11376c34a91bcb2b3562f1ba6cf19912a30640dbee3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.111,
+        0.101,
+        0.542,
+        0.117
+      ],
+      "raw_text": "Dalam peraturan ini yang dimaksud dengan :",
+      "normalized_text": "Dalam peraturan ini yang dimaksud dengan :",
+      "offset_start": 2420,
+      "offset_end": 2462,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "19d9263f81b40a10eb9b2c328bcf308dc1776357854cb40736d1230eeacebb43",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.111,
+        0.116,
+        0.909,
+        0.176
+      ],
+      "raw_text": "(1) Ijazah adalah dokumen yang diberikan kepada lulusan pendidikan vokasi sebagai pengakuan terhadap prestasi belajar dan/atau penyelesaian program studi terakreditasi yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "(1) Ijazah adalah dokumen yang diberikan kepada lulusan pendidikan vokasi sebagai pengakuan terhadap prestasi belajar dan/atau penyelesaian program studi terakreditasi yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 2463,
+      "offset_end": 2696,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f3f1f6875847b6a7d0ca1cb552af21220469edc693f053fc423c1c5e5b7adc37",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.111,
+        0.176,
+        0.908,
+        0.207
+      ],
+      "raw_text": "(2) Transkrip Akademik adalah kumpulan nilai mata kuliah kumulatif yang telah ditempuh;",
+      "normalized_text": "(2) Transkrip Akademik adalah kumpulan nilai mata kuliah kumulatif yang telah ditempuh;",
+      "offset_start": 2697,
+      "offset_end": 2784,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f44f3f1289e117d709b8ae0332922be12d9236e4bd40be5023f4de7ec415b997",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.111,
+        0.207,
+        0.908,
+        0.252
+      ],
+      "raw_text": "(3) Surat Keterangan Pendamping Ijazah (SKPI) adalah dokumen yang memuat informasi tentang pemenuhan kompetensi lulusan dalam suatu Program Pendidikan Tinggi",
+      "normalized_text": "(3) Surat Keterangan Pendamping Ijazah (SKPI) adalah dokumen yang memuat informasi tentang pemenuhan kompetensi lulusan dalam suatu Program Pendidikan Tinggi",
+      "offset_start": 2785,
+      "offset_end": 2942,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d5a773006913e2aa8a062c08acfd55aa8be743d291c83274bff832e62aa06c2d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.111,
+        0.252,
+        0.908,
+        0.299
+      ],
+      "raw_text": "(4) Penomoran Ijazah Nasional (PIN) adalah sistem penomoran ijazah yang diberlakukan secara nasional dengan menggunakan format penomoran tertentu dan dikeluarkan oleh Kementerian Riset, Teknologi, Dan Pendidikan Tinggi;",
+      "normalized_text": "(4) Penomoran Ijazah Nasional (PIN) adalah sistem penomoran ijazah yang diberlakukan secara nasional dengan menggunakan format penomoran tertentu dan dikeluarkan oleh Kementerian Riset, Teknologi, Dan Pendidikan Tinggi;",
+      "offset_start": 2943,
+      "offset_end": 3162,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "66741c2b4f67c9afb1df1027ba00b2ab8e7400373b98d4280de59ddfc5d6b5b1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.473,
+        0.327,
+        0.546,
+        0.342
+      ],
+      "raw_text": "Pasal 2",
+      "normalized_text": "Pasal 2",
+      "offset_start": 3163,
+      "offset_end": 3170,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6625f3a52776c8a40598e54a942e9111eae62833baf910ae26d5f8e6ebc8dea",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.11,
+        0.357,
+        0.762,
+        0.373
+      ],
+      "raw_text": "(1) Direktur adalah Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "(1) Direktur adalah Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 3171,
+      "offset_end": 3239,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d8b9bf979f41d1a291ac1496eb87ff2c696650b35034dce61145fa737e02f7e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.11,
+        0.373,
+        0.906,
+        0.404
+      ],
+      "raw_text": "(2) Wakil Direktur Bidang Akademik adalah pemimpin yang mengkoordinasikan pengelolaan sumberdaya dan penjaminan mutu Jurusan/Departemen;",
+      "normalized_text": "(2) Wakil Direktur Bidang Akademik adalah pemimpin yang mengkoordinasikan pengelolaan sumberdaya dan penjaminan mutu Jurusan/Departemen;",
+      "offset_start": 3240,
+      "offset_end": 3376,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "34ce24d21052373aeed73e7d3cc4e502a3aa3248d9b3ef2d9764f45b97e860c6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.111,
+        0.403,
+        0.908,
+        0.465
+      ],
+      "raw_text": "(3) Jurusan/Departemen adalah unsur pelaksana pendidikan akademik vokasi di Politeknik Elektronika Negeri Surabaya yang mengkoordinasikan dan melaksanakan kegiatan akademik dalam satu atau beberapa disiplin ilmu dan teknologi;",
+      "normalized_text": "(3) Jurusan/Departemen adalah unsur pelaksana pendidikan akademik vokasi di Politeknik Elektronika Negeri Surabaya yang mengkoordinasikan dan melaksanakan kegiatan akademik dalam satu atau beberapa disiplin ilmu dan teknologi;",
+      "offset_start": 3377,
+      "offset_end": 3603,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0b25873bd165c40bd65a96fa9ba44fa1b3ef7a187d6668e260e915b1e2fcb2b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "BAB II"
+      ],
+      "bbox": [
+        0.476,
+        0.493,
+        0.543,
+        0.508
+      ],
+      "raw_text": "BAB II",
+      "normalized_text": "BAB II",
+      "offset_start": 3604,
+      "offset_end": 3610,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7b66fbfe539ec6bd2bf39e0c3163d5536393115cf806b4a25722472c51503e5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "BAB II"
+      ],
+      "bbox": [
+        0.144,
+        0.507,
+        0.872,
+        0.524
+      ],
+      "raw_text": "JENIS GELAR, PENULISAN GELAR AKADEMIK VOKASI, DAN RUMPUN ILMU",
+      "normalized_text": "JENIS GELAR, PENULISAN GELAR AKADEMIK VOKASI, DAN RUMPUN ILMU",
+      "offset_start": 3611,
+      "offset_end": 3672,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b8e2f4d5e6377a758270ab09c4ca03317993d40d09b01e3a3e3172f0f1a98b9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.472,
+        0.538,
+        0.546,
+        0.554
+      ],
+      "raw_text": "Pasal 3",
+      "normalized_text": "Pasal 3",
+      "offset_start": 3673,
+      "offset_end": 3680,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b459c71d60b116a02d0251ef3257042b2a4b196779199f8ce1159d508b6dc11",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.11,
+        0.569,
+        0.908,
+        0.615
+      ],
+      "raw_text": "(1) Gelar Akademik Vokasi adalah sebutan yang diberikan kepada mahasiswa yang dinyatakan lulus setelah mengikuti program pendidikan vokasi pada Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "(1) Gelar Akademik Vokasi adalah sebutan yang diberikan kepada mahasiswa yang dinyatakan lulus setelah mengikuti program pendidikan vokasi pada Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 3681,
+      "offset_end": 3864,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6646f9e3260fc9e2bbc5f8797697204a65957b8d77053c19f5b838b9ab36cb47",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.11,
+        0.614,
+        0.907,
+        0.645
+      ],
+      "raw_text": "(2) Gelar dan penulisan Gelar untuk lulusan pendidikan akademik vokasi di Politeknik Elektronika Negeri Surabaya, adalah :",
+      "normalized_text": "(2) Gelar dan penulisan Gelar untuk lulusan pendidikan akademik vokasi di Politeknik Elektronika Negeri Surabaya, adalah :",
+      "offset_start": 3865,
+      "offset_end": 3987,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c218a811e9ba93ba4508d7e0fc003b0eb3aa8409ae19249c507e31d3c8eda8b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.144,
+        0.645,
+        0.909,
+        0.706
+      ],
+      "raw_text": "a. Magister Terapan, ditulis di belakang nama lulusan program Magister Terapan (S2), dengan mencantumkan huruf “M.Tr.” dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "a. Magister Terapan, ditulis di belakang nama lulusan program Magister Terapan (S2), dengan mencantumkan huruf “M.Tr.” dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 3988,
+      "offset_end": 4216,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aac20385abef33776597339a44ac5eaccd7cce578d7cc328578e8e7e12329973",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.144,
+        0.706,
+        0.908,
+        0.765
+      ],
+      "raw_text": "b. Sarjana Terapan, ditulis di belakang nama lulusan program Diploma IV dengan mencantumkan huruf \"S.Tr.\" dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "b. Sarjana Terapan, ditulis di belakang nama lulusan program Diploma IV dengan mencantumkan huruf \"S.Tr.\" dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 4217,
+      "offset_end": 4432,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ffbb5a73f2838c35194e8f049a5878f6cb09f86ab7a042107bc3a436e40a389",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.144,
+        0.765,
+        0.906,
+        0.812
+      ],
+      "raw_text": "c. Ahli Madya, ditulis di belakang nama lulusan program Diploma III, dengan mencantumkan huruf \"A.Md.\" dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "c. Ahli Madya, ditulis di belakang nama lulusan program Diploma III, dengan mencantumkan huruf \"A.Md.\" dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 4433,
+      "offset_end": 4645,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6f64ea0e58a002de8eb7e5b06c43a870d44a5b65861a4308cac07f6be2375a5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.145,
+        0.811,
+        0.906,
+        0.858
+      ],
+      "raw_text": "d. Ahli Muda, ditulis dibelakang nama lulusan program Diploma II, dengan mencantumkan huruf \"A.Ma.\" dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "d. Ahli Muda, ditulis dibelakang nama lulusan program Diploma II, dengan mencantumkan huruf \"A.Ma.\" dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 4646,
+      "offset_end": 4855,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "576b83236b7da921f6580583ebc61d8ac2f3585e46d05e6f0bf5f08cfa6f668d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.797,
+        0.871,
+        0.904,
+        0.885
+      ],
+      "raw_text": "Pasal 4 .....",
+      "normalized_text": "Pasal 4 .....",
+      "offset_start": 4856,
+      "offset_end": 4869,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55cb2effe5ef26ab0da02c1a6681799bc9fc324f2026c808495477f0710725f2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.121,
+        0.05,
+        0.214,
+        0.063
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 4870,
+      "offset_end": 4877,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9638f50d09db196ebb012f8c0d9760373ec720059378bc5ef5db86586bd6e32",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.475,
+        0.077,
+        0.547,
+        0.09
+      ],
+      "raw_text": "Pasal 4",
+      "normalized_text": "Pasal 4",
+      "offset_start": 4878,
+      "offset_end": 4885,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "add2c730448f74cf44a81e03a0f070cdc4277e81da41595acf165cc355c17e04",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.111,
+        0.103,
+        0.909,
+        0.136
+      ],
+      "raw_text": "Penulisan Gelar sesuai pasal 3, ayat (2), dalam Bahasa Indonesia dituliskan sesuai rumpun ilmu masing-masing program studi sebagai berikut :",
+      "normalized_text": "Penulisan Gelar sesuai pasal 3, ayat (2), dalam Bahasa Indonesia dituliskan sesuai rumpun ilmu masing-masing program studi sebagai berikut :",
+      "offset_start": 4886,
+      "offset_end": 5026,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7b8f17b72785aee17913ecd8314ab986572197032fdb812d4bb2f02bb9586582",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.114,
+        0.14,
+        0.908,
+        0.376
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">RUMPUN ILMU</td><td colspan=\"4\">PROGRAM</td></tr><tr><td>S2</td><td>D4</td><td>D3</td><td>D2</td></tr><tr><td>1</td><td>Teknik Elektro</td><td>M.Tr.T.</td><td></td><td></td><td></td></tr><tr><td>2</td><td>Teknik Informatika Dan Komputer</td><td>M.Tr.Kom.</td><td></td><td></td><td></td></tr><tr><td>3</td><td>Teknik Elektronika</td><td></td><td>S.Tr.T.</td><td>A.Md.T.</td><td>A.Ma.T.</td></tr><tr><td>4</td><td>Teknik Telekomunikasi</td><td></td><td>S.Tr.T.</td><td>A.Md.T.</td><td>A.Ma.T.</td></tr><tr><td>5</td><td>Teknik Elektro Industri</td><td></td><td>S.Tr.T.</td><td>A.Md.T.</td><td>A.Ma.T.</td></tr><tr><td>6</td><td>Teknik Informatika</td><td></td><td>S.Tr.Kom.</td><td>A.Md.Kom.</td><td>A.Ma.Kom.</td></tr><tr><td>7</td><td>Teknik Komputer</td><td></td><td>S.Tr.T.</td><td></td><td></td></tr><tr><td>8</td><td>Teknik Mekatronika</td><td></td><td>S.Tr.T.</td><td></td><td></td></tr><tr><td>9</td><td>Teknik Sistem Pembangkitan Energi</td><td></td><td>S.Tr.T.</td><td></td><td></td></tr><tr><td>10</td><td>Teknologi Multimedia Broadcasting</td><td></td><td></td><td>A.Md.Kom.</td><td>A.Ma.Kom.</td></tr><tr><td>11</td><td>Teknologi Game</td><td></td><td>S.Tr.Kom.</td><td></td><td></td></tr></table>",
+      "normalized_text": "NO RUMPUN ILMU PROGRAM S2 D4 D3 D2 1 Teknik Elektro M.Tr.T.    2 Teknik Informatika Dan Komputer M.Tr.Kom.    3 Teknik Elektronika  S.Tr.T. A.Md.T. A.Ma.T. 4 Teknik Telekomunikasi  S.Tr.T. A.Md.T. A.Ma.T. 5 Teknik Elektro Industri  S.Tr.T. A.Md.T. A.Ma.T. 6 Teknik Informatika  S.Tr.Kom. A.Md.Kom. A.Ma.Kom. 7 Teknik Komputer  S.Tr.T.   8 Teknik Mekatronika  S.Tr.T.   9 Teknik Sistem Pembangkitan Energi  S.Tr.T.   10 Teknologi Multimedia Broadcasting   A.Md.Kom. A.Ma.Kom. 11 Teknologi Game  S.Tr.Kom.  ",
+      "offset_start": 5027,
+      "offset_end": 5532,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUMPUN ILMU",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PROGRAM",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektro",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika Dan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Ma.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Ma.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Ma.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Ma.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Mekatronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sistem Pembangkitan Energi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Multimedia Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Ma.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Game",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">RUMPUN ILMU</td><td colspan=\"4\">PROGRAM</td></tr><tr><td>S2</td><td>D4</td><td>D3</td><td>D2</td></tr><tr><td>1</td><td>Teknik Elektro</td><td>M.Tr.T.</td><td></td><td></td><td></td></tr><tr><td>2</td><td>Teknik Informatika Dan Komputer</td><td>M.Tr.Kom.</td><td></td><td></td><td></td></tr><tr><td>3</td><td>Teknik Elektronika</td><td></td><td>S.Tr.T.</td><td>A.Md.T.</td><td>A.Ma.T.</td></tr><tr><td>4</td><td>Teknik Telekomunikasi</td><td></td><td>S.Tr.T.</td><td>A.Md.T.</td><td>A.Ma.T.</td></tr><tr><td>5</td><td>Teknik Elektro Industri</td><td></td><td>S.Tr.T.</td><td>A.Md.T.</td><td>A.Ma.T.</td></tr><tr><td>6</td><td>Teknik Informatika</td><td></td><td>S.Tr.Kom.</td><td>A.Md.Kom.</td><td>A.Ma.Kom.</td></tr><tr><td>7</td><td>Teknik Komputer</td><td></td><td>S.Tr.T.</td><td></td><td></td></tr><tr><td>8</td><td>Teknik Mekatronika</td><td></td><td>S.Tr.T.</td><td></td><td></td></tr><tr><td>9</td><td>Teknik Sistem Pembangkitan Energi</td><td></td><td>S.Tr.T.</td><td></td><td></td></tr><tr><td>10</td><td>Teknologi Multimedia Broadcasting</td><td></td><td></td><td>A.Md.Kom.</td><td>A.Ma.Kom.</td></tr><tr><td>11</td><td>Teknologi Game</td><td></td><td>S.Tr.Kom.</td><td></td><td></td></tr></table>"
+      },
+      "asset_refs": [
+        "3bfe427bd772af685b4c3bebe243eb297a87e823953bc39bf950ab08c2f1c035"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5335dc511f358af062b3b4c347f9491d5bc00cc3696a67a07ee24aa04a0d6b75",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.475,
+        0.403,
+        0.549,
+        0.417
+      ],
+      "raw_text": "Pasal 5",
+      "normalized_text": "Pasal 5",
+      "offset_start": 5533,
+      "offset_end": 5540,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "30468491a1c5cd9a3656a6bb8eab42b1c48a5c212da8b48beda1ee51c7ed19e7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.112,
+        0.43,
+        0.909,
+        0.46
+      ],
+      "raw_text": "(1) Gelar dan penulisan Gelar untuk lulusan pendidikan akademik vokasi dalam Bahasa Inggris di Politeknik Elektronika Negeri Surabaya, adalah :",
+      "normalized_text": "(1) Gelar dan penulisan Gelar untuk lulusan pendidikan akademik vokasi dalam Bahasa Inggris di Politeknik Elektronika Negeri Surabaya, adalah :",
+      "offset_start": 5541,
+      "offset_end": 5684,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9397b0eca5ec768d7285137de995ded2f4ea103d54919d9bf001d3c10e19d033",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.148,
+        0.458,
+        0.911,
+        0.516
+      ],
+      "raw_text": "a. Magister Terapan (S2), dituliskan “M.Tr.” (Master Of Engineering) di belakang nama lulusan dengan mencantumkan huruf dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "a. Magister Terapan (S2), dituliskan “M.Tr.” (Master Of Engineering) di belakang nama lulusan dengan mencantumkan huruf dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 5685,
+      "offset_end": 5914,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "721e946afa36bddc8dbeaae48105befca8166b3ebfb2fbb5d34c8f211f4db85d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.148,
+        0.515,
+        0.911,
+        0.573
+      ],
+      "raw_text": "b. Sarjana Terapan (D4), dituliskan “S.Tr.” (Bachelor Of Engineering) di belakang nama lulusan dengan mencantumkan huruf dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "b. Sarjana Terapan (D4), dituliskan “S.Tr.” (Bachelor Of Engineering) di belakang nama lulusan dengan mencantumkan huruf dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 5915,
+      "offset_end": 6145,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bae825507493a190541a7d8805544a8c2ea609540a775540818eb781af6cc1db",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.148,
+        0.571,
+        0.912,
+        0.628
+      ],
+      "raw_text": "c. Ahli Madya (D3), dituliskan “A.Md.” (Diploma Of Engineering) di belakang nama lulusan, dengan mencantumkan huruf dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "normalized_text": "c. Ahli Madya (D3), dituliskan “A.Md.” (Diploma Of Engineering) di belakang nama lulusan, dengan mencantumkan huruf dan diikuti dengan inisial pohon dalam rumpun ilmu pengetahuan dan teknologi atau inisial nama program studi;",
+      "offset_start": 6146,
+      "offset_end": 6371,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e4a6a49059fe42742dc9c7319634e274f76b7c483174659c7eb1dcec77c5069b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.114,
+        0.627,
+        0.911,
+        0.659
+      ],
+      "raw_text": "(2) Gelar dan penulisan Gelar dalam Bahasa Inggris tidak diberikan untuk lulusan pendidikan akademik vokasi Diploma Dua (D2)",
+      "normalized_text": "(2) Gelar dan penulisan Gelar dalam Bahasa Inggris tidak diberikan untuk lulusan pendidikan akademik vokasi Diploma Dua (D2)",
+      "offset_start": 6372,
+      "offset_end": 6496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb7babfc7ddd6f6a70149e58975c9ca8d6a0a67e65f2a4adae53bb1db8f34c73",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.476,
+        0.681,
+        0.55,
+        0.695
+      ],
+      "raw_text": "Pasal 6",
+      "normalized_text": "Pasal 6",
+      "offset_start": 6497,
+      "offset_end": 6504,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5c54c20e0b5beb63c03cb3f70ac396145de05caa14c08f177d3766dd7e67353",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.113,
+        0.707,
+        0.911,
+        0.74
+      ],
+      "raw_text": "Penulisan Gelar sesuai pasal 5, ayat (1), dalam Bahasa Inggris dituliskan sesuai rumpun ilmu masing-masing program studi sebagai berikut :",
+      "normalized_text": "Penulisan Gelar sesuai pasal 5, ayat (1), dalam Bahasa Inggris dituliskan sesuai rumpun ilmu masing-masing program studi sebagai berikut :",
+      "offset_start": 6505,
+      "offset_end": 6643,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "78a05f1f3e0d390037cd53d3aee5b0ea9270f3f4becadc4df08b9ab46787274b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.116,
+        0.745,
+        0.91,
+        0.899
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">RUMPUN ILMU</td><td colspan=\"3\">PROGRAM</td></tr><tr><td>S2</td><td>D4</td><td>D3</td></tr><tr><td>1</td><td>Electronical Engineering</td><td>M.Tr.T.(Master of Engineering)</td><td></td><td></td></tr><tr><td>2</td><td>Information Dan Computer Engineering</td><td>M.Tr.Kom.(Master of Science)</td><td></td><td></td></tr><tr><td>3</td><td>Electronics Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td>A.Md.T.(Diploma of Engineering)</td></tr></table>",
+      "normalized_text": "NO RUMPUN ILMU PROGRAM S2 D4 D3 1 Electronical Engineering M.Tr.T.(Master of Engineering)   2 Information Dan Computer Engineering M.Tr.Kom.(Master of Science)   3 Electronics Engineering  S.Tr.T.(Bachelor of Engineering) A.Md.T.(Diploma of Engineering)",
+      "offset_start": 6644,
+      "offset_end": 6897,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUMPUN ILMU",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PROGRAM",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Electronical Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.T.(Master of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Information Dan Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.Kom.(Master of Science)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Electronics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.(Diploma of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">RUMPUN ILMU</td><td colspan=\"3\">PROGRAM</td></tr><tr><td>S2</td><td>D4</td><td>D3</td></tr><tr><td>1</td><td>Electronical Engineering</td><td>M.Tr.T.(Master of Engineering)</td><td></td><td></td></tr><tr><td>2</td><td>Information Dan Computer Engineering</td><td>M.Tr.Kom.(Master of Science)</td><td></td><td></td></tr><tr><td>3</td><td>Electronics Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td>A.Md.T.(Diploma of Engineering)</td></tr></table>"
+      },
+      "asset_refs": [
+        "a804ea3d27505e2dd7233703df8084137d2153ff2f4b8cb5a8959e26fa5e1649"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5319dbe28658dd0ca573171ad031819120d61fe71069c7ef2aa8e072260c574f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.654,
+        0.912,
+        0.911,
+        0.926
+      ],
+      "raw_text": "4. Telecommunications .....",
+      "normalized_text": "4. Telecommunications .....",
+      "offset_start": 6898,
+      "offset_end": 6925,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e98c3c76b8484bcec9b202608e064f104649452e54280f110f846d85add96b1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.111,
+        0.014,
+        0.905,
+        0.394
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">RUMPUN ILMU</td><td colspan=\"3\">PROGRAM</td></tr><tr><td>S2</td><td>D4</td><td>D3</td></tr><tr><td>4</td><td>Telecommunications Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td>A.Md.T.(Diploma of Engineering)</td></tr><tr><td>5</td><td>Electrical Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td>A.Md.T.(Diploma of Engineering)</td></tr><tr><td>6</td><td>Information Engineering</td><td></td><td>S.Tr.Kom.(Bachelor of Engineering)</td><td>A.Md.Kom.(Diploma of Engineering)</td></tr><tr><td>7</td><td>Computer Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td></td></tr><tr><td>8</td><td>Mechatronics Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td></td></tr><tr><td>9</td><td>Power Plant Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td></td></tr><tr><td>10</td><td>Multimedia Engineering</td><td></td><td></td><td>A.Md.Kom.(Diploma of Engineering)</td></tr><tr><td>11</td><td>Game Engineering</td><td></td><td>S.Tr.Kom.(Bachelor of Engineering)</td><td></td></tr></table>",
+      "normalized_text": "NO RUMPUN ILMU PROGRAM S2 D4 D3 4 Telecommunications Engineering  S.Tr.T.(Bachelor of Engineering) A.Md.T.(Diploma of Engineering) 5 Electrical Engineering  S.Tr.T.(Bachelor of Engineering) A.Md.T.(Diploma of Engineering) 6 Information Engineering  S.Tr.Kom.(Bachelor of Engineering) A.Md.Kom.(Diploma of Engineering) 7 Computer Engineering  S.Tr.T.(Bachelor of Engineering)  8 Mechatronics Engineering  S.Tr.T.(Bachelor of Engineering)  9 Power Plant Engineering  S.Tr.T.(Bachelor of Engineering)  10 Multimedia Engineering   A.Md.Kom.(Diploma of Engineering) 11 Game Engineering  S.Tr.Kom.(Bachelor of Engineering) ",
+      "offset_start": 6926,
+      "offset_end": 7543,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUMPUN ILMU",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PROGRAM",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Telecommunications Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.(Diploma of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Electrical Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.(Diploma of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Information Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.(Diploma of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mechatronics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Power Plant Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Multimedia Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.(Diploma of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Game Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.(Bachelor of Engineering)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">RUMPUN ILMU</td><td colspan=\"3\">PROGRAM</td></tr><tr><td>S2</td><td>D4</td><td>D3</td></tr><tr><td>4</td><td>Telecommunications Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td>A.Md.T.(Diploma of Engineering)</td></tr><tr><td>5</td><td>Electrical Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td>A.Md.T.(Diploma of Engineering)</td></tr><tr><td>6</td><td>Information Engineering</td><td></td><td>S.Tr.Kom.(Bachelor of Engineering)</td><td>A.Md.Kom.(Diploma of Engineering)</td></tr><tr><td>7</td><td>Computer Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td></td></tr><tr><td>8</td><td>Mechatronics Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td></td></tr><tr><td>9</td><td>Power Plant Engineering</td><td></td><td>S.Tr.T.(Bachelor of Engineering)</td><td></td></tr><tr><td>10</td><td>Multimedia Engineering</td><td></td><td></td><td>A.Md.Kom.(Diploma of Engineering)</td></tr><tr><td>11</td><td>Game Engineering</td><td></td><td>S.Tr.Kom.(Bachelor of Engineering)</td><td></td></tr></table>"
+      },
+      "asset_refs": [
+        "918323cd082ea5ae0ed62a8895caef7390e50de540cb03c05161b8d3669db905"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "06d2c1f98d69a87f6cbc0e21ffdcbcc2e25275166cf5a3a73877537ba42a5ad8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.47,
+        0.409,
+        0.543,
+        0.424
+      ],
+      "raw_text": "Pasal 7",
+      "normalized_text": "Pasal 7",
+      "offset_start": 7544,
+      "offset_end": 7551,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d5984ab90ac4e57116fcd1d62c61807c25886996e0f2380a225aca582e2f794",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.108,
+        0.424,
+        0.904,
+        0.456
+      ],
+      "raw_text": "(1) Gelar diberikan kepada mahasiswa yang telah menyelesaikan semua persyaratan yang dibebankan dalam mengikuti suatu program studi dan dinyatakan lulus.",
+      "normalized_text": "(1) Gelar diberikan kepada mahasiswa yang telah menyelesaikan semua persyaratan yang dibebankan dalam mengikuti suatu program studi dan dinyatakan lulus.",
+      "offset_start": 7552,
+      "offset_end": 7705,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f600e9c9e69cd273d999c5f2d55a3a19a5b1831560ab9241ff3990f71aee8b9b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.107,
+        0.455,
+        0.904,
+        0.487
+      ],
+      "raw_text": "(2) Gelar sebagaimana dimaksud pada ayat (1) yang diperoleh dari Politeknik Elektronika Negeri Surabaya wajib menggunakan Bahasa Indonesia.",
+      "normalized_text": "(2) Gelar sebagaimana dimaksud pada ayat (1) yang diperoleh dari Politeknik Elektronika Negeri Surabaya wajib menggunakan Bahasa Indonesia.",
+      "offset_start": 7706,
+      "offset_end": 7845,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79df6c9523c8e9804ae675c12b47649f2f443ab6e02662f103bbee03e1116827",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.469,
+        0.5,
+        0.542,
+        0.515
+      ],
+      "raw_text": "Pasal 8",
+      "normalized_text": "Pasal 8",
+      "offset_start": 7846,
+      "offset_end": 7853,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e34e3252e4119720b9354bf44f847d47c4cee9a9fc89f21adc749137db23716f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.105,
+        0.514,
+        0.902,
+        0.547
+      ],
+      "raw_text": "Pada saat peraturan ini mulai berlaku, bahwa Gelar yang diberikan sebelum peraturan ini ditetapkan dinyatakan sah dan tetap berlaku.",
+      "normalized_text": "Pada saat peraturan ini mulai berlaku, bahwa Gelar yang diberikan sebelum peraturan ini ditetapkan dinyatakan sah dan tetap berlaku.",
+      "offset_start": 7854,
+      "offset_end": 7986,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e392fbd687aa5e356e889bd66bfe7f778a7988a86c28451a58de1cd86bd9664",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.468,
+        0.56,
+        0.541,
+        0.574
+      ],
+      "raw_text": "Pasal 9",
+      "normalized_text": "Pasal 9",
+      "offset_start": 7987,
+      "offset_end": 7994,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "681e686d023a69f95da4985da88a6a7ab35564839168bcb8908578940f77458a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.105,
+        0.574,
+        0.902,
+        0.606
+      ],
+      "raw_text": "Peraturan ini mulai berlaku pada tanggal ditetapkan agar setiap orang mengetahuinya,",
+      "normalized_text": "Peraturan ini mulai berlaku pada tanggal ditetapkan agar setiap orang mengetahuinya,",
+      "offset_start": 7995,
+      "offset_end": 8079,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "081f97a05120ad4583394d787de772cdcf2817f0bc832202ca47478cfe2bbff4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.374,
+        0.634,
+        0.601,
+        0.65
+      ],
+      "raw_text": "Ditetapkan di Surabaya",
+      "normalized_text": "Ditetapkan di Surabaya",
+      "offset_start": 8080,
+      "offset_end": 8102,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "096bfddf1ea5ae60b47dbc4d6d15008b46265cf9734f8f852e0366b1046b7c72",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.374,
+        0.65,
+        0.671,
+        0.665
+      ],
+      "raw_text": "Pada Tanggal 08 Februari 2019",
+      "normalized_text": "Pada Tanggal 08 Februari 2019",
+      "offset_start": 8103,
+      "offset_end": 8132,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c5e82958c08a652b0e46a8b893b033c03ffc8e10e6ac941fbdbdce1e76d48cb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.373,
+        0.664,
+        0.894,
+        0.68
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 8133,
+      "offset_end": 8180,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca5543825c8a765e03ac255ff8c379f53f333a671c2855df309fd4816c534443",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.372,
+        0.693,
+        0.409,
+        0.708
+      ],
+      "raw_text": "ttd.",
+      "normalized_text": "ttd.",
+      "offset_start": 8181,
+      "offset_end": 8185,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7aabbe6972dbeb31834594179b245c24571724c6f33079775e6dc9400f2b77a4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.372,
+        0.722,
+        0.513,
+        0.738
+      ],
+      "raw_text": "ZAINAL ARIEF",
+      "normalized_text": "ZAINAL ARIEF",
+      "offset_start": 8186,
+      "offset_end": 8198,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b42eb1c9042508d2451f66618fb0b058fbb0b130a066ee0ba20b5001a06e830",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.371,
+        0.738,
+        0.632,
+        0.754
+      ],
+      "raw_text": "NIP. 196701281990031002",
+      "normalized_text": "NIP. 196701281990031002",
+      "offset_start": 8199,
+      "offset_end": 8222,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d58308c3083c53026b812165cfc9ffab7be5b3dfc9d8ebea9b8a1c97795147cb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.104,
+        0.768,
+        0.404,
+        0.784
+      ],
+      "raw_text": "Salinan sesuai dengan aslinya :",
+      "normalized_text": "Salinan sesuai dengan aslinya :",
+      "offset_start": 8223,
+      "offset_end": 8254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "53738c7b35947c74b8ba6c2a1170a2fe9d63f99330f05c3a0327db58bc7953ef",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.122,
+        0.763,
+        0.363,
+        0.888
+      ],
+      "raw_text": "ENI EERISURBAYA\nala E\n0\nBANS\nR",
+      "normalized_text": "ENI EERISURBAYA ala E 0 BANS R",
+      "offset_start": 8255,
+      "offset_end": 8285,
+      "table": null,
+      "asset_refs": [
+        "42f7cb55f959afa33ef9d06a73dc263a9ddf1e084f9d0ef05969678fa08d9c97"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0bff0f1304f2f66f46a71df495160118926da4de985d4f33a658da8303487f84",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.103,
+        0.784,
+        0.591,
+        0.801
+      ],
+      "raw_text": "Kepala Baglen Akademik, Kemahasiswaan, Dan PSI",
+      "normalized_text": "Kepala Baglen Akademik, Kemahasiswaan, Dan PSI",
+      "offset_start": 8286,
+      "offset_end": 8332,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "760207daf38d8199a70a0abbd835a9c4eb684741ffd80f5eb086c69a7a337739",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.164,
+        0.824,
+        0.365,
+        0.838
+      ],
+      "raw_text": "A NO B AV",
+      "normalized_text": "A NO B AV",
+      "offset_start": 8333,
+      "offset_end": 8342,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a76aeff7d675100726dac0ccbf5663050b70838d8596b58489a24a66df13e6f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.102,
+        0.853,
+        0.452,
+        0.87
+      ],
+      "raw_text": "PINDHARWATI BANDIANNANINGSIH",
+      "normalized_text": "PINDHARWATI BANDIANNANINGSIH",
+      "offset_start": 8343,
+      "offset_end": 8371,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a0782adcd64a4b79bafd8275b2f5c0c479b8778eee91922435ead1e82cbe4989",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KETENTUAN UMUM",
+        "Pasal 9"
+      ],
+      "bbox": [
+        0.102,
+        0.87,
+        0.362,
+        0.887
+      ],
+      "raw_text": "NIP. 196701281989102001",
+      "normalized_text": "NIP. 196701281989102001",
+      "offset_start": 8372,
+      "offset_end": 8395,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

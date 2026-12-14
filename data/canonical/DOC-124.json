@@ -1,0 +1,1233 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-124",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-akreditasi_lam-teknik_str-pjj-teknik-telekomunikasi_21-april-2024-20-april-2029.zip",
+  "source_sha256": "2798c73c24c29556fc00a4c7459057804fb6af8177705db8c89bc8845c888d27",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "04057072720e61c6fb14b3cc22a8bb28857dd319562edc0a0383d1b03a1552ae",
+      "member": "images/page_1_image_10.jpg",
+      "size": 11738,
+      "sha256": "cb0b43e0b03692f6393948bb10b15da46e402fa8cd6fd5c3617ffbb3e53e9d51"
+    },
+    {
+      "id": "a97d7468bdd9075632e542619bc2cff1ce2505e7db280d42ffbc6825547e0472",
+      "member": "images/page_2_image_11.jpg",
+      "size": 65113,
+      "sha256": "00e09d5414a0cbf5ddbd85ac3e762fc44f98c8617ee1e3fe7ae8b04f866023ca"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "368a849d8d347daca719eb8a9dc2e8328c95e3da03472c74f438f218859d9e2b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.108,
+        0.02,
+        0.187,
+        0.099
+      ],
+      "raw_text": "PERSATUAN INSINYUR INDONESIA\nPII",
+      "normalized_text": "PERSATUAN INSINYUR INDONESIA PII",
+      "offset_start": 0,
+      "offset_end": 32,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e515588a52d5995f2103010cc0a6fc4b24996579424ff963b9b48fbde0f913e5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.196,
+        0.019,
+        0.515,
+        0.052
+      ],
+      "raw_text": "Persatuan Insinyur Indonesia  \nThe Institution of Engineers Indonesia",
+      "normalized_text": "Persatuan Insinyur Indonesia The Institution of Engineers Indonesia",
+      "offset_start": 33,
+      "offset_end": 100,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5647281aa5882815a3561bbdeb315143b365da8034250bb5516946c311fd028",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.195,
+        0.061,
+        0.577,
+        0.084
+      ],
+      "raw_text": "BADAN TETAP AKREDITASI PROGRAM KETEKNIKAN PERMANENT BODY FOR ENGINEERING PROGRAM ACCREDITATION",
+      "normalized_text": "BADAN TETAP AKREDITASI PROGRAM KETEKNIKAN PERMANENT BODY FOR ENGINEERING PROGRAM ACCREDITATION",
+      "offset_start": 101,
+      "offset_end": 195,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "69f15e8f2b93d4b09f810f818e5b1688a8dbd2838485a17d3b122f57ea2c4064",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.615,
+        0.018,
+        0.698,
+        0.079
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 196,
+      "offset_end": 196,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb3c8fb882b7447778650bf77ae327048a5ac23f530bd3b784315391784e3690",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.713,
+        0.018,
+        0.843,
+        0.082
+      ],
+      "raw_text": "LEMBAGA\nAKREDITASI\nMANDIRI\nPROGRAM STUDI\nKETEKNIKAN",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN",
+      "offset_start": 197,
+      "offset_end": 248,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "280e69a7212a0cc796981d68cfe6f7b63eb8ed40034de69352df63d504f540b7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.617,
+        0.085,
+        0.695,
+        0.098
+      ],
+      "raw_text": "LAM TEKNIK",
+      "normalized_text": "LAM TEKNIK",
+      "offset_start": 249,
+      "offset_end": 259,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25453a872fa517821b06561c3330de264394f91f6d764831d90ed0fcaa5dd304",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN"
+      ],
+      "bbox": [
+        0.423,
+        0.131,
+        0.529,
+        0.147
+      ],
+      "raw_text": "KEPUTUSAN",
+      "normalized_text": "KEPUTUSAN",
+      "offset_start": 260,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "01420d04f9f82aa6f2fc3851d5a4a217ddc6996dbe8cd2f2aaf9a1fdc732e1c6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0176/SK/LAM Teknik/VST/IV/2024"
+      ],
+      "bbox": [
+        0.221,
+        0.154,
+        0.731,
+        0.194
+      ],
+      "raw_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0176/SK/LAM Teknik/VST/IV/2024",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0176/SK/LAM Teknik/VST/IV/2024",
+      "offset_start": 270,
+      "offset_end": 359,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cd3c782748e8f3b0f36e848cd6f08006134f74b7e88b430831d3cddaf7002471",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.434,
+        0.202,
+        0.518,
+        0.217
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 360,
+      "offset_end": 367,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a289f9493269db8d0982ae0fc2c6dcdf4fc4a8692e76b3da108db5c37a96e0e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "AKREDITASI   PROGRAM STUDI PJJ TEKNIK TELEKOMUNIKASI   PADA PROGRAM SARJANA TERAPAN   POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA"
+      ],
+      "bbox": [
+        0.235,
+        0.232,
+        0.716,
+        0.303
+      ],
+      "raw_text": "AKREDITASI   PROGRAM STUDI PJJ TEKNIK TELEKOMUNIKASI   PADA PROGRAM SARJANA TERAPAN   POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "AKREDITASI PROGRAM STUDI PJJ TEKNIK TELEKOMUNIKASI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA",
+      "offset_start": 368,
+      "offset_end": 496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ff5b1076a48ddc5000396e32c5c2f8be4c4301e635e691f6cd04a460a15683e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN"
+      ],
+      "bbox": [
+        0.221,
+        0.313,
+        0.731,
+        0.329
+      ],
+      "raw_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN",
+      "offset_start": 497,
+      "offset_end": 548,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "74118de0aa05078aab2a3b60e826db6453e9eeff9391fc59fa8477b3b1d60630",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.108,
+        0.341,
+        0.2,
+        0.357
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 549,
+      "offset_end": 558,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0141672c1adebb86eb7f4ce32993aa88d6ca029e5c2285ba678a3006f74817b6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.315,
+        0.34,
+        0.846,
+        0.459
+      ],
+      "raw_text": ": bahwa untuk melaksanakan ketentuan Pasal 75 Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi, perlu menetapkan Keputusan Lembaga Akreditasi Mandiri Program Studi Keteknikan tentang Akreditasi Program Studi PJJ Teknik Telekomunikasi pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya.",
+      "normalized_text": ": bahwa untuk melaksanakan ketentuan Pasal 75 Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi, perlu menetapkan Keputusan Lembaga Akreditasi Mandiri Program Studi Keteknikan tentang Akreditasi Program Studi PJJ Teknik Telekomunikasi pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya.",
+      "offset_start": 559,
+      "offset_end": 967,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "19870fa110eb225147e07336ea95084613ab03a63eb16307b4ff38eaddc41372",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.108,
+        0.472,
+        0.192,
+        0.489
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 968,
+      "offset_end": 977,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b4ebb6c74c8ef018490942b7016682b5ebfe0cf5ba50f96d1ef2237a5ec2d25",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.316,
+        0.472,
+        0.846,
+        0.538
+      ],
+      "raw_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 978,
+      "offset_end": 1155,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f565f6f70fdaf689bda5d252ea51a26cad2e2f182a73c83cf9f452982be22333",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.338,
+        0.542,
+        0.846,
+        0.626
+      ],
+      "raw_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran, Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "normalized_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran, Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "offset_start": 1156,
+      "offset_end": 1410,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d0b3ee15028cba13232556bf5aade9fea89894e318671d711d8b4dc338857bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.339,
+        0.63,
+        0.845,
+        0.697
+      ],
+      "raw_text": "3. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2023 Nomor 638);",
+      "normalized_text": "3. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2023 Nomor 638);",
+      "offset_start": 1411,
+      "offset_end": 1615,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ddfe6410be9bccd27edcf6e650b787c44e185aa301254a195410973a22539f9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.339,
+        0.701,
+        0.846,
+        0.767
+      ],
+      "raw_text": "4. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 381/P/2023 tentang Pemberian Izin Lembaga Akreditasi Mandiri Teknik untuk Melaksanakan Akreditasi;",
+      "normalized_text": "4. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 381/P/2023 tentang Pemberian Izin Lembaga Akreditasi Mandiri Teknik untuk Melaksanakan Akreditasi;",
+      "offset_start": 1616,
+      "offset_end": 1805,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c2841062fb60cfc7e8bb0d30fc12b80dd5e96ec630544e68634b10dbd2b201be",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.339,
+        0.771,
+        0.845,
+        0.821
+      ],
+      "raw_text": "5. Peraturan BAN PT Nomor 9 Tahun 2020 tentang Kebijakan Pengalihan Akreditasi Program Studi dari Badan Akreditasi Nasional Perguruan Tinggi ke Lembaga Akreditasi Mandiri;",
+      "normalized_text": "5. Peraturan BAN PT Nomor 9 Tahun 2020 tentang Kebijakan Pengalihan Akreditasi Program Studi dari Badan Akreditasi Nasional Perguruan Tinggi ke Lembaga Akreditasi Mandiri;",
+      "offset_start": 1806,
+      "offset_end": 1977,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c8b715a42b1af1613a2e62e81657442489f9134e78a696b73439874cd61f59cb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.339,
+        0.825,
+        0.845,
+        0.859
+      ],
+      "raw_text": "6. Peraturan BAN PT Nomor 19 Tahun 2022 tentang Cakupan Akreditasi Program Studi Pada Lembaga Akreditasi Mandiri.",
+      "normalized_text": "6. Peraturan BAN PT Nomor 19 Tahun 2022 tentang Cakupan Akreditasi Program Studi Pada Lembaga Akreditasi Mandiri.",
+      "offset_start": 1978,
+      "offset_end": 2091,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e86a8c59da75047bda590df92424bb43a30b6b173a9e7e0807f559d85aca7f6f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.108,
+        0.142,
+        0.204,
+        0.158
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 2092,
+      "offset_end": 2102,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c64f92510b8725aaf23eba63c6c6290912395f56ae8d94d0bfecf496a9f657f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.108,
+        0.237,
+        0.193,
+        0.251
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 2103,
+      "offset_end": 2110,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f678f127bfe4c0612de5c58d5df94a421dfbc0d904942172cd6d40e5323b8ef",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.541,
+        0.109,
+        0.664,
+        0.124
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2111,
+      "offset_end": 2121,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "941fd321f104683bb7205a1d35f9c60ad3ecdb7826f0635a5075f326e6928fe9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.359,
+        0.141,
+        0.846,
+        0.224
+      ],
+      "raw_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN TENTANG AKREDITASI PROGRAM STUDI PJJ TEKNIK TELEKOMUNIKASI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA.",
+      "normalized_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN TENTANG AKREDITASI PROGRAM STUDI PJJ TEKNIK TELEKOMUNIKASI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA.",
+      "offset_start": 2122,
+      "offset_end": 2321,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0bb198f0a829cf37f4bf588729afa1401019e9d76ba743ccf67360f81631b372",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.359,
+        0.236,
+        0.846,
+        0.287
+      ],
+      "raw_text": "Menetapkan Peringkat Akreditasi Program Studi PJJ Teknik Telekomunikasi pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya,",
+      "normalized_text": "Menetapkan Peringkat Akreditasi Program Studi PJJ Teknik Telekomunikasi pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya,",
+      "offset_start": 2322,
+      "offset_end": 2472,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1b7966f5bb527fa827783f8774d6a9d1baa522214197055b787c88cbeddd83c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "Baik dengan Nilai 303"
+      ],
+      "bbox": [
+        0.516,
+        0.296,
+        0.691,
+        0.313
+      ],
+      "raw_text": "Baik dengan Nilai 303",
+      "normalized_text": "Baik dengan Nilai 303",
+      "offset_start": 2473,
+      "offset_end": 2494,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "760bd0571032342e3ced3cf4105d14b28806c552b90315cf48803521343949e7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.108,
+        0.329,
+        0.171,
+        0.344
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2495,
+      "offset_end": 2500,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "562348cb86985015e0dcbf28628e0b74f0d24343cc63cf9d6df2d2b6418583cf",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.361,
+        0.328,
+        0.845,
+        0.379
+      ],
+      "raw_text": "Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA berlaku mulai tanggal 21 April 2024 sampai dengan tanggal 20 April 2029",
+      "normalized_text": "Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA berlaku mulai tanggal 21 April 2024 sampai dengan tanggal 20 April 2029",
+      "offset_start": 2501,
+      "offset_end": 2649,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9cb9f3c1faea4ae080c470f0975bedfd5698ea26ec8f37fef3b5a454be0e46a5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.362,
+        0.427,
+        0.523,
+        0.443
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 2650,
+      "offset_end": 2671,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51d9f1c3f88fe8e5aacc0a3f929ef327bbc45581c205a4dcce414c244fe1aa82",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.362,
+        0.443,
+        0.563,
+        0.46
+      ],
+      "raw_text": "pada tanggal 21 April 2024",
+      "normalized_text": "pada tanggal 21 April 2024",
+      "offset_start": 2672,
+      "offset_end": 2698,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "01503441f42e891dee10fd2aa8a5c8722e3ee8c243a8b0f8d390afc5de5df922",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.566,
+        0.44,
+        0.641,
+        0.496
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 2699,
+      "offset_end": 2699,
+      "table": null,
+      "asset_refs": [
+        "04057072720e61c6fb14b3cc22a8bb28857dd319562edc0a0383d1b03a1552ae"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "24e8767ab8a7d632b1bb25d1ac68aca577dcc2f21ff74efd83eabef86eedfce2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.646,
+        0.441,
+        0.716,
+        0.454
+      ],
+      "raw_text": "LEMBAGA",
+      "normalized_text": "LEMBAGA",
+      "offset_start": 2700,
+      "offset_end": 2707,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b7863c01b4e8fcb4aa81a956fa1af7052497a0cfc9aeb013d184a4a725e5f6be",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.645,
+        0.452,
+        0.729,
+        0.465
+      ],
+      "raw_text": "AKREDITASI",
+      "normalized_text": "AKREDITASI",
+      "offset_start": 2708,
+      "offset_end": 2718,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ab870e989edd465c7ade92797bd1d7af0d7376b170fe2b495995ee624992ea10",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.645,
+        0.463,
+        0.708,
+        0.475
+      ],
+      "raw_text": "MANDIRI",
+      "normalized_text": "MANDIRI",
+      "offset_start": 2719,
+      "offset_end": 2726,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "630bc2761cbde083549ea256672c4a84d045d98f554f21fcef2ad11ec2630966",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.645,
+        0.474,
+        0.762,
+        0.487
+      ],
+      "raw_text": "PROGRAM STUDI",
+      "normalized_text": "PROGRAM STUDI",
+      "offset_start": 2727,
+      "offset_end": 2740,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b236e3a348c0a47723e94ecbd102752234b629010e3e16777ce5506a3e52f5f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.645,
+        0.486,
+        0.736,
+        0.497
+      ],
+      "raw_text": "KETEKNIKAN",
+      "normalized_text": "KETEKNIKAN",
+      "offset_start": 2741,
+      "offset_end": 2751,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fd380ab9656b4126ebb6785e66039a7543bd7c8c22f0bb4b3b7f86c807f4e01a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.362,
+        0.525,
+        0.8,
+        0.542
+      ],
+      "raw_text": "Prof. Dr.-Ing. Ir. Misri Gozan, M.Tech., IPU., ASEAN.Eng.",
+      "normalized_text": "Prof. Dr.-Ing. Ir. Misri Gozan, M.Tech., IPU., ASEAN.Eng.",
+      "offset_start": 2752,
+      "offset_end": 2809,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bbb13b6dfbad3da5005a5f3547e116ce07c49b7329672e6373137656755b78f6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.362,
+        0.542,
+        0.655,
+        0.558
+      ],
+      "raw_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "normalized_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "offset_start": 2810,
+      "offset_end": 2847,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "207e40c9c514f087746f124169dba8378ca45630afc5adcf28a77d1ce8805f02",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.113,
+        0.855,
+        0.224,
+        0.935
+      ],
+      "raw_text": "LAM TEKNIK",
+      "normalized_text": "LAM TEKNIK",
+      "offset_start": 2848,
+      "offset_end": 2858,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "284022aed5c4421ad2eec1bfd764beb05e28afe01760247247f68b4c01532d0f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.042,
+        0.815,
+        0.124,
+        0.932
+      ],
+      "raw_text": "LAM TEKNIK",
+      "normalized_text": "LAM TEKNIK",
+      "offset_start": 2859,
+      "offset_end": 2869,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "547c6de39acf9bf7341a47d944a1e88422c97bef934e494186ec9a309cc021e3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.491,
+        0.066,
+        0.534,
+        0.143
+      ],
+      "raw_text": "LAM TEKNIK",
+      "normalized_text": "LAM TEKNIK",
+      "offset_start": 2870,
+      "offset_end": 2880,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b40e70944208ab815b18456ec4e5485f60f58779f24815293d0fc544f54e1edc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.296,
+        0.158,
+        0.729,
+        0.226
+      ],
+      "raw_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN\nBADAN TETAP AKREDITASI PROGRAM KETEKNIKAN\nPERSATUAN INSINYUR INDONESIA",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN BADAN TETAP AKREDITASI PROGRAM KETEKNIKAN PERSATUAN INSINYUR INDONESIA",
+      "offset_start": 2881,
+      "offset_end": 3003,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1c11e0da55cbf592b5c62296bdaf4cbd590258f4a3704adc1289a684bfb21f0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.248,
+        0.267,
+        0.791,
+        0.328
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 3004,
+      "offset_end": 3025,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d5c6255e700511f41f99722718c2ffa02290313d7cb9b94d77855781fc49de47",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.174,
+        0.373,
+        0.839,
+        0.462
+      ],
+      "raw_text": "Berdasarkan Keputusan LAM Teknik No. 0176/SK/LAM Teknik/VST/IV/2024, menyatakan bahwa Program Studi PJJ Teknik Telekomunikasi pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya",
+      "normalized_text": "Berdasarkan Keputusan LAM Teknik No. 0176/SK/LAM Teknik/VST/IV/2024, menyatakan bahwa Program Studi PJJ Teknik Telekomunikasi pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya",
+      "offset_start": 3026,
+      "offset_end": 3229,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c49f8234a75e4ba2f1d60b6513e281fddfa1d9f68c4b5960d327d3145e50857e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.397,
+        0.476,
+        0.617,
+        0.508
+      ],
+      "raw_text": "terakreditasi dengan peringkat",
+      "normalized_text": "terakreditasi dengan peringkat",
+      "offset_start": 3230,
+      "offset_end": 3260,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6b5208c7a2d5dfe0689cd79fb879b73e29d9da6f8e844528c834dfcc8342abe",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "BAIK"
+      ],
+      "bbox": [
+        0.451,
+        0.541,
+        0.565,
+        0.599
+      ],
+      "raw_text": "BAIK",
+      "normalized_text": "BAIK",
+      "offset_start": 3261,
+      "offset_end": 3265,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "58d1221181a2b26b62afc510c245353fe8d86f15b393edcb38b2957bde68e2e0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "BAIK"
+      ],
+      "bbox": [
+        0.267,
+        0.628,
+        0.747,
+        0.662
+      ],
+      "raw_text": "Sertifikat ini berlaku mulai tanggal 21 April 2024 hingga 20 April 2029",
+      "normalized_text": "Sertifikat ini berlaku mulai tanggal 21 April 2024 hingga 20 April 2029",
+      "offset_start": 3266,
+      "offset_end": 3337,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b37785d932391457bdab84309809c094a91c9b6c51d56439714cbcb79c1bc3a3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "BAIK"
+      ],
+      "bbox": [
+        0.465,
+        0.682,
+        0.549,
+        0.713
+      ],
+      "raw_text": "Ditetapkan",
+      "normalized_text": "Ditetapkan",
+      "offset_start": 3338,
+      "offset_end": 3348,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c2e109a89e36f73148a6973a26e896b75d35875f18948a9d6980e5eae2876c6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "BAIK"
+      ],
+      "bbox": [
+        0.431,
+        0.721,
+        0.582,
+        0.751
+      ],
+      "raw_text": "Jakarta, 21 April 2024",
+      "normalized_text": "Jakarta, 21 April 2024",
+      "offset_start": 3349,
+      "offset_end": 3371,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "93358e806379a09295125cfa98c39503ef2ca7583c4c2ea2b1be38d8ba29b67b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "BAIK"
+      ],
+      "bbox": [
+        0.364,
+        0.763,
+        0.65,
+        0.792
+      ],
+      "raw_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "normalized_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "offset_start": 3372,
+      "offset_end": 3409,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1830d1a370e2248f8c30d3b0891cf2a06856df82dbab6638712be5cc64be5d30",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "BAIK"
+      ],
+      "bbox": [
+        0.345,
+        0.789,
+        0.705,
+        0.907
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3410,
+      "offset_end": 3410,
+      "table": null,
+      "asset_refs": [
+        "a97d7468bdd9075632e542619bc2cff1ce2505e7db280d42ffbc6825547e0472"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

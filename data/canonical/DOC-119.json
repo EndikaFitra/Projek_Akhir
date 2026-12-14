@@ -1,0 +1,1034 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-119",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sertifikat-dan-sk-ban-pt-prodi-elin-d4-12-januari-2021-s-d-12-januari-2026.zip",
+  "source_sha256": "8e1bbfab1203e31b1298add8ff03331017087c96ae825af2393f467366d51bb3",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "87ad0677666b604954249d7f765123caeeb744046f390aedc154f1c7dedc4120",
+      "member": "images/page_0_image_0.jpg",
+      "size": 27197,
+      "sha256": "bf65613cc45770e082d33837785afd3a69010a3cd1dde2843828bc0345aee929"
+    },
+    {
+      "id": "0f60967e078c2a5a48a50d5a6ae97a70d668e3ca359c874808303875ebaeba85",
+      "member": "images/page_0_image_10.jpg",
+      "size": 10939,
+      "sha256": "d65538434000ff7255b692a3d3ff5945af5939471fd3b58e9cfaaec493faf3d8"
+    },
+    {
+      "id": "8cede09f81d358d4797b6dd3cfae8b2e49d7ce84274bc0a8b846ad2c8d488748",
+      "member": "images/page_0_image_7.jpg",
+      "size": 23739,
+      "sha256": "7e571c4aeb0d6ca198db7ef39b3a05a465f282a19e7c65bad55d4306932afe6d"
+    },
+    {
+      "id": "60ba3d87e1be2bc79aa232e7fe9eed4646241492d1994124ac3db816f4f56ce3",
+      "member": "images/page_0_image_8.jpg",
+      "size": 24758,
+      "sha256": "cf6f23e81ee728f9a6e0a0d84555337b1c83498a7394e4d090c6378174268f1e"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b91d0da2d3376a42081ab6362085d0922a49bcd4d21df835e423dd9683108154",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.431,
+        0.091,
+        0.567,
+        0.219
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "87ad0677666b604954249d7f765123caeeb744046f390aedc154f1c7dedc4120"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "43dc20ef7a573d2eabfe7a9bffe7ad19e64523671706991474f2301d897c1f17",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.22,
+        0.54,
+        0.258
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25244aaf600d3b475444cc571770ab6ad6992fb7d9daf5c77a9ee8b642520853",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.263,
+        0.285,
+        0.735,
+        0.345
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 8,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0dac9321fb576eb8c637f5739a5262495fcd15ca29cb1111b70691bc70ec120",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.083,
+        0.365,
+        0.91,
+        0.467
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi berdasarkan Keputusan BAN-PT No. 417/SK/BAN-PT/Ak-PPJ/ST/I/2021, menyatakan bahwa Program Studi **Teknik Elektro Industri**, Pada Program Sarjana Terapan **Politeknik Elektronik Negeri Surabaya,**",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi berdasarkan Keputusan BAN-PT No. 417/SK/BAN-PT/Ak-PPJ/ST/I/2021, menyatakan bahwa Program Studi **Teknik Elektro Industri**, Pada Program Sarjana Terapan **Politeknik Elektronik Negeri Surabaya,**",
+      "offset_start": 30,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7feb897d28ab12b0b3407bdda9e68f8a30b02fedcd0a81b1f28279681c6b12a8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.41,
+        0.464,
+        0.582,
+        0.521
+      ],
+      "raw_text": "**Kota Surabaya** memenuhi syarat peringkat",
+      "normalized_text": "**Kota Surabaya** memenuhi syarat peringkat",
+      "offset_start": 270,
+      "offset_end": 313,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63bc6e5c06d702972d5747183441097f44cd19afda91dab7d8c04003721b13aa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.4,
+        0.535,
+        0.589,
+        0.585
+      ],
+      "raw_text": "Akreditasi A",
+      "normalized_text": "Akreditasi A",
+      "offset_start": 314,
+      "offset_end": 326,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c6ea4db575013b25b59cea5fb8afc2870e4c1fc24bf85f371d3e70a543532afd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.3,
+        0.599,
+        0.692,
+        0.652
+      ],
+      "raw_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 12 - Januari - 2021 sampai dengan 12 Januari 2026",
+      "normalized_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 12 - Januari - 2021 sampai dengan 12 Januari 2026",
+      "offset_start": 327,
+      "offset_end": 438,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da1f7873c94c53e2aab60257de0153f042347cc9b62cf0eaab2cae40c2fc765d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.163,
+        0.724,
+        0.243,
+        0.885
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 439,
+      "offset_end": 439,
+      "table": null,
+      "asset_refs": [
+        "8cede09f81d358d4797b6dd3cfae8b2e49d7ce84274bc0a8b846ad2c8d488748"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2692623f50d7d365db1d05a980e4fe1aacb1ea5c7f89b507d4196fa70c0f3d74",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.454,
+        0.719,
+        0.539,
+        0.84
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 440,
+      "offset_end": 440,
+      "table": null,
+      "asset_refs": [
+        "60ba3d87e1be2bc79aa232e7fe9eed4646241492d1994124ac3db816f4f56ce3"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0dba9c12fd53eb550d16cc6a0461efcc10e0e2fc05528a174dd691e7471d2d90",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.647,
+        0.706,
+        0.811,
+        0.734
+      ],
+      "raw_text": "Jakarta, 12 - Januari - 2021",
+      "normalized_text": "Jakarta, 12 - Januari - 2021",
+      "offset_start": 441,
+      "offset_end": 469,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "54da1c4e5ef85306f7ae8dbb7bc073fe46f497f191bc836e97063127417c04a6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.69,
+        0.738,
+        0.781,
+        0.812
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 470,
+      "offset_end": 470,
+      "table": null,
+      "asset_refs": [
+        "0f60967e078c2a5a48a50d5a6ae97a70d668e3ca359c874808303875ebaeba85"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac6b164309df5eaa6ed3e145ed8807f5afb9cca9d876aa71809252cef342f230",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.639,
+        0.813,
+        0.824,
+        0.866
+      ],
+      "raw_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "normalized_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "offset_start": 471,
+      "offset_end": 515,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7759237c2d8b6d0f1ca45c58728b44693f3c24cd0e0514b42df41176d1ec8d91",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.122,
+        0.074,
+        0.192,
+        0.116
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 516,
+      "offset_end": 516,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "81d91bb6824107965d4b61e8c616e426b67bef1a98c24730106b2c5a68c386ae",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.421,
+        0.069,
+        0.566,
+        0.122
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 517,
+      "offset_end": 517,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38abc63e6c951393a600c4469f57c1a464e4471ee086195c12792f2c5ffdb695",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.448,
+        0.124,
+        0.538,
+        0.142
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 518,
+      "offset_end": 524,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3130560dece93843de7ef3371092a328be94468f669baf10886cabcb1b7a3b22",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.234,
+        0.156,
+        0.765,
+        0.188
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 525,
+      "offset_end": 577,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a0679c418bc73979e2f6eaa182cd98bf64a78863d8564c164895becb819585cd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021"
+      ],
+      "bbox": [
+        0.267,
+        0.202,
+        0.73,
+        0.219
+      ],
+      "raw_text": "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+      "normalized_text": "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+      "offset_start": 578,
+      "offset_end": 616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63952086550f07fe78d4ccb77829a5240b2cda21e8dbd37b4fc71d85e242595f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.447,
+        0.233,
+        0.552,
+        0.249
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 617,
+      "offset_end": 624,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc466c4745580aa2df266e957b848ef38953bb467cc3b2d1dc4f2962ebb5b6b4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIK NEGERI SURABAYA, KOTA SURABAYA"
+      ],
+      "bbox": [
+        0.122,
+        0.264,
+        0.876,
+        0.311
+      ],
+      "raw_text": "AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIK NEGERI SURABAYA, KOTA SURABAYA",
+      "normalized_text": "AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIK NEGERI SURABAYA, KOTA SURABAYA",
+      "offset_start": 625,
+      "offset_end": 755,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ad05fd26acd2d3864489afc2553c57789fd30db24407b221f10b5a876a99cc76",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.233,
+        0.325,
+        0.766,
+        0.341
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 756,
+      "offset_end": 798,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5f6d443660c1364d45866f0f0d2bf3eb757eb76d4dbcebdb29dc0c59dbef9bb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Menimbang :"
+      ],
+      "bbox": [
+        0.118,
+        0.357,
+        0.248,
+        0.372
+      ],
+      "raw_text": "Menimbang :",
+      "normalized_text": "Menimbang :",
+      "offset_start": 799,
+      "offset_end": 810,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b6af73f704f4f087def2a7894f7f3d3eb5780625f91f8055ac3b9a3610bbc9f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Menimbang :"
+      ],
+      "bbox": [
+        0.269,
+        0.357,
+        0.884,
+        0.473
+      ],
+      "raw_text": "bahwa untuk melaksanakan ketentuan Pasal 6 Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi, perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronik Negeri Surabaya, Kota Surabaya.",
+      "normalized_text": "bahwa untuk melaksanakan ketentuan Pasal 6 Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi, perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronik Negeri Surabaya, Kota Surabaya.",
+      "offset_start": 811,
+      "offset_end": 1200,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee048e1f05a4bd6f27554d427ef4a3a92247056f7d695668d474c36618df9fdd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.117,
+        0.493,
+        0.224,
+        0.509
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1201,
+      "offset_end": 1210,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c35d5b7e8ea526855ef0c6bbad767edba5322c711753f8c064fd31882821c4af",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.237,
+        0.493,
+        0.883,
+        0.551
+      ],
+      "raw_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 1211,
+      "offset_end": 1390,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "04728497b5895831b99b544b624c8060687e5f060c980d0337a3e39618161761",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.248,
+        0.554,
+        0.882,
+        0.612
+      ],
+      "raw_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 47);",
+      "normalized_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 47);",
+      "offset_start": 1391,
+      "offset_end": 1574,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b335f60aba73937e191dc258cfacf3139f94bb6838b3fffd145434ecb6881662",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.249,
+        0.615,
+        0.882,
+        0.674
+      ],
+      "raw_text": "3. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 49);",
+      "normalized_text": "3. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 49);",
+      "offset_start": 1575,
+      "offset_end": 1769,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "129438c074e2222afaa250269cc25329a8541007f483a5382cb19bbdb4a39b38",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.249,
+        0.676,
+        0.883,
+        0.764
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "normalized_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "offset_start": 1770,
+      "offset_end": 2042,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55dc7fef3e41b2bd786228226b7ecd2deb2036b4e804593e29a23e7eaa7e264c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.249,
+        0.766,
+        0.884,
+        0.853
+      ],
+      "raw_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 284/M/KPT/2017 tentang Perubahan Atas Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 328/M/KPT/2016 Tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "normalized_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 284/M/KPT/2017 tentang Perubahan Atas Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 328/M/KPT/2016 Tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "offset_start": 2043,
+      "offset_end": 2325,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c378577e513297d1e74e9900f9d21d61080a717ecded174a7d4cb3eede7569d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.248,
+        0.072,
+        0.884,
+        0.175
+      ],
+      "raw_text": "6. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 321/M/KPT/2017 tentang Perubahan atas Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "normalized_text": "6. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 321/M/KPT/2017 tentang Perubahan atas Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi Nomor 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "offset_start": 2326,
+      "offset_end": 2682,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28012f6a99ce2992cf461eee1b4236aadb19a2b469eeb1ebca993e23d0efe23f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.421,
+        0.188,
+        0.578,
+        0.204
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2683,
+      "offset_end": 2693,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "053b443e2d73f5698602cb60ba87cdea1ae2248202ecd53708d45c86e6cc35a9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.118,
+        0.22,
+        0.242,
+        0.236
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 2694,
+      "offset_end": 2704,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fab70a4bc2e8afd425f38a2355054377d4e349a45b8a0fa393413fec7ccc530b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.117,
+        0.299,
+        0.222,
+        0.314
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 2705,
+      "offset_end": 2712,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9e6dbe765e34b793e790511ab69f897aa45198e624c6b9ec99662b4fc083fd69",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.244,
+        0.299,
+        0.882,
+        0.344
+      ],
+      "raw_text": ": Menetapkan Peringkat Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronik Negeri Surabaya, Kota Surabaya,",
+      "normalized_text": ": Menetapkan Peringkat Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronik Negeri Surabaya, Kota Surabaya,",
+      "offset_start": 2713,
+      "offset_end": 2867,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "45dbae1017c95364356702685e1f01aeef760810037ed3703f265c14d6a31fa0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "A dengan Nilai 369"
+      ],
+      "bbox": [
+        0.471,
+        0.347,
+        0.673,
+        0.362
+      ],
+      "raw_text": "A dengan Nilai 369",
+      "normalized_text": "A dengan Nilai 369",
+      "offset_start": 2868,
+      "offset_end": 2886,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c59fb6548cad157888074f801bc085afb015eb92bf6387453663582fd4aa5f9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "A dengan Nilai 369"
+      ],
+      "bbox": [
+        0.259,
+        0.364,
+        0.883,
+        0.437
+      ],
+      "raw_text": "sebagaimana ditetapkan dalam Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 0002/SK/BAN-PT/Akred/Dipl-IV/I/2016 tentang Nilai dan Peringkat Akreditasi Program Studi pada Program Sarjana Terapan, tanggal 11 Januari 2016",
+      "normalized_text": "sebagaimana ditetapkan dalam Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 0002/SK/BAN-PT/Akred/Dipl-IV/I/2016 tentang Nilai dan Peringkat Akreditasi Program Studi pada Program Sarjana Terapan, tanggal 11 Januari 2016",
+      "offset_start": 2887,
+      "offset_end": 3117,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "752ac87039bd8c83b1128562ce96c0dd2ee3beb535921c584444f3eef9427ce4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.118,
+        0.44,
+        0.196,
+        0.454
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 3118,
+      "offset_end": 3123,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dac6b7c0764274ec313f78a3088acda3481e20304261dde78635bc6cd81f118a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.243,
+        0.439,
+        0.882,
+        0.485
+      ],
+      "raw_text": ": Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA berlaku mulai tanggal 12 Januari 2021 sampai dengan tanggal 12 Januari 2026.",
+      "normalized_text": ": Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA berlaku mulai tanggal 12 Januari 2021 sampai dengan tanggal 12 Januari 2026.",
+      "offset_start": 3124,
+      "offset_end": 3279,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2b4b12f8b3bc8d8764004e8ae4a836e128b97eecdc7c483c8f1ed988b2fbd496",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.35,
+        0.5,
+        0.572,
+        0.517
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 3280,
+      "offset_end": 3301,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38e056235fa9917533e413bbaf3b1662e991acf7393215f8abf73cb18550230f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.35,
+        0.519,
+        0.649,
+        0.535
+      ],
+      "raw_text": "pada tanggal 12 Januari 2021",
+      "normalized_text": "pada tanggal 12 Januari 2021",
+      "offset_start": 3302,
+      "offset_end": 3330,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02fa2cba5190dab9f694a1e090da81d78c7da52dae8e407c1bc3a4c871f29bca",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.349,
+        0.537,
+        0.882,
+        0.553
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 3331,
+      "offset_end": 3373,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d9c050cf5aa294a7a5bcf9a44766d7e14da4c45405df97513d434f66cf5bb39",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.349,
+        0.555,
+        0.677,
+        0.572
+      ],
+      "raw_text": "DIREKTUR DEWAN EKSEKUTIF,",
+      "normalized_text": "DIREKTUR DEWAN EKSEKUTIF,",
+      "offset_start": 3374,
+      "offset_end": 3399,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fb1a6ce0e6eabd3409f98972a06bf28d90e8b8571e9eee8e14f9510d0081af77",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR : 417/SK/BAN-PT/Ak-PPJ/ST/I/2021",
+        "T. BASARUDDIN"
+      ],
+      "bbox": [
+        0.35,
+        0.646,
+        0.519,
+        0.662
+      ],
+      "raw_text": "T. BASARUDDIN",
+      "normalized_text": "T. BASARUDDIN",
+      "offset_start": 3400,
+      "offset_end": 3413,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

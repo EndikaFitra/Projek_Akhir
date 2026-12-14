@@ -1,0 +1,3179 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-090",
+  "source_path": "data/documents_extracted/output_04_peraturan_direktur/salinan_perdir_1_2019_tentang_distribusi-dana-kerjasama.zip",
+  "source_sha256": "b6f66092516d5d6bbac9cbe095762483e86182bcc097db430574ff358ff8650b",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "34e608e74f99dc94f7e3ea05be39be42d19cd35f6e257ff2a5e79150fa4f2d18",
+      "member": "images/page_5_image_16.jpg",
+      "size": 65445,
+      "sha256": "e9f3378f74f0bba10f4fd5a3371ecc13a6d4999cee216d8b19e6a267c444dc84"
+    },
+    {
+      "id": "68c60e1d5dacb63da4d7c8795838a24b5fd8d58c3aa4b786d802c6ec27735b53",
+      "member": "images/page_6_table_2.jpg",
+      "size": 601750,
+      "sha256": "8366c401e4f34ca85824f4d8d0898fa8673f05e7118519593627fcdcf62b59d7"
+    },
+    {
+      "id": "95f01458c3bbc6419aff12f4f9b19f97edc768259127ddd6f73cf86c7bfc2593",
+      "member": "images/page_7_table_1.jpg",
+      "size": 272360,
+      "sha256": "9c64f556d1692e826ec7ac2b38419accab59ca1547ac150933a8e250733e681b"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "c802350a6eb61c3b286b2c43a4db74ce498ae4b5711d3e0883af68ee9f8eeba9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.082,
+        0.025,
+        0.225,
+        0.118
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55cab19653ea04056c1053d63746832109cc72183c9acf44a723f3293441813f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.249,
+        0.039,
+        0.924,
+        0.119
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nKampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111\nTelepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114\nLaman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Kampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114 Laman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "763bf245eb04c4a86f306d4134a216920498761ced2d1a6a12683b530327bb21",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.122,
+        0.152,
+        0.215,
+        0.166
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 270,
+      "offset_end": 277,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d00089744e85bf0a23183b02a47e75bd6e84bce7789e4531474b868671fddd2b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.148,
+        0.179,
+        0.872,
+        0.195
+      ],
+      "raw_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 278,
+      "offset_end": 335,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d3bce5c894a1b9e5a4b2b2c1180fbfa92148798c0145b2e6d50226f688c157c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "NOMOR 1 TAHUN 2019"
+      ],
+      "bbox": [
+        0.392,
+        0.207,
+        0.628,
+        0.223
+      ],
+      "raw_text": "NOMOR 1 TAHUN 2019",
+      "normalized_text": "NOMOR 1 TAHUN 2019",
+      "offset_start": 336,
+      "offset_end": 354,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4daaca8a682b92d6fd2a4032a7ebaa4b28b142f4f69029cfe45bad1c880c2b81",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.458,
+        0.236,
+        0.561,
+        0.251
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 355,
+      "offset_end": 362,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38f8f59c21a281ade4e2ace7992f3e834375252d94ff8298924e7874372268c0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.128,
+        0.263,
+        0.891,
+        0.336
+      ],
+      "raw_text": "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 363,
+      "offset_end": 607,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ea1bed163b2ea0736144debca034d8c7ac05183582a111ebbc53a08f5d994bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+      ],
+      "bbox": [
+        0.289,
+        0.361,
+        0.732,
+        0.377
+      ],
+      "raw_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "normalized_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "offset_start": 608,
+      "offset_end": 641,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "37f6bcc665b2f05b6f880af4e1eb0f3a03e4ce0487c68af1cf4589ba64ae6531",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,"
+      ],
+      "bbox": [
+        0.21,
+        0.389,
+        0.811,
+        0.405
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 642,
+      "offset_end": 690,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f5713cc7d80de138ed8c5992b58d300b97d2195b593723f2117527691230b82d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.125,
+        0.432,
+        0.242,
+        0.449
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 691,
+      "offset_end": 700,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ef7346c9630b2016e95d1a6c48b6a9978dbcb5639ebc93e2da6f41186b78951d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.262,
+        0.432,
+        0.89,
+        0.574
+      ],
+      "raw_text": "a. bahwa dalam rangka penyelenggaraan kerjasama antara Politeknik Elektronika Negeri Surabaya (PENS) dengan lembaga/instansi lain, baik Pemerintah Pusat, Pemerintah Daerah, maupun industri dalam bidang pendidikan, penelitian, pengabdian kepada masyarakat, pelatihan/ sertifikasi, pemanfaatan kepakaran dan lain-lain;",
+      "normalized_text": "a. bahwa dalam rangka penyelenggaraan kerjasama antara Politeknik Elektronika Negeri Surabaya (PENS) dengan lembaga/instansi lain, baik Pemerintah Pusat, Pemerintah Daerah, maupun industri dalam bidang pendidikan, penelitian, pengabdian kepada masyarakat, pelatihan/ sertifikasi, pemanfaatan kepakaran dan lain-lain;",
+      "offset_start": 701,
+      "offset_end": 1017,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08a5eec00e8cfe366a7eda9999e30a334b09391802a5659fedbb9d52fa4844fb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.293,
+        0.579,
+        0.89,
+        0.616
+      ],
+      "raw_text": "b. bahwa diperlukan adanya mekanisme dan pengaturan dana operasional/kontribusi institusi;",
+      "normalized_text": "b. bahwa diperlukan adanya mekanisme dan pengaturan dana operasional/kontribusi institusi;",
+      "offset_start": 1018,
+      "offset_end": 1108,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4b2a98f8dec79b848441c78217ecf00197e490da27bd094386246decb8fe817d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.292,
+        0.62,
+        0.892,
+        0.785
+      ],
+      "raw_text": "c. bahwa berdasarkan pertimbangan sebagaimana dimaksud huruf a dan huruf b, perlu menetapkan Peraturan Direktur Tentang Distribusi Dana Kontribusi Institusi Hasil Kerjasama Pendidikan, Penelitian, Layanan Masyarakat, Pelatihan/ Sertifikasi, Uji/Pemeriksaan Laboratorium, Pemanfaatan Kepakaran, dan Pengembangan Produk Inovatif Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "c. bahwa berdasarkan pertimbangan sebagaimana dimaksud huruf a dan huruf b, perlu menetapkan Peraturan Direktur Tentang Distribusi Dana Kontribusi Institusi Hasil Kerjasama Pendidikan, Penelitian, Layanan Masyarakat, Pelatihan/ Sertifikasi, Uji/Pemeriksaan Laboratorium, Pemanfaatan Kepakaran, dan Pengembangan Produk Inovatif Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1109,
+      "offset_end": 1475,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "75cdd1ae0d9cc9cfe7777610a9a235ebf9e866b9a8965945abede1c49e6383fa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.551,
+        0.809,
+        0.872,
+        0.826
+      ],
+      "raw_text": "Mengingat................",
+      "normalized_text": "Mengingat................",
+      "offset_start": 1476,
+      "offset_end": 1501,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0c13ad949b9b3faed89c18e433be3c065aa95b79aa9cd816616c514aae0e066",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.058,
+        0.884,
+        0.254,
+        0.9
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 1502,
+      "offset_end": 1522,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eaf54f96d55c58fd944b18f0f0500e6b429bb8949fcab3bd7ed313292fa0be1d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.891,
+        0.88,
+        0.901,
+        0.891
+      ],
+      "raw_text": "1",
+      "normalized_text": "1",
+      "offset_start": 1523,
+      "offset_end": 1524,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "76392fcdf235af4355f5b63c7252283afc00f0438fd749c85ecedd2cf214611b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.127,
+        0.092,
+        0.233,
+        0.109
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1525,
+      "offset_end": 1534,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8bd95b90b22d4e6c7c80a4582fcfdb44283046f1d40abd5efd6c79f366ac0610",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.274,
+        0.091,
+        0.894,
+        0.172
+      ],
+      "raw_text": ": 1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 1535,
+      "offset_end": 1714,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee3b20d9f964b331562fb94212247a452743f16091c849bd4c3f3d8073dbe58f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.298,
+        0.176,
+        0.894,
+        0.256
+      ],
+      "raw_text": "2. Undang-Undang Nomor 9 Tahun 2018 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 6245);",
+      "normalized_text": "2. Undang-Undang Nomor 9 Tahun 2018 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 6245);",
+      "offset_start": 1715,
+      "offset_end": 1903,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec85e330485acc3ac1cfcd875d397b3128d4c23ec929815f8194e1450731c1a6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.299,
+        0.26,
+        0.894,
+        0.319
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 73 Tahun 1999 tentang Tata Cara Penggunaan Pendapatan Negara Bukan Pajak Yang Bersumber Dari Kegiatan Tertentu;",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 73 Tahun 1999 tentang Tata Cara Penggunaan Pendapatan Negara Bukan Pajak Yang Bersumber Dari Kegiatan Tertentu;",
+      "offset_start": 1904,
+      "offset_end": 2045,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "49e1c026288fe18def89ded88e42cc5641681ed44cfd6baefa10b61ab2925cb6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.298,
+        0.323,
+        0.895,
+        0.403
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 5 Tahun 2014 tentang Organisasi dan Tata Kerja Politeknik Elektronika Negeri Surabaya (Berita Negara Republik Indonesia Tahun 2014 Nomor 153);",
+      "normalized_text": "4. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 5 Tahun 2014 tentang Organisasi dan Tata Kerja Politeknik Elektronika Negeri Surabaya (Berita Negara Republik Indonesia Tahun 2014 Nomor 153);",
+      "offset_start": 2046,
+      "offset_end": 2241,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6127d3dce66798a790f5941d36adb5eac35b9ff38816ad71ce4c99d93f1ab2f8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.299,
+        0.407,
+        0.895,
+        0.487
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 94 Tahun 2014 tentang Statuta Politeknik Elektronika Negeri Surabaya (Berita Negara Republik Indonesia Tahun 2014 Nomor 1339;",
+      "normalized_text": "5. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 94 Tahun 2014 tentang Statuta Politeknik Elektronika Negeri Surabaya (Berita Negara Republik Indonesia Tahun 2014 Nomor 1339;",
+      "offset_start": 2242,
+      "offset_end": 2420,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4e0cc44749c298e7f10ae02b7ec6fb5177da5879c0dc7d17b8585f9249155df7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.438,
+        0.511,
+        0.593,
+        0.527
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2421,
+      "offset_end": 2431,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a1de52037c08f6daf86383ae00b7542b61deebc50e14df73f6ea081bacd060e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.142,
+        0.532,
+        0.906,
+        0.619
+      ],
+      "raw_text": "Menetapkan : DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "Menetapkan : DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 2432,
+      "offset_end": 2689,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a981bded6622722e07256842240a09142391dc91a84c46a70bfbfab73bc6d387",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.478,
+        0.637,
+        0.554,
+        0.654
+      ],
+      "raw_text": "Pasal 1",
+      "normalized_text": "Pasal 1",
+      "offset_start": 2690,
+      "offset_end": 2697,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "19ef145220c83d7cf197c56fc23d47c5adc19c344b28838755d43cfa720d93f8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.158,
+        0.68,
+        0.907,
+        0.74
+      ],
+      "raw_text": "(1) Seluruh unit kerja di Politeknik Elektronika Negeri Surabaya, departemen, pusat, Unit Pelaksana Teknis (UPT), dan unit penunjang lainnya dapat melakukan kerjasama dengan pihak lain.",
+      "normalized_text": "(1) Seluruh unit kerja di Politeknik Elektronika Negeri Surabaya, departemen, pusat, Unit Pelaksana Teknis (UPT), dan unit penunjang lainnya dapat melakukan kerjasama dengan pihak lain.",
+      "offset_start": 2698,
+      "offset_end": 2883,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "95281a1d010b96e50bd8bacf559ed7dfd2c5eb3c3cb23beee3b9fd6dec567098",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.158,
+        0.743,
+        0.908,
+        0.824
+      ],
+      "raw_text": "(2) Pihak lain yang dapat bekerjasama dengan Politeknik Elektronika Negeri Surabaya meliputi lembaga pemerintah, Badan Usaha Milik Negara, industri, perguruan tinggi, lembaga riset, perseorangan, baik dalam negeri maupun luar negeri.",
+      "normalized_text": "(2) Pihak lain yang dapat bekerjasama dengan Politeknik Elektronika Negeri Surabaya meliputi lembaga pemerintah, Badan Usaha Milik Negara, industri, perguruan tinggi, lembaga riset, perseorangan, baik dalam negeri maupun luar negeri.",
+      "offset_start": 2884,
+      "offset_end": 3117,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eb7f7d36bb8715243d1d68ed6b0894a15996285aca90d61484f136f0e7904e3c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.648,
+        0.827,
+        0.896,
+        0.844
+      ],
+      "raw_text": "(3)....",
+      "normalized_text": "(3)....",
+      "offset_start": 3118,
+      "offset_end": 3125,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dfd6cd3b5ce5b64cd9e91a82c7225d26ccb694a7db2d13081eb42b794fcb4f0b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.893,
+        0.876,
+        0.906,
+        0.888
+      ],
+      "raw_text": "2",
+      "normalized_text": "2",
+      "offset_start": 3126,
+      "offset_end": 3127,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e04386b549fdab77935b74ae0504174c3a77170d1469b93776070ec794a6380c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.154,
+        0.05,
+        0.904,
+        0.174
+      ],
+      "raw_text": "(3) Kerjasama Politeknik Elektronika Negeri Surabaya dengan pihak lain mencakup kegiatan: penelitian/pengkajian, riset pengembangan, layanan kepada masyarakat, pelatihan, sertifikasi/uji kompetensi, uji/pemeriksaan di laboratorium/studio/bengkel, konsultasi, penjualan produk inovatif/jasa, peminjaman fasilitas, dan bantuan sumber daya manusia sebagai pengajar, tenaga ahli maupun konsultan.",
+      "normalized_text": "(3) Kerjasama Politeknik Elektronika Negeri Surabaya dengan pihak lain mencakup kegiatan: penelitian/pengkajian, riset pengembangan, layanan kepada masyarakat, pelatihan, sertifikasi/uji kompetensi, uji/pemeriksaan di laboratorium/studio/bengkel, konsultasi, penjualan produk inovatif/jasa, peminjaman fasilitas, dan bantuan sumber daya manusia sebagai pengajar, tenaga ahli maupun konsultan.",
+      "offset_start": 3128,
+      "offset_end": 3520,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20d7593b11b232ef7c9d28910bcf602ff26ce372810d206231a555fa71154f2b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.154,
+        0.177,
+        0.904,
+        0.237
+      ],
+      "raw_text": "(4) Seluruh unit kerja di Politeknik Elektronika Negeri Surabaya, departemen, pusat, Unit Pelaksana Teknis (UPT), dan unit penunjang lainnya dapat melakukan kerjasama dengan pihak lain.",
+      "normalized_text": "(4) Seluruh unit kerja di Politeknik Elektronika Negeri Surabaya, departemen, pusat, Unit Pelaksana Teknis (UPT), dan unit penunjang lainnya dapat melakukan kerjasama dengan pihak lain.",
+      "offset_start": 3521,
+      "offset_end": 3706,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c171f8f234134e05161a84906333bbfc6778a80a26c467567a4b52d67cb08b18",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.474,
+        0.255,
+        0.552,
+        0.27
+      ],
+      "raw_text": "Pasal 2",
+      "normalized_text": "Pasal 2",
+      "offset_start": 3707,
+      "offset_end": 3714,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5e2044b0580cbf489466a9ad8bbb2541a682efaaefe86ac9d34cb1088f26213",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.152,
+        0.282,
+        0.902,
+        0.32
+      ],
+      "raw_text": "(1) Sumber kerjasama dapat diinisiasi oleh perseorangan (dosen/tenaga kependidikan), unit kerja, maupun institusi.",
+      "normalized_text": "(1) Sumber kerjasama dapat diinisiasi oleh perseorangan (dosen/tenaga kependidikan), unit kerja, maupun institusi.",
+      "offset_start": 3715,
+      "offset_end": 3829,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9c193ebe5637215ee1e9389a517f894a543811b1c79b3386e5cc18ed09ef0efe",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.152,
+        0.324,
+        0.902,
+        0.362
+      ],
+      "raw_text": "(2) Departemen, Pusat, UPT, unit penunjang lainnya dapat menerima tawaran kerjasama dari pihak lain.",
+      "normalized_text": "(2) Departemen, Pusat, UPT, unit penunjang lainnya dapat menerima tawaran kerjasama dari pihak lain.",
+      "offset_start": 3830,
+      "offset_end": 3930,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9f4ef71533313fa692d064450c2e5037bf485b77f9bd5daebcae5f9a15395115",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.474,
+        0.388,
+        0.551,
+        0.403
+      ],
+      "raw_text": "Pasal 3",
+      "normalized_text": "Pasal 3",
+      "offset_start": 3931,
+      "offset_end": 3938,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1f719645c4d5802c4feee429c5a39e63e0f10a9f503d2a2b33a7d7117e42f05",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.152,
+        0.416,
+        0.901,
+        0.453
+      ],
+      "raw_text": "(1) Kerjasama yang terjalin oleh unit/perseorangan yang menggunakan nama institusi harus dengan persetujuan Direktur.",
+      "normalized_text": "(1) Kerjasama yang terjalin oleh unit/perseorangan yang menggunakan nama institusi harus dengan persetujuan Direktur.",
+      "offset_start": 3939,
+      "offset_end": 4056,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc38d5a9c9961147bd952f099a760fc87e66a79586afcc0aeadfba2a3dc5428b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.152,
+        0.457,
+        0.903,
+        0.516
+      ],
+      "raw_text": "(2) Penandatanganan nota kesepahaman atau Memorandum of Understanding (MoU) dilakukan oleh Direktur dengan pimpinan pihak lain yang akan mengadakan kerjasama.",
+      "normalized_text": "(2) Penandatanganan nota kesepahaman atau Memorandum of Understanding (MoU) dilakukan oleh Direktur dengan pimpinan pihak lain yang akan mengadakan kerjasama.",
+      "offset_start": 4057,
+      "offset_end": 4215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a02934f6bcc072559e6eedaa822f79316ecec35e7cf9c3f2103f3a4aceff3ec2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.152,
+        0.52,
+        0.902,
+        0.578
+      ],
+      "raw_text": "(3) Penandatangan kerjasama atau Memorandum of Agreement (MoA) dapat dilakukan oleh unit-unit yang terkait sebagai pengelola yang ditunjuk oleh Direktur .",
+      "normalized_text": "(3) Penandatangan kerjasama atau Memorandum of Agreement (MoA) dapat dilakukan oleh unit-unit yang terkait sebagai pengelola yang ditunjuk oleh Direktur .",
+      "offset_start": 4216,
+      "offset_end": 4370,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c676d9e1ab33b7547a7be4c14c19f98814c7ad042a855189fd794a65d59ca0ae",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.151,
+        0.583,
+        0.901,
+        0.621
+      ],
+      "raw_text": "(4) Mekanisme dan format Nota Kesepahaman dan Perjanjian Kerjasama sesuai dengan peraturan yang berlaku.",
+      "normalized_text": "(4) Mekanisme dan format Nota Kesepahaman dan Perjanjian Kerjasama sesuai dengan peraturan yang berlaku.",
+      "offset_start": 4371,
+      "offset_end": 4475,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7b96811af5d469df768133106740f6e851f57c4511c3860ef882c4616a4c38f9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.472,
+        0.65,
+        0.549,
+        0.664
+      ],
+      "raw_text": "Pasal 4",
+      "normalized_text": "Pasal 4",
+      "offset_start": 4476,
+      "offset_end": 4483,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5bb16655b23bca5e0874c254981265b5e7bfc1240c8d3cb27d05b4a91e07d8b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.151,
+        0.677,
+        0.901,
+        0.716
+      ],
+      "raw_text": "(1) Seluruh kontrak/perjanjian kerjasama Politeknik Elektronika Negeri Surabaya dengan pihak lain menggunakan rekening resmi institusi.",
+      "normalized_text": "(1) Seluruh kontrak/perjanjian kerjasama Politeknik Elektronika Negeri Surabaya dengan pihak lain menggunakan rekening resmi institusi.",
+      "offset_start": 4484,
+      "offset_end": 4619,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1284435bed2c366f6aa68de6828a538f2cd966daa2b5a4a1cdf7105160d394e7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.151,
+        0.719,
+        0.901,
+        0.758
+      ],
+      "raw_text": "(2) Pendapatan dari dana hasil kerjasama harus dicatat dan masuk dalam pendapatan negara bukan pajak (PNBP).",
+      "normalized_text": "(2) Pendapatan dari dana hasil kerjasama harus dicatat dan masuk dalam pendapatan negara bukan pajak (PNBP).",
+      "offset_start": 4620,
+      "offset_end": 4728,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "255a1dbc38227ba0450715849a0fa81bc9d8094944cf16f208724551067a2c35",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.151,
+        0.761,
+        0.901,
+        0.821
+      ],
+      "raw_text": "(3) Pendapatan dari dana hasil kerjasama penelitian/pengkajian dan layanan masyarakat, pelatihan, sertifikasi/uji kompetensi, dan uji/pemeriksaan laboratorium disetor ke rekening institusi.",
+      "normalized_text": "(3) Pendapatan dari dana hasil kerjasama penelitian/pengkajian dan layanan masyarakat, pelatihan, sertifikasi/uji kompetensi, dan uji/pemeriksaan laboratorium disetor ke rekening institusi.",
+      "offset_start": 4729,
+      "offset_end": 4918,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "19b29d91a3979f4e9dbb7522684d981037f60336b0f5505b52c8b3f7222601f8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.681,
+        0.826,
+        0.895,
+        0.843
+      ],
+      "raw_text": "(4)....",
+      "normalized_text": "(4)....",
+      "offset_start": 4919,
+      "offset_end": 4926,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b7a3e6e00141e24bc32a548335f04ab233916ca80d0a7665c7e1d9edf1b6b35e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.885,
+        0.88,
+        0.899,
+        0.891
+      ],
+      "raw_text": "3",
+      "normalized_text": "3",
+      "offset_start": 4927,
+      "offset_end": 4928,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a67b9c16a04a4715dd054e4979fd46bb80ff19576dec75592f083600ad1571fd",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.154,
+        0.049,
+        0.905,
+        0.129
+      ],
+      "raw_text": "(4) Dana program Kemenristekdikti yang diselenggarakan oleh PENS dengan anggaran yang bersumber dari DIPA Kemenristekdikti masuk ke rekening bendahara pembantu untuk digunakan dalam pelaksanaan program yang dimaksud.",
+      "normalized_text": "(4) Dana program Kemenristekdikti yang diselenggarakan oleh PENS dengan anggaran yang bersumber dari DIPA Kemenristekdikti masuk ke rekening bendahara pembantu untuk digunakan dalam pelaksanaan program yang dimaksud.",
+      "offset_start": 4929,
+      "offset_end": 5145,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "946aa023893425aca197375e3038a6728253df5fbb015c6f6c80c9fd6ac73d4b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.155,
+        0.133,
+        0.905,
+        0.192
+      ],
+      "raw_text": "(5) Sisa operasional program yang dimaksud pada ayat (4) disetor ke Kemenristekdikti dan PENS wajib menyusun laporan pertanggungjawaban keuangan.",
+      "normalized_text": "(5) Sisa operasional program yang dimaksud pada ayat (4) disetor ke Kemenristekdikti dan PENS wajib menyusun laporan pertanggungjawaban keuangan.",
+      "offset_start": 5146,
+      "offset_end": 5291,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efddbbb714ba6e8a20f962e71ca75e16fa2bc61f0965f4db15ec849485772982",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.155,
+        0.197,
+        0.905,
+        0.255
+      ],
+      "raw_text": "(6) Pendapatan dari dana hasil pemanfaatan kepakaran dosen/tenaga kependidikan didahului dengan MoU dapat berupa kegiatan detasering atau kegiatan lainnya yang berdurasi minimal 1 (satu) bulan.",
+      "normalized_text": "(6) Pendapatan dari dana hasil pemanfaatan kepakaran dosen/tenaga kependidikan didahului dengan MoU dapat berupa kegiatan detasering atau kegiatan lainnya yang berdurasi minimal 1 (satu) bulan.",
+      "offset_start": 5292,
+      "offset_end": 5485,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "db689de8adf24e70d4f686dd6d558938269bbfea8b76fe449746b40fcff0a331",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.155,
+        0.26,
+        0.905,
+        0.339
+      ],
+      "raw_text": "(7) Semua pengeluaran dana kerjasama pendidikan, pelatihan, dan sertifikasi/uji kompetensi, uji/pemeriksaan laboratorium dilakukan secara transparan, akuntabel, dan dipertanggungjawabkan dalam bentuk laporan.",
+      "normalized_text": "(7) Semua pengeluaran dana kerjasama pendidikan, pelatihan, dan sertifikasi/uji kompetensi, uji/pemeriksaan laboratorium dilakukan secara transparan, akuntabel, dan dipertanggungjawabkan dalam bentuk laporan.",
+      "offset_start": 5486,
+      "offset_end": 5694,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cc488aba91fb5b57b83117a0f73f65450c8f900bd264d03cdd2ea9bda6ddd9c2",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.155,
+        0.344,
+        0.904,
+        0.381
+      ],
+      "raw_text": "(8) Aturan teknis pencairan dana diatur dalam prosedur operasional baku yang ditetapkan.",
+      "normalized_text": "(8) Aturan teknis pencairan dana diatur dalam prosedur operasional baku yang ditetapkan.",
+      "offset_start": 5695,
+      "offset_end": 5783,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92b3d710c18e29f12f524a25df55651ff33346a97f38c361fe6333e730c92597",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.476,
+        0.409,
+        0.554,
+        0.424
+      ],
+      "raw_text": "Pasal 5",
+      "normalized_text": "Pasal 5",
+      "offset_start": 5784,
+      "offset_end": 5791,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c102a05f89a26ecda9d20cc1d7f3eccf22915794491a0cba56d6565d3704c657",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.155,
+        0.453,
+        0.904,
+        0.49
+      ],
+      "raw_text": "(1) Pendapatan hasil kerjasama dengan pihak lain dipungut kontribusi institusi sebagaimana lampiran dalam peraturan ini.",
+      "normalized_text": "(1) Pendapatan hasil kerjasama dengan pihak lain dipungut kontribusi institusi sebagaimana lampiran dalam peraturan ini.",
+      "offset_start": 5792,
+      "offset_end": 5912,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7924434d29495931f48cb6992136f584487fbccd9a6f5e0115a33815ca362393",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.156,
+        0.494,
+        0.905,
+        0.574
+      ],
+      "raw_text": "(2) Besaran dana kontribusi institusi untuk hasil kerjasama pendidikan, penelitian/pengkajian, dan pemanfaatan kepakaran:\na. 10% untuk nilai kontrak sampai dengan Rp. 250 juta; dan\nb. 8,5% untuk nilai kontrak lebih dari Rp. 250 juta.",
+      "normalized_text": "(2) Besaran dana kontribusi institusi untuk hasil kerjasama pendidikan, penelitian/pengkajian, dan pemanfaatan kepakaran: a. 10% untuk nilai kontrak sampai dengan Rp. 250 juta; dan b. 8,5% untuk nilai kontrak lebih dari Rp. 250 juta.",
+      "offset_start": 5913,
+      "offset_end": 6146,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "61c0779023d7dc9ddd3f3275421dcfb5dd17d0602ba174e9f1d6ba72a8bfe0f8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.156,
+        0.579,
+        0.906,
+        0.638
+      ],
+      "raw_text": "(3) Hasil pelatihan, sertifikasi/uji kompetensi, test TOEFL, layanan masyarakat, inkubator bisnis, Pusat Unggulan Teknologi, dan pengembangan produk inovatif dapat mengikuti 2 (dua) skema:",
+      "normalized_text": "(3) Hasil pelatihan, sertifikasi/uji kompetensi, test TOEFL, layanan masyarakat, inkubator bisnis, Pusat Unggulan Teknologi, dan pengembangan produk inovatif dapat mengikuti 2 (dua) skema:",
+      "offset_start": 6147,
+      "offset_end": 6335,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32e014867c9f8f56a52485a23dca52d5036729053b3afe6d20b62da57be2e489",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.183,
+        0.642,
+        0.906,
+        0.701
+      ],
+      "raw_text": "a. seluruh pemasukan disetor ke rekening institusi dan penggunaannya sesuai usulan dengan rencana anggaran belanja yang disetujui oleh pimpinan; atau",
+      "normalized_text": "a. seluruh pemasukan disetor ke rekening institusi dan penggunaannya sesuai usulan dengan rencana anggaran belanja yang disetujui oleh pimpinan; atau",
+      "offset_start": 6336,
+      "offset_end": 6485,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c09b1943a7706a4103b67e40fbc2336a2be7800bdb8bd13e6ab488ef339c0cb9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.184,
+        0.705,
+        0.906,
+        0.743
+      ],
+      "raw_text": "b. seluruh sisa operasional disetor ke rekening institusi dan melampirkan laporan pengeluaran keuangan;",
+      "normalized_text": "b. seluruh sisa operasional disetor ke rekening institusi dan melampirkan laporan pengeluaran keuangan;",
+      "offset_start": 6486,
+      "offset_end": 6589,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5756d33d20896175bfa2e24715739b8ee5707da5c36e9aded1d5a3d9547b57fb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.158,
+        0.746,
+        0.846,
+        0.764
+      ],
+      "raw_text": "(4) Hasil pelatihan/workshop yang diselenggarakan oleh laboratorium:",
+      "normalized_text": "(4) Hasil pelatihan/workshop yang diselenggarakan oleh laboratorium:",
+      "offset_start": 6590,
+      "offset_end": 6658,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08e064e1152749325f66cbdf4e98d4264dd2407104d9addd8b9cdc3d9728b32a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.185,
+        0.768,
+        0.908,
+        0.826
+      ],
+      "raw_text": "a. penggunaannya sesuai usulan dengan rencana anggaran belanja yang disetujui oleh pimpinan dan maksimum penggunaan anggaran sebesar 70%;",
+      "normalized_text": "a. penggunaannya sesuai usulan dengan rencana anggaran belanja yang disetujui oleh pimpinan dan maksimum penggunaan anggaran sebesar 70%;",
+      "offset_start": 6659,
+      "offset_end": 6796,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "181519df4f30d9040199e7a9405b8851ceb7f533766ce1fa28603d84f4f9cef3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.893,
+        0.876,
+        0.906,
+        0.887
+      ],
+      "raw_text": "4",
+      "normalized_text": "4",
+      "offset_start": 6797,
+      "offset_end": 6798,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d24d4b19b2d9a53d5f0abcfeb10c44bf32144a80c41fe0e33ee15a6933e1b110",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.181,
+        0.05,
+        0.904,
+        0.11
+      ],
+      "raw_text": "b. penggunaan yang dimaksud pada huruf b berdasarkan hasil kesepakatan antara Kepala Departemen, Ketua Program Studi, dan Kepala Laboratorium yang terkait.",
+      "normalized_text": "b. penggunaan yang dimaksud pada huruf b berdasarkan hasil kesepakatan antara Kepala Departemen, Ketua Program Studi, dan Kepala Laboratorium yang terkait.",
+      "offset_start": 6799,
+      "offset_end": 6954,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d044f51f561c27d0474f72a8c0e363c24d1b7ef06d959bafdd9a954b1523aed3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.154,
+        0.114,
+        0.905,
+        0.194
+      ],
+      "raw_text": "(5) Hasil uji/pemeriksaan laboratorium yang diselenggarakan oleh unit kalibrasi penggunaannya sesuai usulan dengan rencana anggaran belanja operasional yang disetujui oleh pimpinan dan maksimum penggunaan anggaran sebesar 30%;",
+      "normalized_text": "(5) Hasil uji/pemeriksaan laboratorium yang diselenggarakan oleh unit kalibrasi penggunaannya sesuai usulan dengan rencana anggaran belanja operasional yang disetujui oleh pimpinan dan maksimum penggunaan anggaran sebesar 30%;",
+      "offset_start": 6955,
+      "offset_end": 7181,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1bfb049745c0a3c2c9d5e4f21d30dcd28b34888519e16e1bfcf3197211391d94",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.475,
+        0.219,
+        0.554,
+        0.234
+      ],
+      "raw_text": "Pasal 6",
+      "normalized_text": "Pasal 6",
+      "offset_start": 7182,
+      "offset_end": 7189,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d25832dc55e70fa4679b22d44064ff32fb91dbfe94ead625f06054c689859c0",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.154,
+        0.26,
+        0.902,
+        0.298
+      ],
+      "raw_text": "(1) Dana kontribusi institusi yang dialokasikan untuk institusi digunakan untuk pembiayaan:",
+      "normalized_text": "(1) Dana kontribusi institusi yang dialokasikan untuk institusi digunakan untuk pembiayaan:",
+      "offset_start": 7190,
+      "offset_end": 7281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "22aed7c838bd3133b7ed4bc3a6d23924d856bca34bfb41215defca3853b1308f",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.176,
+        0.302,
+        0.896,
+        0.341
+      ],
+      "raw_text": "a. pengembangan kapasitas/ peningkatan mutu sumber daya manusia;\nb. operasional dan pemeliharaan;",
+      "normalized_text": "a. pengembangan kapasitas/ peningkatan mutu sumber daya manusia; b. operasional dan pemeliharaan;",
+      "offset_start": 7282,
+      "offset_end": 7379,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "40402db1e6f756d7ff24488b04fd6ece5e605ba912edddc05c766e6d3bd2f06b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.155,
+        0.345,
+        0.903,
+        0.383
+      ],
+      "raw_text": "(2) Dana kontribusi institusi yang dialokasikan untuk Departemen digunakan untuk pembiayaan:",
+      "normalized_text": "(2) Dana kontribusi institusi yang dialokasikan untuk Departemen digunakan untuk pembiayaan:",
+      "offset_start": 7380,
+      "offset_end": 7472,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f81967d638c632b61f740224665eb3c1586321266661d754bcad1aef49d2730",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.181,
+        0.387,
+        0.904,
+        0.424
+      ],
+      "raw_text": "a. pengembangan kapasitas/ peningkatan kompetensi sumber daya manusia (dosen dan PLP);",
+      "normalized_text": "a. pengembangan kapasitas/ peningkatan kompetensi sumber daya manusia (dosen dan PLP);",
+      "offset_start": 7473,
+      "offset_end": 7559,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "73b81748f75287bd91006c9e237855758879c5be1b64457cbd91e4890c9837b9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.182,
+        0.429,
+        0.486,
+        0.446
+      ],
+      "raw_text": "b. operasional program studi;",
+      "normalized_text": "b. operasional program studi;",
+      "offset_start": 7560,
+      "offset_end": 7589,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c19b32ac6bfb51881f56004fa7b2bae57c9cbbdcb5291bb425708a8e105e576d",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.182,
+        0.45,
+        0.465,
+        0.466
+      ],
+      "raw_text": "c. operasional departemen;",
+      "normalized_text": "c. operasional departemen;",
+      "offset_start": 7590,
+      "offset_end": 7616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "822607cfb546f02abe379321f1a597ae24fe725743303f76560286f8ad832858",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.182,
+        0.471,
+        0.494,
+        0.487
+      ],
+      "raw_text": "d. kegiatan penjaminan mutu;",
+      "normalized_text": "d. kegiatan penjaminan mutu;",
+      "offset_start": 7617,
+      "offset_end": 7645,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d730d04d15265e1b29fe29bd6498ece497e9ea96cd6fb914c00492664e651a47",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.182,
+        0.492,
+        0.471,
+        0.508
+      ],
+      "raw_text": "e. operasional laboratorium",
+      "normalized_text": "e. operasional laboratorium",
+      "offset_start": 7646,
+      "offset_end": 7673,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d762c93ac2959a1c4dc177e163f596f6aecb0203cd33e4eece1b8a42efb745f9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.155,
+        0.512,
+        0.904,
+        0.551
+      ],
+      "raw_text": "(3) Dana kontribusi institusi yang dialokasikan untuk Pusat Penelitian dan Pengabdian kepada Masyarakat digunakan untuk pembiayaan:",
+      "normalized_text": "(3) Dana kontribusi institusi yang dialokasikan untuk Pusat Penelitian dan Pengabdian kepada Masyarakat digunakan untuk pembiayaan:",
+      "offset_start": 7674,
+      "offset_end": 7805,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "442ee84f2fa5f7c92a95137cd4e7319c563ef081af47142f8289e4cd7899e961",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.181,
+        0.555,
+        0.862,
+        0.572
+      ],
+      "raw_text": "a. operasional Pusat Penelitian dan Pengabdian kepada Masyarakat;",
+      "normalized_text": "a. operasional Pusat Penelitian dan Pengabdian kepada Masyarakat;",
+      "offset_start": 7806,
+      "offset_end": 7871,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "12a7e3740a1b08762af99b9397de2dca1ddded04649c2c2fd4efc7b7a0a479d9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.183,
+        0.576,
+        0.325,
+        0.593
+      ],
+      "raw_text": "b. pelatihan;",
+      "normalized_text": "b. pelatihan;",
+      "offset_start": 7872,
+      "offset_end": 7885,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b813ade38caf5062ba89b7953caea533ebc317785e00484410644c70d3398904",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.182,
+        0.597,
+        0.439,
+        0.614
+      ],
+      "raw_text": "c. pendampingan pakar;",
+      "normalized_text": "c. pendampingan pakar;",
+      "offset_start": 7886,
+      "offset_end": 7908,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "270fccae455c6c6cd5f5c8a76d7a0d40cc6b9e974dfb35b4fe60ddf1782ecdb6",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.182,
+        0.618,
+        0.904,
+        0.655
+      ],
+      "raw_text": "d. kegiatan penjaminan mutu Pusat Penelitian dan Pengabdian kepada Masyarakat;",
+      "normalized_text": "d. kegiatan penjaminan mutu Pusat Penelitian dan Pengabdian kepada Masyarakat;",
+      "offset_start": 7909,
+      "offset_end": 7987,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eaa16d50040a1759b2e0a5e6d373c272302df187f6eaa27b4e9568e5b6353a55",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.155,
+        0.66,
+        0.906,
+        0.698
+      ],
+      "raw_text": "(4) Dana kontribusi institusi yang dialokasikan untuk unit penunjang lainnya digunakan untuk pembiayaan:",
+      "normalized_text": "(4) Dana kontribusi institusi yang dialokasikan untuk unit penunjang lainnya digunakan untuk pembiayaan:",
+      "offset_start": 7988,
+      "offset_end": 8092,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ba180f9498d659adb1bcdc834dc0c011b6b025b0a935cd3d511ac0bffaef6ad6",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.183,
+        0.702,
+        0.392,
+        0.719
+      ],
+      "raw_text": "a. operasional unit;",
+      "normalized_text": "a. operasional unit;",
+      "offset_start": 8093,
+      "offset_end": 8113,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0b7979e91ced33fb5e40fded7d60d493e0f6f4ff6cb198c03005438d0921a72",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.184,
+        0.723,
+        0.325,
+        0.74
+      ],
+      "raw_text": "b. pelatihan;",
+      "normalized_text": "b. pelatihan;",
+      "offset_start": 8114,
+      "offset_end": 8127,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fd3a6232184e5e6e0c7e569c6087bec2196d92bef1d838b159d3f084aa65c567",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.183,
+        0.744,
+        0.541,
+        0.761
+      ],
+      "raw_text": "c. kegiatan penjaminan mutu unit;",
+      "normalized_text": "c. kegiatan penjaminan mutu unit;",
+      "offset_start": 8128,
+      "offset_end": 8161,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c0c0df4b92aeaf7671f01bd77cec3fae9bfe06b1dc5e78842572e5204175c179",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.599,
+        0.807,
+        0.85,
+        0.823
+      ],
+      "raw_text": "Pasal 7................",
+      "normalized_text": "Pasal 7................",
+      "offset_start": 8162,
+      "offset_end": 8185,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "00cd621c489c50cfbd53b4415eba0f43fff4c409885539825c6afe254773a420",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.891,
+        0.878,
+        0.905,
+        0.889
+      ],
+      "raw_text": "5",
+      "normalized_text": "5",
+      "offset_start": 8186,
+      "offset_end": 8187,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c4714daf5a2b2efca7d850905cb530699871c74b5abcf72f50268ca17c736365",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.476,
+        0.076,
+        0.553,
+        0.09
+      ],
+      "raw_text": "Pasal 7",
+      "normalized_text": "Pasal 7",
+      "offset_start": 8188,
+      "offset_end": 8195,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "789104e1085a840e06b074864c9b17cb32319e8ab802e60a8c68cdce8355f37f",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.155,
+        0.119,
+        0.904,
+        0.158
+      ],
+      "raw_text": "(1) Dana Hasil Kerjasama dapat digunakan atau dicairkan sesuai rencana anggaran belanja yang diusulkan.",
+      "normalized_text": "(1) Dana Hasil Kerjasama dapat digunakan atau dicairkan sesuai rencana anggaran belanja yang diusulkan.",
+      "offset_start": 8196,
+      "offset_end": 8299,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "85c5a460b55e8aecc54e5895eaacf58fbabbedc834a16bb96728d16bb2a33437",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.155,
+        0.161,
+        0.905,
+        0.2
+      ],
+      "raw_text": "(2) Besaran dana yang dicairkan dapat seluruhnya atau sebagian (per termin) setelah dikurangi dengan kontribusi institusi/dana operasional.",
+      "normalized_text": "(2) Besaran dana yang dicairkan dapat seluruhnya atau sebagian (per termin) setelah dikurangi dengan kontribusi institusi/dana operasional.",
+      "offset_start": 8300,
+      "offset_end": 8439,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "65b25a9e2709f65d2f0e28fbf5a3d185bde9e2a4a8a65a43e280d06d78d3f664",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.476,
+        0.231,
+        0.555,
+        0.247
+      ],
+      "raw_text": "Pasal 8",
+      "normalized_text": "Pasal 8",
+      "offset_start": 8440,
+      "offset_end": 8447,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "509cf778910d3a7862a1c7469977665d0f8c0f8579cb5b3d90c45d3be3a15bc5",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.126,
+        0.273,
+        0.905,
+        0.312
+      ],
+      "raw_text": "Peraturan Direktur Politeknik Elektronika Negeri Surabaya ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "Peraturan Direktur Politeknik Elektronika Negeri Surabaya ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 8448,
+      "offset_end": 8548,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7b9e4e83bf1ef7814abfc63dc455fd8ff2042c5024b11ddffbb02da8a84f2147",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.329,
+        0.378,
+        0.569,
+        0.394
+      ],
+      "raw_text": "Ditetapkan di Surabaya",
+      "normalized_text": "Ditetapkan di Surabaya",
+      "offset_start": 8549,
+      "offset_end": 8571,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "29d70fb78b597d5e1d245520d7efec0987f5c55a801fb2f4ef204a50ea838827",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.329,
+        0.393,
+        0.615,
+        0.408
+      ],
+      "raw_text": "Pada tanggal 11 Maret 2019",
+      "normalized_text": "Pada tanggal 11 Maret 2019",
+      "offset_start": 8572,
+      "offset_end": 8598,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c65d631d41c689413e75430c834e00eb02963bce9960def4505e06e3a3cfcd2b",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.329,
+        0.406,
+        0.608,
+        0.422
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK",
+      "normalized_text": "DIREKTUR POLITEKNIK",
+      "offset_start": 8599,
+      "offset_end": 8618,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "11de3764c6cad79475f8fb791fc8eb432b91d87f691f2aa371ee13571f6274f8",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.635,
+        0.406,
+        0.788,
+        0.422
+      ],
+      "raw_text": "ELEKTRONIKA",
+      "normalized_text": "ELEKTRONIKA",
+      "offset_start": 8619,
+      "offset_end": 8630,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c6984f56036ec9bfa0b5cc16031a23e1fd591b215d6678e9c4daea4608f7984e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.329,
+        0.421,
+        0.455,
+        0.437
+      ],
+      "raw_text": "SURABAYA,",
+      "normalized_text": "SURABAYA,",
+      "offset_start": 8631,
+      "offset_end": 8640,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0935bf72c234de2f029292825dec4b2462b3231604cf524e3dcfd0f377a328b9",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.821,
+        0.406,
+        0.905,
+        0.421
+      ],
+      "raw_text": "NEGERI",
+      "normalized_text": "NEGERI",
+      "offset_start": 8641,
+      "offset_end": 8647,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0683b368f3b4e14ca6565fa0a4d0dee95323e255c98d8ff8d21b1da0f0673784",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.329,
+        0.448,
+        0.378,
+        0.464
+      ],
+      "raw_text": "TTD",
+      "normalized_text": "TTD",
+      "offset_start": 8648,
+      "offset_end": 8651,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fa0f6c310d9d0d9a10a9d43b624f7e9f13395b662a8459fec8342d99bcc11035",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.329,
+        0.476,
+        0.479,
+        0.491
+      ],
+      "raw_text": "ZAINAL ARIEF",
+      "normalized_text": "ZAINAL ARIEF",
+      "offset_start": 8652,
+      "offset_end": 8664,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5e2ea8935769946a43d832d4454bc5dce4a985ae34dcfd377bd71baa93cdbe4c",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.33,
+        0.491,
+        0.602,
+        0.507
+      ],
+      "raw_text": "NIP. 196701281990031002",
+      "normalized_text": "NIP. 196701281990031002",
+      "offset_start": 8665,
+      "offset_end": 8688,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c5abc59a8daede7767f3bec816209cb5738f3c0486ebddb74733387ad876fdd",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.129,
+        0.561,
+        0.371,
+        0.576
+      ],
+      "raw_text": "Salinan sesuai dengan aslinya",
+      "normalized_text": "Salinan sesuai dengan aslinya",
+      "offset_start": 8689,
+      "offset_end": 8718,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "439622274237573fdd09ff77f2f62fda05a55b1470b1d3f644eb094fb92c7aef",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.129,
+        0.575,
+        0.434,
+        0.591
+      ],
+      "raw_text": "Kepala Bagian Umum dan Keuangan,",
+      "normalized_text": "Kepala Bagian Umum dan Keuangan,",
+      "offset_start": 8719,
+      "offset_end": 8751,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92915d5023d1261b6456d678614701c225b920be91c256d5a6341a44c463799f",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "image",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.051,
+        0.583,
+        0.225,
+        0.696
+      ],
+      "raw_text": "0\n1",
+      "normalized_text": "0 1",
+      "offset_start": 8752,
+      "offset_end": 8755,
+      "table": null,
+      "asset_refs": [
+        "34e608e74f99dc94f7e3ea05be39be42d19cd35f6e257ff2a5e79150fa4f2d18"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3462ef8f712a1366757f9e5141d5cb90df057fe42a92aa3828ec2fdd9d0b1b6",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.085,
+        0.657,
+        0.347,
+        0.674
+      ],
+      "raw_text": "NIP-196206161990112001",
+      "normalized_text": "NIP-196206161990112001",
+      "offset_start": 8756,
+      "offset_end": 8778,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "31c14495d29333f8e1c196a636c62557f6b368af4f76496af344109271b71bbf",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.133,
+        0.644,
+        0.308,
+        0.659
+      ],
+      "raw_text": "Gardang Purnomowati",
+      "normalized_text": "Gardang Purnomowati",
+      "offset_start": 8779,
+      "offset_end": 8798,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b02265bd2d9786e13ac51ac65c1180551444f3997affa85c3d706b1fed7439e3",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.895,
+        0.878,
+        0.908,
+        0.889
+      ],
+      "raw_text": "6",
+      "normalized_text": "6",
+      "offset_start": 8799,
+      "offset_end": 8800,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99f09d85c139cc41a971f34437c2ed70277ae8207868e4e0118a9a9d952be6fc",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "table",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.394,
+        0.053,
+        0.879,
+        0.857
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">NO.</td><td rowspan=\"2\">KEGIATAN</td><td colspan=\"2\">PERSENTASE DANA KONTRIBUSI INSTITUSI</td><td rowspan=\"2\">*KETERANGAN PENGELOLA</td></tr><tr><td>PENGELOLA*</td><td>INSTITUSI</td></tr><tr><td>1</td><td>Pendidikan</td><td></td><td></td><td></td></tr><tr><td></td><td>- Kelas Kerjasama</td><td>-</td><td>100%</td><td></td></tr><tr><td>2</td><td>Penelitian/Kajian dengan BUMN/Industri</td><td></td><td></td><td></td></tr><tr><td></td><td>- Individu</td><td>40%</td><td>60%</td><td>P3M (70%), DEP (15%), PRODI (15%)</td></tr><tr><td></td><td>- Kelompok/Pusat Kajian/RC/RG</td><td>60%</td><td>40%</td><td>P3M (75%), Kelompok/PK/RC/RG (25%)</td></tr><tr><td>3</td><td>Penelitian/Kajian dengan Pemerintah Pusat/Daerah</td><td></td><td></td><td></td></tr><tr><td></td><td>- Individu</td><td>60%</td><td>40%</td><td>P3M (60%), DEP (20%), PRODI (20%)</td></tr><tr><td></td><td>- Kelompok/Pusat Kajian/RC/RG</td><td>60%</td><td>40%</td><td>P3M (75%), Kelompok/PK/RC/RG (25%)</td></tr><tr><td>4</td><td>Pelatihan/Sertifikasi oleh Unit Uji Kompetensi</td><td></td><td></td><td></td></tr><tr><td></td><td>- Pelatihan/Workshop</td><td></td><td></td><td></td></tr><tr><td></td><td>○ Premium</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr><tr><td></td><td>○ Reguler</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr><tr><td></td><td>- Sertifikasi</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr><tr><td>5</td><td>Pelatihan/Workshop oleh laboratorium</td><td></td><td></td><td></td></tr><tr><td></td><td>- Pelatihan/Workshop</td><td></td><td>100%</td><td>Dari sisa operasional (minimal 30% dari total pemasukan)</td></tr><tr><td>6</td><td>Test TOEFL</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr></table>",
+      "normalized_text": "NO. KEGIATAN PERSENTASE DANA KONTRIBUSI INSTITUSI *KETERANGAN PENGELOLA PENGELOLA* INSTITUSI 1 Pendidikan     - Kelas Kerjasama - 100%  2 Penelitian/Kajian dengan BUMN/Industri     - Individu 40% 60% P3M (70%), DEP (15%), PRODI (15%)  - Kelompok/Pusat Kajian/RC/RG 60% 40% P3M (75%), Kelompok/PK/RC/RG (25%) 3 Penelitian/Kajian dengan Pemerintah Pusat/Daerah     - Individu 60% 40% P3M (60%), DEP (20%), PRODI (20%)  - Kelompok/Pusat Kajian/RC/RG 60% 40% P3M (75%), Kelompok/PK/RC/RG (25%) 4 Pelatihan/Sertifikasi oleh Unit Uji Kompetensi     - Pelatihan/Workshop     ○ Premium - 100% Dari sisa operasional  ○ Reguler - 100% Dari sisa operasional  - Sertifikasi - 100% Dari sisa operasional 5 Pelatihan/Workshop oleh laboratorium     - Pelatihan/Workshop  100% Dari sisa operasional (minimal 30% dari total pemasukan) 6 Test TOEFL - 100% Dari sisa operasional",
+      "offset_start": 8801,
+      "offset_end": 9660,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PERSENTASE DANA KONTRIBUSI INSTITUSI",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "*KETERANGAN PENGELOLA",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "PENGELOLA*",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "INSTITUSI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Kelas Kerjasama",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penelitian/Kajian dengan BUMN/Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Individu",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "40%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "P3M (70%), DEP (15%), PRODI (15%)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Kelompok/Pusat Kajian/RC/RG",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "40%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "P3M (75%), Kelompok/PK/RC/RG (25%)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penelitian/Kajian dengan Pemerintah Pusat/Daerah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Individu",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "40%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "P3M (60%), DEP (20%), PRODI (20%)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Kelompok/Pusat Kajian/RC/RG",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "40%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "P3M (75%), Kelompok/PK/RC/RG (25%)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pelatihan/Sertifikasi oleh Unit Uji Kompetensi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Pelatihan/Workshop",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "○ Premium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dari sisa operasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "○ Reguler",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dari sisa operasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Sertifikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dari sisa operasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pelatihan/Workshop oleh laboratorium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Pelatihan/Workshop",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dari sisa operasional (minimal 30% dari total pemasukan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Test TOEFL",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dari sisa operasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">NO.</td><td rowspan=\"2\">KEGIATAN</td><td colspan=\"2\">PERSENTASE DANA KONTRIBUSI INSTITUSI</td><td rowspan=\"2\">*KETERANGAN PENGELOLA</td></tr><tr><td>PENGELOLA*</td><td>INSTITUSI</td></tr><tr><td>1</td><td>Pendidikan</td><td></td><td></td><td></td></tr><tr><td></td><td>- Kelas Kerjasama</td><td>-</td><td>100%</td><td></td></tr><tr><td>2</td><td>Penelitian/Kajian dengan BUMN/Industri</td><td></td><td></td><td></td></tr><tr><td></td><td>- Individu</td><td>40%</td><td>60%</td><td>P3M (70%), DEP (15%), PRODI (15%)</td></tr><tr><td></td><td>- Kelompok/Pusat Kajian/RC/RG</td><td>60%</td><td>40%</td><td>P3M (75%), Kelompok/PK/RC/RG (25%)</td></tr><tr><td>3</td><td>Penelitian/Kajian dengan Pemerintah Pusat/Daerah</td><td></td><td></td><td></td></tr><tr><td></td><td>- Individu</td><td>60%</td><td>40%</td><td>P3M (60%), DEP (20%), PRODI (20%)</td></tr><tr><td></td><td>- Kelompok/Pusat Kajian/RC/RG</td><td>60%</td><td>40%</td><td>P3M (75%), Kelompok/PK/RC/RG (25%)</td></tr><tr><td>4</td><td>Pelatihan/Sertifikasi oleh Unit Uji Kompetensi</td><td></td><td></td><td></td></tr><tr><td></td><td>- Pelatihan/Workshop</td><td></td><td></td><td></td></tr><tr><td></td><td>○ Premium</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr><tr><td></td><td>○ Reguler</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr><tr><td></td><td>- Sertifikasi</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr><tr><td>5</td><td>Pelatihan/Workshop oleh laboratorium</td><td></td><td></td><td></td></tr><tr><td></td><td>- Pelatihan/Workshop</td><td></td><td>100%</td><td>Dari sisa operasional (minimal 30% dari total pemasukan)</td></tr><tr><td>6</td><td>Test TOEFL</td><td>-</td><td>100%</td><td>Dari sisa operasional</td></tr></table>"
+      },
+      "asset_refs": [
+        "68c60e1d5dacb63da4d7c8795838a24b5fd8d58c3aa4b786d802c6ec27735b53"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cbec65092d9ea7ae58ea7fa0d93089a93eb766ed5cec65409f7ff20d9ccafb0a",
+      "page_idx": 7,
+      "display_page": 8,
+      "block_type": "page_number",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.929,
+        0.063,
+        0.95,
+        0.074
+      ],
+      "raw_text": "∞",
+      "normalized_text": "∞",
+      "offset_start": 9661,
+      "offset_end": 9662,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ba0e43864bfbddf86fc845fc3ea06ad22f6c3ecbfc7792bb6f4c2e456a57011",
+      "page_idx": 7,
+      "display_page": 8,
+      "block_type": "table",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.111,
+        0.054,
+        0.31,
+        0.856
+      ],
+      "raw_text": "| 7 | Pemanfaatan Kepakaran Dosen/Tendik (technical assistance) |  |  |  |\n| --- | --- | --- | --- | --- |\n|  | - Detasering Kemenristekdikti | 30% | 70% | Sesuai besarnya kontribusi untuk Pertisum |\n|  | - Oleh Industri/Pemerintah/Lainnya | 60% | 40% | Departemen/unit terkait |\n| 8 | Layanan Masyarakat/ Inkubator Bisnis/ Pusat Unggulan Teknologi/Pengembangan Produk Inovatif | - | 100% | Dari sisa operasional |\n| 9 | Uji/Pemeriksaan Laboratorium atau kalibrasi |  | 100% | Dari sisa operasional |",
+      "normalized_text": "| 7 | Pemanfaatan Kepakaran Dosen/Tendik (technical assistance) | | | | | --- | --- | --- | --- | --- | | | - Detasering Kemenristekdikti | 30% | 70% | Sesuai besarnya kontribusi untuk Pertisum | | | - Oleh Industri/Pemerintah/Lainnya | 60% | 40% | Departemen/unit terkait | | 8 | Layanan Masyarakat/ Inkubator Bisnis/ Pusat Unggulan Teknologi/Pengembangan Produk Inovatif | - | 100% | Dari sisa operasional | | 9 | Uji/Pemeriksaan Laboratorium atau kalibrasi | | 100% | Dari sisa operasional |",
+      "offset_start": 9663,
+      "offset_end": 10157,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "7",
+              "Pemanfaatan Kepakaran Dosen/Tendik (technical assistance)",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "- Detasering Kemenristekdikti",
+              "30%",
+              "70%",
+              "Sesuai besarnya kontribusi untuk Pertisum"
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "- Oleh Industri/Pemerintah/Lainnya",
+              "60%",
+              "40%",
+              "Departemen/unit terkait"
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "Layanan Masyarakat/ Inkubator Bisnis/ Pusat Unggulan Teknologi/Pengembangan Produk Inovatif",
+              "-",
+              "100%",
+              "Dari sisa operasional"
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "Uji/Pemeriksaan Laboratorium atau kalibrasi",
+              "",
+              "100%",
+              "Dari sisa operasional"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "95f01458c3bbc6419aff12f4f9b19f97edc768259127ddd6f73cf86c7bfc2593"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c224625a11181e72f15f148db182236ed6e45383eb7c664bf70bcf9313f66559",
+      "page_idx": 7,
+      "display_page": 8,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.372,
+        0.137,
+        0.451,
+        0.506
+      ],
+      "raw_text": "Ditetapkan di Surabaya  \nPada tanggal 11 Maret 2019  \nDIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "Ditetapkan di Surabaya Pada tanggal 11 Maret 2019 DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 10158,
+      "offset_end": 10256,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a4684df97e87bb279310209071c7d3b00f4a8f2d230017de727ed210d80f9708",
+      "page_idx": 7,
+      "display_page": 8,
+      "block_type": "text",
+      "heading_path": [
+        "DISTRIBUSI DANA KONTRIBUSI INSTITUSI HASIL KERJASAMA PENDIDIKAN, PENELITIAN, LAYANAN MASYARAKAT, PELATIHAN/SERTIFIKASI, UJI/PEMERIKSAAN LABORATORIUM, PEMANFAATAN KEPAKARAN, DAN PENGEMBANGAN PRODUK INOVATIF POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.631,
+        0.673,
+        0.686,
+        0.863
+      ],
+      "raw_text": "Salinan sesuai dengan aslinya Kepala Bagian Umum dan Keuangan,",
+      "normalized_text": "Salinan sesuai dengan aslinya Kepala Bagian Umum dan Keuangan,",
+      "offset_start": 10257,
+      "offset_end": 10319,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

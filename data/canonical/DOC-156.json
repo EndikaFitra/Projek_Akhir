@@ -1,0 +1,1725 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-156",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-d4-telkom-10-des-2010-10-des-2015.zip",
+  "source_sha256": "5442c596cd696fedafd71ccf1e8d84a1935c9e0522e3d8c81f0db4537971a2b4",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "6702d84253dcce658ce14d2579a41c8d35679cf1d18626f5d7b22a3da22223d6",
+      "member": "images/page_2_image_12.jpg",
+      "size": 95163,
+      "sha256": "6157a21acdfb2e22e11bbabaf50e3afbd9352f788c09500be8d73a1394ba7ec5"
+    },
+    {
+      "id": "32c436dfcfd0765f7892c108435a0f4ccea06e67a75880395bcdbd225b888e07",
+      "member": "images/page_4_image_4.jpg",
+      "size": 62900,
+      "sha256": "1b3ea0ce761418fde628253e2c4e0ae0c3a26f9cdea44feda5db7b69c9f8140b"
+    },
+    {
+      "id": "eb2b49c1c883a654c8d89c5a11970e798a62d6ecc08656aab0f3655291307218",
+      "member": "images/page_4_table_3.jpg",
+      "size": 183729,
+      "sha256": "f0d539ec4ff1e464e1c0799ef8d76f018f044bde1771c3698e9c5aa7ed1ab32e"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "3d2556d3bdbceb67c7a6882ff4f2a6a4558d6aae718d3fe4bc854478564e1283",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.429,
+        0.055,
+        0.567,
+        0.12
+      ],
+      "raw_text": "[NO TEXT]",
+      "normalized_text": "[NO TEXT]",
+      "offset_start": 0,
+      "offset_end": 9,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a4bcfaec7271c73b7b6a1e63c533ad10cc518788b8d99e837b0419579742a56",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.45,
+        0.124,
+        0.552,
+        0.153
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 10,
+      "offset_end": 16,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "37bc33ba3b6692c32a5e306201130989c67d8cf07ddadc4d5692ad94c81f47d0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.305,
+        0.202,
+        0.706,
+        0.276
+      ],
+      "raw_text": "KEPUTUSAN\nBADAN AKREDITASI NASIONAL PERGURUAN TINGGI\nNOMOR : 008/BAN-PT/Ak-VII/Dpl-IV/XII/2010",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 008/BAN-PT/Ak-VII/Dpl-IV/XII/2010",
+      "offset_start": 17,
+      "offset_end": 111,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0715fa903e5300af56800912e3349a219aaf26f5510b240b91b0af2280c83dfb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.24,
+        0.282,
+        0.769,
+        0.354
+      ],
+      "raw_text": "TENTANG\nSTATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI\nPROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "normalized_text": "TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "offset_start": 112,
+      "offset_end": 215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eb70f1fc775b0c4462feb93fa74f71385b97dfb85d0062cc07c0acb920920467",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.303,
+        0.385,
+        0.708,
+        0.404
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "offset_start": 216,
+      "offset_end": 259,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c7da4e4424d4a6ea5577c8d8a8b6c1865456fa5dc64290f619f7b02ef09a39b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.117,
+        0.427,
+        0.207,
+        0.45
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 260,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9cf65b0b68089d5a73f73b42bef030fce92c796309983b170ca940399755596f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.255,
+        0.43,
+        0.894,
+        0.541
+      ],
+      "raw_text": "a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan status, peringkat, dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi yang telah mengajukan permohonan akreditasi dan permohonannya telah diproses Badan Akreditasi Nasional Perguruan Tinggi sesuai dengan ketentuan yang berlaku;",
+      "normalized_text": "a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan status, peringkat, dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi yang telah mengajukan permohonan akreditasi dan permohonannya telah diproses Badan Akreditasi Nasional Perguruan Tinggi sesuai dengan ketentuan yang berlaku;",
+      "offset_start": 270,
+      "offset_end": 614,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ce3eeb6205bd7fbd04c5016b206ad112644c0d81d005755b5148eb8b0ed271ad",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.26,
+        0.55,
+        0.894,
+        0.661
+      ],
+      "raw_text": "b. bahwa status, peringkat dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi sebagaimana dimaksudkan dalam huruf a, perlu ditetapkan dalam Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi tentang Status, Peringkat, dan Hasil Akreditasi Program Diploma di Perguruan Tinggi;",
+      "normalized_text": "b. bahwa status, peringkat dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi sebagaimana dimaksudkan dalam huruf a, perlu ditetapkan dalam Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi tentang Status, Peringkat, dan Hasil Akreditasi Program Diploma di Perguruan Tinggi;",
+      "offset_start": 615,
+      "offset_end": 946,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a8f8e8220c9ad8427a5c4bbdf9b604f17094e65cd42cfdad4df8ec5c255d1c24",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.118,
+        0.693,
+        0.2,
+        0.712
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 947,
+      "offset_end": 956,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3e98760961e2c737e51d1b4cd1f4225bc1d0f15492a4bbab1c915b61b3c2c293",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.248,
+        0.693,
+        0.894,
+        0.76
+      ],
+      "raw_text": ":1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78 Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "normalized_text": ":1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78 Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "offset_start": 957,
+      "offset_end": 1142,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5bb8bc0bb2b70a258db2154f06949e3dd4e3b6e296fdc34cdbcc191aa04e823f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.254,
+        0.769,
+        0.895,
+        0.811
+      ],
+      "raw_text": "2. Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (Lembaran Negara RI Tahun 2005 Nomor 157);",
+      "normalized_text": "2. Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (Lembaran Negara RI Tahun 2005 Nomor 157);",
+      "offset_start": 1143,
+      "offset_end": 1245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "503a2ef46574e7701f100e967394a84b41478d3aed5005cd1138f160a1d027bd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.111,
+        0.744,
+        0.227,
+        0.763
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 1246,
+      "offset_end": 1259,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b44818a17f62e011871860ec2d85ed6439bd56fe5e75d78e94a84f4aa6db644",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.081,
+        0.873,
+        0.15
+      ],
+      "raw_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "normalized_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "offset_start": 1260,
+      "offset_end": 1472,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9a038a443ef5b035b47998e6c9e7badd814e1e6b5cc27cb3bb11fe8ab527fd5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.232,
+        0.155,
+        0.873,
+        0.201
+      ],
+      "raw_text": "4. Peraturan Pemerintah Republik Indonesia Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan ( Lembaran Negara Republik Indonesia Tahun 2010 Nomor 19 )",
+      "normalized_text": "4. Peraturan Pemerintah Republik Indonesia Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan ( Lembaran Negara Republik Indonesia Tahun 2010 Nomor 19 )",
+      "offset_start": 1473,
+      "offset_end": 1623,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "54ade8b1e72c2494230b9439f0a98cb6807a41837ab40937fdb4e1c0660fb0f3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.233,
+        0.206,
+        0.874,
+        0.253
+      ],
+      "raw_text": "5. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara RI Tahun 2010 Nomor 23);",
+      "normalized_text": "5. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara RI Tahun 2010 Nomor 23);",
+      "offset_start": 1624,
+      "offset_end": 1779,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e1c47a00fa56cbc56385f49bd9d775c8f80c979428206fe63a59652eca3dc78a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.233,
+        0.258,
+        0.875,
+        0.306
+      ],
+      "raw_text": "6. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 28 Tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "6. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 28 Tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1780,
+      "offset_end": 1911,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bde590b766153797ec7677d0f3e8df509d4bc060bb702a373883e56c2dabcf6d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.235,
+        0.31,
+        0.877,
+        0.402
+      ],
+      "raw_text": "7. Keputusan Menteri Pendidikan Nasional Republik Indonesia Nomor 064/P/2006 tentang Pengangkatan Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal;",
+      "normalized_text": "7. Keputusan Menteri Pendidikan Nasional Republik Indonesia Nomor 064/P/2006 tentang Pengangkatan Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal;",
+      "offset_start": 1912,
+      "offset_end": 2157,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4cf3246071d83b064ff798c2cfb5962b1a76b79bf44a8c97e1e161d21a0b3d0c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.234,
+        0.406,
+        0.878,
+        0.454
+      ],
+      "raw_text": "8. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 30 Tahun 2009 tentang Penyelenggaraan Program Studi Di Luar Domisili Perguruan Tinggi;",
+      "normalized_text": "8. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 30 Tahun 2009 tentang Penyelenggaraan Program Studi Di Luar Domisili Perguruan Tinggi;",
+      "offset_start": 2158,
+      "offset_end": 2310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d14086869ecb2c41aa55b9e310a935c381e984b5cc3c0155a17d930065b3f8d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.238,
+        0.457,
+        0.879,
+        0.507
+      ],
+      "raw_text": "9. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 63 Tahun 2009 tentang Sistem Penjaminan Mutu Pendidikan;",
+      "normalized_text": "9. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 63 Tahun 2009 tentang Sistem Penjaminan Mutu Pendidikan;",
+      "offset_start": 2311,
+      "offset_end": 2433,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2c3ac0c773180ec94416fb07fe38823a8aa0f1ad490d525784dd73d642f22c73",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.241,
+        0.51,
+        0.882,
+        0.58
+      ],
+      "raw_text": "10. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 6 tahun 2010 tentang Perubahan Atas Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "10. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 6 tahun 2010 tentang Perubahan Atas Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 2434,
+      "offset_end": 2646,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c00a23f42428600867a2155d427a01a9b3a6fc2bb967c6990bbf27f742618e2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.243,
+        0.583,
+        0.883,
+        0.633
+      ],
+      "raw_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/V/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "normalized_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/V/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "offset_start": 2647,
+      "offset_end": 2787,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56e1b3d39eb9f7a1302f823a45bdea9ce0db2caf90c67319ca905c48cb6bc56d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.245,
+        0.636,
+        0.886,
+        0.709
+      ],
+      "raw_text": "12. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/V/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "normalized_text": "12. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/V/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "offset_start": 2788,
+      "offset_end": 2994,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "16581bd61ef4baa8eb63d14a65b97f19770192a138494ffb632ba04c458dd251",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.241,
+        0.734,
+        0.889,
+        0.784
+      ],
+      "raw_text": ": Hasil Keputusan rapat paripurna Badan Akreditasi Nasional Perguruan Tinggi tanggal 10 Oktober 2010",
+      "normalized_text": ": Hasil Keputusan rapat paripurna Badan Akreditasi Nasional Perguruan Tinggi tanggal 10 Oktober 2010",
+      "offset_start": 2995,
+      "offset_end": 3095,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d797ed0408841aaad01f71fe9c4cdee2da632b6f7d7bae6aee7abdffe34360f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.419,
+        0.079,
+        0.542,
+        0.097
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 3096,
+      "offset_end": 3108,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b0caf1289e64911e9d92dbdd0fe52695ef03c501cfae80889b6787c363fdf9c9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.092,
+        0.112,
+        0.235,
+        0.131
+      ],
+      "raw_text": "Menetapkan :",
+      "normalized_text": "Menetapkan :",
+      "offset_start": 3109,
+      "offset_end": 3121,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b7b01bdd19e16b2ae6ed6191b2adf93b763fb97ae079fa4c529c416b35620163",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.092,
+        0.137,
+        0.87,
+        0.203
+      ],
+      "raw_text": "PERTAMA : Status, peringkat, dan nilai program studi untuk program pendidikan diploma sebagaimana tercantum pada Lampiran I Keputusan ini, ditetapkan sebagai hasil penilaian Badan Akreditasi Nasional Perguruan Tinggi tahun 2010.",
+      "normalized_text": "PERTAMA : Status, peringkat, dan nilai program studi untuk program pendidikan diploma sebagaimana tercantum pada Lampiran I Keputusan ini, ditetapkan sebagai hasil penilaian Badan Akreditasi Nasional Perguruan Tinggi tahun 2010.",
+      "offset_start": 3122,
+      "offset_end": 3350,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "606ca73732711b9b131a395663c82021640c2c6a36c804f5c902bbe476e7b21a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.093,
+        0.21,
+        0.87,
+        0.256
+      ],
+      "raw_text": "KEDUA : Status, peringkat, dan nilai akreditasi dalam Keputusan ini berlaku selama 5 (lima) tahun.",
+      "normalized_text": "KEDUA : Status, peringkat, dan nilai akreditasi dalam Keputusan ini berlaku selama 5 (lima) tahun.",
+      "offset_start": 3351,
+      "offset_end": 3449,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "334c7a6ae2a73106bf7286dbd592ca79271ebd966e2325e8f3f52dab03b09f2b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.094,
+        0.262,
+        0.872,
+        0.33
+      ],
+      "raw_text": "KETIGA : Bagi program studi yang mengajukan akreditasi ulang berlaku status, peringkat, dan nilai akreditasi yang ditetapkan pada keputusan ini sehingga status, peringkat dan nilai hasil akreditasi terdahulu tidak berlaku.",
+      "normalized_text": "KETIGA : Bagi program studi yang mengajukan akreditasi ulang berlaku status, peringkat, dan nilai akreditasi yang ditetapkan pada keputusan ini sehingga status, peringkat dan nilai hasil akreditasi terdahulu tidak berlaku.",
+      "offset_start": 3450,
+      "offset_end": 3672,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1909570df64b0f61d888d9bbbeb705c276bddde86324dbf2dafbabe1e53a3cf3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.095,
+        0.337,
+        0.873,
+        0.405
+      ],
+      "raw_text": "KEEMPAT : Keputusan ini hanya berlaku bagi program studi yang data dan informasinya dilaporkan dalam evaluasi diri, borang program studi dan borang unit pengelola program studi terlampir.",
+      "normalized_text": "KEEMPAT : Keputusan ini hanya berlaku bagi program studi yang data dan informasinya dilaporkan dalam evaluasi diri, borang program studi dan borang unit pengelola program studi terlampir.",
+      "offset_start": 3673,
+      "offset_end": 3860,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d78dd02a0fdb5d6ee1e8087947a1d9a14fdd14c8f96a80659a22dbf5b2617bc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.096,
+        0.411,
+        0.875,
+        0.501
+      ],
+      "raw_text": "KELIMA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, hukum dan perundang-undangan yang menjadi acuan pengambilan keputusan ini.",
+      "normalized_text": "KELIMA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, hukum dan perundang-undangan yang menjadi acuan pengambilan keputusan ini.",
+      "offset_start": 3861,
+      "offset_end": 4104,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b6951d55b725ff759eac93e527528fbf904922cd7c80caff244da9c913cc18a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.099,
+        0.507,
+        0.876,
+        0.554
+      ],
+      "raw_text": "KEENAM : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "KEENAM : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 4105,
+      "offset_end": 4213,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "41414e2ba4a15a153f5c75cca25982d3dbece5e96613f4aed026590ec2a12a79",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.1,
+        0.561,
+        0.66,
+        0.584
+      ],
+      "raw_text": "KETUJUH : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "normalized_text": "KETUJUH : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "offset_start": 4214,
+      "offset_end": 4277,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bac8bda3cb2a9523aa442063b4b195c6adc3541b28775bfd1dc576e87ebd62b4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.462,
+        0.606,
+        0.621,
+        0.625
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 4278,
+      "offset_end": 4299,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "484e26a1578adcd79e8148edb02cddd1fac6dec3e42b4745dba0ef4645e744ff",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.462,
+        0.627,
+        0.684,
+        0.648
+      ],
+      "raw_text": "pada tanggal 10 Oktober 2010",
+      "normalized_text": "pada tanggal 10 Oktober 2010",
+      "offset_start": 4300,
+      "offset_end": 4328,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b7ccf6f85570dd0c58914839824d21707dcc62f255fcd77e88ea4d3af8a15a9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.448,
+        0.656,
+        0.704,
+        0.676
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL",
+      "normalized_text": "BADAN AKREDITASI NASIONAL",
+      "offset_start": 4329,
+      "offset_end": 4354,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08e0f781ef540c9adce2359d9aa77c0a4ba547e618cddeb0d5becff28aaa4b43",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.3,
+        0.656,
+        0.708,
+        0.761
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4355,
+      "offset_end": 4355,
+      "table": null,
+      "asset_refs": [
+        "6702d84253dcce658ce14d2579a41c8d35679cf1d18626f5d7b22a3da22223d6"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "153c6c07bc6f25a7ec5fb7470de9c3afa16a124519235c14b37bc68771d788c7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.462,
+        0.679,
+        0.625,
+        0.7
+      ],
+      "raw_text": "\\*PERGURUAN TINGGI",
+      "normalized_text": "\\*PERGURUAN TINGGI",
+      "offset_start": 4356,
+      "offset_end": 4374,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "218cd75a79d116eefe131880993be430a95f8a2901421f027dbcc821824ac1c1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.469,
+        0.768,
+        0.631,
+        0.786
+      ],
+      "raw_text": "KAMANTO SUNARTO",
+      "normalized_text": "KAMANTO SUNARTO",
+      "offset_start": 4375,
+      "offset_end": 4390,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "caa4ec51b04a2a68c85b5e664d8b6389ecefe563ee57484a8490e0c7df350a7f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.091,
+        0.083,
+        0.343,
+        0.103
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth.:",
+      "normalized_text": "Salinan disampaikan kepada Yth.:",
+      "offset_start": 4391,
+      "offset_end": 4423,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e5f4b7ce2defd1a18bbbc81c3f4185b22d05ff51416abc34dca23527fc88c912",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.092,
+        0.111,
+        0.296,
+        0.133
+      ],
+      "raw_text": "1. Ketua Komisi X DPR RI",
+      "normalized_text": "1. Ketua Komisi X DPR RI",
+      "offset_start": 4424,
+      "offset_end": 4448,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "929f5dc50086202f619af3268a763168b469c8b7b301aafda0039f007944173d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.092,
+        0.141,
+        0.334,
+        0.162
+      ],
+      "raw_text": "2. Menteri Pendidikan Nasional",
+      "normalized_text": "2. Menteri Pendidikan Nasional",
+      "offset_start": 4449,
+      "offset_end": 4479,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9cbf4bda366b0302e2b7d474ec366f4b84b140cfd1dcfca71ac66d1685805158",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.094,
+        0.172,
+        0.238,
+        0.192
+      ],
+      "raw_text": "3. Menteri Agama",
+      "normalized_text": "3. Menteri Agama",
+      "offset_start": 4480,
+      "offset_end": 4496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efd67210b77e7269f6ede5826922f31ec66047764c0f726840c8379493dc0188",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.094,
+        0.194,
+        0.588,
+        0.22
+      ],
+      "raw_text": "4. Menteri Pendayagunaan Aparatur Negara & Reformasi Birokrasi",
+      "normalized_text": "4. Menteri Pendayagunaan Aparatur Negara & Reformasi Birokrasi",
+      "offset_start": 4497,
+      "offset_end": 4559,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "43269843a86cea462c074de6beb41d8e4afc8ae0d7093951b2a6106caa0cb30c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.096,
+        0.228,
+        0.389,
+        0.25
+      ],
+      "raw_text": "5. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "5. Kepala Badan Kepegawaian Negara",
+      "offset_start": 4560,
+      "offset_end": 4594,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "12c1685142c77810d9a93c68447356e56b2dfb1667125151e51fd106201c6ff9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.096,
+        0.254,
+        0.519,
+        0.279
+      ],
+      "raw_text": "6. Sekretaris Jenderal Kementerian Pendidikan Nasional",
+      "normalized_text": "6. Sekretaris Jenderal Kementerian Pendidikan Nasional",
+      "offset_start": 4595,
+      "offset_end": 4649,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a1863801ee0a425229b49c759ce67add4bd662af6d703dc4e7ce2e25d13fb72",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.097,
+        0.284,
+        0.516,
+        0.309
+      ],
+      "raw_text": "7. Inspektur Jenderal Kementerian Pendidikan Nasional",
+      "normalized_text": "7. Inspektur Jenderal Kementerian Pendidikan Nasional",
+      "offset_start": 4650,
+      "offset_end": 4703,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1250832da8fcf4c116077c4ba271f1d9cb4be106f3ed9f662c851298139c0795",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.098,
+        0.31,
+        0.639,
+        0.338
+      ],
+      "raw_text": "8. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional",
+      "normalized_text": "8. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional",
+      "offset_start": 4704,
+      "offset_end": 4774,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e0aa4fddc5ac05b2b9c4591dcf3ed26f536f7b1a2a16f219879e8e3d591a1d76",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.099,
+        0.341,
+        0.591,
+        0.366
+      ],
+      "raw_text": "9. Direktur Jenderal Pendidikan Agama Islam Kementerian Agama",
+      "normalized_text": "9. Direktur Jenderal Pendidikan Agama Islam Kementerian Agama",
+      "offset_start": 4775,
+      "offset_end": 4836,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ec7a8e39d3485933fae0285c01421148bdc3cc8a8ac532bab9983c7de0c404c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.101,
+        0.374,
+        0.342,
+        0.395
+      ],
+      "raw_text": "10. Para Koordinator KOPERTIS",
+      "normalized_text": "10. Para Koordinator KOPERTIS",
+      "offset_start": 4837,
+      "offset_end": 4866,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f3a3ba10d234e45a1cd386668bd31c70c2e3b302905e028f8d132664e20f8852",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.102,
+        0.404,
+        0.259,
+        0.427
+      ],
+      "raw_text": "11. Pimpinan APTISI",
+      "normalized_text": "11. Pimpinan APTISI",
+      "offset_start": 4867,
+      "offset_end": 4886,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "715c7c4e266562c90949504061afa4e8c1590f04c104e3b251f8fca37c522e8c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.103,
+        0.426,
+        0.663,
+        0.454
+      ],
+      "raw_text": "12. Para Pimpinan Perguruan Tinggi Negeri, Swasta, Agama, dan Kedinasan.",
+      "normalized_text": "12. Para Pimpinan Perguruan Tinggi Negeri, Swasta, Agama, dan Kedinasan.",
+      "offset_start": 4887,
+      "offset_end": 4959,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cbfd56e108eb9534f194f322c735e7209b1c52893034135bdc0ac26443807bf3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.128,
+        0.088,
+        0.896,
+        0.159
+      ],
+      "raw_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi atas Program Studi yang memiliki ijin operasional sah dari Kementerian Pendidikan Nasional dan Kementerian lain Nomor : 008/BAN-PT/Ak-VII/Dpl-IV/XII/2010 Tanggal : 10 Desember 2010",
+      "normalized_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi atas Program Studi yang memiliki ijin operasional sah dari Kementerian Pendidikan Nasional dan Kementerian lain Nomor : 008/BAN-PT/Ak-VII/Dpl-IV/XII/2010 Tanggal : 10 Desember 2010",
+      "offset_start": 4960,
+      "offset_end": 5205,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99a7a88c4cc61a7d045d02681888324dcad27c51373ed523f719308340d23efa",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.447,
+        0.166,
+        0.525,
+        0.18
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 5206,
+      "offset_end": 5213,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "053a92d039c802e35f6ab617b8b6520f947cced27d519a14bd09ea402d82c227",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.232,
+        0.185,
+        0.754,
+        0.216
+      ],
+      "raw_text": "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI",
+      "normalized_text": "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI",
+      "offset_start": 5214,
+      "offset_end": 5320,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8dbc1345ebebdded0e2f36ef04e3295bf5d285a68862b8763812e110b8b53a2b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.131,
+        0.227,
+        0.953,
+        0.35
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>04</td><td>Politeknik TEDC, Cimahi</td><td>I</td><td>Teknik Informatika</td><td>264</td><td>C</td><td>10-12-2015</td></tr><tr><td>2</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>I</td><td>Teknik Telekomunikasi</td><td>364</td><td>A</td><td>10-12-2015</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 1 04 Politeknik TEDC, Cimahi I Teknik Informatika 264 C 10-12-2015 2 07 Politeknik Elektronika Negeri Surabaya, Surabaya I Teknik Telekomunikasi 364 A 10-12-2015",
+      "offset_start": 5321,
+      "offset_end": 5564,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik TEDC, Cimahi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "I",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "264",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10-12-2015",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "I",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "364",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10-12-2015",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>04</td><td>Politeknik TEDC, Cimahi</td><td>I</td><td>Teknik Informatika</td><td>264</td><td>C</td><td>10-12-2015</td></tr><tr><td>2</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>I</td><td>Teknik Telekomunikasi</td><td>364</td><td>A</td><td>10-12-2015</td></tr></table>"
+      },
+      "asset_refs": [
+        "eb2b49c1c883a654c8d89c5a11970e798a62d6ecc08656aab0f3655291307218"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3959abb19d0ef53c94a1ed590d2aef26697b575f6b6682fb6fc7b4932c214236",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.303,
+        0.343,
+        0.561,
+        0.431
+      ],
+      "raw_text": "BADAN AKREDITASINA7SE\nAkr\n3n\n1\nWE\nTINGO",
+      "normalized_text": "BADAN AKREDITASINA7SE Akr 3n 1 WE TINGO",
+      "offset_start": 5565,
+      "offset_end": 5604,
+      "table": null,
+      "asset_refs": [
+        "32c436dfcfd0765f7892c108435a0f4ccea06e67a75880395bcdbd225b888e07"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3109c9f587674e78a169eff5c96d376a8e6bbf6a29f5bb38eb3f1267c2e18f2",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.302,
+        0.347,
+        0.791,
+        0.43
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL\nPERSGURUAN TINGG",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERSGURUAN TINGG",
+      "offset_start": 5605,
+      "offset_end": 5647,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b7bd4adbfb68d671d2e51f5f95b7fe1111dfd2c261f762c5355099ae0eba793",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.469,
+        0.434,
+        0.599,
+        0.448
+      ],
+      "raw_text": "Kamanto Sunarto",
+      "normalized_text": "Kamanto Sunarto",
+      "offset_start": 5648,
+      "offset_end": 5663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "680268af29c3d7a08344aa938bc93483a6b2118fda6b3b671de949bafaf4d9ba",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "footer",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.144,
+        0.938,
+        0.735,
+        0.955
+      ],
+      "raw_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300; D (Tidak Terakreditasi) : <200",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300; D (Tidak Terakreditasi) : <200",
+      "offset_start": 5664,
+      "offset_end": 5771,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5286fc6fc06052046c7acfdb86743be1213bd2c66d3a34d873e774854f8c7ef5",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "BAN-PT",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM PROGRAM DIPLOMA IV DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.861,
+        0.936,
+        0.938,
+        0.95
+      ],
+      "raw_text": "Hal. 1 dari 1",
+      "normalized_text": "Hal. 1 dari 1",
+      "offset_start": 5772,
+      "offset_end": 5785,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2459585200820401d80b81349ae44596f60d77e53003a74b61debd78f71ca5f1",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "Ban-PT"
+      ],
+      "bbox": [
+        0.73,
+        0.438,
+        0.879,
+        0.578
+      ],
+      "raw_text": "Ban-PT",
+      "normalized_text": "Ban-PT",
+      "offset_start": 5786,
+      "offset_end": 5792,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d47d3955cec50b306b7e0f0f33b53db31b07ad99c00b3a34dc5f02aeab4fb06f",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BAN-PT",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.653,
+        0.306,
+        0.718,
+        0.72
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 5793,
+      "offset_end": 5814,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8028311fe4231d8b2936591d42f8c32983a7b38c7ba5f3b2205da4f0ab9b9658",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "BAN-PT",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.53,
+        0.152,
+        0.623,
+        0.864
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi Republik Indonesia\nBerdasarkan Keputusan BAN-PT No. 008/BAN-PT/Ak-VII/Dpl-IV/XII/2010, menyatakan bahwa Program Studi\nDiploma-Empat Teknik Telekomunikasi, Politeknik Elektronika Negeri Surabaya, Surabaya, terakreditasi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi Republik Indonesia Berdasarkan Keputusan BAN-PT No. 008/BAN-PT/Ak-VII/Dpl-IV/XII/2010, menyatakan bahwa Program Studi Diploma-Empat Teknik Telekomunikasi, Politeknik Elektronika Negeri Surabaya, Surabaya, terakreditasi",
+      "offset_start": 5815,
+      "offset_end": 6076,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82a86c9bf0ca9335de0597b1254552af3eb42b0d11c206d74736810b919d87ac",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "code",
+      "heading_path": [
+        "BAN-PT",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.395,
+        0.136,
+        0.46,
+        0.882
+      ],
+      "raw_text": "```txt\nSertifikat akreditasi program studi diploma ini ber-laku 5 (lima) tahun, sejak tanggal 10 - Desember - 2010 sampai dengan 10 - Desember - 2015.\n```",
+      "normalized_text": "```txt Sertifikat akreditasi program studi diploma ini ber-laku 5 (lima) tahun, sejak tanggal 10 - Desember - 2010 sampai dengan 10 - Desember - 2015. ```",
+      "offset_start": 6077,
+      "offset_end": 6231,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

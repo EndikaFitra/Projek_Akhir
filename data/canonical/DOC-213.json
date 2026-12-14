@@ -1,0 +1,2488 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-213",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/lainnya/sk-pedoman-bantuan-kompetisi-mahasiswa-pens-2.zip",
+  "source_sha256": "fb76fa64ddb92c372a244dcd8d09bd3809d75ccba746710986f55740110840a3",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "133a75470eff8aeaee7b7610963fe19cbb2ee7c78f52fcf0be4397cd1a3d9a30",
+      "member": "images/page_3_image_24.jpg",
+      "size": 48700,
+      "sha256": "b76ce6ccb9a5d039fa6d04c03013c2582f0b5b0dba4e4ed5b99118c7a0fe9b3b"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6dea2fd0ed9b89c1ddf61283297c9b62598126a0a62807d24279ec3f024a6bea",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.055,
+        0.034,
+        0.199,
+        0.127
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "09841cf83431be9defdfeed91d7db33b8628d8b0eeebe86c2c29e41195344756",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.325,
+        0.017,
+        0.793,
+        0.057
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN TINGGI,\nSAINS, DAN TEKNOLOGI",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI",
+      "offset_start": 5,
+      "offset_end": 56,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3efec4b3ae2dbdc9147d3fd576401d41eaa9e10f69d5a9b4c5a50d922cb2293",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026"
+      ],
+      "bbox": [
+        0.177,
+        0.156,
+        0.804,
+        0.194
+      ],
+      "raw_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+      "normalized_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+      "offset_start": 57,
+      "offset_end": 133,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b5d5a16ebfc3bb27a3d53b1fec04728a62b0d796b62fde580f5800552ebe6c8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.446,
+        0.206,
+        0.538,
+        0.222
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 134,
+      "offset_end": 141,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8777cdcc537f1d69b9e0af01b985db6eb7ae047d6db355e09d12fcb808de64e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "PEDOMAN PEMBERIAN BANTUAN KOMPETISI MAHASISWA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.234,
+        0.235,
+        0.749,
+        0.273
+      ],
+      "raw_text": "PEDOMAN PEMBERIAN BANTUAN KOMPETISI MAHASISWA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "PEDOMAN PEMBERIAN BANTUAN KOMPETISI MAHASISWA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 142,
+      "offset_end": 226,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cd5fd71e0aa248cfbed074b0b966e0a5163377f693f581663904e64986b9b1af",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,"
+      ],
+      "bbox": [
+        0.232,
+        0.291,
+        0.752,
+        0.307
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 227,
+      "offset_end": 275,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b381da807ad7441c3b5fef61dbb583edee3281a5fedf92c93a73079bac8faa0a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Menimbang:"
+      ],
+      "bbox": [
+        0.081,
+        0.32,
+        0.179,
+        0.335
+      ],
+      "raw_text": "Menimbang:",
+      "normalized_text": "Menimbang:",
+      "offset_start": 276,
+      "offset_end": 286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a3b44745c2840b6693f526934f255a32338f38144287fd60329b17701780a3b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Menimbang:"
+      ],
+      "bbox": [
+        0.196,
+        0.32,
+        0.905,
+        0.366
+      ],
+      "raw_text": "a. bahwa dalam rangka peningkatan kemampuan daya saing mahasiswa dalam bidang akademik maupun non akademik melalui berbagai kegiatan kompetisi mahasiswa di tingkat wilayah, nasional dan internasional;",
+      "normalized_text": "a. bahwa dalam rangka peningkatan kemampuan daya saing mahasiswa dalam bidang akademik maupun non akademik melalui berbagai kegiatan kompetisi mahasiswa di tingkat wilayah, nasional dan internasional;",
+      "offset_start": 287,
+      "offset_end": 487,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7cc62c52b1e4980c4aea8746a6b436d7de70d452bb48d79c38dfee0511692089",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Menimbang:"
+      ],
+      "bbox": [
+        0.196,
+        0.377,
+        0.906,
+        0.408
+      ],
+      "raw_text": "b. bahwa diperlukan adanya bantuan dana kepada mahasiswa Politeknik Elektronika Negeri Surabaya yang akan mengikuti kompetisi;",
+      "normalized_text": "b. bahwa diperlukan adanya bantuan dana kepada mahasiswa Politeknik Elektronika Negeri Surabaya yang akan mengikuti kompetisi;",
+      "offset_start": 488,
+      "offset_end": 614,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "26d4f495ce9d5fac2597f6150ce75d32ea5af3e3da2f6e7907981af897e83f2c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Menimbang:"
+      ],
+      "bbox": [
+        0.197,
+        0.418,
+        0.907,
+        0.466
+      ],
+      "raw_text": "c. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan b di atas perlu menetapkan Peraturan Direktur Politeknik Elektronika Negeri Surabaya tentang Pedoman Pemberian Bantuan Kompetisi Mahasiswa Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "c. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan b di atas perlu menetapkan Peraturan Direktur Politeknik Elektronika Negeri Surabaya tentang Pedoman Pemberian Bantuan Kompetisi Mahasiswa Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 615,
+      "offset_end": 865,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "101e0e79d60e8e1b6162da7c87f018a368463831c0a6a6b6adad6e234e5889d0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.082,
+        0.476,
+        0.171,
+        0.491
+      ],
+      "raw_text": "Mengingat:",
+      "normalized_text": "Mengingat:",
+      "offset_start": 866,
+      "offset_end": 876,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d957cb4431648f672b15d43c1d8b386f6e02b1a14ed1112825c79826d85b714",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.198,
+        0.475,
+        0.907,
+        0.507
+      ],
+      "raw_text": "1. Undang-undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia tahun 2003 Nomor 47, Tambahan Lembaran Negara Nomor 4286);",
+      "normalized_text": "1. Undang-undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia tahun 2003 Nomor 47, Tambahan Lembaran Negara Nomor 4286);",
+      "offset_start": 877,
+      "offset_end": 1032,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "128d50d58daf47b6de8e1e4e32100bad774731158c253fc54b6aa9b42ec45583",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.197,
+        0.516,
+        0.907,
+        0.549
+      ],
+      "raw_text": "2. Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia tahun 2003 Nomor 78, Tambahan Lembaran Negara Nomor 4301);",
+      "normalized_text": "2. Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia tahun 2003 Nomor 78, Tambahan Lembaran Negara Nomor 4301);",
+      "offset_start": 1033,
+      "offset_end": 1199,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3f551dc0a636a53a77ed3bb51fe9b430d62a48722f9957e38b4739646a6fd22e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.197,
+        0.558,
+        0.908,
+        0.59
+      ],
+      "raw_text": "3. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia tahun 2012 Nomor 158, Tambahan Lembaran Negara Nomor 5336);",
+      "normalized_text": "3. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia tahun 2012 Nomor 158, Tambahan Lembaran Negara Nomor 5336);",
+      "offset_start": 1200,
+      "offset_end": 1358,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "251d54c6fe530eb2f563f46b9bee1783e8770f28fd7cb5451f385067f683357c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.198,
+        0.6,
+        0.908,
+        0.646
+      ],
+      "raw_text": "4. Undang-undang Nomor 9 Tahun 2018 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia tahun 2018 Nomor 147, Tambahan Lembaran Negara Nomor 6245);",
+      "normalized_text": "4. Undang-undang Nomor 9 Tahun 2018 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia tahun 2018 Nomor 147, Tambahan Lembaran Negara Nomor 6245);",
+      "offset_start": 1359,
+      "offset_end": 1528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23b836db1e6ed923fec14a0b646cf5fefbbd27147eccb1307db02ae4ae19cb03",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.198,
+        0.657,
+        0.908,
+        0.703
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan Dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2014 Tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya (Berita Negara Tahun 2014 Nomor 153);",
+      "normalized_text": "5. Peraturan Menteri Pendidikan Dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2014 Tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya (Berita Negara Tahun 2014 Nomor 153);",
+      "offset_start": 1529,
+      "offset_end": 1724,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "78b222fdfbd4124395065c2eb458a5ff755711d5712480321a17e738c45c04a1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Mengingat:"
+      ],
+      "bbox": [
+        0.198,
+        0.714,
+        0.909,
+        0.761
+      ],
+      "raw_text": "6. Keputusan Menteri Pendidikan, Kebudayaan, Riset dan Teknologi Republik Indonesia Nomor 32054/MPK.A/RHS/KP.07.00/2021 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya Periode Tahun 2021-2025;",
+      "normalized_text": "6. Keputusan Menteri Pendidikan, Kebudayaan, Riset dan Teknologi Republik Indonesia Nomor 32054/MPK.A/RHS/KP.07.00/2021 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya Periode Tahun 2021-2025;",
+      "offset_start": 1725,
+      "offset_end": 1938,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "301c8d9f73bd189141b541b09402ca1c637a5276f41e3762f66476c72613339d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.425,
+        0.773,
+        0.565,
+        0.788
+      ],
+      "raw_text": "MEMUTUSKAN:",
+      "normalized_text": "MEMUTUSKAN:",
+      "offset_start": 1939,
+      "offset_end": 1950,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a9047497c0ea31a6597bc6b9fc622a3fa3961e07845cca6a9289e33afc5f776c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.083,
+        0.8,
+        0.908,
+        0.847
+      ],
+      "raw_text": "Menetapkan: PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG PEDOMAN PEMBERIAN BANTUAN KOMPETISI MAHASISWA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA.",
+      "normalized_text": "Menetapkan: PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG PEDOMAN PEMBERIAN BANTUAN KOMPETISI MAHASISWA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA.",
+      "offset_start": 1951,
+      "offset_end": 2114,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e133dd0f9943018c7628ec2b67d6819b9b312091244d3480f4013b2690db7239",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB I"
+      ],
+      "bbox": [
+        0.464,
+        0.082,
+        0.519,
+        0.095
+      ],
+      "raw_text": "BAB I",
+      "normalized_text": "BAB I",
+      "offset_start": 2115,
+      "offset_end": 2120,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0792a9cacf5658644640061a9b5628ed4da2dfada2923112bb79785a5665704d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN UMUM"
+      ],
+      "bbox": [
+        0.399,
+        0.103,
+        0.584,
+        0.118
+      ],
+      "raw_text": "KETENTUAN UMUM",
+      "normalized_text": "KETENTUAN UMUM",
+      "offset_start": 2121,
+      "offset_end": 2135,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8295d2d552ade8a22f56ddaca996e33783253fe9fba26842eef9a88c71955af3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.463,
+        0.126,
+        0.519,
+        0.139
+      ],
+      "raw_text": "Pasal 1",
+      "normalized_text": "Pasal 1",
+      "offset_start": 2136,
+      "offset_end": 2143,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d266241516f485c76fabf4e6104216393c94335326907750dbb866591d971e9e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.08,
+        0.148,
+        0.483,
+        0.163
+      ],
+      "raw_text": "Dalam Peraturan Direktur ini, yang dimaksud dengan :",
+      "normalized_text": "Dalam Peraturan Direktur ini, yang dimaksud dengan :",
+      "offset_start": 2144,
+      "offset_end": 2196,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e99e8e0a146384d94ce2f258c9bd90782025bfe0247c2562fed3b4c32f1bb0c8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.08,
+        0.173,
+        0.78,
+        0.188
+      ],
+      "raw_text": "1. Politeknik adalah Politeknik Elektronika Negeri Surabaya yang selanjutnya disingkat PENS;",
+      "normalized_text": "1. Politeknik adalah Politeknik Elektronika Negeri Surabaya yang selanjutnya disingkat PENS;",
+      "offset_start": 2197,
+      "offset_end": 2289,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e8f2d57e09a1ae42f16d1d0cbccf861f642bda6701060be2494d8960499db988",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.081,
+        0.189,
+        0.343,
+        0.204
+      ],
+      "raw_text": "2. Direktur adalah Direktur PENS;",
+      "normalized_text": "2. Direktur adalah Direktur PENS;",
+      "offset_start": 2290,
+      "offset_end": 2323,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c6397a7bc362cda1069069c64ce378e594520100eefd7dcbe1b4f288b2acd95e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.08,
+        0.204,
+        0.905,
+        0.234
+      ],
+      "raw_text": "3. Wakil Direktur Bidang Kemahasiswaan dan Alumni adalah pimpinan di bawah Direktur PENS yang membantu Direktur di bidang pembinaan kemahasiswaan dan relasi dengan alumni;",
+      "normalized_text": "3. Wakil Direktur Bidang Kemahasiswaan dan Alumni adalah pimpinan di bawah Direktur PENS yang membantu Direktur di bidang pembinaan kemahasiswaan dan relasi dengan alumni;",
+      "offset_start": 2324,
+      "offset_end": 2495,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6230c8a7d33ae2f4bf10d59a92c5178d393add52b4316083d1aacbdda900762f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.08,
+        0.235,
+        0.767,
+        0.25
+      ],
+      "raw_text": "4. Mahasiswa adalah peserta didik yang terdaftar dan aktif mengikuti pembelajaran di PENS;",
+      "normalized_text": "4. Mahasiswa adalah peserta didik yang terdaftar dan aktif mengikuti pembelajaran di PENS;",
+      "offset_start": 2496,
+      "offset_end": 2586,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7018a8423329928b3c83a47799bd5dbf045457b59bcfd0cddcb34e4d2a809877",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.081,
+        0.251,
+        0.906,
+        0.297
+      ],
+      "raw_text": "5. Kompetisi mahasiswa adalah seluruh kegiatan kompetisi (perlombaan) yang mampu meningkatkan daya saing lulusan PENS, baik yang bersifat akademik maupun dan non akademik baik dalam tingkat internal universitas, regional daerah, nasional, maupun internasional;",
+      "normalized_text": "5. Kompetisi mahasiswa adalah seluruh kegiatan kompetisi (perlombaan) yang mampu meningkatkan daya saing lulusan PENS, baik yang bersifat akademik maupun dan non akademik baik dalam tingkat internal universitas, regional daerah, nasional, maupun internasional;",
+      "offset_start": 2587,
+      "offset_end": 2847,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e7ead87b3dbf7b4fd6025769076fed4a11a459c8e8de80e632dad5b250e00f6a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.081,
+        0.297,
+        0.908,
+        0.343
+      ],
+      "raw_text": "6. Bantuan Kompetisi adalah pemberian bantuan dana dari PENS kepada mahasiswa yang mengikuti kompetisi pada bidang penalaran dan bidang minat atau bakat, baik pada tingkat regional daerah, nasional, maupun internasional.",
+      "normalized_text": "6. Bantuan Kompetisi adalah pemberian bantuan dana dari PENS kepada mahasiswa yang mengikuti kompetisi pada bidang penalaran dan bidang minat atau bakat, baik pada tingkat regional daerah, nasional, maupun internasional.",
+      "offset_start": 2848,
+      "offset_end": 3068,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5bdc8d9ccf05ba04618126e6787adf47e6e54855103abb32154dea642009f8d2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB II"
+      ],
+      "bbox": [
+        0.464,
+        0.363,
+        0.526,
+        0.376
+      ],
+      "raw_text": "BAB II",
+      "normalized_text": "BAB II",
+      "offset_start": 3069,
+      "offset_end": 3075,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0879466cee3151a144fb7774ab6cbac9a073cd9af2a62bfa5545835a25135164",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "TUJUAN DAN SASARAN"
+      ],
+      "bbox": [
+        0.389,
+        0.384,
+        0.601,
+        0.398
+      ],
+      "raw_text": "TUJUAN DAN SASARAN",
+      "normalized_text": "TUJUAN DAN SASARAN",
+      "offset_start": 3076,
+      "offset_end": 3094,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9fc70cb983515dec8e4b1de5eebfc967b22507e7c81bc0bdd472baecfb67059f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.466,
+        0.406,
+        0.524,
+        0.42
+      ],
+      "raw_text": "Pasal 2",
+      "normalized_text": "Pasal 2",
+      "offset_start": 3095,
+      "offset_end": 3102,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "43ea00615781649c07254446b1a545ba35fbeb9a0a94b88ab3abd26827e44de2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.083,
+        0.428,
+        0.36,
+        0.443
+      ],
+      "raw_text": "Tujuan Peraturan Direktur ini adalah:",
+      "normalized_text": "Tujuan Peraturan Direktur ini adalah:",
+      "offset_start": 3103,
+      "offset_end": 3140,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fff4300007869436a05d52906e357587978c540500822a3b18a3b593da94c81f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.084,
+        0.455,
+        0.908,
+        0.5
+      ],
+      "raw_text": "1. Memberikan dukungan dan pembinaan kepada para mahasiswa (perseorangan maupun kelompok) untuk mengembangkan potensi, menyalurkan bakat, minat dan kemampuan nya dalam bidang tertentu melalui kompetisi di bidang penalaran, dan bidang minat atau bakat.",
+      "normalized_text": "1. Memberikan dukungan dan pembinaan kepada para mahasiswa (perseorangan maupun kelompok) untuk mengembangkan potensi, menyalurkan bakat, minat dan kemampuan nya dalam bidang tertentu melalui kompetisi di bidang penalaran, dan bidang minat atau bakat.",
+      "offset_start": 3141,
+      "offset_end": 3392,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "42991965092b66eb07bdca326460cade6330aab6d289770b6f58666c58687c55",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.082,
+        0.501,
+        0.908,
+        0.531
+      ],
+      "raw_text": "2. Mengatur pemberian bantuan kompetisi kepada mahasiswa PENS yang akan mengikuti kegiatan perlombaan untuk meraih prestasi.",
+      "normalized_text": "2. Mengatur pemberian bantuan kompetisi kepada mahasiswa PENS yang akan mengikuti kegiatan perlombaan untuk meraih prestasi.",
+      "offset_start": 3393,
+      "offset_end": 3517,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "58fab786307636d6b5b92cfab7d640f2e01d56dd9681c8de0b0446f5feae0a88",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.467,
+        0.545,
+        0.525,
+        0.558
+      ],
+      "raw_text": "Pasal 3",
+      "normalized_text": "Pasal 3",
+      "offset_start": 3518,
+      "offset_end": 3525,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a8a4c881afd922ef043f85b821488223ac4c6fb09a2b4c19a842c7becfe7149c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 3"
+      ],
+      "bbox": [
+        0.083,
+        0.566,
+        0.909,
+        0.598
+      ],
+      "raw_text": "Sasaran dari Peraturan Direktur ini adalah mahasiswa PENS pada jenjang Sarjana Terapan dan Diploma III yang akan mengikuti kegiatan kompetisi pada bidang akademik maupun non akademik.",
+      "normalized_text": "Sasaran dari Peraturan Direktur ini adalah mahasiswa PENS pada jenjang Sarjana Terapan dan Diploma III yang akan mengikuti kegiatan kompetisi pada bidang akademik maupun non akademik.",
+      "offset_start": 3526,
+      "offset_end": 3709,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5dc7ba5ac1c2fe086a3b1db5f1c64afc054eb5b044b5f20d4addafbe14edd5fd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB III"
+      ],
+      "bbox": [
+        0.462,
+        0.642,
+        0.531,
+        0.656
+      ],
+      "raw_text": "BAB III",
+      "normalized_text": "BAB III",
+      "offset_start": 3710,
+      "offset_end": 3717,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "367a815c4842c7f46df86dab86c4bb693caecbee0cb9ae03284edd298bf47e04",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "JENIS KOMPETISI MAHASISWA"
+      ],
+      "bbox": [
+        0.354,
+        0.664,
+        0.64,
+        0.678
+      ],
+      "raw_text": "JENIS KOMPETISI MAHASISWA",
+      "normalized_text": "JENIS KOMPETISI MAHASISWA",
+      "offset_start": 3718,
+      "offset_end": 3743,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fa1f09bbb9495f0784198c2003fdd5e6120d7567d4909c8fe7144136d3524528",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.468,
+        0.686,
+        0.527,
+        0.7
+      ],
+      "raw_text": "Pasal 4",
+      "normalized_text": "Pasal 4",
+      "offset_start": 3744,
+      "offset_end": 3751,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "86d4e25a9de3248acc415f8c666f585a5cdfee018b699bb9a65c4a4afc40e742",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.085,
+        0.708,
+        0.647,
+        0.723
+      ],
+      "raw_text": "Jenis Kompetisi Mahasiswa yang dapat diberi bantuan kompetisi terdiri dari:",
+      "normalized_text": "Jenis Kompetisi Mahasiswa yang dapat diberi bantuan kompetisi terdiri dari:",
+      "offset_start": 3752,
+      "offset_end": 3827,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8e62ae2f10a1819e41461ea21ca574f1e84cfb1d12bdebc9dc77420cd05d567c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.086,
+        0.734,
+        0.91,
+        0.779
+      ],
+      "raw_text": "1. Kompetisi yang diadakan oleh Direktorat Pembelajaran dan Kemahasiswaan atau disingkat Belmawa, Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia.",
+      "normalized_text": "1. Kompetisi yang diadakan oleh Direktorat Pembelajaran dan Kemahasiswaan atau disingkat Belmawa, Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia.",
+      "offset_start": 3828,
+      "offset_end": 4036,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bbcfd2e58b7dcbfb55f2fb73686c25c9f89f6fec40518b54705c8043d632eb27",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.085,
+        0.78,
+        0.91,
+        0.81
+      ],
+      "raw_text": "2. Kompetisi yang diadakan oleh pusat prestasi nasional, balai pengembangan talenta Indonesia, Kementerian Pendidikan Dasar dan Menengah Republik Indonesia.",
+      "normalized_text": "2. Kompetisi yang diadakan oleh pusat prestasi nasional, balai pengembangan talenta Indonesia, Kementerian Pendidikan Dasar dan Menengah Republik Indonesia.",
+      "offset_start": 4037,
+      "offset_end": 4193,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "09820b20993489e8c57ff3e047e8e0ef4acf6514a4b3e56b29a8b76ec9218126",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.085,
+        0.811,
+        0.793,
+        0.826
+      ],
+      "raw_text": "3. Kompetisi yang diadakan oleh Kementerian lain atau instansi minimal setingkat Kementerian",
+      "normalized_text": "3. Kompetisi yang diadakan oleh Kementerian lain atau instansi minimal setingkat Kementerian",
+      "offset_start": 4194,
+      "offset_end": 4286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "576eced8a4fb7ab55031896f7639a91eeeba079469fd3eeddddc24e9e46be862",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.085,
+        0.827,
+        0.911,
+        0.856
+      ],
+      "raw_text": "4. Kompetisi yang diadakan oleh Badan Koordinasi Kemahasiswaan Politeknik se-Indonesia atau disingkat Bakorma.",
+      "normalized_text": "4. Kompetisi yang diadakan oleh Badan Koordinasi Kemahasiswaan Politeknik se-Indonesia atau disingkat Bakorma.",
+      "offset_start": 4287,
+      "offset_end": 4397,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63a09d176c14d119c6d4fe126c2c16da89ca6af352793fd63661ff1ef148357e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.085,
+        0.857,
+        0.911,
+        0.889
+      ],
+      "raw_text": "5. Kompetisi tingkat Internasional yaitu, kegiatan kompetisi mahasiswa pada tingkat internasional yang paling sedikit melibatkan peserta mahasiswa dari sekurang-kurangnya 4 (empat) negara di luar tuan rumah.",
+      "normalized_text": "5. Kompetisi tingkat Internasional yaitu, kegiatan kompetisi mahasiswa pada tingkat internasional yang paling sedikit melibatkan peserta mahasiswa dari sekurang-kurangnya 4 (empat) negara di luar tuan rumah.",
+      "offset_start": 4398,
+      "offset_end": 4605,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9bf89fc4bc2e4cb6f5f9146a08c60fe6fff09e514219676df6ebf344e3cf8ad",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.079,
+        0.081,
+        0.906,
+        0.128
+      ],
+      "raw_text": "6. Kompetisi tingkat Nasional yaitu, kegiatan kompetisi mahasiswa pada tingkat nasional yang paling sedikit melibatkan peserta mahasiswa dari sekurang-kurangnya 15 (lima belas) perguruan tinggi dan berasal dari 5 (lima) provinsi berbeda di Indonesia",
+      "normalized_text": "6. Kompetisi tingkat Nasional yaitu, kegiatan kompetisi mahasiswa pada tingkat nasional yang paling sedikit melibatkan peserta mahasiswa dari sekurang-kurangnya 15 (lima belas) perguruan tinggi dan berasal dari 5 (lima) provinsi berbeda di Indonesia",
+      "offset_start": 4606,
+      "offset_end": 4855,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b02b8129cb84ecee4a0d658bfb1c7dad2ffc3ed9d889de953e27490381d7ff22",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.08,
+        0.128,
+        0.906,
+        0.16
+      ],
+      "raw_text": "7. Kompetisi tingkat Wilayah atau Regional, yaitu kompetisi Mahasiswa yang melibatkan mahasiswa paling sedikit 5 (lima) perguruan tinggi namun berasal kurang dari 5 (lima) provinsi berbeda di Indonesia.",
+      "normalized_text": "7. Kompetisi tingkat Wilayah atau Regional, yaitu kompetisi Mahasiswa yang melibatkan mahasiswa paling sedikit 5 (lima) perguruan tinggi namun berasal kurang dari 5 (lima) provinsi berbeda di Indonesia.",
+      "offset_start": 4856,
+      "offset_end": 5058,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3799946dde860d73bdbac284080219acb2317a2f6846601e8a7b818c43142ada",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB IV"
+      ],
+      "bbox": [
+        0.459,
+        0.177,
+        0.528,
+        0.192
+      ],
+      "raw_text": "BAB IV",
+      "normalized_text": "BAB IV",
+      "offset_start": 5059,
+      "offset_end": 5065,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9dea3ac016e616b31118ba6d293c34e3bea7fff1737c3b0e01dea523d59ba97",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BESARAN PEMBERIAN BANTUAN"
+      ],
+      "bbox": [
+        0.343,
+        0.199,
+        0.645,
+        0.214
+      ],
+      "raw_text": "BESARAN PEMBERIAN BANTUAN",
+      "normalized_text": "BESARAN PEMBERIAN BANTUAN",
+      "offset_start": 5066,
+      "offset_end": 5091,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57beb98c23cb35f43112947f49a9f975e465ca9a7ad201148d9a122a5d6f1bcf",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.465,
+        0.222,
+        0.524,
+        0.236
+      ],
+      "raw_text": "Pasal 5",
+      "normalized_text": "Pasal 5",
+      "offset_start": 5092,
+      "offset_end": 5099,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da0767c3be5d975b731844aaf921b1f2f8580b86a14e3b7b55066f025d2ed5a5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.081,
+        0.243,
+        0.907,
+        0.273
+      ],
+      "raw_text": "(1) Besaran bantuan dana ditentukan sesuai dengan urutan prioritas dengan pertimbangan berdasarkan hal-hal berikut,",
+      "normalized_text": "(1) Besaran bantuan dana ditentukan sesuai dengan urutan prioritas dengan pertimbangan berdasarkan hal-hal berikut,",
+      "offset_start": 5100,
+      "offset_end": 5215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "75dc8bcd9b773c46fb9eb3f2c946c3df2fa50ed0c5460cdfd3149acb8fad4ae2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.118,
+        0.275,
+        0.319,
+        0.29
+      ],
+      "raw_text": "1. Instansi Penyelenggara.",
+      "normalized_text": "1. Instansi Penyelenggara.",
+      "offset_start": 5216,
+      "offset_end": 5242,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c5c77031afad328d5d4a5ad1541a68cb3338780fa88a6346b39801d3ec25218",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.117,
+        0.291,
+        0.286,
+        0.305
+      ],
+      "raw_text": "2. Tingkat Kompetisi",
+      "normalized_text": "2. Tingkat Kompetisi",
+      "offset_start": 5243,
+      "offset_end": 5263,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "679c10f7aac6407432d1fb649e353461794295bc23aa843347f248a3875bbeec",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.117,
+        0.305,
+        0.386,
+        0.32
+      ],
+      "raw_text": "3. Dampak terhadap kampus PENS",
+      "normalized_text": "3. Dampak terhadap kampus PENS",
+      "offset_start": 5264,
+      "offset_end": 5294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c2e65e75d2ac66754c32206d8701e3b44eea5861ca77fbb8835595f91486d2b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.117,
+        0.322,
+        0.373,
+        0.336
+      ],
+      "raw_text": "4. Lokasi Pelaksanaan Kompetisi",
+      "normalized_text": "4. Lokasi Pelaksanaan Kompetisi",
+      "offset_start": 5295,
+      "offset_end": 5326,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "703e1abff464b0826c0d587312549547a8399611e1332383482f9b9c0f4eba83",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.118,
+        0.337,
+        0.322,
+        0.351
+      ],
+      "raw_text": "5. Kemampuan Keuangan.",
+      "normalized_text": "5. Kemampuan Keuangan.",
+      "offset_start": 5327,
+      "offset_end": 5349,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d01319c741849526caf4cb4b724cbf00cc7b36c36f4b6fd8b39739da04c807a1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.082,
+        0.352,
+        0.908,
+        0.382
+      ],
+      "raw_text": "(2) Pertimbangan besaran dana bantuan yang berdasarkan penyelenggara ditentukan dengan urutan prioritas sebagai berikut:",
+      "normalized_text": "(2) Pertimbangan besaran dana bantuan yang berdasarkan penyelenggara ditentukan dengan urutan prioritas sebagai berikut:",
+      "offset_start": 5350,
+      "offset_end": 5470,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "49896d40e2714238c3067f61beafe29b5bf89c4db204ed4f02fe4188e0125540",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.118,
+        0.383,
+        0.908,
+        0.412
+      ],
+      "raw_text": "1. Direktorat Pembelajaran dan Kemahasiswaan atau disingkat Belmawa, Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia.",
+      "normalized_text": "1. Direktorat Pembelajaran dan Kemahasiswaan atau disingkat Belmawa, Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan Tinggi, Sains, dan Teknologi Republik Indonesia.",
+      "offset_start": 5471,
+      "offset_end": 5650,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2365e419df76f8c623becb3819fc8a211083b6e2a82768c3f146e78c48c91000",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.118,
+        0.414,
+        0.757,
+        0.429
+      ],
+      "raw_text": "2. Badan Koordinasi Kemahasiswaan Politeknik Se Indonesia atau disingkat Bakorma.",
+      "normalized_text": "2. Badan Koordinasi Kemahasiswaan Politeknik Se Indonesia atau disingkat Bakorma.",
+      "offset_start": 5651,
+      "offset_end": 5732,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "50d943bc311edcb895c1b77fc0c82cd0f6cd379210919be9c26d080e8b3d9247",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.118,
+        0.43,
+        0.513,
+        0.445
+      ],
+      "raw_text": "3. Instansi pemerintah lainnya setingkat kementerian",
+      "normalized_text": "3. Instansi pemerintah lainnya setingkat kementerian",
+      "offset_start": 5733,
+      "offset_end": 5785,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c6c4b1d3e02b669119544795fdc6ce4333d249b4baf35431bc8c7f389102f8b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.119,
+        0.445,
+        0.312,
+        0.46
+      ],
+      "raw_text": "4. Perguruan Tinggi lain.",
+      "normalized_text": "4. Perguruan Tinggi lain.",
+      "offset_start": 5786,
+      "offset_end": 5811,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c72f7d19bd23f30d92593ab0525a5cfad4644a0b23dacc67cdf8884ae43402c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.119,
+        0.461,
+        0.278,
+        0.475
+      ],
+      "raw_text": "5. Lembaga lainnya.",
+      "normalized_text": "5. Lembaga lainnya.",
+      "offset_start": 5812,
+      "offset_end": 5831,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cea15655dfd73eacf7beafa68069de6b7c22e739cae165e345bf9aafe120afe0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.084,
+        0.475,
+        0.79,
+        0.491
+      ],
+      "raw_text": "(3) Pertimbangan besaran dana bantuan yang berdasarkan tingkatan kompetisi yang terdiri atas:",
+      "normalized_text": "(3) Pertimbangan besaran dana bantuan yang berdasarkan tingkatan kompetisi yang terdiri atas:",
+      "offset_start": 5832,
+      "offset_end": 5925,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "240f1186b3ae4a5526627b1f4a77c9459dca9dda3de751734e57feb9483c3259",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.12,
+        0.492,
+        0.246,
+        0.506
+      ],
+      "raw_text": "1. Internasional",
+      "normalized_text": "1. Internasional",
+      "offset_start": 5926,
+      "offset_end": 5942,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "515737262917d9d3a50bda7a48c81b362ff2f130d1d7f8733659f7e703fc2d66",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.12,
+        0.507,
+        0.216,
+        0.521
+      ],
+      "raw_text": "2. Nasional",
+      "normalized_text": "2. Nasional",
+      "offset_start": 5943,
+      "offset_end": 5954,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5382e3dd8afa8593f62689e8669cda74d218f7d57dc8abb6584ea03c3526d2b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.12,
+        0.522,
+        0.214,
+        0.537
+      ],
+      "raw_text": "3. Wilayah",
+      "normalized_text": "3. Wilayah",
+      "offset_start": 5955,
+      "offset_end": 5965,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eb4f5eb6e88b76756a0a05faa73573f8dddcd1eb6b68b0043f34c00d084f7adb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.084,
+        0.537,
+        0.843,
+        0.553
+      ],
+      "raw_text": "(4) Besaran bantuan dana diberikan dengan menyesuaikan dengan dampak yang diberikan pada PENS.",
+      "normalized_text": "(4) Besaran bantuan dana diberikan dengan menyesuaikan dengan dampak yang diberikan pada PENS.",
+      "offset_start": 5966,
+      "offset_end": 6060,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "58f748880fd1714bf37b4a6de762503f8d9b080c02428913746e3ceb52f27e78",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.084,
+        0.553,
+        0.743,
+        0.568
+      ],
+      "raw_text": "(5) Besaran bantuan dana diberikan dengan menyesuaikan kemampuan keuangan PENS.",
+      "normalized_text": "(5) Besaran bantuan dana diberikan dengan menyesuaikan kemampuan keuangan PENS.",
+      "offset_start": 6061,
+      "offset_end": 6140,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8167f6e21472be163ff958d97a63193cf43dfcb2d22a513e25d148be478a09ba",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.468,
+        0.581,
+        0.527,
+        0.595
+      ],
+      "raw_text": "Pasal 6",
+      "normalized_text": "Pasal 6",
+      "offset_start": 6141,
+      "offset_end": 6148,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "16821977311b577a928371a503599088c2499f079352fd2b2f4f227970d0c7ab",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.084,
+        0.603,
+        0.91,
+        0.634
+      ],
+      "raw_text": "Berdasarkan pertimbangan pada pasal 5 pemberian Bantuan Kompetisi beserta besarannya dibagi menjadi kriteria sebagai berikut,",
+      "normalized_text": "Berdasarkan pertimbangan pada pasal 5 pemberian Bantuan Kompetisi beserta besarannya dibagi menjadi kriteria sebagai berikut,",
+      "offset_start": 6149,
+      "offset_end": 6274,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fbf79fd4f31b15fef4e56da7d00b235f9786e49c3e05e2708ddc94e83ab58c31",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.085,
+        0.644,
+        0.911,
+        0.675
+      ],
+      "raw_text": "1. Bantuan Kompetisi Tingkat Internasional, diberikan dengan besaran dana paling besar Rp 2.000.000,- (dua juta rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "normalized_text": "1. Bantuan Kompetisi Tingkat Internasional, diberikan dengan besaran dana paling besar Rp 2.000.000,- (dua juta rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "offset_start": 6275,
+      "offset_end": 6427,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7627363ba7115a2b3c582cd509c64e5ad3ca200b9a925ccbcc56b649d9ee28e1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.085,
+        0.676,
+        0.912,
+        0.721
+      ],
+      "raw_text": "2. Bantuan Kompetisi Tingkat Nasional yang diselenggarakan oleh Belmawa, Bakorma atau instansi pemerintah lainnya dengan Tingkat Nasional, dengan besaran paling besar Rp 1.500.000,- (satu juta lima ratus ribu rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "normalized_text": "2. Bantuan Kompetisi Tingkat Nasional yang diselenggarakan oleh Belmawa, Bakorma atau instansi pemerintah lainnya dengan Tingkat Nasional, dengan besaran paling besar Rp 1.500.000,- (satu juta lima ratus ribu rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "offset_start": 6428,
+      "offset_end": 6677,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44a082a06e4c17b4858576b7f8599d599d8e6412ca66f69d64b3de47fc1880d6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.085,
+        0.722,
+        0.912,
+        0.767
+      ],
+      "raw_text": "3. Bantuan Persiapan Kompetisi Tingkat Nasional yang diselenggarakan oleh Belmawa, Bakorma atau instansi pemerintah lainnya dengan Tingkat Nasional, dengan besaran paling besar Rp 1.000.000,- (satu juta rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "normalized_text": "3. Bantuan Persiapan Kompetisi Tingkat Nasional yang diselenggarakan oleh Belmawa, Bakorma atau instansi pemerintah lainnya dengan Tingkat Nasional, dengan besaran paling besar Rp 1.000.000,- (satu juta rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "offset_start": 6678,
+      "offset_end": 6921,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2abff95697302010205219cd6c90ca8aaf6f895865fd02a1d69267180566b630",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.085,
+        0.768,
+        0.912,
+        0.813
+      ],
+      "raw_text": "4. Bantuan Kompetisi Tingkat Wilayah yang diselenggarakan oleh Belmawa, Bakorma atau instansi pemerintah lainnya, dengan besaran paling besar Rp 750.000,- (tujuh ratus lima puluh ribu rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "normalized_text": "4. Bantuan Kompetisi Tingkat Wilayah yang diselenggarakan oleh Belmawa, Bakorma atau instansi pemerintah lainnya, dengan besaran paling besar Rp 750.000,- (tujuh ratus lima puluh ribu rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "offset_start": 6922,
+      "offset_end": 7146,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "24a10e75a2f3587fbb57bd65c917e22de3cfae04a776553685f25aa2245e913c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.086,
+        0.814,
+        0.912,
+        0.845
+      ],
+      "raw_text": "5. Bantuan Kompetisi Tingkat Nasional yang diselenggarakan perguruan tinggi atau lembaga lain, dengan besaran paling besar Rp. 1.000.000,- (satu juta rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "normalized_text": "5. Bantuan Kompetisi Tingkat Nasional yang diselenggarakan perguruan tinggi atau lembaga lain, dengan besaran paling besar Rp. 1.000.000,- (satu juta rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "offset_start": 7147,
+      "offset_end": 7337,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e5a81d7bcb959e958052e184fa52ca1e2eaa04048bc979ee460619117d3e38fc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.085,
+        0.846,
+        0.912,
+        0.877
+      ],
+      "raw_text": "6. Bantuan Kompetisi Tingkat Wilayah yang diselenggarakan perguruan tinggi atau lembaga lain, dengan besaran paling besar Rp. 500.000,- (lima ratus ribu rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "normalized_text": "6. Bantuan Kompetisi Tingkat Wilayah yang diselenggarakan perguruan tinggi atau lembaga lain, dengan besaran paling besar Rp. 500.000,- (lima ratus ribu rupiah) untuk setiap 1 (satu) mahasiswa.",
+      "offset_start": 7338,
+      "offset_end": 7531,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d811906da3612e0c7ed20662c4dbeb4d41dfe0780f6d81c163b36df78f3ceb51",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB V"
+      ],
+      "bbox": [
+        0.468,
+        0.083,
+        0.527,
+        0.096
+      ],
+      "raw_text": "BAB V",
+      "normalized_text": "BAB V",
+      "offset_start": 7532,
+      "offset_end": 7537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "980ffa911e6cea1ca49fd88ffc5302cd9e1b11a7328fb5c798bde5ce72cf1226",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "TATA CARA PEMBERIAN BANTUAN DANA"
+      ],
+      "bbox": [
+        0.309,
+        0.104,
+        0.685,
+        0.119
+      ],
+      "raw_text": "TATA CARA PEMBERIAN BANTUAN DANA",
+      "normalized_text": "TATA CARA PEMBERIAN BANTUAN DANA",
+      "offset_start": 7538,
+      "offset_end": 7570,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5a07412413877993c1905d43008ec7a6c38ad4c3b71a3357377cb2f0f5f3dcee",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.469,
+        0.127,
+        0.526,
+        0.14
+      ],
+      "raw_text": "Pasal 7",
+      "normalized_text": "Pasal 7",
+      "offset_start": 7571,
+      "offset_end": 7578,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d57a0cb4639e311de24115ba3025f625f51cecff839a4c0b47a14987ce364bb9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.086,
+        0.148,
+        0.617,
+        0.163
+      ],
+      "raw_text": "Tata cara pemberian bantuan dana kompetisi mahasiswa sebagai berikut,",
+      "normalized_text": "Tata cara pemberian bantuan dana kompetisi mahasiswa sebagai berikut,",
+      "offset_start": 7579,
+      "offset_end": 7648,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3f1c74cbd0cb358666bced2d294049a186f28b6430f79fcfb38086174f89f2e2",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.087,
+        0.175,
+        0.909,
+        0.205
+      ],
+      "raw_text": "1. Mahasiswa mengajukan permohonan dana melalui proposal dengan melampirkan pengumuman dan/atau surat undangan kompetisi yang akan dilaksanakan kepada Dosen pembimbing.",
+      "normalized_text": "1. Mahasiswa mengajukan permohonan dana melalui proposal dengan melampirkan pengumuman dan/atau surat undangan kompetisi yang akan dilaksanakan kepada Dosen pembimbing.",
+      "offset_start": 7649,
+      "offset_end": 7817,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5935bceebea8dbe01a2894dc7a99c56d7bff9d89005a190e3b8e70c0d82fefb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.086,
+        0.206,
+        0.615,
+        0.22
+      ],
+      "raw_text": "2. Dosen pembimbing menelaah dan memberikan persetujuan proposal.",
+      "normalized_text": "2. Dosen pembimbing menelaah dan memberikan persetujuan proposal.",
+      "offset_start": 7818,
+      "offset_end": 7883,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "01cb09a11d272fadeb1e9fb466cfc140ab92d91f314d59960775fdc0e8f10dfc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.086,
+        0.221,
+        0.909,
+        0.251
+      ],
+      "raw_text": "3. Proposal yang telah disetujui oleh Dosen Pembimbing selanjutnya diajukan ke Wakil Direktur Bidang Kemahasiswaan dan Alumni untuk mendapatkan persetujuan.",
+      "normalized_text": "3. Proposal yang telah disetujui oleh Dosen Pembimbing selanjutnya diajukan ke Wakil Direktur Bidang Kemahasiswaan dan Alumni untuk mendapatkan persetujuan.",
+      "offset_start": 7884,
+      "offset_end": 8040,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "88ce21f1171245d60c9a924e2e7361667035520db7caf1a78b91e0d8ac5e5f71",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.086,
+        0.252,
+        0.909,
+        0.282
+      ],
+      "raw_text": "4. Proposal yang telah disetujui oleh Wakil Direktur Bidang Kemahasiswaan dan Alumni diserahkan ke Kemahasiswaan untuk selanjutnya diproses secara administrasi untuk pemberian bantuan dana kompetisi.",
+      "normalized_text": "4. Proposal yang telah disetujui oleh Wakil Direktur Bidang Kemahasiswaan dan Alumni diserahkan ke Kemahasiswaan untuk selanjutnya diproses secara administrasi untuk pemberian bantuan dana kompetisi.",
+      "offset_start": 8041,
+      "offset_end": 8240,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2e416777072eace480da41e049ed21c9049f9804f1a1d292861394b863e2279d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.087,
+        0.283,
+        0.799,
+        0.298
+      ],
+      "raw_text": "5. Proposal kegiatan diajukan paling lambat 7 (tujuh) hari sebelum tanggal pelaksanaan kegiatan.",
+      "normalized_text": "5. Proposal kegiatan diajukan paling lambat 7 (tujuh) hari sebelum tanggal pelaksanaan kegiatan.",
+      "offset_start": 8241,
+      "offset_end": 8337,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ae646362d181bd89c5259ba3ed12a55bb247b26ca0c5d05d82808bdfa5e8ed85",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB VI"
+      ],
+      "bbox": [
+        0.464,
+        0.317,
+        0.533,
+        0.331
+      ],
+      "raw_text": "BAB VI",
+      "normalized_text": "BAB VI",
+      "offset_start": 8338,
+      "offset_end": 8344,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "61a5382eb90ae57864da53833c3ca452d281d77fa3c4baa65bde7370f9f4710b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "LAPORAN PERTANGGUNGJAWABAN KEGIATAN KOMPETISI"
+      ],
+      "bbox": [
+        0.227,
+        0.339,
+        0.769,
+        0.353
+      ],
+      "raw_text": "LAPORAN PERTANGGUNGJAWABAN KEGIATAN KOMPETISI",
+      "normalized_text": "LAPORAN PERTANGGUNGJAWABAN KEGIATAN KOMPETISI",
+      "offset_start": 8345,
+      "offset_end": 8390,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aa50683d69b5ee49fa09ffbb6552ca0567ff5e2d21a1b51e0b61b8923034ffbc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.469,
+        0.361,
+        0.528,
+        0.375
+      ],
+      "raw_text": "Pasal 8",
+      "normalized_text": "Pasal 8",
+      "offset_start": 8391,
+      "offset_end": 8398,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b226d144ddf5fa4c068ccd0ea802649352f1145c4d1102ba219580d0217c461a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.091,
+        0.383,
+        0.909,
+        0.413
+      ],
+      "raw_text": "1. Unit Kegiatan Mahasiswa dan/atau Mahasiswa yang mengikuti kompetisi wajib untuk membuat Laporan Pertanggungjawaban Kegiatan Kompetisi Mahasiswa yang diikuti, dengan ketentuan sebagai berikut,",
+      "normalized_text": "1. Unit Kegiatan Mahasiswa dan/atau Mahasiswa yang mengikuti kompetisi wajib untuk membuat Laporan Pertanggungjawaban Kegiatan Kompetisi Mahasiswa yang diikuti, dengan ketentuan sebagai berikut,",
+      "offset_start": 8399,
+      "offset_end": 8593,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d9b16373f68ce46ea829bfafdf242714c6eb2898b99cd452b1b8cb72a92fe18",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.09,
+        0.414,
+        0.816,
+        0.429
+      ],
+      "raw_text": "2. Laporan pertanggungjawaban kegiatan disampaikan ke Bidang Kemahasiswaan dan Keuangan.",
+      "normalized_text": "2. Laporan pertanggungjawaban kegiatan disampaikan ke Bidang Kemahasiswaan dan Keuangan.",
+      "offset_start": 8594,
+      "offset_end": 8682,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e364b9bbe6e8170d79c7cee2dc86b68ea5249e15673f4dc83e9f429603f6e37b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "Pasal 8"
+      ],
+      "bbox": [
+        0.089,
+        0.429,
+        0.909,
+        0.46
+      ],
+      "raw_text": "3. Unit Kegiatan Mahasiswa dan/atau Mahasiswa yang tidak menyampaikan laporan kegiatan dan pertanggungjawaban tidak akan diberikan bantuan dana pada kegiatan selanjutnya.",
+      "normalized_text": "3. Unit Kegiatan Mahasiswa dan/atau Mahasiswa yang tidak menyampaikan laporan kegiatan dan pertanggungjawaban tidak akan diberikan bantuan dana pada kegiatan selanjutnya.",
+      "offset_start": 8683,
+      "offset_end": 8853,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02c618f96d57e760a18f273a8cbf77e8247de3167a31a9d3761c6b22d7fa3a92",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "BAB VII"
+      ],
+      "bbox": [
+        0.462,
+        0.479,
+        0.536,
+        0.493
+      ],
+      "raw_text": "BAB VII",
+      "normalized_text": "BAB VII",
+      "offset_start": 8854,
+      "offset_end": 8861,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fb4eee6a61fcadb21637d05965d84fb2b1b594231b206940ae3826ad99271247",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.395,
+        0.5,
+        0.604,
+        0.515
+      ],
+      "raw_text": "KETENTUAN PENUTUP",
+      "normalized_text": "KETENTUAN PENUTUP",
+      "offset_start": 8862,
+      "offset_end": 8879,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "06351bfd0e869eaa8533fe43e872989e270f020c513e19a21acec8ed4de37c9c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.471,
+        0.523,
+        0.529,
+        0.536
+      ],
+      "raw_text": "Pasal 9",
+      "normalized_text": "Pasal 9",
+      "offset_start": 8880,
+      "offset_end": 8887,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e1962ac015f89d7f397bb080c1de2c088697f6193f510df085feb29510cde6a9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.088,
+        0.545,
+        0.535,
+        0.56
+      ],
+      "raw_text": "Peraturan Direktur ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "Peraturan Direktur ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 8888,
+      "offset_end": 8949,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c841def32ea523106365643801655335be5c19e9d37694b01538b57251fc1ed",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.356,
+        0.623,
+        0.533,
+        0.637
+      ],
+      "raw_text": "Ditetapkan di Surabaya",
+      "normalized_text": "Ditetapkan di Surabaya",
+      "offset_start": 8950,
+      "offset_end": 8972,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b2642b59838c95fbb2b3e26ad2f059540796a58104cc18d05fc49bffede890f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.356,
+        0.638,
+        0.545,
+        0.654
+      ],
+      "raw_text": "Pada Tanggal 1 Juli 2026",
+      "normalized_text": "Pada Tanggal 1 Juli 2026",
+      "offset_start": 8973,
+      "offset_end": 8997,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2e7810853bc887bdfe6421a1a998b9fb134db8e6cf2a75e38ba3f455ae71ece",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.356,
+        0.668,
+        0.454,
+        0.684
+      ],
+      "raw_text": "DIREKTUR",
+      "normalized_text": "DIREKTUR",
+      "offset_start": 8998,
+      "offset_end": 9006,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "366ffb6b2fc8cb08acf87bfe659f09b6d32ae2102068b9fb0e42531879eb49be",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.349,
+        0.684,
+        0.778,
+        0.7
+      ],
+      "raw_text": "POLYTEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "POLYTEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 9007,
+      "offset_end": 9046,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ceb82c692a5d6d3c0033477ec636ce09b3da437424482c99ffc7128ac8060a1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.358,
+        0.762,
+        0.519,
+        0.776
+      ],
+      "raw_text": "ARIF IRWANSYAH",
+      "normalized_text": "ARIF IRWANSYAH",
+      "offset_start": 9047,
+      "offset_end": 9061,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3fcad8f63cd7b74d8c8e4ca4ddfada033d2e9e559c83c0b8b3a2c002e6c93003",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.276,
+        0.666,
+        0.459,
+        0.792
+      ],
+      "raw_text": "POLITAPOLEERSUN\n0\nA\nARIF IRW\nNIP.",
+      "normalized_text": "POLITAPOLEERSUN 0 A ARIF IRW NIP.",
+      "offset_start": 9062,
+      "offset_end": 9095,
+      "table": null,
+      "asset_refs": [
+        "133a75470eff8aeaee7b7610963fe19cbb2ee7c78f52fcf0be4397cd1a3d9a30"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6700d76870516af3f1a2f711095a3c496657138161501e58e2234735511c53a0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 1 TAHUN 2026",
+        "KETENTUAN PENUTUP"
+      ],
+      "bbox": [
+        0.335,
+        0.777,
+        0.563,
+        0.792
+      ],
+      "raw_text": "NIP.197703182001121002",
+      "normalized_text": "NIP.197703182001121002",
+      "offset_start": 9096,
+      "offset_end": 9118,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

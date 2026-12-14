@@ -1,0 +1,342 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-095",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/2022-sertifikat-akreditasi-d3-teknologi-multimedia-broadcasting-psdku-lamongan.zip",
+  "source_sha256": "86096dca4e743fd9ff10225c2ebb1dcf422436c8dfccc914edac6027ab2931ad",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "c1aab637d0dd6c58a680a24c73d89b3fa1657c7856c95ee3c40f2077e733706c",
+      "member": "images/page_0_image_0.jpg",
+      "size": 26406,
+      "sha256": "4ed5b92ba662aeeb4608aae3232cd7dc1751eccbab3f444946549c659977bd0e"
+    },
+    {
+      "id": "6e6e14ac0660ac0f33fe913fb0672ebca70f0528a4ee05ad56a44d7e2df51572",
+      "member": "images/page_0_image_11.jpg",
+      "size": 8692,
+      "sha256": "1e42c16d2035df62bee00f5ec5047d13c88d9bd49a00b007e13f95e908da29a2"
+    },
+    {
+      "id": "cc7b6bc00dd1a70105f3e32fbd5db02de18807577f09ba391f22977382d31937",
+      "member": "images/page_0_image_8.jpg",
+      "size": 22747,
+      "sha256": "af40080cacaadd9f9484e2e0ded4095c1072a2352fa0a8b1914b16bc267a04fb"
+    },
+    {
+      "id": "db4e954c82c8dbc7c9471500d5418f80b5a8467c5e69a2a98c011631571f6556",
+      "member": "images/page_0_image_9.jpg",
+      "size": 24677,
+      "sha256": "2539d5090fd6f629335e34c5f2916edd1d6c40a088d5961583ff4830b4f6d53c"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6c2be9358036c774fcb4b3b64ac863d2049060360a92ef12ce24010272c29dcb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.431,
+        0.091,
+        0.567,
+        0.219
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "c1aab637d0dd6c58a680a24c73d89b3fa1657c7856c95ee3c40f2077e733706c"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "07058d4b01753f2efaa52ba6acb5ab9756c515a7021ef9a71bc0cb925487d5b0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.221,
+        0.539,
+        0.257
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9fa8b846debd29c9954cbefacf0a4e3554462f9e3b089e25884df99c3d8dce00",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.264,
+        0.286,
+        0.734,
+        0.343
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 8,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b4fa9f600b704509cf283839ee4ffb65690ecf7c0c4a0699cd0741ea15060a53",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.276,
+        0.365,
+        0.717,
+        0.403
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 30,
+      "offset_end": 72,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "342eb7405f2fe7f125716293aca185ff75511ebd05b32c13880c8bd95483fdb6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.094,
+        0.404,
+        0.899,
+        0.461
+      ],
+      "raw_text": "berdasarkan Surat Keputusan Direktur Dewan Eksekutif BAN-PT No. 5477/SK/BAN-PT/Ak/D3/VIII/2022, menyatakan bahwa",
+      "normalized_text": "berdasarkan Surat Keputusan Direktur Dewan Eksekutif BAN-PT No. 5477/SK/BAN-PT/Ak/D3/VIII/2022, menyatakan bahwa",
+      "offset_start": 73,
+      "offset_end": 185,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "abf547ae3d80a6d917f4ac5b3f5a6b746b38fb2cc199cdf4b034a9c14ce7f621",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.109,
+        0.462,
+        0.884,
+        0.548
+      ],
+      "raw_text": "Program Studi **Teknologi Multimedia Broadcasting (Kampus Kab Lamongan)**, Pada Program Diploma-III **Politeknik Elektronika Negeri Surabaya, Kota Surabaya** memenuhi syarat peringkat",
+      "normalized_text": "Program Studi **Teknologi Multimedia Broadcasting (Kampus Kab Lamongan)**, Pada Program Diploma-III **Politeknik Elektronika Negeri Surabaya, Kota Surabaya** memenuhi syarat peringkat",
+      "offset_start": 186,
+      "offset_end": 369,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cdff76f22e1901f1b4c9b4940443d68b00f8ee81bf203a172e8033af8cf6b1e2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.38,
+        0.563,
+        0.61,
+        0.614
+      ],
+      "raw_text": "Akreditasi Baik",
+      "normalized_text": "Akreditasi Baik",
+      "offset_start": 370,
+      "offset_end": 385,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ddeb40385413f2f0b7c343e7ed72357cccf99c5312f95d7033ab1b0fba4976ba",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.286,
+        0.629,
+        0.706,
+        0.68
+      ],
+      "raw_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 16 - Agustus - 2022 sampai dengan 16 - Agustus - 2027",
+      "normalized_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 16 - Agustus - 2022 sampai dengan 16 - Agustus - 2027",
+      "offset_start": 386,
+      "offset_end": 501,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8276019da9458ca7e3e60b574fd37b9a11beaf2276076afbfab73902d993bdce",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.164,
+        0.725,
+        0.242,
+        0.885
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 502,
+      "offset_end": 502,
+      "table": null,
+      "asset_refs": [
+        "cc7b6bc00dd1a70105f3e32fbd5db02de18807577f09ba391f22977382d31937"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "620f11ada3bd50be84b46537f99431078d1686acf5c1c7f34db6e81db7bd27c7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.455,
+        0.696,
+        0.538,
+        0.815
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 503,
+      "offset_end": 503,
+      "table": null,
+      "asset_refs": [
+        "db4e954c82c8dbc7c9471500d5418f80b5a8467c5e69a2a98c011631571f6556"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25928cd8a8fd577c7d6e6007aef3315b95742ee0acac15ebb70d29f8db38582d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.647,
+        0.684,
+        0.818,
+        0.709
+      ],
+      "raw_text": "Jakarta, 16 - Agustus - 2022",
+      "normalized_text": "Jakarta, 16 - Agustus - 2022",
+      "offset_start": 504,
+      "offset_end": 532,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5ef8852f2c36067b6f156f1af362410ac6bc0a3158e9c9d849b83d038d7327c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.691,
+        0.712,
+        0.785,
+        0.804
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 533,
+      "offset_end": 533,
+      "table": null,
+      "asset_refs": [
+        "6e6e14ac0660ac0f33fe913fb0672ebca70f0528a4ee05ad56a44d7e2df51572"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "423a5d1b6423ff2d70f78936f88104403ca05f881e4d4778aaa2e09f30204880",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.64,
+        0.808,
+        0.823,
+        0.865
+      ],
+      "raw_text": "Prof. Ari Purbayanto, Ph.D. Direktur Dewan Eksekutif",
+      "normalized_text": "Prof. Ari Purbayanto, Ph.D. Direktur Dewan Eksekutif",
+      "offset_start": 534,
+      "offset_end": 586,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

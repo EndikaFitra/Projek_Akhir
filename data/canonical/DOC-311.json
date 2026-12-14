@@ -1,0 +1,885 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-311",
+  "source_path": "data/documents_extracted/output_11_panduan_pedoman/tutorial-nadine-pens-2025.zip",
+  "source_sha256": "d5d7c3ade7f6d1c5bf64b8aa1f26d6602d24187b94129c18cd5ae3aba8535925",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "663638b4670b68f6dd990cfa9000f1277aef91675ca36b0bc788132b8fa2c63f",
+      "member": "images/page_0_image_0.jpg",
+      "size": 126909,
+      "sha256": "0b4f71bbc72053f1c326009186d433bd07d50060e5c9e3ee32c837e351d23fbd"
+    },
+    {
+      "id": "2c83ebb4f866e0e81bceca37e3fb072d055905d79260a911c2da9e411d84e636",
+      "member": "images/page_0_image_2.jpg",
+      "size": 5096,
+      "sha256": "f5f6d740daa7662572e9189c791bb1a71caa26bc15640c92975b7f11803d266a"
+    },
+    {
+      "id": "7e5737372b4e28181034b75452364ea5ed539adbd56365b7368e9f6248a5a5c6",
+      "member": "images/page_1_image_0.jpg",
+      "size": 8645,
+      "sha256": "485fa69a63bd60dcc2820e38817a7e05542513071cbe029ab3a5396e806a60a5"
+    },
+    {
+      "id": "937a5ed09777672f41bcc5a72eccffcd02c710414a546bc265e532e0839cd8c7",
+      "member": "images/page_1_image_4.jpg",
+      "size": 6349,
+      "sha256": "2d45d4c01b0e50c0a5ab30d14c5a6b1024fdbe219a0654eb4d1d30be5e2a3a53"
+    },
+    {
+      "id": "d2fb74aa2731668ac84aa8dd9d8ec36ba1ba52a95aea8d9c5d1d22c94b979fd7",
+      "member": "images/page_2_image_0.jpg",
+      "size": 111847,
+      "sha256": "033b5ec63ab207d4310d9a48f6d7ad6284ab9603eb83da9a8c8630e7ec8751aa"
+    },
+    {
+      "id": "0aec53718f249e1de67d3d13e8df35501f22d02d02c39d2c004db73b6bf1aa52",
+      "member": "images/page_4_image_0.jpg",
+      "size": 108320,
+      "sha256": "8edd4fe7bf6baa9fe2d1b6f667c7459e0326258a889afc915c6e5a6a5e2ddab6"
+    },
+    {
+      "id": "f088907ef996221ad886484e88b0bb5c82f80833f43b0cb6dc0feb40c08dd9ec",
+      "member": "images/page_5_image_1.jpg",
+      "size": 117175,
+      "sha256": "880d9d12e390fed11986a171ea244136bae32b50ab6c040288d3d53e288b99ea"
+    },
+    {
+      "id": "9994440017c0dd00d1ec76d00ebc132a46bb3e8eb7899c966d99d35d854e63e8",
+      "member": "images/page_5_image_2.jpg",
+      "size": 28410,
+      "sha256": "579f0a1af096765caf7d17cca6fb66188f43c34f1fcd301e193c9b618e92f57b"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "c371bfe48f83684108e77fcafa3a7df2471f7ef69723540b4f58a4fa228eeed9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.121,
+        0.111,
+        0.343,
+        0.883
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "663638b4670b68f6dd990cfa9000f1277aef91675ca36b0bc788132b8fa2c63f"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e83126a726584269ce8c6fa46299bb62c48063f03e7a5dd39abd764bb4885002",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.52,
+        0.237,
+        0.777,
+        0.294
+      ],
+      "raw_text": "portalmcu.nmu.co.id",
+      "normalized_text": "portalmcu.nmu.co.id",
+      "offset_start": 1,
+      "offset_end": 20,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "37b8e2274fe31bb0ffbf14a48797558c4a2608dcb1b4f4c4db293a737e05f6bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.824,
+        0.222,
+        0.87,
+        0.298
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 21,
+      "offset_end": 21,
+      "table": null,
+      "asset_refs": [
+        "2c83ebb4f866e0e81bceca37e3fb072d055905d79260a911c2da9e411d84e636"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b15a0c7f175169ef73795bc3ebab384dc375fdb84a001cb45fa376109c849f9f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TUTORIAL"
+      ],
+      "bbox": [
+        0.449,
+        0.387,
+        0.89,
+        0.478
+      ],
+      "raw_text": "TUTORIAL",
+      "normalized_text": "TUTORIAL",
+      "offset_start": 22,
+      "offset_end": 30,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a7b93f7b116063db7ed48340895bc46865321d261063b3f1231d5dba31651047",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.415,
+        0.506,
+        0.927,
+        0.581
+      ],
+      "raw_text": "MEMBUKA WEB NADINE",
+      "normalized_text": "MEMBUKA WEB NADINE",
+      "offset_start": 31,
+      "offset_end": 49,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a17ab21fc1f4bfc3b8a5d178f34c275affc945ba3f896910ce06fdb75b91ba7f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.397,
+        0.607,
+        0.944,
+        0.653
+      ],
+      "raw_text": "WEB UNTUK PROSES MCU PT OTSUKA INDONESIA 2024",
+      "normalized_text": "WEB UNTUK PROSES MCU PT OTSUKA INDONESIA 2024",
+      "offset_start": 50,
+      "offset_end": 95,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "579a71f252cfa21ade3733a751db985fbe225da38340a84dac78302e34d14d35",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.027,
+        0.125,
+        0.084,
+        0.279
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 96,
+      "offset_end": 96,
+      "table": null,
+      "asset_refs": [
+        "7e5737372b4e28181034b75452364ea5ed539adbd56365b7368e9f6248a5a5c6"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f17b6ea78fe25ba0504b12b173ece1e321ecc03092275cfcc0b9725b484d58bc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.156,
+        0.564,
+        0.303,
+        0.777
+      ],
+      "raw_text": "Buka Aplikasi\nMozilla Firefox\natau\nGoogle Chrome\ndi HP Anda",
+      "normalized_text": "Buka Aplikasi Mozilla Firefox atau Google Chrome di HP Anda",
+      "offset_start": 97,
+      "offset_end": 156,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fb173c2b3c469a79534ced5dad28b8b1bf42f17cef694354d7b1ffe834c510dc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.387,
+        0.159,
+        0.95,
+        0.283
+      ],
+      "raw_text": "PADA MESIN PENCARIAN SILAHKAN KETIK\nALAMAT DI BAWAH INI:",
+      "normalized_text": "PADA MESIN PENCARIAN SILAHKAN KETIK ALAMAT DI BAWAH INI:",
+      "offset_start": 157,
+      "offset_end": 213,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59ac5811b8d94d1e79cbd7aa913328cdceb1693cb3720ff87e7470d1c2dc7500",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.492,
+        0.351,
+        0.814,
+        0.417
+      ],
+      "raw_text": "portalmcu.nmu.co.id",
+      "normalized_text": "portalmcu.nmu.co.id",
+      "offset_start": 214,
+      "offset_end": 233,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "04b08e1e4c0663c72ba0928f4fa44ccac2ec5e536fc4549f111eff44cf8319bc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.858,
+        0.333,
+        0.91,
+        0.422
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 234,
+      "offset_end": 234,
+      "table": null,
+      "asset_refs": [
+        "937a5ed09777672f41bcc5a72eccffcd02c710414a546bc265e532e0839cd8c7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44ac35f41b3f07f37e69ce671b61b684fdb411eeea4e5f3575612b66c49b4db5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.534,
+        0.463,
+        0.768,
+        0.516
+      ],
+      "raw_text": "ATAU SCAN BARCODE :",
+      "normalized_text": "ATAU SCAN BARCODE :",
+      "offset_start": 235,
+      "offset_end": 254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6dca3967a472e920029c19b5cd6701cfa0608ad7e3b42d40bd2d4e7b9444ce6f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.558,
+        0.533,
+        0.746,
+        0.851
+      ],
+      "raw_text": "The image provided is a QR code. As per the instructions, I am to process text and non-text content in OCR. Therefore, no textual content can be extracted or converted from this image.",
+      "normalized_text": "The image provided is a QR code. As per the instructions, I am to process text and non-text content in OCR. Therefore, no textual content can be extracted or converted from this image.",
+      "offset_start": 255,
+      "offset_end": 439,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "afeafff5d2824107cf8b697d96b834c2deaf909970e0344253417a07d8b1a2ef",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "TUTORIAL",
+        "MEMBUKA WEB NADINE"
+      ],
+      "bbox": [
+        0.041,
+        0.137,
+        0.238,
+        0.841
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 440,
+      "offset_end": 440,
+      "table": null,
+      "asset_refs": [
+        "d2fb74aa2731668ac84aa8dd9d8ec36ba1ba52a95aea8d9c5d1d22c94b979fd7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "30e303a3df1e7f1d6ec8564aae7c71806fecb1e1205e00a66a8449adc7565e19",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.338,
+        0.111,
+        0.931,
+        0.245
+      ],
+      "raw_text": "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT",
+      "normalized_text": "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT",
+      "offset_start": 441,
+      "offset_end": 499,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f059fbac45cc2935b019954088aa6e53567453b7d032dfafcb2a157a90b0e5a3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.496,
+        0.329,
+        0.616,
+        0.371
+      ],
+      "raw_text": "Email address",
+      "normalized_text": "Email address",
+      "offset_start": 500,
+      "offset_end": 513,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5eecba94d8c264d6a99e31074edf9230b7f797e2a72dc9e6b18bab5c4dc1e93",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.496,
+        0.413,
+        0.583,
+        0.453
+      ],
+      "raw_text": "Password",
+      "normalized_text": "Password",
+      "offset_start": 514,
+      "offset_end": 522,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b386acc58fdc176096c1fb928b018de79e1bd180ff890abcd068bd17c32a7ef",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.64,
+        0.549,
+        0.694,
+        0.595
+      ],
+      "raw_text": "Login",
+      "normalized_text": "Login",
+      "offset_start": 523,
+      "offset_end": 528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "49ea068d2fc748455f5bb0d028c0d47af461ae46409963e770e73997575c4647",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.568,
+        0.633,
+        0.765,
+        0.673
+      ],
+      "raw_text": "Doesn't have account?",
+      "normalized_text": "Doesn't have account?",
+      "offset_start": 529,
+      "offset_end": 550,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25248009642056b8ce945cacfc6a1dbf74849ab16ea987a3c62942b4248eb573",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.574,
+        0.717,
+        0.762,
+        0.758
+      ],
+      "raw_text": "Register New Account",
+      "normalized_text": "Register New Account",
+      "offset_start": 551,
+      "offset_end": 571,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dbec99d7f9a4937a6744e93bd315f450881702cb7ba517e2c2af51ae0c1eb1bb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "header",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.319,
+        0.127,
+        0.98,
+        0.235
+      ],
+      "raw_text": "3 ISI DATA DIRI ANDA & SIAPKAN KTP KARENA WAJIB MENGISI NIK & ALAMAT YANG TERTERA DI KTP/KK",
+      "normalized_text": "3 ISI DATA DIRI ANDA & SIAPKAN KTP KARENA WAJIB MENGISI NIK & ALAMAT YANG TERTERA DI KTP/KK",
+      "offset_start": 572,
+      "offset_end": 663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8fe18c3184aa15b77e2fc9e4ff11f9b1fa764622dc9c882f330049246e4044bf",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.722,
+        0.477,
+        0.994,
+        0.693
+      ],
+      "raw_text": "PADA KOLOM PERUSAHAAN PILIH\nPENS MABA 2025\n& ISI ALAMAT SESUAI DOMISILI\nANDA, SELANJUTNYA\nPILIH SIMPAN",
+      "normalized_text": "PADA KOLOM PERUSAHAAN PILIH PENS MABA 2025 & ISI ALAMAT SESUAI DOMISILI ANDA, SELANJUTNYA PILIH SIMPAN",
+      "offset_start": 664,
+      "offset_end": 766,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1cce0247aee37d97b09c00bb43d42907f0cda5a8a6b20723cca62d8f05130c4d",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "TUTORIAL",
+        "2 SETELAH ITU SILAHKAN LANGSUNG PILIH REGISTER NEW ACCOUNT"
+      ],
+      "bbox": [
+        0.041,
+        0.166,
+        0.237,
+        0.861
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 767,
+      "offset_end": 767,
+      "table": null,
+      "asset_refs": [
+        "0aec53718f249e1de67d3d13e8df35501f22d02d02c39d2c004db73b6bf1aa52"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "940b9bd9850ac9b66a2cb7efdcd5b15b14d0b02ddbe538695e75dde20f7d17ce",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TUTORIAL",
+        "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN"
+      ],
+      "bbox": [
+        0.318,
+        0.142,
+        0.978,
+        0.286
+      ],
+      "raw_text": "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN",
+      "normalized_text": "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN",
+      "offset_start": 768,
+      "offset_end": 907,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c603d7a3f6896fa68666c891cac5755b07a40e96fc742c526b212f9c2d9b309c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN"
+      ],
+      "bbox": [
+        0.498,
+        0.362,
+        0.619,
+        0.401
+      ],
+      "raw_text": "Email address",
+      "normalized_text": "Email address",
+      "offset_start": 908,
+      "offset_end": 921,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "01a18dbbff9fe113b7abc77e8d6a456182b0fa782dafffc8fa8e73c3f256693c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN"
+      ],
+      "bbox": [
+        0.497,
+        0.446,
+        0.585,
+        0.483
+      ],
+      "raw_text": "Password",
+      "normalized_text": "Password",
+      "offset_start": 922,
+      "offset_end": 930,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9594905e310ccd1544961e445d79f9827bbe3b6a0bc49d29d3d39cad6a8ed848",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN"
+      ],
+      "bbox": [
+        0.641,
+        0.581,
+        0.697,
+        0.626
+      ],
+      "raw_text": "Login",
+      "normalized_text": "Login",
+      "offset_start": 931,
+      "offset_end": 936,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f2c1680166464f9bdf677f6702e889515546621f13ca8370a56886f418f24b1f",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN"
+      ],
+      "bbox": [
+        0.569,
+        0.665,
+        0.768,
+        0.705
+      ],
+      "raw_text": "Doesn't have account?",
+      "normalized_text": "Doesn't have account?",
+      "offset_start": 937,
+      "offset_end": 958,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f2942bdb311f817d97c6d3c2ad9d7d464e7a9239a15b91029e469e1bc4c46e7d",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "SETELAH BERHASIL MENDAFTAR ANDA AKAN DIARAHKAN MENUJU HALAMAN UTAMA, SILAHKAN MEMASUKKAN EMAIL DAN PASSWORD YANG TERDAFTAR LALU PILIH LOGIN"
+      ],
+      "bbox": [
+        0.575,
+        0.748,
+        0.763,
+        0.79
+      ],
+      "raw_text": "Register New Account",
+      "normalized_text": "Register New Account",
+      "offset_start": 959,
+      "offset_end": 979,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "75fa9cee42c2e187545c60f64861ac13b4971eec003375c81317317782cd5202",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TUTORIAL",
+        "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN"
+      ],
+      "bbox": [
+        0.306,
+        0.171,
+        0.958,
+        0.218
+      ],
+      "raw_text": "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN",
+      "normalized_text": "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN",
+      "offset_start": 980,
+      "offset_end": 1043,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3e9315191ba966e2800fb50d9486dbf2bd2aef118ca2bb51db879185c87dda95",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "image",
+      "heading_path": [
+        "TUTORIAL",
+        "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN"
+      ],
+      "bbox": [
+        0.036,
+        0.168,
+        0.286,
+        0.863
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1044,
+      "offset_end": 1044,
+      "table": null,
+      "asset_refs": [
+        "f088907ef996221ad886484e88b0bb5c82f80833f43b0cb6dc0feb40c08dd9ec"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "be55a8c0170f0179885793ca95ee91bb3f6e445d1ec1c6abed74af3e59d65895",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "image",
+      "heading_path": [
+        "TUTORIAL",
+        "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN"
+      ],
+      "bbox": [
+        0.343,
+        0.24,
+        0.612,
+        0.487
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1045,
+      "offset_end": 1045,
+      "table": null,
+      "asset_refs": [
+        "9994440017c0dd00d1ec76d00ebc132a46bb3e8eb7899c966d99d35d854e63e8"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eac081042494f75aaaa454ceb9a632f39f257f67ead9e738afa025bfcb8ac888",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN"
+      ],
+      "bbox": [
+        0.38,
+        0.377,
+        0.542,
+        0.412
+      ],
+      "raw_text": "Data Sukses Disimpan!",
+      "normalized_text": "Data Sukses Disimpan!",
+      "offset_start": 1046,
+      "offset_end": 1067,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "df20dd1e4acac230dbfaa33519273213c60bac5e12be23ad8979534994a4674e",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TUTORIAL",
+        "6 PILIH ISI QUISIONER & SILAHKAN ISI SAMPAI SELESAI LALU SIMPAN"
+      ],
+      "bbox": [
+        0.203,
+        0.389,
+        0.8,
+        0.493
+      ],
+      "raw_text": "TERIMAKASIH",
+      "normalized_text": "TERIMAKASIH",
+      "offset_start": 1068,
+      "offset_end": 1079,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

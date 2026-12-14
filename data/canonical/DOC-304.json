@@ -1,0 +1,2262 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-304",
+  "source_path": "data/documents_extracted/output_11_panduan_pedoman/panduan-zoom-dan-tata-tertib-wisuda-pens-ke-18.zip",
+  "source_sha256": "2e4d753b8dff62f80ec3a1275419cac8d817a40d3c68d2f54fc9c0228180daed",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "accce47b57fed49d245d5576d1c3d95725fb9b791ad95971fb9bc49695518919",
+      "member": "images/page_0_table_9.jpg",
+      "size": 326772,
+      "sha256": "a924352023fb98cb83439d45b958a2970de5b72d72204f68697fb4b26d27d595"
+    },
+    {
+      "id": "f90a6e4f7e7debf4d1b4c21c2acbdd58ea0a2177a832dd5c39656fcbf893fbe5",
+      "member": "images/page_1_table_15.jpg",
+      "size": 321124,
+      "sha256": "d1fbdced4c3832eb4504c4605f0defe1e7a5169322e6a1d24de09e0e22e60c5c"
+    },
+    {
+      "id": "d8c8e0d9bebda660cc2008b1eca835a41eae2ba2a39eba27ad9bb5947f07057b",
+      "member": "images/page_2_table_13.jpg",
+      "size": 238307,
+      "sha256": "ef47a89d5903784e67e7ba236ee52b8d5cb0181a5648c542775cb2ab85bb63fa"
+    },
+    {
+      "id": "7d4c0694010de2b8d3258355af8ed3cc510272abce0326dcf2aa9ba061b0b99b",
+      "member": "images/page_3_image_11.jpg",
+      "size": 57474,
+      "sha256": "df22816aadbd3c20124637be210c4089edfcf93bc5a39adafa19d4bd5297b7fe"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "5f0e6670956d5548c97bb83c5b871f707b49da3b06a429aace93f4e052db2fe5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.078,
+        0.025,
+        0.223,
+        0.114
+      ],
+      "raw_text": "PENS",
+      "normalized_text": "PENS",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2972535ec4549a911ea681e42485e4006eb42248aed1ae9141855c74212db8a1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.312,
+        0.02,
+        0.869,
+        0.119
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e040016d3c9b740dc8d8eb7b3b8097a3b8cc888e9673d3b056f55e76e95c9695",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.181,
+        0.15,
+        0.812,
+        0.253
+      ],
+      "raw_text": "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+      "normalized_text": "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+      "offset_start": 253,
+      "offset_end": 403,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2f27817d67c738344c788cd37e28ef558d487116367b0cb66f438b5afff8862a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.099,
+        0.279,
+        0.521,
+        0.336
+      ],
+      "raw_text": "A. PELAKSANAAN GLADI BERSIH ONLINE  \nHari : Rabu  \nTanggal : 30 Maret 2022  \nWaktu : Pk. 09.00 s.d. selesai",
+      "normalized_text": "A. PELAKSANAAN GLADI BERSIH ONLINE Hari : Rabu Tanggal : 30 Maret 2022 Waktu : Pk. 09.00 s.d. selesai",
+      "offset_start": 404,
+      "offset_end": 505,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e9aa00a8da9830f52b8980c84721e005e812e7bed6a4df93a05d7ae80182db6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.1,
+        0.347,
+        0.605,
+        0.361
+      ],
+      "raw_text": "B. PERSIAPAN DAN PELAKSANAAN GLADI BERSIH",
+      "normalized_text": "B. PERSIAPAN DAN PELAKSANAAN GLADI BERSIH",
+      "offset_start": 506,
+      "offset_end": 547,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ef371f004028e682d64e004c561db39467f83bc8620b47376870e5154a11a161",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.135,
+        0.361,
+        0.846,
+        0.376
+      ],
+      "raw_text": "1. Calon wisudawan di mohon untuk download Aplikasi Zoom melalui laptop/handpone;",
+      "normalized_text": "1. Calon wisudawan di mohon untuk download Aplikasi Zoom melalui laptop/handpone;",
+      "offset_start": 548,
+      "offset_end": 629,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "45bf1e169341f12af506ddd90155bbfa4362418f308a1bde97b695484ebac98e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.134,
+        0.376,
+        0.895,
+        0.403
+      ],
+      "raw_text": "2. Calon wisudawan di mohon untuk mengikuti Gladi Bersih Online dan bergabung 30 menit sebelum pelaksanaan di mulai, dengan mengenakan pakaian bebas dan rapi;",
+      "normalized_text": "2. Calon wisudawan di mohon untuk mengikuti Gladi Bersih Online dan bergabung 30 menit sebelum pelaksanaan di mulai, dengan mengenakan pakaian bebas dan rapi;",
+      "offset_start": 630,
+      "offset_end": 788,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2aa68aadea1308d8db3cfad384635f818a309e85cc24079170e11f249d9c138e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.135,
+        0.403,
+        0.895,
+        0.43
+      ],
+      "raw_text": "3. Aplikasi Zoom untuk Gladi Bersih menggunakan Virtual Background melalui : https://pens.id/vb-wisuda-pens-18",
+      "normalized_text": "3. Aplikasi Zoom untuk Gladi Bersih menggunakan Virtual Background melalui : https://pens.id/vb-wisuda-pens-18",
+      "offset_start": 789,
+      "offset_end": 899,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f89f3c9dcd24c6f1d8efb28c46f8403c38b8e38f8280f95e8cdafe39c42ce2b5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.135,
+        0.43,
+        0.895,
+        0.458
+      ],
+      "raw_text": "4. Link Zoom dan Urutan Wisudawan melalui : https://pens.id/urutan-zoom-wisuda18 sebagai berikut;",
+      "normalized_text": "4. Link Zoom dan Urutan Wisudawan melalui : https://pens.id/urutan-zoom-wisuda18 sebagai berikut;",
+      "offset_start": 900,
+      "offset_end": 997,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9a9945981a449114b02c070daf18759bef330f2cad2109c7bbe1f0f7db77122c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.139,
+        0.468,
+        0.894,
+        0.781
+      ],
+      "raw_text": "<table><tr><td>NO</td><td colspan=\"2\">PROGRAM STUDI</td><td>LINK-ZOOM GLADI BERSIH(30 Maret 2022)</td></tr><tr><td>I.</td><td colspan=\"2\">PASCASARJANA</td><td rowspan=\"17\">https://pens.id/gladi-wisuda18</td></tr><tr><td rowspan=\"2\">1.</td><td rowspan=\"2\">S2</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Informatika &amp; Komputer</td></tr><tr><td>II.</td><td colspan=\"2\">DEPARTEMEN TEKNIK ELEKTRO</td></tr><tr><td rowspan=\"3\">2.</td><td rowspan=\"3\">S.Tr.</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Telekomunikasi</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td rowspan=\"2\">3.</td><td rowspan=\"2\">D3</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td>III.</td><td colspan=\"2\">DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER</td></tr><tr><td rowspan=\"2\">4.</td><td rowspan=\"2\">S.Tr.</td><td>Teknik Informatika</td></tr><tr><td>Teknik Komputer</td></tr><tr><td>5.</td><td>D3</td><td>Teknik Informatika PJJ (CC-AK)</td></tr><tr><td>IV.</td><td colspan=\"2\">DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI</td></tr><tr><td>6.</td><td>S.Tr.</td><td>Teknik Sistem Pembangkit Energi</td></tr><tr><td>V.</td><td colspan=\"2\">DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF</td></tr><tr><td>7.</td><td>D3</td><td>Teknologi Multimedia Broadcasting</td></tr></table>",
+      "normalized_text": "NO PROGRAM STUDI LINK-ZOOM GLADI BERSIH(30 Maret 2022) I. PASCASARJANA https://pens.id/gladi-wisuda18 1. S2 Teknik Elektronika Teknik Informatika & Komputer II. DEPARTEMEN TEKNIK ELEKTRO 2. S.Tr. Teknik Elektronika Teknik Telekomunikasi Teknik Elektro Industri 3. D3 Teknik Elektronika Teknik Elektro Industri III. DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER 4. S.Tr. Teknik Informatika Teknik Komputer 5. D3 Teknik Informatika PJJ (CC-AK) IV. DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI 6. S.Tr. Teknik Sistem Pembangkit Energi V. DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF 7. D3 Teknologi Multimedia Broadcasting",
+      "offset_start": 998,
+      "offset_end": 1606,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PROGRAM STUDI",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "LINK-ZOOM GLADI BERSIH(30 Maret 2022)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "I.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PASCASARJANA",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "https://pens.id/gladi-wisuda18",
+              "rowspan": 17,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Informatika & Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "II.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNIK ELEKTRO",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2.",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "III.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika PJJ (CC-AK)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "IV.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sistem Pembangkit Energi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "V.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Multimedia Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td colspan=\"2\">PROGRAM STUDI</td><td>LINK-ZOOM GLADI BERSIH(30 Maret 2022)</td></tr><tr><td>I.</td><td colspan=\"2\">PASCASARJANA</td><td rowspan=\"17\">https://pens.id/gladi-wisuda18</td></tr><tr><td rowspan=\"2\">1.</td><td rowspan=\"2\">S2</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Informatika &amp; Komputer</td></tr><tr><td>II.</td><td colspan=\"2\">DEPARTEMEN TEKNIK ELEKTRO</td></tr><tr><td rowspan=\"3\">2.</td><td rowspan=\"3\">S.Tr.</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Telekomunikasi</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td rowspan=\"2\">3.</td><td rowspan=\"2\">D3</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td>III.</td><td colspan=\"2\">DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER</td></tr><tr><td rowspan=\"2\">4.</td><td rowspan=\"2\">S.Tr.</td><td>Teknik Informatika</td></tr><tr><td>Teknik Komputer</td></tr><tr><td>5.</td><td>D3</td><td>Teknik Informatika PJJ (CC-AK)</td></tr><tr><td>IV.</td><td colspan=\"2\">DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI</td></tr><tr><td>6.</td><td>S.Tr.</td><td>Teknik Sistem Pembangkit Energi</td></tr><tr><td>V.</td><td colspan=\"2\">DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF</td></tr><tr><td>7.</td><td>D3</td><td>Teknologi Multimedia Broadcasting</td></tr></table>"
+      },
+      "asset_refs": [
+        "accce47b57fed49d245d5576d1c3d95725fb9b791ad95971fb9bc49695518919"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b2ccfd2eb7aa0c70819121b90cedd39ed5b63011e9ac398585fb43341470499e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.047,
+        0.884,
+        0.242,
+        0.901
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 1607,
+      "offset_end": 1627,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe24a716f80f6b1cef2e860e4e572efb23c707ee46057627f979c04bd461aadc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.132,
+        0.066,
+        0.892,
+        0.095
+      ],
+      "raw_text": "5. Calon wisudawan untuk me-rename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu :",
+      "normalized_text": "5. Calon wisudawan untuk me-rename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu :",
+      "offset_start": 1628,
+      "offset_end": 1756,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca2057d38cb7d5ec92c8076ff834a8a6f6d187ed9f5b4ba9d08f72e77d247712",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.335,
+        0.095,
+        0.715,
+        0.108
+      ],
+      "raw_text": "nomor urut wisudawan (3 digit)-Nama-NRP",
+      "normalized_text": "nomor urut wisudawan (3 digit)-Nama-NRP",
+      "offset_start": 1757,
+      "offset_end": 1796,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82ad51c494a9441d22d6b665e6dc22f18033ba22e35acf5ee7427a8a05d32547",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.296,
+        0.107,
+        0.719,
+        0.137
+      ],
+      "raw_text": "Contoh : Program Pascasarjana Teknik Elektro 001-Ryan Satria Wijaya-1020191002",
+      "normalized_text": "Contoh : Program Pascasarjana Teknik Elektro 001-Ryan Satria Wijaya-1020191002",
+      "offset_start": 1797,
+      "offset_end": 1875,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c68745a1115229cc5b4bd885cd999b5f0f17c4ef36407b57ee3ae85e119e138f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.154,
+        0.149,
+        0.893,
+        0.18
+      ],
+      "raw_text": "Apabila tidak me-rename/mengganti akun id-zoom, maka akan mengalami kesulitan identifikasi dalam pemanggilan wisudawan",
+      "normalized_text": "Apabila tidak me-rename/mengganti akun id-zoom, maka akan mengalami kesulitan identifikasi dalam pemanggilan wisudawan",
+      "offset_start": 1876,
+      "offset_end": 1994,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25af6071bf21fed3c4e3dd350726dfcfa08ca7402c41d041781016303c49ecac",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022"
+      ],
+      "bbox": [
+        0.133,
+        0.19,
+        0.894,
+        0.234
+      ],
+      "raw_text": "6. Perwakilan Wisudawan mengikuti pelaksanaan Gladi Bersih Offline dan hadir 30 menit sebelum pelaksanaan di mulai di ruangan Auditorium Gedung Pascasarjana Lantai 6, dengan mengenakan pakaian sopan dan rapi;",
+      "normalized_text": "6. Perwakilan Wisudawan mengikuti pelaksanaan Gladi Bersih Offline dan hadir 30 menit sebelum pelaksanaan di mulai di ruangan Auditorium Gedung Pascasarjana Lantai 6, dengan mengenakan pakaian sopan dan rapi;",
+      "offset_start": 1995,
+      "offset_end": 2203,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "126bcd38cb8c3c1294ae59f461af4023d19b3e1c1257141562ef29dfeae20cfe",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "C. PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.099,
+        0.246,
+        0.458,
+        0.26
+      ],
+      "raw_text": "C. PELAKSANAAN WISUDA ONLINE",
+      "normalized_text": "C. PELAKSANAAN WISUDA ONLINE",
+      "offset_start": 2204,
+      "offset_end": 2232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5257d6a8c2fea34e8bcc32f2e70f06f57592016153f71a6c8d349f181737b98f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "C. PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.26,
+        0.295,
+        0.274
+      ],
+      "raw_text": "Hari : Jumat",
+      "normalized_text": "Hari : Jumat",
+      "offset_start": 2233,
+      "offset_end": 2245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f8c6ebb4eff651db72086a8d3f7b9a97e09dd749a4321851af760e1aafae04a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "C. PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.274,
+        0.358,
+        0.288
+      ],
+      "raw_text": "Tanggal : 01 April 2022",
+      "normalized_text": "Tanggal : 01 April 2022",
+      "offset_start": 2246,
+      "offset_end": 2269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6eea14640be85114f06ef3a94e101ab50f132b0ff1c54e495aa08376af863600",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "C. PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.287,
+        0.411,
+        0.301
+      ],
+      "raw_text": "Waktu : Pk. 07.00 s.d. selesai",
+      "normalized_text": "Waktu : Pk. 07.00 s.d. selesai",
+      "offset_start": 2270,
+      "offset_end": 2300,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "892d64643992dd2a87736e6845e648e2de32d440fa0323ad729b48433e85fc3b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.101,
+        0.314,
+        0.624,
+        0.328
+      ],
+      "raw_text": "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE",
+      "normalized_text": "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE",
+      "offset_start": 2301,
+      "offset_end": 2343,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "969b87ebb98f6d1f609a447bfc353d152026ab8f4ad0662dee1efa4bc962132e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.328,
+        0.8,
+        0.342
+      ],
+      "raw_text": "1. Wisudawan di mohon untuk download Aplikasi Zoom melalui laptop/handpone;",
+      "normalized_text": "1. Wisudawan di mohon untuk download Aplikasi Zoom melalui laptop/handpone;",
+      "offset_start": 2344,
+      "offset_end": 2419,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a93731a81534cf9f929b5bf4c1f81d0156f5af53fd01bfe13f89bd4266d7ceb4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.342,
+        0.894,
+        0.37
+      ],
+      "raw_text": "2. Wisudawan bergabung 30 menit sebelum pelaksanaan di mulai, mengenakan baju toga lengkap dan orang tua/keluarga mengenakan pakaian Batik/Nasional;",
+      "normalized_text": "2. Wisudawan bergabung 30 menit sebelum pelaksanaan di mulai, mengenakan baju toga lengkap dan orang tua/keluarga mengenakan pakaian Batik/Nasional;",
+      "offset_start": 2420,
+      "offset_end": 2568,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "729d1d5290d57892db1088720f41f37d143fc26a49acc218e3035c455374b186",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.135,
+        0.369,
+        0.894,
+        0.396
+      ],
+      "raw_text": "3. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "normalized_text": "3. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "offset_start": 2569,
+      "offset_end": 2670,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "241c8f1d9370059707164ee340ceee103824fb5b775b99db092267e2743844f6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.396,
+        0.895,
+        0.424
+      ],
+      "raw_text": "4. Aplikasi Zoom untuk Gladi Bersih menggunakan Virtual Background melalui : https://pens.id/vb-wisuda-pens-18",
+      "normalized_text": "4. Aplikasi Zoom untuk Gladi Bersih menggunakan Virtual Background melalui : https://pens.id/vb-wisuda-pens-18",
+      "offset_start": 2671,
+      "offset_end": 2781,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17c47af1881cb756c040f01016190a435efbfe856adc8df02fc9f4cc427171b3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.135,
+        0.424,
+        0.894,
+        0.451
+      ],
+      "raw_text": "5. Link Zoom dan Urutan wisudawan melalui : https://pens.id/urutan-zoom-wisuda18 sebagai berikut;",
+      "normalized_text": "5. Link Zoom dan Urutan wisudawan melalui : https://pens.id/urutan-zoom-wisuda18 sebagai berikut;",
+      "offset_start": 2782,
+      "offset_end": 2879,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8154df19454063b0f3db645aa46f45bd2c3dfbd89ff36e3985efdf2a618cc71e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.139,
+        0.463,
+        0.894,
+        0.775
+      ],
+      "raw_text": "<table><tr><td>NO</td><td colspan=\"2\">PROGRAM STUDI</td><td>LINK-ZOOM WISUDA(01 April 2022)</td></tr><tr><td>I.</td><td colspan=\"2\">PASCASARJANA</td><td rowspan=\"17\">https://pens.id/wisuda18</td></tr><tr><td rowspan=\"2\">1.</td><td rowspan=\"2\">S2</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Informatika &amp; Komputer</td></tr><tr><td>II.</td><td colspan=\"2\">DEPARTEMEN TEKNIK ELEKTRO</td></tr><tr><td rowspan=\"3\">2.</td><td rowspan=\"3\">S.Tr.</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Telekomunikasi</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td rowspan=\"2\">3.</td><td rowspan=\"2\">D3</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td>III.</td><td colspan=\"2\">DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER</td></tr><tr><td rowspan=\"2\">4.</td><td rowspan=\"2\">S.Tr.</td><td>Teknik Informatika</td></tr><tr><td>Teknik Komputer</td></tr><tr><td>5.</td><td>D3</td><td>Teknik Informatika PJJ (CC-AK)</td></tr><tr><td>IV.</td><td colspan=\"2\">DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI</td></tr><tr><td>6.</td><td>S.Tr.</td><td>Teknik Sistem Pembangkit Energi</td></tr><tr><td>V.</td><td colspan=\"2\">DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF</td></tr><tr><td>7.</td><td>D3</td><td>Teknologi Multimedia Broadcasting</td></tr></table>",
+      "normalized_text": "NO PROGRAM STUDI LINK-ZOOM WISUDA(01 April 2022) I. PASCASARJANA https://pens.id/wisuda18 1. S2 Teknik Elektronika Teknik Informatika & Komputer II. DEPARTEMEN TEKNIK ELEKTRO 2. S.Tr. Teknik Elektronika Teknik Telekomunikasi Teknik Elektro Industri 3. D3 Teknik Elektronika Teknik Elektro Industri III. DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER 4. S.Tr. Teknik Informatika Teknik Komputer 5. D3 Teknik Informatika PJJ (CC-AK) IV. DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI 6. S.Tr. Teknik Sistem Pembangkit Energi V. DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF 7. D3 Teknologi Multimedia Broadcasting",
+      "offset_start": 2880,
+      "offset_end": 3476,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PROGRAM STUDI",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "LINK-ZOOM WISUDA(01 April 2022)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "I.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PASCASARJANA",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "https://pens.id/wisuda18",
+              "rowspan": 17,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Informatika & Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "II.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNIK ELEKTRO",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2.",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "III.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika PJJ (CC-AK)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "IV.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sistem Pembangkit Energi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "V.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Multimedia Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td colspan=\"2\">PROGRAM STUDI</td><td>LINK-ZOOM WISUDA(01 April 2022)</td></tr><tr><td>I.</td><td colspan=\"2\">PASCASARJANA</td><td rowspan=\"17\">https://pens.id/wisuda18</td></tr><tr><td rowspan=\"2\">1.</td><td rowspan=\"2\">S2</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Informatika &amp; Komputer</td></tr><tr><td>II.</td><td colspan=\"2\">DEPARTEMEN TEKNIK ELEKTRO</td></tr><tr><td rowspan=\"3\">2.</td><td rowspan=\"3\">S.Tr.</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Telekomunikasi</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td rowspan=\"2\">3.</td><td rowspan=\"2\">D3</td><td>Teknik Elektronika</td></tr><tr><td>Teknik Elektro Industri</td></tr><tr><td>III.</td><td colspan=\"2\">DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER</td></tr><tr><td rowspan=\"2\">4.</td><td rowspan=\"2\">S.Tr.</td><td>Teknik Informatika</td></tr><tr><td>Teknik Komputer</td></tr><tr><td>5.</td><td>D3</td><td>Teknik Informatika PJJ (CC-AK)</td></tr><tr><td>IV.</td><td colspan=\"2\">DEPARTEMEN TEKNIK MEKANIKA DAN ENERGI</td></tr><tr><td>6.</td><td>S.Tr.</td><td>Teknik Sistem Pembangkit Energi</td></tr><tr><td>V.</td><td colspan=\"2\">DEPARTEMEN TEKNOLOGI MULTIMEDIA DAN KREATIF</td></tr><tr><td>7.</td><td>D3</td><td>Teknologi Multimedia Broadcasting</td></tr></table>"
+      },
+      "asset_refs": [
+        "f90a6e4f7e7debf4d1b4c21c2acbdd58ea0a2177a832dd5c39656fcbf893fbe5"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5c4ca30b72c0da984a8c4615b2c042203117932c1c358b465899daaa7774726f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.132,
+        0.065,
+        0.892,
+        0.094
+      ],
+      "raw_text": "7. Wisudawan me-rename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu :",
+      "normalized_text": "7. Wisudawan me-rename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu :",
+      "offset_start": 3477,
+      "offset_end": 3593,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dd8fed6ec90124d2d7f647f9fce1d821859a5058eaa0790af46d6ecc085b22f4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.335,
+        0.094,
+        0.714,
+        0.107
+      ],
+      "raw_text": "nomor urut wisudawan (3 digit)-Nama-NRP",
+      "normalized_text": "nomor urut wisudawan (3 digit)-Nama-NRP",
+      "offset_start": 3594,
+      "offset_end": 3633,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b0fc78e04631efd5e8b170cae216e050cdf0a06a6835e6fc7813c8bb3ccb1e94",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.295,
+        0.107,
+        0.718,
+        0.136
+      ],
+      "raw_text": "Contoh : Program Pascasarjana Teknik Elektro 001-Ryan Satria Wijaya-1020191002",
+      "normalized_text": "Contoh : Program Pascasarjana Teknik Elektro 001-Ryan Satria Wijaya-1020191002",
+      "offset_start": 3634,
+      "offset_end": 3712,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c107e8f77b2548799beac9e596ad295ab3b5b8282441854c8948acae1b3ea37e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.154,
+        0.148,
+        0.892,
+        0.178
+      ],
+      "raw_text": "Apabila tidak me-rename/mengganti akun id-zoom, maka akan mengalami kesulitan identifikasi dalam pemanggilan wisudawan",
+      "normalized_text": "Apabila tidak me-rename/mengganti akun id-zoom, maka akan mengalami kesulitan identifikasi dalam pemanggilan wisudawan",
+      "offset_start": 3713,
+      "offset_end": 3831,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "18306901eff799fdac9e65b8baef71136bfcd148aab2922daf4f6d2f0d639160",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.189,
+        0.841,
+        0.205
+      ],
+      "raw_text": "8. Perwakilan Wisudawan Offline hadir di Politeknik Elektronika Negeri Surabaya pada;",
+      "normalized_text": "8. Perwakilan Wisudawan Offline hadir di Politeknik Elektronika Negeri Surabaya pada;",
+      "offset_start": 3832,
+      "offset_end": 3917,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "610e4c3fb9896d004585a514c7a70ae5126096cde2647c4f9a33631d9f7a882a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.156,
+        0.204,
+        0.318,
+        0.217
+      ],
+      "raw_text": "Hari : Jumat",
+      "normalized_text": "Hari : Jumat",
+      "offset_start": 3918,
+      "offset_end": 3930,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e6c2232181d5297c03a0dbdba48cd45f35241efdc335bf06cb5127effef9fbb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.156,
+        0.217,
+        0.379,
+        0.231
+      ],
+      "raw_text": "Tanggal : 01 April 2022",
+      "normalized_text": "Tanggal : 01 April 2022",
+      "offset_start": 3931,
+      "offset_end": 3954,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79d0ff5343568e4b035a3053bef34e58ba399ca8f4540aea6ab0460536aa9278",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.156,
+        0.231,
+        0.467,
+        0.245
+      ],
+      "raw_text": "Waktu : Pk. 06.30 wib s.d. selesai",
+      "normalized_text": "Waktu : Pk. 06.30 wib s.d. selesai",
+      "offset_start": 3955,
+      "offset_end": 3989,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d054ded84901044aa729cf5d8854685846a301828e9fcd97f3ab7a15e5b2cc7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.156,
+        0.245,
+        0.602,
+        0.259
+      ],
+      "raw_text": "Ruang : Auditorium Gedung Pascasarjana Lantai 6",
+      "normalized_text": "Ruang : Auditorium Gedung Pascasarjana Lantai 6",
+      "offset_start": 3990,
+      "offset_end": 4037,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "33555d71b4617a3ecb4d23804befd9bb981c27091b05e372db0097f3fdf76bd2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.156,
+        0.259,
+        0.556,
+        0.273
+      ],
+      "raw_text": "Pakaian : - Toga lengkap sesuai program studi",
+      "normalized_text": "Pakaian : - Toga lengkap sesuai program studi",
+      "offset_start": 4038,
+      "offset_end": 4083,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f44c7a1130fd02e0b7d437b7746006b1c9ae9e2f2fce8e7aac9dfe0f0bd3a16c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.261,
+        0.273,
+        0.588,
+        0.286
+      ],
+      "raw_text": "\\- Pakaian Perempuan : Pakaian Nasional",
+      "normalized_text": "\\- Pakaian Perempuan : Pakaian Nasional",
+      "offset_start": 4084,
+      "offset_end": 4123,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b98dac0baf7a5802735069c17f63ea5783c79c4b82613625743ca972d306eda0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "D. PERSIAPAN DAN PELAKSANAAN WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.26,
+        0.286,
+        0.893,
+        0.315
+      ],
+      "raw_text": "\\- Pakaian Laki-laki : Atasan kemeja warna putih lengan panjang, Celana panjang warna gelap, sepatu pantovel",
+      "normalized_text": "\\- Pakaian Laki-laki : Atasan kemeja warna putih lengan panjang, Celana panjang warna gelap, sepatu pantovel",
+      "offset_start": 4124,
+      "offset_end": 4232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b17cabe64324f7da8f0a559b1f9870b72f9a513c20b8fcf6fd2c2ff05e837454",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "9. Susunan acara wisuda sebagai berikut :"
+      ],
+      "bbox": [
+        0.134,
+        0.328,
+        0.471,
+        0.34
+      ],
+      "raw_text": "9. Susunan acara wisuda sebagai berikut :",
+      "normalized_text": "9. Susunan acara wisuda sebagai berikut :",
+      "offset_start": 4233,
+      "offset_end": 4274,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "391439a2ba257d03097eb86c334c3bb5acfee51dafda2bf67743b9e674f7d735",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "9. Susunan acara wisuda sebagai berikut :"
+      ],
+      "bbox": [
+        0.159,
+        0.339,
+        0.892,
+        0.527
+      ],
+      "raw_text": "| NO. | WAKTU | SUSUNAN ACARA |\n| --- | --- | --- |\n| 1. | 07.00 - 07.30 wib | Persiapan Link Zoom/Daring dan Persiapan Prosesi Wisuda |\n| 2. | 07.30 - 07.55 wib | Pembukaan Upacara |\n| 3. | 08.10 - 08.20 wib | Pengukuhan Wisudawan oleh Direktur |\n| 4. | 08.20 - 09.20 wib | Pembacaan nama-nama Wisudawan |\n| 5. | 09.35 - 09.45 wib | Pengucapan Janji |\n| 6. | 09.45 - 09.55 wib | Sambutan Direktur |\n| 7. | 09.55 - 10.05 wib | Testimoni Mahasiswa Berprestasi |\n| 8. | 10.05 - 10.20 wib | Penyerahan Wisudawan oleh Direktur PENS kepada Ketua IKA PENS |\n| 9. | 10.20 - 10.25 wib | Pembacaan Do’a |\n| 10. | 10.25 - 10.30 wib | Penutupan |\n| 11. | 10.30 - 10.35 wib | Prosesi Selesai |",
+      "normalized_text": "| NO. | WAKTU | SUSUNAN ACARA | | --- | --- | --- | | 1. | 07.00 - 07.30 wib | Persiapan Link Zoom/Daring dan Persiapan Prosesi Wisuda | | 2. | 07.30 - 07.55 wib | Pembukaan Upacara | | 3. | 08.10 - 08.20 wib | Pengukuhan Wisudawan oleh Direktur | | 4. | 08.20 - 09.20 wib | Pembacaan nama-nama Wisudawan | | 5. | 09.35 - 09.45 wib | Pengucapan Janji | | 6. | 09.45 - 09.55 wib | Sambutan Direktur | | 7. | 09.55 - 10.05 wib | Testimoni Mahasiswa Berprestasi | | 8. | 10.05 - 10.20 wib | Penyerahan Wisudawan oleh Direktur PENS kepada Ketua IKA PENS | | 9. | 10.20 - 10.25 wib | Pembacaan Do’a | | 10. | 10.25 - 10.30 wib | Penutupan | | 11. | 10.30 - 10.35 wib | Prosesi Selesai |",
+      "offset_start": 4275,
+      "offset_end": 4956,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "NO.",
+              "WAKTU",
+              "SUSUNAN ACARA"
+            ]
+          },
+          {
+            "cells": [
+              "1.",
+              "07.00 - 07.30 wib",
+              "Persiapan Link Zoom/Daring dan Persiapan Prosesi Wisuda"
+            ]
+          },
+          {
+            "cells": [
+              "2.",
+              "07.30 - 07.55 wib",
+              "Pembukaan Upacara"
+            ]
+          },
+          {
+            "cells": [
+              "3.",
+              "08.10 - 08.20 wib",
+              "Pengukuhan Wisudawan oleh Direktur"
+            ]
+          },
+          {
+            "cells": [
+              "4.",
+              "08.20 - 09.20 wib",
+              "Pembacaan nama-nama Wisudawan"
+            ]
+          },
+          {
+            "cells": [
+              "5.",
+              "09.35 - 09.45 wib",
+              "Pengucapan Janji"
+            ]
+          },
+          {
+            "cells": [
+              "6.",
+              "09.45 - 09.55 wib",
+              "Sambutan Direktur"
+            ]
+          },
+          {
+            "cells": [
+              "7.",
+              "09.55 - 10.05 wib",
+              "Testimoni Mahasiswa Berprestasi"
+            ]
+          },
+          {
+            "cells": [
+              "8.",
+              "10.05 - 10.20 wib",
+              "Penyerahan Wisudawan oleh Direktur PENS kepada Ketua IKA PENS"
+            ]
+          },
+          {
+            "cells": [
+              "9.",
+              "10.20 - 10.25 wib",
+              "Pembacaan Do’a"
+            ]
+          },
+          {
+            "cells": [
+              "10.",
+              "10.25 - 10.30 wib",
+              "Penutupan"
+            ]
+          },
+          {
+            "cells": [
+              "11.",
+              "10.30 - 10.35 wib",
+              "Prosesi Selesai"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "d8c8e0d9bebda660cc2008b1eca835a41eae2ba2a39eba27ad9bb5947f07057b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17d683e1b16bc9d2dc4c799fc8c3bc9de6511b136d1ac5a4c7fb76d575963bba",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.1,
+        0.54,
+        0.443,
+        0.555
+      ],
+      "raw_text": "E. TATA TERTIB WISUDA ONLINE",
+      "normalized_text": "E. TATA TERTIB WISUDA ONLINE",
+      "offset_start": 4957,
+      "offset_end": 4985,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fef3ae27de3f1161b325cccad2eb7a6425f6c3f9aa8a0aa7963a309530c1c95b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.135,
+        0.555,
+        0.894,
+        0.582
+      ],
+      "raw_text": "1. Wisudawan harus Login pada pukul 06.30 wib di akun link zoom yang telah disediakan dengan Virtual Background yang telah di tentukan;",
+      "normalized_text": "1. Wisudawan harus Login pada pukul 06.30 wib di akun link zoom yang telah disediakan dengan Virtual Background yang telah di tentukan;",
+      "offset_start": 4986,
+      "offset_end": 5121,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f4c5f2132b8830582b81a5d3a992939d2feda95bd0932762eeda4cf16c2703a2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.582,
+        0.879,
+        0.596
+      ],
+      "raw_text": "2. Virtual Background tidak perlu di gunakan pada saat pembacaan nama-nama wisudawan;",
+      "normalized_text": "2. Virtual Background tidak perlu di gunakan pada saat pembacaan nama-nama wisudawan;",
+      "offset_start": 5122,
+      "offset_end": 5207,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9bf71cda2222dfc21322b55a4d8b6102605c446a0cbf4d989a2ff01703558f8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.135,
+        0.596,
+        0.524,
+        0.61
+      ],
+      "raw_text": "3. Wisudawan mengenakan baju toga lengkap;",
+      "normalized_text": "3. Wisudawan mengenakan baju toga lengkap;",
+      "offset_start": 5208,
+      "offset_end": 5250,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cd77985106048492da6b10b6d106f7feb0c233ada2d12df46c4d131054688eb8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.61,
+        0.895,
+        0.637
+      ],
+      "raw_text": "4. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "normalized_text": "4. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "offset_start": 5251,
+      "offset_end": 5352,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee89bc41da450f14ca908613b92e36ac3e3d9d7e6e6c336baa40085e2b9af3fe",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.134,
+        0.637,
+        0.895,
+        0.664
+      ],
+      "raw_text": "5. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu :",
+      "normalized_text": "5. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu :",
+      "offset_start": 5353,
+      "offset_end": 5480,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57fde933c29f286d8771097ae3a33ad041dffc0ff5908c299149d98ccc5c5124",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.325,
+        0.665,
+        0.705,
+        0.678
+      ],
+      "raw_text": "nomor urut wisudawan (3 digit)-Nama-NRP",
+      "normalized_text": "nomor urut wisudawan (3 digit)-Nama-NRP",
+      "offset_start": 5481,
+      "offset_end": 5520,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc924188d38255f6a84378c7e52f793e59b1becd41cd977a2ea3dcc0504dc225",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.298,
+        0.678,
+        0.72,
+        0.706
+      ],
+      "raw_text": "Contoh : Program Pascasarjana Teknik Elektro 001-Ryan Satria Wijaya-1020191002",
+      "normalized_text": "Contoh : Program Pascasarjana Teknik Elektro 001-Ryan Satria Wijaya-1020191002",
+      "offset_start": 5521,
+      "offset_end": 5599,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b2cd2d1a3e8da3823971852866786b8777d15cee65629791e1e0178f25f07f5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.135,
+        0.718,
+        0.886,
+        0.733
+      ],
+      "raw_text": "6. Selama pelaksanaan upacara wisuda berlangsung wisudawan menon-aktifkan/mute-audio;",
+      "normalized_text": "6. Selama pelaksanaan upacara wisuda berlangsung wisudawan menon-aktifkan/mute-audio;",
+      "offset_start": 5600,
+      "offset_end": 5685,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d31e467d3e3f6dd9581e9b2e845333a184bafdc583fe2fad71019f8c22cb5983",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.136,
+        0.733,
+        0.522,
+        0.746
+      ],
+      "raw_text": "7. Wisudawan WAJIB mengaktifkan kamera;",
+      "normalized_text": "7. Wisudawan WAJIB mengaktifkan kamera;",
+      "offset_start": 5686,
+      "offset_end": 5725,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "033f2abc27c3fa8a371f2f68e5184dd656442bc6dacb96db5d9fe083f38d9099",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.136,
+        0.746,
+        0.896,
+        0.774
+      ],
+      "raw_text": "8. Selama pelaksanaan upacara wisuda berlangsung wisudawan tetap berada dalam layar aplikasi zoom dan tidak diperkenankan menggunakan gambar diam;",
+      "normalized_text": "8. Selama pelaksanaan upacara wisuda berlangsung wisudawan tetap berada dalam layar aplikasi zoom dan tidak diperkenankan menggunakan gambar diam;",
+      "offset_start": 5726,
+      "offset_end": 5872,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "06675684f08d01f95c4d3e1d91d0c7e3cba6db8df45abaf4d53d695fad689bab",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.136,
+        0.774,
+        0.895,
+        0.801
+      ],
+      "raw_text": "9. Selama pelaksanaan upacara wisuda, wisudawan berada dalam ruangan yang tenang, nyaman, dan tanpa adanya gangguan dari pihak manapun (audio maupun visual);",
+      "normalized_text": "9. Selama pelaksanaan upacara wisuda, wisudawan berada dalam ruangan yang tenang, nyaman, dan tanpa adanya gangguan dari pihak manapun (audio maupun visual);",
+      "offset_start": 5873,
+      "offset_end": 6030,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20b00ad68443590936fb6df8f61dd3efa51a6bba533a327ead36b76c4c1598db",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.138,
+        0.8,
+        0.896,
+        0.843
+      ],
+      "raw_text": "10. Pada saat pemanggilan, visual yang akan tampil ada Kamera dari wisudaan (Spotlight) dan jika ingin mencapture/screenshot dapat di lihat melalui link youtube : https://pens.id/youtube-wisuda-pens-18",
+      "normalized_text": "10. Pada saat pemanggilan, visual yang akan tampil ada Kamera dari wisudaan (Spotlight) dan jika ingin mencapture/screenshot dapat di lihat melalui link youtube : https://pens.id/youtube-wisuda-pens-18",
+      "offset_start": 6031,
+      "offset_end": 6232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e85b63c61e49636d6984afaeb6b87d3c5d2432af6db042ffa36c501f9ec9ab24",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.137,
+        0.067,
+        0.896,
+        0.094
+      ],
+      "raw_text": "11. Selama prosesi wisuda daring posisi wisudawan adalah duduk dengan tegap terutama saat pelaksanaan :",
+      "normalized_text": "11. Selama prosesi wisuda daring posisi wisudawan adalah duduk dengan tegap terutama saat pelaksanaan :",
+      "offset_start": 6233,
+      "offset_end": 6336,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a05841a16519253ce327a9e994a388300f4658aa6fe9cfa12229e2e6bd42eb6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.172,
+        0.094,
+        0.496,
+        0.108
+      ],
+      "raw_text": "11.1. Pembukaan Sidang Senat Wisuda;",
+      "normalized_text": "11.1. Pembukaan Sidang Senat Wisuda;",
+      "offset_start": 6337,
+      "offset_end": 6373,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "570e42275564f4fdb2d3b2f76ce702d8135ec3d19679fc86e8e30a0fd263c234",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.171,
+        0.108,
+        0.604,
+        0.123
+      ],
+      "raw_text": "11.2. Menyanyikan lagu Kebangsaan Indonesia Raya;",
+      "normalized_text": "11.2. Menyanyikan lagu Kebangsaan Indonesia Raya;",
+      "offset_start": 6374,
+      "offset_end": 6423,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1834abd20a7b60f1cc76eb8a3e91e52e659fc4726366a47637e74d20168c47e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.172,
+        0.122,
+        0.342,
+        0.136
+      ],
+      "raw_text": "11.3. Hymne PENS;",
+      "normalized_text": "11.3. Hymne PENS;",
+      "offset_start": 6424,
+      "offset_end": 6441,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a3d3382c60d74d2993165e8de45d1f9fda67f47b4ef4b7969ac757940ef9f224",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.172,
+        0.136,
+        0.896,
+        0.205
+      ],
+      "raw_text": "11.4. Direktur PENS menyebutkan :\n“Dengan ini secara resmi saya kukuhkan anda sebagai wisudawan PENS, semoga Allah Swt. meridhoi”\nSecara bersamaan wisudawan memindahkan tali topi toga dari sebelah kiri ke sebelah kanan;",
+      "normalized_text": "11.4. Direktur PENS menyebutkan : “Dengan ini secara resmi saya kukuhkan anda sebagai wisudawan PENS, semoga Allah Swt. meridhoi” Secara bersamaan wisudawan memindahkan tali topi toga dari sebelah kiri ke sebelah kanan;",
+      "offset_start": 6442,
+      "offset_end": 6661,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "49de6d2a23fa8fa7f7258bbcb2a31676c352f192a0fb0369fe9aa92be74896e7",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.172,
+        0.205,
+        0.895,
+        0.232
+      ],
+      "raw_text": "11.5. Pengucapan Janji Wisudawan oleh 2 perwakilan wisudawan yang diikuti oleh semua wisudawan dan tetap mematikan Mute;",
+      "normalized_text": "11.5. Pengucapan Janji Wisudawan oleh 2 perwakilan wisudawan yang diikuti oleh semua wisudawan dan tetap mematikan Mute;",
+      "offset_start": 6662,
+      "offset_end": 6782,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6faeeb3b7d55d397d25d4a9e2f881ddfaaa2ecbe20b0dc5a33eb0bc9a690a830",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.172,
+        0.232,
+        0.486,
+        0.247
+      ],
+      "raw_text": "11.6. Penutupan Sidang Senat Wisuda;",
+      "normalized_text": "11.6. Penutupan Sidang Senat Wisuda;",
+      "offset_start": 6783,
+      "offset_end": 6819,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8cf58f8eb8bf25e9cc01b66bd474a4f069d7ddb1642d0c167b05cf03cdbc9c4f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.136,
+        0.259,
+        0.895,
+        0.289
+      ],
+      "raw_text": "12. Wisudawan tidak diperkenankan meninggalkan tempat dan mengikuti upacara prosesi wisuda secara khidmat dan tertib mulai awal sampai dengan berakhirnya prosesi.",
+      "normalized_text": "12. Wisudawan tidak diperkenankan meninggalkan tempat dan mengikuti upacara prosesi wisuda secara khidmat dan tertib mulai awal sampai dengan berakhirnya prosesi.",
+      "offset_start": 6820,
+      "offset_end": 6982,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ea37b2b9ad2f4ec1079b517b0f48d09314fba15ba25961ecb4a08c3f81357a9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.276,
+        0.32,
+        0.752,
+        0.371
+      ],
+      "raw_text": "Kami mengucapkan selamat kepada wisudawan yang telah menyelesaikan studinya di kampus tercinta Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Kami mengucapkan selamat kepada wisudawan yang telah menyelesaikan studinya di kampus tercinta Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 6983,
+      "offset_end": 7116,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8995f1e28fee4904b07bdd11b941f3390afa88f9fbc78b92087717a5f0d92d60",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.189,
+        0.386,
+        0.841,
+        0.472
+      ],
+      "raw_text": "Mudah-mudahan ilmu yang telah didapatkan bermanfaat untuk kemajuan karir Saudara terutama kebanggan bagi kedua orang tua, dan kami berharap Saudara bisa membawa nama baik almamater PENS di dunia kerja atau sebagai simbol kebanggaan menjadi alumni Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Mudah-mudahan ilmu yang telah didapatkan bermanfaat untuk kemajuan karir Saudara terutama kebanggan bagi kedua orang tua, dan kami berharap Saudara bisa membawa nama baik almamater PENS di dunia kerja atau sebagai simbol kebanggaan menjadi alumni Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 7117,
+      "offset_end": 7402,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec90af6aabfcf87c0c4a610c403ae27b5424e525368609b0ce4e981f8f8218bc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.511,
+        0.628,
+        0.838,
+        0.656
+      ],
+      "raw_text": "Dr.Eng. Bambang Sumantri, ST., M.Sc.\nNIP. 197812102003121002",
+      "normalized_text": "Dr.Eng. Bambang Sumantri, ST., M.Sc. NIP. 197812102003121002",
+      "offset_start": 7403,
+      "offset_end": 7463,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4e869657b0f492ca42f418fb2eb490410372dca42a48a17ccddbe7c37d209c58",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "PENGUMUMAN Nomor : 0062 /PL14/WA.00.00/2022 TENTANG PANDUAN ZOOM DAN TATA TERTIB WISUDA ONLINE KE 18 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2022",
+        "E. TATA TERTIB WISUDA ONLINE"
+      ],
+      "bbox": [
+        0.485,
+        0.533,
+        0.672,
+        0.656
+      ],
+      "raw_text": "URABA\nA\nA\nnpg",
+      "normalized_text": "URABA A A npg",
+      "offset_start": 7464,
+      "offset_end": 7477,
+      "table": null,
+      "asset_refs": [
+        "7d4c0694010de2b8d3258355af8ed3cc510272abce0326dcf2aa9ba061b0b99b"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

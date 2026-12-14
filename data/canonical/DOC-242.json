@@ -1,0 +1,1818 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-242",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/pendirian_izin_programstudi/pendirian-psdku.zip",
+  "source_sha256": "9f0ebe4e07bd572c66f4d6ae0467836432a7cae2191287528443aa4d03660d9b",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "a73564ef1f5f3b78c35a2d4ad93dace731cf331dd9d576eb2ebc853d6d4fdba2",
+      "member": "images/page_0_image_17.jpg",
+      "size": 54304,
+      "sha256": "6b9df3e5b1008a041657e625b45016010002d57b2f5c64830e69dbc65cc3ccde"
+    },
+    {
+      "id": "9000de51e51bd9dd92e08ce48ef42e3c2c4f3c35319511626e6c0b1873662ab6",
+      "member": "images/page_3_image_23.jpg",
+      "size": 79817,
+      "sha256": "90718c8a526cb745e5c175078931eee64f7298de2c5b16d9621eeac97b667f30"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "64d28f372f9f7f3807377bb84f0ad085b5988ba168c0c002a8645d7300794e3b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.079,
+        0.017,
+        0.221,
+        0.114
+      ],
+      "raw_text": "RISTEKDIKTI",
+      "normalized_text": "RISTEKDIKTI",
+      "offset_start": 0,
+      "offset_end": 11,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7539be6a9362cef81ed5d470e7e9ae7c27e4327a919d3427c6e2b2347883464",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.225,
+        0.022,
+        0.91,
+        0.041
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI",
+      "offset_start": 12,
+      "offset_end": 63,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a07447e3c9fcbe37866e50f499a9017ab67e826e50685a3a88b09488a1b49c5e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.322,
+        0.054,
+        0.814,
+        0.102
+      ],
+      "raw_text": "Jalan Jenderal Sudirman, Pintu Satu, Senayan, Jakarta 10270\nTelepon (021) 57946100 (HUNTING)\nLaman ristekdikti.go.id",
+      "normalized_text": "Jalan Jenderal Sudirman, Pintu Satu, Senayan, Jakarta 10270 Telepon (021) 57946100 (HUNTING) Laman ristekdikti.go.id",
+      "offset_start": 64,
+      "offset_end": 180,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c98e5a677a3e42d7fd7b2532c72fd96de83a7dca3d02788f57e222685cde497",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Nomor"
+      ],
+      "bbox": [
+        0.117,
+        0.136,
+        0.181,
+        0.151
+      ],
+      "raw_text": "Nomor",
+      "normalized_text": "Nomor",
+      "offset_start": 181,
+      "offset_end": 186,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dad94988328ff126764a4b890b4cb8635f41ed776777e93473ab8cc14737e4bd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor"
+      ],
+      "bbox": [
+        0.236,
+        0.135,
+        0.491,
+        0.152
+      ],
+      "raw_text": ": B/2789 /A4.1/HK.01.01/2019",
+      "normalized_text": ": B/2789 /A4.1/HK.01.01/2019",
+      "offset_start": 187,
+      "offset_end": 215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "954a368b2cecf1ea242dbc42f6672ac5e1325735b442ac9488060c17bc4e6c33",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Nomor",
+        "Lampiran"
+      ],
+      "bbox": [
+        0.118,
+        0.154,
+        0.201,
+        0.169
+      ],
+      "raw_text": "Lampiran",
+      "normalized_text": "Lampiran",
+      "offset_start": 216,
+      "offset_end": 224,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "220184800038221910717aebb9e43d173bcf00fbeda7f2809fa82a382298067a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Lampiran"
+      ],
+      "bbox": [
+        0.237,
+        0.153,
+        0.343,
+        0.168
+      ],
+      "raw_text": ": satu berkas",
+      "normalized_text": ": satu berkas",
+      "offset_start": 225,
+      "offset_end": 238,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "71e4eacae9cbc7d7beb30ca2cd4f3fb56854edf8a059ecedf2de1c0410c10449",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Lampiran"
+      ],
+      "bbox": [
+        0.71,
+        0.135,
+        0.879,
+        0.152
+      ],
+      "raw_text": "12 September 2019",
+      "normalized_text": "12 September 2019",
+      "offset_start": 239,
+      "offset_end": 256,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0efdac85eed395f7afda9f1709ce03ef51bae499ca906771a26af86010dc809",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.118,
+        0.17,
+        0.153,
+        0.185
+      ],
+      "raw_text": "Hal",
+      "normalized_text": "Hal",
+      "offset_start": 257,
+      "offset_end": 260,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77e000cbb5d3a8cbce93fd443dccb36fe401a59b9a5b8a91dbc72b17432d7b0b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.237,
+        0.169,
+        0.633,
+        0.186
+      ],
+      "raw_text": ": Penyampaian Salinan Keputusan Menteri Riset,",
+      "normalized_text": ": Penyampaian Salinan Keputusan Menteri Riset,",
+      "offset_start": 261,
+      "offset_end": 307,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c94c9767b69fff1a1cce48fa899928585f5a5916044b3ed094aaf60eaccdfc25",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.244,
+        0.186,
+        0.722,
+        0.203
+      ],
+      "raw_text": "Teknologi, dan Pendidikan Tinggi Nomor 807/KPT/I/2019",
+      "normalized_text": "Teknologi, dan Pendidikan Tinggi Nomor 807/KPT/I/2019",
+      "offset_start": 308,
+      "offset_end": 361,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d2f8f80d76e342e71debf66927f07d79d4648b3a0829cb5da5d4ae2975a77620",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.127,
+        0.237,
+        0.166,
+        0.253
+      ],
+      "raw_text": "Yth.",
+      "normalized_text": "Yth.",
+      "offset_start": 362,
+      "offset_end": 366,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a564c460fd4ed6fdec61e5e7d8b849c1632cb437ae78cd4aaa98c362c3632f28",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.251,
+        0.237,
+        0.821,
+        0.254
+      ],
+      "raw_text": "1. Direktur Politeknik Elektronika Negeri Surabaya di Kota Surabaya",
+      "normalized_text": "1. Direktur Politeknik Elektronika Negeri Surabaya di Kota Surabaya",
+      "offset_start": 367,
+      "offset_end": 434,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6644eef05015a7867eebbb98bbcf05a8e98dd94e3acada9b05b5def98bea9cbb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.25,
+        0.254,
+        0.845,
+        0.286
+      ],
+      "raw_text": "2. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi di Jakarta",
+      "normalized_text": "2. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi di Jakarta",
+      "offset_start": 435,
+      "offset_end": 529,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2e87a10c38321bebdb2fe99e5bd5b19ed87aec618e56d6846a020bfbc4df5385",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.25,
+        0.287,
+        0.846,
+        0.321
+      ],
+      "raw_text": "3. Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII di Kota Surabaya",
+      "normalized_text": "3. Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII di Kota Surabaya",
+      "offset_start": 530,
+      "offset_end": 602,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "24e1429c702f9fa60367d56109250ad8e82b1a61bf7494ab741eaaaef79dd40f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.115,
+        0.356,
+        0.9,
+        0.442
+      ],
+      "raw_text": "Sehubungan dengan telah ditetapkan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 807/KPT/I/2019 tentang Izin Pembukaan Program Studi di Luar Kampus Utama yang Diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan, bersama ini kami sampaikan Salinan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi untuk digunakan sebagaimana mestinya.",
+      "normalized_text": "Sehubungan dengan telah ditetapkan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 807/KPT/I/2019 tentang Izin Pembukaan Program Studi di Luar Kampus Utama yang Diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan, bersama ini kami sampaikan Salinan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi untuk digunakan sebagaimana mestinya.",
+      "offset_start": 603,
+      "offset_end": 1015,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3790e658b0f2f9b43c9899c3cb0d959ec6dc0fc85eb407b538f4307ac1a7fac4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.116,
+        0.451,
+        0.668,
+        0.469
+      ],
+      "raw_text": "Atas perhatian dan kerja sama yang baik kami ucapkan terima kasih.",
+      "normalized_text": "Atas perhatian dan kerja sama yang baik kami ucapkan terima kasih.",
+      "offset_start": 1016,
+      "offset_end": 1082,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1bd7eb1da175782f720dcd43ec334e65c0784854bd82fabe9ec793c6325df9c4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.359,
+        0.503,
+        0.554,
+        0.645
+      ],
+      "raw_text": "ISE TEKNOLOG BA PE\nNEPONEO\nG1",
+      "normalized_text": "ISE TEKNOLOG BA PE NEPONEO G1",
+      "offset_start": 1083,
+      "offset_end": 1112,
+      "table": null,
+      "asset_refs": [
+        "a73564ef1f5f3b78c35a2d4ad93dace731cf331dd9d576eb2ebc853d6d4fdba2"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "164257ac7aa1006c7c8c5215d6338c2516ac68382e1452f8320865ba3b8aed4d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.419,
+        0.561,
+        0.515,
+        0.576
+      ],
+      "raw_text": "REPUBLIK",
+      "normalized_text": "REPUBLIK",
+      "offset_start": 1113,
+      "offset_end": 1121,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca4d87051ce87d7337de48a4df15edd83d3f004ab0415c180eb8bf111ba5e526",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.417,
+        0.576,
+        0.52,
+        0.591
+      ],
+      "raw_text": "INDONESIA",
+      "normalized_text": "INDONESIA",
+      "offset_start": 1122,
+      "offset_end": 1131,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a32dccf18f0c0bee5899d8525cb5871d209c097936618bce21fdf7ecd5a7e42",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.504,
+        0.524,
+        0.799,
+        0.541
+      ],
+      "raw_text": "Kapala Biro Hukum dan Organisasi,",
+      "normalized_text": "Kapala Biro Hukum dan Organisasi,",
+      "offset_start": 1132,
+      "offset_end": 1165,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f89eeb60d936b7bdf6b767b6ee90e0a9f8a79983109de096376ad9afb71122f2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.506,
+        0.592,
+        0.786,
+        0.608
+      ],
+      "raw_text": "Ardhien Nissa Widhawati Siswojo",
+      "normalized_text": "Ardhien Nissa Widhawati Siswojo",
+      "offset_start": 1166,
+      "offset_end": 1197,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f09e27f57e1fe245e3c4501d062485ea0e144dc328d901fdba3c8dfe97d6a2e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.509,
+        0.608,
+        0.724,
+        0.624
+      ],
+      "raw_text": "NP 197611031999122001",
+      "normalized_text": "NP 197611031999122001",
+      "offset_start": 1198,
+      "offset_end": 1219,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9c06656795c87ef7d5f5c9b827692319294f2f5db7a25c78bd922c3dbd0fbae0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "Nomor",
+        "Hal"
+      ],
+      "bbox": [
+        0.114,
+        0.083,
+        0.206,
+        0.097
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 1220,
+      "offset_end": 1227,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5500125ecd296f4f5bb8358baec60e6ded072d7ac3d1954e2231d500c13a2fc6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA"
+      ],
+      "bbox": [
+        0.156,
+        0.185,
+        0.862,
+        0.216
+      ],
+      "raw_text": "KEPUTUSAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA",
+      "normalized_text": "KEPUTUSAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA",
+      "offset_start": 1228,
+      "offset_end": 1304,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dcafcb8fba4c6ad7da8a9ec73cbf4a93fe8a60e54ff6113e8ea1b9b5b8c71ae6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019"
+      ],
+      "bbox": [
+        0.374,
+        0.23,
+        0.635,
+        0.247
+      ],
+      "raw_text": "NOMOR 807/KPT/I/2019",
+      "normalized_text": "NOMOR 807/KPT/I/2019",
+      "offset_start": 1305,
+      "offset_end": 1325,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ecf456df3de2ff2689658a3e83ee5f00977da20637485a9f879585ebde1a6ed5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.456,
+        0.255,
+        0.561,
+        0.272
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 1326,
+      "offset_end": 1333,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1b44eddcedde9fcd029c829162a5ac758c9ba862b382497a21138ad1b498570",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "IZIN PEMBUKAAN PROGRAM STUDI DI LUAR KAMPUS UTAMA YANG DISELENGGARAKAN OLEH POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KABUPATEN SUMENEP DAN KABUPATEN LAMONGAN"
+      ],
+      "bbox": [
+        0.162,
+        0.285,
+        0.856,
+        0.333
+      ],
+      "raw_text": "IZIN PEMBUKAAN PROGRAM STUDI DI LUAR KAMPUS UTAMA YANG DISELENGGARAKAN OLEH POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KABUPATEN SUMENEP DAN KABUPATEN LAMONGAN",
+      "normalized_text": "IZIN PEMBUKAAN PROGRAM STUDI DI LUAR KAMPUS UTAMA YANG DISELENGGARAKAN OLEH POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KABUPATEN SUMENEP DAN KABUPATEN LAMONGAN",
+      "offset_start": 1334,
+      "offset_end": 1492,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d1eb29bd3c0ea55aba9704c99d084c81b63431f06715038e37e9721661e542b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.221,
+        0.345,
+        0.797,
+        0.377
+      ],
+      "raw_text": "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+      "normalized_text": "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+      "offset_start": 1493,
+      "offset_end": 1560,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ec4fe267c3c995c9b70561c2e20b5bdce744532bda0897b22169de44fc8ea89",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.257,
+        0.396,
+        0.906,
+        0.534
+      ],
+      "raw_text": ": a. bahwa berdasarkan surat permohonan Direktur Politeknik Elektronika Negeri Surabaya Nomor 3179/PL14/TU/2019 tanggal 14 Juni 2019 dan surat Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII Nomor 1700/L7/KL/2019 tanggal 16 Juli 2019, perlu memberikan izin pembukaan Program Studi di Luar Kampus Utama yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan;",
+      "normalized_text": ": a. bahwa berdasarkan surat permohonan Direktur Politeknik Elektronika Negeri Surabaya Nomor 3179/PL14/TU/2019 tanggal 14 Juni 2019 dan surat Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII Nomor 1700/L7/KL/2019 tanggal 16 Juli 2019, perlu memberikan izin pembukaan Program Studi di Luar Kampus Utama yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan;",
+      "offset_start": 1561,
+      "offset_end": 1977,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1494d40cf99239465d90821334c38d69ca07960c0267685ecd3725fe6f334107",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.284,
+        0.544,
+        0.907,
+        0.683
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 33 ayat (3) Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, perlu menetapkan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi tentang Izin Pembukaan Program Studi di Luar Kampus Utama yang Diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan;",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 33 ayat (3) Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, perlu menetapkan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi tentang Izin Pembukaan Program Studi di Luar Kampus Utama yang Diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan;",
+      "offset_start": 1978,
+      "offset_end": 2401,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8a6ebb19d222de1a49260631e19f749b8d0715b8b304b82ac49d2c2480ef2500",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.112,
+        0.698,
+        0.22,
+        0.716
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 2402,
+      "offset_end": 2411,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4297346ed530e4cff3df0648ae0e8992cd9f67fac911e9965c19951cdae0cf8e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.258,
+        0.699,
+        0.905,
+        0.762
+      ],
+      "raw_text": ": 1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 2412,
+      "offset_end": 2591,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c4906fb2d0e4f4084a9e34db5d7ef3ae4022777f09dbf14798efe14ccbb7765a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.766,
+        0.906,
+        0.844
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5500);",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5500);",
+      "offset_start": 2592,
+      "offset_end": 2823,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "60b348a8db8340d5942341550ad07000891572647e3538322f9baa06b07cc8ff",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.28,
+        0.847,
+        0.906,
+        0.909
+      ],
+      "raw_text": "3. Peraturan Presiden Nomor 13 Tahun 2015 tentang Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 14);",
+      "normalized_text": "3. Peraturan Presiden Nomor 13 Tahun 2015 tentang Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 14);",
+      "offset_start": 2824,
+      "offset_end": 2983,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "073e942c85aa3d3b879dac0472f9b083a19809ff0127e96518d1f026bc01f413",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.494,
+        0.041,
+        0.516,
+        0.054
+      ],
+      "raw_text": "2",
+      "normalized_text": "2",
+      "offset_start": 2984,
+      "offset_end": 2985,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "90e6954c2c92ca5c1f3fa2718c795e6709ee90b3b4d9e1e7686d6437a93b950e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "aside_text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.113,
+        0.827,
+        0.201,
+        0.841
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 2986,
+      "offset_end": 2992,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a326af170ba026e7ba58c4da615e9432b223ffe5d7b432c2d1ecb1502f9d3f76",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.076,
+        0.905,
+        0.123
+      ],
+      "raw_text": "4. Keputusan Presiden Nomor 121/P Tahun 2014 tentang Pembentukan Kementerian dan Pengangkatan Menteri Kabinet Kerja Periode Tahun 2014-2019;",
+      "normalized_text": "4. Keputusan Presiden Nomor 121/P Tahun 2014 tentang Pembentukan Kementerian dan Pengangkatan Menteri Kabinet Kerja Periode Tahun 2014-2019;",
+      "offset_start": 2993,
+      "offset_end": 3133,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a730fe9dd8bcf95e17a90da15e66832e92e939471466c83169cf4e6c20041d75",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.282,
+        0.127,
+        0.906,
+        0.294
+      ],
+      "raw_text": "5. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 15 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2015 Nomor 889) sebagaimana telah diubah dengan Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 23 Tahun 2019 tentang Perubahan atas Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 15 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2019 Nomor 238);",
+      "normalized_text": "5. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 15 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2015 Nomor 889) sebagaimana telah diubah dengan Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 23 Tahun 2019 tentang Perubahan atas Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 15 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2019 Nomor 238);",
+      "offset_start": 3134,
+      "offset_end": 3710,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d505276ceec6181f4bb829dfba3f8ac34d8ee0301ba73e21f9fe8dadcc56cd6a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.305,
+        0.906,
+        0.442
+      ],
+      "raw_text": "6. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2015 Nomor 1952) sebagaimana telah diubah dengan Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 50 Tahun 2018 tentang Perubahan atas Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2018 Nomor 1496);",
+      "normalized_text": "6. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2015 Nomor 1952) sebagaimana telah diubah dengan Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 50 Tahun 2018 tentang Perubahan atas Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2018 Nomor 1496);",
+      "offset_start": 3711,
+      "offset_end": 4203,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4b4e1c899199b9a54419bc390af383a77e51ca04c72a1cb2a65ac4d409596186",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.282,
+        0.453,
+        0.906,
+        0.545
+      ],
+      "raw_text": "7. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 51 Tahun 2018 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2018 Nomor 1497);",
+      "normalized_text": "7. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 51 Tahun 2018 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2018 Nomor 1497);",
+      "offset_start": 4204,
+      "offset_end": 4474,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "593f7469a48d29468927dd16e3f92b4b50325ab5995b7a23a8bdde0e05ff93bb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.556,
+        0.906,
+        0.695
+      ],
+      "raw_text": "8. Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 494/M/Kp/VIII/2015 tentang Pemberian Kuasa Kepada Sekretaris Jenderal Kementerian Riset, Teknologi, dan Pendidikan Tinggi untuk dan Atas Nama Menteri Riset, Teknologi, dan Pendidikan Tinggi Menandatangani Keputusan Izin Pendirian, Perubahan Bentuk, Penutupan, Penyelenggaraan Program Studi pada Perguruan Tinggi Swasta, dan Penyelenggaraan Program Studi pada Perguruan Tinggi Negeri;",
+      "normalized_text": "8. Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 494/M/Kp/VIII/2015 tentang Pemberian Kuasa Kepada Sekretaris Jenderal Kementerian Riset, Teknologi, dan Pendidikan Tinggi untuk dan Atas Nama Menteri Riset, Teknologi, dan Pendidikan Tinggi Menandatangani Keputusan Izin Pendirian, Perubahan Bentuk, Penutupan, Penyelenggaraan Program Studi pada Perguruan Tinggi Swasta, dan Penyelenggaraan Program Studi pada Perguruan Tinggi Negeri;",
+      "offset_start": 4475,
+      "offset_end": 4925,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9924dc94253536af6839451aa9050fea344368338678da1c7a66f1c6c9d13e79",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.427,
+        0.711,
+        0.589,
+        0.726
+      ],
+      "raw_text": "MEMUTUSKAN:",
+      "normalized_text": "MEMUTUSKAN:",
+      "offset_start": 4926,
+      "offset_end": 4937,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "83e1d0c0a30ac4e7264917174b6a0d7eeb23199e4e52c6bd084eb33d16643fd9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.114,
+        0.746,
+        0.238,
+        0.761
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 4938,
+      "offset_end": 4948,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2b2bbc4ab9218f0a269b2b4f547b9c12ebfea947b4650e574370217df271479",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.259,
+        0.745,
+        0.905,
+        0.822
+      ],
+      "raw_text": ": KEPUTUSAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI TENTANG IZIN PEMBUKAAN PROGRAM STUDI DI LUAR KAMPUS UTAMA YANG DISELENGGARAKAN OLEH POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KABUPATEN SUMENEP DAN KABUPATEN LAMONGAN.",
+      "normalized_text": ": KEPUTUSAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI TENTANG IZIN PEMBUKAAN PROGRAM STUDI DI LUAR KAMPUS UTAMA YANG DISELENGGARAKAN OLEH POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KABUPATEN SUMENEP DAN KABUPATEN LAMONGAN.",
+      "offset_start": 4949,
+      "offset_end": 5176,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4944c1285a89f48736c057e019f46c971ec830a09a008be0269bbebe80c37e3f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.259,
+        0.827,
+        0.906,
+        0.857
+      ],
+      "raw_text": ": Memberikan izin pembukaan Program Studi di Luar Kampus Utama:",
+      "normalized_text": ": Memberikan izin pembukaan Program Studi di Luar Kampus Utama:",
+      "offset_start": 5177,
+      "offset_end": 5240,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7da2adfeaa9d75c85076e527dae10d0c249d81d91df7769553f818f1e8cb327f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.279,
+        0.858,
+        0.779,
+        0.873
+      ],
+      "raw_text": "a. Teknik Informatika Program Diploma Tiga; dan",
+      "normalized_text": "a. Teknik Informatika Program Diploma Tiga; dan",
+      "offset_start": 5241,
+      "offset_end": 5288,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b54c9c0f7681ba9a13416099173789fa7cde52a6ae90c6116ab8162082fbe02",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.278,
+        0.871,
+        0.906,
+        0.92
+      ],
+      "raw_text": "b. Teknologi Multimedia Broadcasting Program Diploma Tiga, yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan.",
+      "normalized_text": "b. Teknologi Multimedia Broadcasting Program Diploma Tiga, yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya di Kabupaten Sumenep dan Kabupaten Lamongan.",
+      "offset_start": 5289,
+      "offset_end": 5457,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4bfb5b74180482b849d648973459733c8c6c5070695a8f1f3568264f19f29796",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.49,
+        0.04,
+        0.511,
+        0.053
+      ],
+      "raw_text": "3",
+      "normalized_text": "3",
+      "offset_start": 5458,
+      "offset_end": 5459,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "22c14cef74bf5ff67cc7edb16cb7eafacf7084df6aa73ebc77ff6f7a878b090c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.108,
+        0.084,
+        0.188,
+        0.098
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 5460,
+      "offset_end": 5465,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d4b0ca05c267181670c660c47e40311635d99961a4aed55084ed40cb2dc3ac4c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.254,
+        0.083,
+        0.906,
+        0.129
+      ],
+      "raw_text": ": Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU dinyatakan memenuhi persyaratan minimum akreditasi.",
+      "normalized_text": ": Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU dinyatakan memenuhi persyaratan minimum akreditasi.",
+      "offset_start": 5466,
+      "offset_end": 5595,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44ce7093be8087d392002f3d2c4dda61723aeeada0a775f8d9ad7dc8735d1eed",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.108,
+        0.135,
+        0.192,
+        0.15
+      ],
+      "raw_text": "KETIGA",
+      "normalized_text": "KETIGA",
+      "offset_start": 5596,
+      "offset_end": 5602,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5f78940d8133581fff3e3fd9b5807a01d39b986e8d74070bbb92b08b3d3467b5",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.254,
+        0.134,
+        0.906,
+        0.165
+      ],
+      "raw_text": ": Politeknik Elektronika Negeri Surabaya sebagaimana dimaksud dalam Diktum KESATU wajib:",
+      "normalized_text": ": Politeknik Elektronika Negeri Surabaya sebagaimana dimaksud dalam Diktum KESATU wajib:",
+      "offset_start": 5603,
+      "offset_end": 5691,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "46ce50e0d8e20e901f340bba6bf3fb8713ec5ff750fb62df4215de639cfa9d9a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.277,
+        0.165,
+        0.906,
+        0.225
+      ],
+      "raw_text": "a. mengajukan akreditasi ulang terhadap Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU sesuai dengan ketentuan peraturan perundang-undangan;",
+      "normalized_text": "a. mengajukan akreditasi ulang terhadap Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU sesuai dengan ketentuan peraturan perundang-undangan;",
+      "offset_start": 5692,
+      "offset_end": 5861,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d528eaa2cec95873ffadea87788be68c69ba5e54ba95979eda8c552464c6be3c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.277,
+        0.225,
+        0.906,
+        0.255
+      ],
+      "raw_text": "b. memenuhi standar nasional pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan; dan",
+      "normalized_text": "b. memenuhi standar nasional pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan; dan",
+      "offset_start": 5862,
+      "offset_end": 5966,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "689eb202d9496093ff0b0045d59bd1fa39096c44e93bc29c723433a78a16c1e0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.277,
+        0.255,
+        0.907,
+        0.316
+      ],
+      "raw_text": "c. melaporkan hasil penyelenggaraan Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU paling lambat 1 (satu) bulan setelah akhir setiap semester kepada Menteri.",
+      "normalized_text": "c. melaporkan hasil penyelenggaraan Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU paling lambat 1 (satu) bulan setelah akhir setiap semester kepada Menteri.",
+      "offset_start": 5967,
+      "offset_end": 6153,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "60bacd24d14dbe8fa7ecec3d135c3ceac6c61ae7a7b0acbe452f9ee83d6c05b8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEEMPAT"
+      ],
+      "bbox": [
+        0.108,
+        0.328,
+        0.214,
+        0.343
+      ],
+      "raw_text": "KEEMPAT",
+      "normalized_text": "KEEMPAT",
+      "offset_start": 6154,
+      "offset_end": 6161,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56374708f74fadcfb73769cc4b1ac4c68ac5ebf44f07e7cd855fda329b0df958",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEEMPAT"
+      ],
+      "bbox": [
+        0.255,
+        0.327,
+        0.907,
+        0.449
+      ],
+      "raw_text": ": Direktur Politeknik Elektronika Negeri Surabaya wajib menandatangani surat pernyataan bertanggung jawab untuk menyelenggarakan Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU sesuai dengan ketentuan peraturan perundang-undangan dan menanggung semua akibat apabila dilakukan pencabutan izin pembukaan program studi setelah dinyatakan tidak layak berdasarkan hasil evaluasi.",
+      "normalized_text": ": Direktur Politeknik Elektronika Negeri Surabaya wajib menandatangani surat pernyataan bertanggung jawab untuk menyelenggarakan Program Studi di Luar Kampus Utama sebagaimana dimaksud dalam Diktum KESATU sesuai dengan ketentuan peraturan perundang-undangan dan menanggung semua akibat apabila dilakukan pencabutan izin pembukaan program studi setelah dinyatakan tidak layak berdasarkan hasil evaluasi.",
+      "offset_start": 6162,
+      "offset_end": 6564,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5535cf83efe9336189aa43fbc340bbfea4a3f2d49ebbe4e8c4f5ca3b2b8c27f1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.109,
+        0.455,
+        0.195,
+        0.47
+      ],
+      "raw_text": "KELIMA",
+      "normalized_text": "KELIMA",
+      "offset_start": 6565,
+      "offset_end": 6571,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "150c809f29fdaa681aef10bc1f3f35647eeccefa7b9dc4e1da516646221bb5ce",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.255,
+        0.455,
+        0.907,
+        0.517
+      ],
+      "raw_text": ": Apabila Politeknik Elektronika Negeri Surabaya tidak melaksanakan kewajibannya sebagaimana dimaksud dalam Diktum KETIGA, akan dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan.",
+      "normalized_text": ": Apabila Politeknik Elektronika Negeri Surabaya tidak melaksanakan kewajibannya sebagaimana dimaksud dalam Diktum KETIGA, akan dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan.",
+      "offset_start": 6572,
+      "offset_end": 6782,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6eefc2195697bb24205933b643f44328935b2ded2cbfdbd9ffba58f9766e8b12",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.109,
+        0.521,
+        0.204,
+        0.536
+      ],
+      "raw_text": "KEENAM",
+      "normalized_text": "KEENAM",
+      "offset_start": 6783,
+      "offset_end": 6789,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a255ba1912d0815317bc53821cc33a826177c9a4824824182656dae9ad13ea97",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.256,
+        0.521,
+        0.897,
+        0.538
+      ],
+      "raw_text": ": Keputusan Menteri ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": ": Keputusan Menteri ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 6790,
+      "offset_end": 6852,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c486081d01bd57c4e111682721a840daafc242218ba9de0b84d439210454861a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.456,
+        0.564,
+        0.679,
+        0.579
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 6853,
+      "offset_end": 6874,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "83540b29f4a388f175f4a9a23697303b90697afcd71d0aa30a55bba149c96b8a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.455,
+        0.579,
+        0.787,
+        0.596
+      ],
+      "raw_text": "pada tanggal 10 September 2019",
+      "normalized_text": "pada tanggal 10 September 2019",
+      "offset_start": 6875,
+      "offset_end": 6905,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "10d3f908320fa04595db459240bed0654f81e220fb9d9fdd5452740e57c81472",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.455,
+        0.609,
+        0.904,
+        0.656
+      ],
+      "raw_text": "a.n. MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA SEKRETARIS JENDERAL,",
+      "normalized_text": "a.n. MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA SEKRETARIS JENDERAL,",
+      "offset_start": 6906,
+      "offset_end": 6998,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2864de3048cc2c60f1463b4737a726a499f9812e3dad020e706817669bcae0ef",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.455,
+        0.67,
+        0.509,
+        0.685
+      ],
+      "raw_text": "TTD.",
+      "normalized_text": "TTD.",
+      "offset_start": 6999,
+      "offset_end": 7003,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b47d3a23a92ab04cbb24a0f4e8d65716627bd1ce6e8591c59179549e2c4f7fc4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.455,
+        0.699,
+        0.593,
+        0.715
+      ],
+      "raw_text": "AINUN NA'IM",
+      "normalized_text": "AINUN NA'IM",
+      "offset_start": 7004,
+      "offset_end": 7015,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0fa9ffd99c56e52c27b30da3f21a34c74bacb013ae9b83ae77c0525d974c52b8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.455,
+        0.715,
+        0.724,
+        0.732
+      ],
+      "raw_text": "NIP 196012041986011001",
+      "normalized_text": "NIP 196012041986011001",
+      "offset_start": 7016,
+      "offset_end": 7038,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2ec645d20d5c3d3902636c3e770be57186a9f152850146b786331efb26aaefb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.108,
+        0.783,
+        0.413,
+        0.798
+      ],
+      "raw_text": "Salinan sesuai dengan aslinya",
+      "normalized_text": "Salinan sesuai dengan aslinya",
+      "offset_start": 7039,
+      "offset_end": 7068,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59f614b22210d5dd0bbf733edf8b786fe43048bd63777c3bee31e716aaef09b9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.107,
+        0.798,
+        0.464,
+        0.814
+      ],
+      "raw_text": "Kepala Biro Hukum dan Organisasi",
+      "normalized_text": "Kepala Biro Hukum dan Organisasi",
+      "offset_start": 7069,
+      "offset_end": 7101,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f1b58df8b4dd076805183261c5db4b01cce0e1c7f61c07311b0e4f01d569781",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.107,
+        0.813,
+        0.637,
+        0.83
+      ],
+      "raw_text": "Kementerian Riset, Teknologi, dan Pendidikan Tinggi,",
+      "normalized_text": "Kementerian Riset, Teknologi, dan Pendidikan Tinggi,",
+      "offset_start": 7102,
+      "offset_end": 7154,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "561548b41126681daf41a2cbeb86d7d78c6d0f04f8643eae75510b1777a892df",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.004,
+        0.782,
+        0.254,
+        0.93
+      ],
+      "raw_text": "G",
+      "normalized_text": "G",
+      "offset_start": 7155,
+      "offset_end": 7156,
+      "table": null,
+      "asset_refs": [
+        "9000de51e51bd9dd92e08ce48ef42e3c2c4f3c35319511626e6c0b1873662ab6"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ebb5c03c51673801f00a070bd7c940566a392a9feae51b9625cb3bca00784224",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.065,
+        0.846,
+        0.254,
+        0.864
+      ],
+      "raw_text": "REPUBLIK 98417h",
+      "normalized_text": "REPUBLIK 98417h",
+      "offset_start": 7157,
+      "offset_end": 7172,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cc95aed029f50c68dec9d83c95b8bc4295d6f87c75f62cb24ca46ce9303bdeb1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.107,
+        0.888,
+        0.376,
+        0.904
+      ],
+      "raw_text": "NIP 197611031999122001",
+      "normalized_text": "NIP 197611031999122001",
+      "offset_start": 7173,
+      "offset_end": 7195,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bed56c2dc4ce28ddc5d8464aaf047d638d79fd0d7395c0a5d436fa2054d2aa19",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "NOMOR 807/KPT/I/2019",
+        "KEENAM"
+      ],
+      "bbox": [
+        0.108,
+        0.873,
+        0.44,
+        0.889
+      ],
+      "raw_text": "Ardhien Nissa Widhawati Siswojo",
+      "normalized_text": "Ardhien Nissa Widhawati Siswojo",
+      "offset_start": 7196,
+      "offset_end": 7227,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

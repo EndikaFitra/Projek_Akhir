@@ -1,0 +1,639 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-177",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-d3-teknik-informatika-2022.zip",
+  "source_sha256": "a56d0879cc60cde4741c6cacb02edd95a518c085d86032e6d87334f737b86004",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "2f296eaa60c84a3435220f703e1087aa2108cf44962c50566c55de87731884c4",
+      "member": "images/page_1_image_12.jpg",
+      "size": 50422,
+      "sha256": "63c4a05d0f6b52ca017237209c0e97e669512969e2744dc7be0b87e0b5f931fa"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "5a9a41a224b526a409bfab0a585f4a0a75c06f5fd8241719067d3b64e0e35080",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.446,
+        0.043,
+        0.558,
+        0.111
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee218701aaad53cc73aa1af27cc0aeb07631cba0f274e380bd89875148c48aab",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.444,
+        0.112,
+        0.556,
+        0.136
+      ],
+      "raw_text": "LAM INFOKOM",
+      "normalized_text": "LAM INFOKOM",
+      "offset_start": 1,
+      "offset_end": 12,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "91b28887c45985cc00b3be1b5599822c26773c26dd66ccb33717b7b9d51c04c6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022"
+      ],
+      "bbox": [
+        0.185,
+        0.146,
+        0.804,
+        0.204
+      ],
+      "raw_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+      "normalized_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+      "offset_start": 13,
+      "offset_end": 114,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0af96271cf03a534353dc32c65191f9bec8f15079f7bb263949896037327c8dd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "TENTANG PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA PADA PROGRAM D3, POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA"
+      ],
+      "bbox": [
+        0.173,
+        0.217,
+        0.798,
+        0.281
+      ],
+      "raw_text": "TENTANG PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA PADA PROGRAM D3, POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA",
+      "normalized_text": "TENTANG PERINGKAT AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA PADA PROGRAM D3, POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA",
+      "offset_start": 115,
+      "offset_end": 247,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e4f79053ac61ec81664a1ada54b8018bf111edec81814b2a3d5f5aa1f0dc4f7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER"
+      ],
+      "bbox": [
+        0.069,
+        0.301,
+        0.688,
+        0.316
+      ],
+      "raw_text": "LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER",
+      "offset_start": 248,
+      "offset_end": 299,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63e611b190c4cb128243ba0c3177837c66aa9c4d6cd83f932c98415c9066e40f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.071,
+        0.331,
+        0.171,
+        0.345
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 300,
+      "offset_end": 309,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f72f79f8c6c48ae1c5c375c10bee33bdc4b09af20dcfc5ef73914ef64b08e7cf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.195,
+        0.332,
+        0.921,
+        0.402
+      ],
+      "raw_text": ": bahwa untuk melaksanakan ketentuan Pasal 4 Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi, perlu menetapkan Keputusan Lembaga Akreditasi Mandiri Informatika dan Komputer tentang Akreditasi Program Studi Teknik Informatika pada Politeknik Elektronika Negeri Surabaya, Kota Surabaya.",
+      "normalized_text": ": bahwa untuk melaksanakan ketentuan Pasal 4 Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi, perlu menetapkan Keputusan Lembaga Akreditasi Mandiri Informatika dan Komputer tentang Akreditasi Program Studi Teknik Informatika pada Politeknik Elektronika Negeri Surabaya, Kota Surabaya.",
+      "offset_start": 310,
+      "offset_end": 663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57fd02507072bb13e9bfd9d5827e33fc1f7e15ac1fe94d3ce1064f89baa8ce12",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.067,
+        0.403,
+        0.157,
+        0.417
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 664,
+      "offset_end": 673,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ef0708649ce173b068e4c452a733c919de2bbb3b65680e5ccf8f9bbf7d14ceaa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.196,
+        0.403,
+        0.916,
+        0.444
+      ],
+      "raw_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 674,
+      "offset_end": 853,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b26ea5fa4b40dc73c67dc07a7c866992a9737f4ce310523572e3f2fb346322f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.205,
+        0.445,
+        0.916,
+        0.486
+      ],
+      "raw_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 47);",
+      "normalized_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 3 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 47);",
+      "offset_start": 854,
+      "offset_end": 1037,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77fd2935d5651f9358d9ba49429466abd8eea305dfa1291d91342ce481cc3044",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.205,
+        0.486,
+        0.916,
+        0.528
+      ],
+      "raw_text": "3. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 49);",
+      "normalized_text": "3. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 5 Tahun 2020 tentang Akreditasi Program Studi dan Perguruan Tinggi (Berita Negara Republik Indonesia Tahun 2020 Nomor 49);",
+      "offset_start": 1038,
+      "offset_end": 1232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cd2f2ab8680f3e86bef02dc8e784aa95cc4875e852745300b5a950b482c1a383",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.205,
+        0.528,
+        0.916,
+        0.585
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "normalized_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "offset_start": 1233,
+      "offset_end": 1505,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c44d0fa46bd06a6b0b78fdc9b4c9a00a4715637891581abe3be81fe5af6e05f8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.205,
+        0.585,
+        0.916,
+        0.628
+      ],
+      "raw_text": "5. Surat Persetujuan Menteri Pendidikan dan Kebudayaan nomor. 75865/MPK.A/HK/2020, tanggal 3 September 2020, tentang Persetujuan pengakuan terhadap usul pendirian Lembaga Akreditasi Mandiri Informatika dan Komputer.",
+      "normalized_text": "5. Surat Persetujuan Menteri Pendidikan dan Kebudayaan nomor. 75865/MPK.A/HK/2020, tanggal 3 September 2020, tentang Persetujuan pengakuan terhadap usul pendirian Lembaga Akreditasi Mandiri Informatika dan Komputer.",
+      "offset_start": 1506,
+      "offset_end": 1721,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "86c2fc36a35783646accc79a4ad427cab540f5407380cb6623e990a6785cfe9c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER Nomor:103/SK/LAM-INFOKOM/Ak/D3/XII/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.446,
+        0.043,
+        0.557,
+        0.111
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1722,
+      "offset_end": 1722,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38aeba91eb7b04216b5c82080246c392882991148c92a0240737efd5f6ba2d50",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "LAM INFOKOM"
+      ],
+      "bbox": [
+        0.444,
+        0.111,
+        0.557,
+        0.136
+      ],
+      "raw_text": "LAM INFOKOM",
+      "normalized_text": "LAM INFOKOM",
+      "offset_start": 1723,
+      "offset_end": 1734,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bb0b49b1d0f5cb8d8244e8e08762ea61f7a7e936111d1e6d5025e09be791f91",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.436,
+        0.154,
+        0.582,
+        0.168
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 1735,
+      "offset_end": 1745,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b1da752764a88924474cfe8654aa8402e6a87b8aab051c57f64b902a5bf8c9a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.066,
+        0.196,
+        0.915,
+        0.252
+      ],
+      "raw_text": "Menetapkan KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER TENTANG AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA, PADA PROGRAM D3 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA.",
+      "normalized_text": "Menetapkan KEPUTUSAN LEMBAGA AKREDITASI MANDIRI INFORMATIKA DAN KOMPUTER TENTANG AKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA, PADA PROGRAM D3 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, KOTA SURABAYA.",
+      "offset_start": 1746,
+      "offset_end": 1942,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e2958cae406b8e31f3aa93b65c77ca82bce8ebadd277401f32e321f35e9756e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.066,
+        0.252,
+        0.915,
+        0.307
+      ],
+      "raw_text": "KESATU Menetapkan peringkat akreditasi Program Studi Teknik Informatika pada Program D3 Politeknik Elektronika Negeri Surabaya, Kota Surabaya sebagai berikut: Peringkat Akreditasi : Unggul Nilai : 369",
+      "normalized_text": "KESATU Menetapkan peringkat akreditasi Program Studi Teknik Informatika pada Program D3 Politeknik Elektronika Negeri Surabaya, Kota Surabaya sebagai berikut: Peringkat Akreditasi : Unggul Nilai : 369",
+      "offset_start": 1943,
+      "offset_end": 2143,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d61d23de56af7eaf1d4653a5a842d74ccd2ad25c1a2b4d462499bb747d14f03f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.066,
+        0.309,
+        0.914,
+        0.337
+      ],
+      "raw_text": "KEDUA Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum KESATU berlaku mulai tanggal 15 Desember 2022 sampai dengan tanggal 15 Desember 2027.",
+      "normalized_text": "KEDUA Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum KESATU berlaku mulai tanggal 15 Desember 2022 sampai dengan tanggal 15 Desember 2027.",
+      "offset_start": 2144,
+      "offset_end": 2304,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2afc68228b2b83ccd4b3f89a37e620cc6210df2de9ac8771e5f391734e5a3d2b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.065,
+        0.337,
+        0.916,
+        0.393
+      ],
+      "raw_text": "KETIGA Peringkat akreditasi Program Studi sebagaimana dimaksud dalam Diktum KESATU dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi Teknik Informatika pada program D3 Politeknik Elektronika Negeri Surabaya, Kota Surabaya, terbukti tidak memenuhi syarat peringkat akreditasi.",
+      "normalized_text": "KETIGA Peringkat akreditasi Program Studi sebagaimana dimaksud dalam Diktum KESATU dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi Teknik Informatika pada program D3 Politeknik Elektronika Negeri Surabaya, Kota Surabaya, terbukti tidak memenuhi syarat peringkat akreditasi.",
+      "offset_start": 2305,
+      "offset_end": 2600,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "13510f2fcc70a150efda6f95216f8030fe75c840490553a98cb999023576ff15",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.066,
+        0.393,
+        0.915,
+        0.421
+      ],
+      "raw_text": "KEEMPAT Dengan berlakunya SK akreditasi ini, maka SK akreditasi LAM INFOKOM sebelumnya dinyatakan tidak berlaku lagi.",
+      "normalized_text": "KEEMPAT Dengan berlakunya SK akreditasi ini, maka SK akreditasi LAM INFOKOM sebelumnya dinyatakan tidak berlaku lagi.",
+      "offset_start": 2601,
+      "offset_end": 2718,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b48115feb231f8c01dc398fe9f905613080d407f2a4a05623763ae891583723",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.065,
+        0.422,
+        0.649,
+        0.437
+      ],
+      "raw_text": "KELIMA : Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "KELIMA : Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 2719,
+      "offset_end": 2780,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "36269cb46392f4e9f334fa300617515e98e8c124566b485a31870aea4367ef8c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.222,
+        0.464,
+        0.397,
+        0.478
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 2781,
+      "offset_end": 2802,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "de329768b90c27ad18f3c12b54a408a50e4c227add2c0243f29a3af30f0c6fd0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.223,
+        0.478,
+        0.483,
+        0.492
+      ],
+      "raw_text": "pada tanggal 15 Desember 2022",
+      "normalized_text": "pada tanggal 15 Desember 2022",
+      "offset_start": 2803,
+      "offset_end": 2832,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44782a211a2e317f38b032aa7fd1437064dea9eb6a22302dac40e23838695621",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.223,
+        0.492,
+        0.674,
+        0.507
+      ],
+      "raw_text": "Lembaga Akreditasi Mandiri Informatika dan Komputer",
+      "normalized_text": "Lembaga Akreditasi Mandiri Informatika dan Komputer",
+      "offset_start": 2833,
+      "offset_end": 2884,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f103e00682304f57f55f810e743934dc88a777a4d62a6f1b95a440a6c31c2aeb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "LAM INFOKOM",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.274,
+        0.514,
+        0.434,
+        0.612
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 2885,
+      "offset_end": 2885,
+      "table": null,
+      "asset_refs": [
+        "2f296eaa60c84a3435220f703e1087aa2108cf44962c50566c55de87731884c4"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

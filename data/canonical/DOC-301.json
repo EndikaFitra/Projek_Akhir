@@ -1,0 +1,1134 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-301",
+  "source_path": "data/documents_extracted/output_11_panduan_pedoman/panduan-frs-semester-antara-mahasiswa.zip",
+  "source_sha256": "0cc4c39ed2f1c0646f0551ee0bbd136087dbdb55ce2d932dba6c8e537d20bcd5",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "fa431dea49ef5a685c894b15b874aa92786cae32a322ec461a2e6e83e02ebf1c",
+      "member": "images/page_1_image_2.jpg",
+      "size": 129215,
+      "sha256": "39b584e36508f985c9294f0f5c91053940654b33df4fe871f7fcb70955c2aeb4"
+    },
+    {
+      "id": "81d62ab8a453d3600b0e4fa38f9d5e8752fde6ed83f79d20a60a44777ea8338f",
+      "member": "images/page_2_table_8.jpg",
+      "size": 87449,
+      "sha256": "a7ac33f6b796fe4c69b04d860bc612162f6b6678801a9869db6005b73d274358"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "f7e6cc48bb28883a84a7a6a0e40f5a22d437d11bfd32833002bc61b7ec8025d1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)"
+      ],
+      "bbox": [
+        0.08,
+        0.321,
+        0.893,
+        0.475
+      ],
+      "raw_text": "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+      "normalized_text": "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+      "offset_start": 0,
+      "offset_end": 52,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1ec66979dae8c647efc064ccbea9d5ad7389ad9c9e0306de39ccc9ce99aa33ce",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)"
+      ],
+      "bbox": [
+        0.08,
+        0.521,
+        0.624,
+        0.573
+      ],
+      "raw_text": "Pengolahan Data Elektronik th 2022",
+      "normalized_text": "Pengolahan Data Elektronik th 2022",
+      "offset_start": 53,
+      "offset_end": 87,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e6493b25f5e2bb23267d641526d71d262804b1a656949a7131b69866d090fd0a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.059,
+        0.117,
+        0.486,
+        0.197
+      ],
+      "raw_text": "Langkah-Langkah",
+      "normalized_text": "Langkah-Langkah",
+      "offset_start": 88,
+      "offset_end": 103,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1773d80537ad98bc0bd5b966aceddded28162f372acba5c0d5b36dcece3a3d6e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.057,
+        0.244,
+        0.943,
+        0.347
+      ],
+      "raw_text": "Buka [http://online.mis.pens.ac.id](http://online.mis.pens.ac.id/), login dan akses menu Akademik -> FRS Semester Antara",
+      "normalized_text": "Buka [http://online.mis.pens.ac.id](http://online.mis.pens.ac.id/), login dan akses menu Akademik -> FRS Semester Antara",
+      "offset_start": 104,
+      "offset_end": 224,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9890202f671c9e5a73e8b84e68f52c66f45cbaf47086e350c11fa910c601014b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.257,
+        0.397,
+        0.744,
+        0.84
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 225,
+      "offset_end": 225,
+      "table": null,
+      "asset_refs": [
+        "fa431dea49ef5a685c894b15b874aa92786cae32a322ec461a2e6e83e02ebf1c"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "575c90491c1b4373d1b86181e8c680b37f0db9323ca45a474fbf1946c3358cc2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.061,
+        0.117,
+        0.485,
+        0.197
+      ],
+      "raw_text": "Langkah-Langkah",
+      "normalized_text": "Langkah-Langkah",
+      "offset_start": 226,
+      "offset_end": 241,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ec1ca298e3dd2c6a547e25d4ea203ebd37a1bbf968d48c796526bcea17a7b76",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.137,
+        0.247,
+        0.531,
+        0.276
+      ],
+      "raw_text": "Formulir Rencana Studi (FRS) Online Semester Antara",
+      "normalized_text": "Formulir Rencana Studi (FRS) Online Semester Antara",
+      "offset_start": 242,
+      "offset_end": 293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0fd7ce31c19379383ba3bcdea07a87b3b7d049546f821dc7a3acb67a4fd8371f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.195,
+        0.309,
+        0.253,
+        0.328
+      ],
+      "raw_text": "Tahun Ajaran :",
+      "normalized_text": "Tahun Ajaran :",
+      "offset_start": 294,
+      "offset_end": 308,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9fd8281dbadd4ce5b08b95186d0c24e895a5d70212af9852879632e225c25bc0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.208,
+        0.331,
+        0.252,
+        0.35
+      ],
+      "raw_text": "Semester :",
+      "normalized_text": "Semester :",
+      "offset_start": 309,
+      "offset_end": 319,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dd7b49c6b726a049de69b5b09e1182996ea584fd8973882b7c6f6380f88c8335",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.201,
+        0.37,
+        0.343,
+        0.39
+      ],
+      "raw_text": "Dosen Wali : Suhariningsih,S.ST, MT",
+      "normalized_text": "Dosen Wali : Suhariningsih,S.ST, MT",
+      "offset_start": 320,
+      "offset_end": 355,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c6cde9b4d3c3a0dcbbdbbeca8d5e5e58e7d736d705f73ce1b4c96f9849f83f8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.2,
+        0.391,
+        0.293,
+        0.409
+      ],
+      "raw_text": "Batas / Sisa : 9 / 9 SKS",
+      "normalized_text": "Batas / Sisa : 9 / 9 SKS",
+      "offset_start": 356,
+      "offset_end": 380,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d1c49af594fbc9b6bbb4bc2f8b3be3909c4c3e4f5fb003f27229863c302665c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.151,
+        0.411,
+        0.299,
+        0.43
+      ],
+      "raw_text": "IPK / IPS (semester lalu) : 3.24 / 2.68",
+      "normalized_text": "IPK / IPS (semester lalu) : 3.24 / 2.68",
+      "offset_start": 381,
+      "offset_end": 420,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7b6ac05aed72cb2b0fdf2864d78d28845f88b4a6b73942169fac7a54f8b43e09",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.184,
+        0.432,
+        0.43,
+        0.451
+      ],
+      "raw_text": "Tanggal Penting : Pengisian : 05-12-2022 sd 11-12-2022",
+      "normalized_text": "Tanggal Penting : Pengisian : 05-12-2022 sd 11-12-2022",
+      "offset_start": 421,
+      "offset_end": 475,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2823f7f5665cc6303b5a366345714887e63458ca25151cc5f92656bd2cae284",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.254,
+        0.453,
+        0.857,
+        0.639
+      ],
+      "raw_text": "<table><tr><td colspan=\"11\">Daftar matakuliah semester lalu tidak lulus</td></tr><tr><td></td><td>No</td><td>Kode MK</td><td>MK Group</td><td>Mata Kuliah</td><td>Jenis MK</td><td>Dosen</td><td>SKS</td><td>Nilai Akhir</td><td>Ambil</td><td>Detujui Dosen Wali</td></tr><tr><td></td><td>1</td><td>KM000001</td><td></td><td>MPK-Kreatifitas Mahasiswa 1</td><td>Praktek</td><td></td><td>1</td><td>E</td><td>✓</td><td>Belum</td></tr><tr><td></td><td>2</td><td>EI043109</td><td></td><td>MW-Praktik Sistem Pengaman Tenaga Listrik</td><td>Praktek</td><td>Indhana Sudiharto,ST, MT</td><td>1</td><td>E</td><td>✓</td><td>Belum</td></tr></table>",
+      "normalized_text": "Daftar matakuliah semester lalu tidak lulus  No Kode MK MK Group Mata Kuliah Jenis MK Dosen SKS Nilai Akhir Ambil Detujui Dosen Wali  1 KM000001  MPK-Kreatifitas Mahasiswa 1 Praktek  1 E ✓ Belum  2 EI043109  MW-Praktik Sistem Pengaman Tenaga Listrik Praktek Indhana Sudiharto,ST, MT 1 E ✓ Belum",
+      "offset_start": 476,
+      "offset_end": 770,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Daftar matakuliah semester lalu tidak lulus",
+              "rowspan": 1,
+              "colspan": 11,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kode MK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MK Group",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jenis MK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dosen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SKS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Akhir",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ambil",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Detujui Dosen Wali",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KM000001",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MPK-Kreatifitas Mahasiswa 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktek",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "E",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Belum",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "EI043109",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MW-Praktik Sistem Pengaman Tenaga Listrik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktek",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indhana Sudiharto,ST, MT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "E",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Belum",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td colspan=\"11\">Daftar matakuliah semester lalu tidak lulus</td></tr><tr><td></td><td>No</td><td>Kode MK</td><td>MK Group</td><td>Mata Kuliah</td><td>Jenis MK</td><td>Dosen</td><td>SKS</td><td>Nilai Akhir</td><td>Ambil</td><td>Detujui Dosen Wali</td></tr><tr><td></td><td>1</td><td>KM000001</td><td></td><td>MPK-Kreatifitas Mahasiswa 1</td><td>Praktek</td><td></td><td>1</td><td>E</td><td>✓</td><td>Belum</td></tr><tr><td></td><td>2</td><td>EI043109</td><td></td><td>MW-Praktik Sistem Pengaman Tenaga Listrik</td><td>Praktek</td><td>Indhana Sudiharto,ST, MT</td><td>1</td><td>E</td><td>✓</td><td>Belum</td></tr></table>"
+      },
+      "asset_refs": [
+        "81d62ab8a453d3600b0e4fa38f9d5e8752fde6ed83f79d20a60a44777ea8338f"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "98a96986a4799ca8304ac38d36ba58be525e3a66cf01f3608084db0ff71f2a94",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.552,
+        0.63,
+        0.706,
+        0.649
+      ],
+      "raw_text": "Total SKS Praktek Diambil : 0",
+      "normalized_text": "Total SKS Praktek Diambil : 0",
+      "offset_start": 771,
+      "offset_end": 800,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "54b07d4c2ed09669fdbae2549a7dea5f98048739011419f2ca0f15d41c16faad",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.254,
+        0.655,
+        0.471,
+        0.675
+      ],
+      "raw_text": "Biaya per SKS Matakuliah Teori : Rp 100.000",
+      "normalized_text": "Biaya per SKS Matakuliah Teori : Rp 100.000",
+      "offset_start": 801,
+      "offset_end": 844,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "be5c497f9e383e39885e888b0e773759261139fd6f3b95b9e97c13dd6f59ba85",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Formulir Rencana Studi (FRS) Online Semester Antara"
+      ],
+      "bbox": [
+        0.254,
+        0.676,
+        0.483,
+        0.697
+      ],
+      "raw_text": "Biaya per SKS Matakuliah Praktek : Rp 150.000",
+      "normalized_text": "Biaya per SKS Matakuliah Praktek : Rp 150.000",
+      "offset_start": 845,
+      "offset_end": 890,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d3613a047632191ff5f3f643d299b157b6bbad270266aff4e325ab6e70891f7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.254,
+        0.719,
+        0.365,
+        0.739
+      ],
+      "raw_text": "Data Tagihan Anda :",
+      "normalized_text": "Data Tagihan Anda :",
+      "offset_start": 891,
+      "offset_end": 910,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e8d2014df0e0bdbc966def1dbe89de084f778ab0041b4bbb4d1f40240e22f27c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.26,
+        0.741,
+        0.434,
+        0.761
+      ],
+      "raw_text": "Biaya Total Pengambilan SKS : Rp 0",
+      "normalized_text": "Biaya Total Pengambilan SKS : Rp 0",
+      "offset_start": 911,
+      "offset_end": 945,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2d3e5c77d89a06e6b0f13b95f4da42a22405aa954274ff9e5d2fd9d53f41ef8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.26,
+        0.764,
+        0.421,
+        0.783
+      ],
+      "raw_text": "Kode Pembayaran Bank Mandiri :",
+      "normalized_text": "Kode Pembayaran Bank Mandiri :",
+      "offset_start": 946,
+      "offset_end": 976,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf0658132210182cd1b64602435664d7257fe68c840ef0f9ccd82992ab91465f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.26,
+        0.785,
+        0.52,
+        0.805
+      ],
+      "raw_text": "Batas Tanggal Pembayaran : 05-12-2022 sd 11-12-2022",
+      "normalized_text": "Batas Tanggal Pembayaran : 05-12-2022 sd 11-12-2022",
+      "offset_start": 977,
+      "offset_end": 1028,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23d8f5120269a972f79de6930bfb918e8a605f05cfdfb923424ed1efe9b5b1aa",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.539,
+        0.769,
+        0.552,
+        0.797
+      ],
+      "raw_text": "CI",
+      "normalized_text": "CI",
+      "offset_start": 1029,
+      "offset_end": 1031,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5f9dfaff667f6579c7d2f3ecbb548457dc087911a1a6356b5a202c3c88070bfd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.261,
+        0.808,
+        0.434,
+        0.828
+      ],
+      "raw_text": "Status Pembayaran : Belum Bayar",
+      "normalized_text": "Status Pembayaran : Belum Bayar",
+      "offset_start": 1032,
+      "offset_end": 1063,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7255a50d598965ef7398de3b1c2b2a5bb28a1a1f1c8615bc82c5c1901dd182d4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.253,
+        0.851,
+        0.829,
+        0.891
+      ],
+      "raw_text": "Ket : MW=Matakuliah Wajib, MPP=Matakuliah Pilihan Prodi, MPI=Matakuliah Pilihan Institusi, MPK=Matakuliah Pilihan Kreatifitas, MBKM=MK MBKM",
+      "normalized_text": "Ket : MW=Matakuliah Wajib, MPP=Matakuliah Pilihan Prodi, MPI=Matakuliah Pilihan Institusi, MPK=Matakuliah Pilihan Kreatifitas, MBKM=MK MBKM",
+      "offset_start": 1064,
+      "offset_end": 1203,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "75e3c84eb2b8c8781bb9d832703dfad9ba3ee1e7ce3c57be78b161cc8c867b7f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.255,
+        0.895,
+        0.283,
+        0.913
+      ],
+      "raw_text": "Info :",
+      "normalized_text": "Info :",
+      "offset_start": 1204,
+      "offset_end": 1210,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ea8a95748e988c3570d4f129721d1289c7add7558d76eec783d1a35df6f28e32",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Data Tagihan Anda :"
+      ],
+      "bbox": [
+        0.254,
+        0.917,
+        0.592,
+        0.937
+      ],
+      "raw_text": "1. Ambil Matakuliah dengan klik check box pada kolom ambil dan klik simpan",
+      "normalized_text": "1. Ambil Matakuliah dengan klik check box pada kolom ambil dan klik simpan",
+      "offset_start": 1211,
+      "offset_end": 1285,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "43ca54c8704bb95fa52711f949bfea4f348fde919b1da12add93362bd9bdc2f4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.059,
+        0.117,
+        0.486,
+        0.197
+      ],
+      "raw_text": "Langkah-Langkah",
+      "normalized_text": "Langkah-Langkah",
+      "offset_start": 1286,
+      "offset_end": 1301,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "90ec956c5530424a4fb62d7f194f655e3ebc0e10f6b53393e4bcac8ed0ef40ee",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.055,
+        0.233,
+        0.488,
+        0.279
+      ],
+      "raw_text": "Langkah FRS Semester Antara",
+      "normalized_text": "Langkah FRS Semester Antara",
+      "offset_start": 1302,
+      "offset_end": 1329,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7fc5d70e5e263e9297abfd4ba9e3f16beb09838117cccc963b16a3840524f3d0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.053,
+        0.283,
+        0.886,
+        0.404
+      ],
+      "raw_text": "A. Muncul matakuliah semester sebelumnya dimana anda mendapatkan nilai E atau D, Pilih matakuliah pada kolom ambil",
+      "normalized_text": "A. Muncul matakuliah semester sebelumnya dimana anda mendapatkan nilai E atau D, Pilih matakuliah pada kolom ambil",
+      "offset_start": 1330,
+      "offset_end": 1444,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "884769f110d4d8f3174ec4a721424d5ba1c04bd7e57266871128c1a64eeb6aed",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.054,
+        0.409,
+        0.387,
+        0.454
+      ],
+      "raw_text": "B. Klik tombol SIMPAN",
+      "normalized_text": "B. Klik tombol SIMPAN",
+      "offset_start": 1445,
+      "offset_end": 1466,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d8aa8567841071a638049188cb6b7ba2077581eb4b6cbfebfc0c581fb35c268a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.054,
+        0.459,
+        0.915,
+        0.66
+      ],
+      "raw_text": "C. Muncul jumlah pembayaran yang harus anda bayar, dan Kode transaksi bank mandiri. Lakukan pembayaran pada bank mandiri via teller / ATM / Mandiri Online, dengan kode bank 10088 (Poltek Elka Negeri Sby), dan memasukkan kode transaksi bank.",
+      "normalized_text": "C. Muncul jumlah pembayaran yang harus anda bayar, dan Kode transaksi bank mandiri. Lakukan pembayaran pada bank mandiri via teller / ATM / Mandiri Online, dengan kode bank 10088 (Poltek Elka Negeri Sby), dan memasukkan kode transaksi bank.",
+      "offset_start": 1467,
+      "offset_end": 1707,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ab4c5aec82be216150e44e2d6adb17645eb39b074804b8cf1f6ef359eb680d6e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Langkah-Langkah"
+      ],
+      "bbox": [
+        0.054,
+        0.664,
+        0.926,
+        0.866
+      ],
+      "raw_text": "D. Bila anda sudah melakukan pembayaran, kontak dosen wali anda untuk melakukan approval. Syarat dosen wali anda bisa melakukan approval adalah anda sudah melakukan pembayaran matakuliah yang anda ambil pada semester antara",
+      "normalized_text": "D. Bila anda sudah melakukan pembayaran, kontak dosen wali anda untuk melakukan approval. Syarat dosen wali anda bisa melakukan approval adalah anda sudah melakukan pembayaran matakuliah yang anda ambil pada semester antara",
+      "offset_start": 1708,
+      "offset_end": 1931,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "73402eda58581848b9a95a15b48da8757627622af00810b78ed7bccae9ee07dd",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Catatan"
+      ],
+      "bbox": [
+        0.057,
+        0.119,
+        0.248,
+        0.186
+      ],
+      "raw_text": "Catatan",
+      "normalized_text": "Catatan",
+      "offset_start": 1932,
+      "offset_end": 1939,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "364a51de426a7ca6e867d57f1dac423e2099ca669ff5b821a929b97bcd670c10",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Catatan"
+      ],
+      "bbox": [
+        0.055,
+        0.244,
+        0.894,
+        0.458
+      ],
+      "raw_text": "Semua matakuliah yang muncul pada pilihan semester antara adalah semua nilai tepat satu semester sebelumnya yang mendapatkan nilai E atau D yang sudah di publish oleh dosen pengampu.",
+      "normalized_text": "Semua matakuliah yang muncul pada pilihan semester antara adalah semua nilai tepat satu semester sebelumnya yang mendapatkan nilai E atau D yang sudah di publish oleh dosen pengampu.",
+      "offset_start": 1940,
+      "offset_end": 2122,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b88696d17dd1c55579c4e62cb41243b880d36e3cf8b25e78f4b819a4099287d9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Catatan"
+      ],
+      "bbox": [
+        0.055,
+        0.468,
+        0.944,
+        0.575
+      ],
+      "raw_text": "• Nilai terbaik yang akan dimasukkan ke transkrip akademik bila ada matakuliah mengulang",
+      "normalized_text": "• Nilai terbaik yang akan dimasukkan ke transkrip akademik bila ada matakuliah mengulang",
+      "offset_start": 2123,
+      "offset_end": 2211,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "247d9e0f555f74b94f48751325c39b7fd736336921f0fc9864903cf4fae56420",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Catatan"
+      ],
+      "bbox": [
+        0.055,
+        0.585,
+        0.942,
+        0.799
+      ],
+      "raw_text": "• Bila anda merasa kesulitan dalam pemilihan matakuliah atau masalah pengoperasian aplikasi FRS semester antara, Konsultasikan dengan dosen wali anda atau ketua program studi anda",
+      "normalized_text": "• Bila anda merasa kesulitan dalam pemilihan matakuliah atau masalah pengoperasian aplikasi FRS semester antara, Konsultasikan dengan dosen wali anda atau ketua program studi anda",
+      "offset_start": 2212,
+      "offset_end": 2391,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e9cced1729eda8b68addb53cc344ab44b1830daeb6a52a577607d710bf9f3e6e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "header",
+      "heading_path": [
+        "PANDUAN FRS ONLINE SEMESTER ANTARA (UNTUK MAHASISWA)",
+        "Catatan"
+      ],
+      "bbox": [
+        0.058,
+        0.116,
+        0.235,
+        0.187
+      ],
+      "raw_text": "Selesai",
+      "normalized_text": "Selesai",
+      "offset_start": 2392,
+      "offset_end": 2399,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

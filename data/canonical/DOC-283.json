@@ -1,0 +1,1234 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-283",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/jadwal-kegiatan-persiapan-wisuda-pens-ke-16.zip",
+  "source_sha256": "6f0e1630706045f52f5fef8d7d4e2ae3088d1f656f38fba2ab745e8917a409b1",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "0c169080a6581953522b7d8ac3db3afafab6f77514ac142f769a8467f566263e",
+      "member": "images/page_0_table_11.jpg",
+      "size": 184801,
+      "sha256": "8fb4d6f331ae9973df1b14e9bffc42dd9153c9fb0e35fb14a5b6179555890640"
+    },
+    {
+      "id": "c8f1eab331119f033df3bc904412c333e0e4a322bb6dcb3daadb36ca19cbd158",
+      "member": "images/page_0_table_14.jpg",
+      "size": 138825,
+      "sha256": "f712538131f92563c26d534fd6c28206482dfdf4214127021364228982c8bf72"
+    },
+    {
+      "id": "c5e296a4c2da59ddac90236bce1da8ccff92d9176ab04f81ff8ce537ee251912",
+      "member": "images/page_0_table_9.jpg",
+      "size": 183159,
+      "sha256": "55fbedf37da9710fe018429908d1d55d4ae48b8554d1be5455f74067945e9dca"
+    },
+    {
+      "id": "906915ac4cf74352f4714d2046d938e020b4bf726f62de9a595b703e7d3455b6",
+      "member": "images/page_1_image_10.jpg",
+      "size": 45298,
+      "sha256": "4ebbeab1229d359304d2665f2a11045ce904ef9d9eeb2c9550be6482935fef31"
+    },
+    {
+      "id": "7ebba53469d90fca5b4425a17dbe0e27d23c20aaf18a383a935fa4bf97274696",
+      "member": "images/page_1_table_1.jpg",
+      "size": 134638,
+      "sha256": "d2b8c522f80dc969627414f9975120997b8831ab9f51351b1d21b458686d1506"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "9e9cc8ec2190ae953ab8a97391eab780675d87ab7f756b6cc84a40b5db7641af",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.021,
+        0.236,
+        0.109
+      ],
+      "raw_text": "PENS",
+      "normalized_text": "PENS",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac8884c21e2b7e8529321d918192e74dbaca9962f1f328a379ac8044a662e1a1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id"
+      ],
+      "bbox": [
+        0.292,
+        0.034,
+        0.903,
+        0.11
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 231,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf46174a091c97dc449336851398c79adcc581ebdca539755ce20f490542c296",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id"
+      ],
+      "bbox": [
+        0.774,
+        0.128,
+        0.915,
+        0.143
+      ],
+      "raw_text": "22 Februari 2021",
+      "normalized_text": "22 Februari 2021",
+      "offset_start": 232,
+      "offset_end": 248,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2240acd6b2e903a7b3227865bcbdbf64cfc0b966f73fb46c8625cee793295c1d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id"
+      ],
+      "bbox": [
+        0.097,
+        0.142,
+        0.363,
+        0.156
+      ],
+      "raw_text": "Nomor : 0972/PL14/AK/2021",
+      "normalized_text": "Nomor : 0972/PL14/AK/2021",
+      "offset_start": 249,
+      "offset_end": 274,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "daadcb4769713dad568b587cee7f576e6239052da6ecb9cfb5b440affefaf3f8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id"
+      ],
+      "bbox": [
+        0.097,
+        0.156,
+        0.581,
+        0.171
+      ],
+      "raw_text": "Perihal : Jadwal Kegiatan Persiapan Wisuda PENS Ke-16",
+      "normalized_text": "Perihal : Jadwal Kegiatan Persiapan Wisuda PENS Ke-16",
+      "offset_start": 275,
+      "offset_end": 328,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cffe3846a27ec10d4ee050511595e16af5aafb6e4548fdd6703dce3c8152b584",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id"
+      ],
+      "bbox": [
+        0.097,
+        0.195,
+        0.42,
+        0.239
+      ],
+      "raw_text": "Yth.\nCalon Wisudawan\nPoliteknik Elektronika Negeri Surabaya",
+      "normalized_text": "Yth. Calon Wisudawan Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 329,
+      "offset_end": 388,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55721f92ba2d6f2ce2034851106b3845e5c9b65ecaf2261cff6646e58ac96a96",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id"
+      ],
+      "bbox": [
+        0.096,
+        0.261,
+        0.918,
+        0.305
+      ],
+      "raw_text": "Sehubungan dengan pelaksanaan Wisuda PENS ke-16 yang akan diselenggarakan secara Daring pada hari Sabtu, tanggal 20 Maret 2021, di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini kami sampaikan jadwal kegiatan persiapan dan biaya wisuda sebagai berikut :",
+      "normalized_text": "Sehubungan dengan pelaksanaan Wisuda PENS ke-16 yang akan diselenggarakan secara Daring pada hari Sabtu, tanggal 20 Maret 2021, di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini kami sampaikan jadwal kegiatan persiapan dan biaya wisuda sebagai berikut :",
+      "offset_start": 389,
+      "offset_end": 658,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92fa096b743decf98873a15b7abc036062146bcc7e4be9230629079dd63f3aec",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.098,
+        0.315,
+        0.676,
+        0.329
+      ],
+      "raw_text": "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP",
+      "normalized_text": "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP",
+      "offset_start": 659,
+      "offset_end": 706,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f2dcf653076258286823c742bee2c973a5b77361c3219a5f36b1db32d800a34",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.101,
+        0.339,
+        0.911,
+        0.49
+      ],
+      "raw_text": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KEGIATAN</td><td>KETERANGAN</td></tr><tr><td>D4 T. Elektronika</td><td rowspan=\"5\">09.00-10.00</td><td rowspan=\"5\">BAK Gedung D4Lantai 1(jendela kaca)</td><td rowspan=\"9\">Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat, tanggal lahir, dan NIK)2. Judul Proyek Akhir</td><td rowspan=\"9\">Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP</td></tr><tr><td>D4 T. Telekomunikasi</td></tr><tr><td>D4 T. Elektro Industri</td></tr><tr><td>D3 T. Elektronika</td></tr><tr><td>D3 T. Elektro Industri</td></tr><tr><td>D4 LJ T. Elektronika</td><td rowspan=\"2\">09.00-12.00</td><td rowspan=\"2\">Perpustakaan D4,Gedung D4Lantai 1</td></tr><tr><td>D4 LJ Teknik Elektro Industri</td></tr><tr><td>D4 LJ Teknik Telekomunikasi</td><td rowspan=\"2\">13.00-14.30</td><td rowspan=\"2\">BAK Gedung D4Lantai 1(jendela kaca)</td></tr><tr><td>D4 LJ PJJ Poltekbang</td></tr></table>",
+      "normalized_text": "PROGRAM STUDI WAKTU RUANG KEGIATAN KETERANGAN D4 T. Elektronika 09.00-10.00 BAK Gedung D4Lantai 1(jendela kaca) Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat, tanggal lahir, dan NIK)2. Judul Proyek Akhir Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP D4 T. Telekomunikasi D4 T. Elektro Industri D3 T. Elektronika D3 T. Elektro Industri D4 LJ T. Elektronika 09.00-12.00 Perpustakaan D4,Gedung D4Lantai 1 D4 LJ Teknik Elektro Industri D4 LJ Teknik Telekomunikasi 13.00-14.30 BAK Gedung D4Lantai 1(jendela kaca) D4 LJ PJJ Poltekbang",
+      "offset_start": 707,
+      "offset_end": 1364,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "PROGRAM STUDI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "WAKTU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUANG",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KETERANGAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 T. Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-10.00",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4Lantai 1(jendela kaca)",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat, tanggal lahir, dan NIK)2. Judul Proyek Akhir",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 T. Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 T. Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 T. Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 T. Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ T. Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-12.00",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perpustakaan D4,Gedung D4Lantai 1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.00-14.30",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4Lantai 1(jendela kaca)",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ PJJ Poltekbang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KEGIATAN</td><td>KETERANGAN</td></tr><tr><td>D4 T. Elektronika</td><td rowspan=\"5\">09.00-10.00</td><td rowspan=\"5\">BAK Gedung D4Lantai 1(jendela kaca)</td><td rowspan=\"9\">Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat, tanggal lahir, dan NIK)2. Judul Proyek Akhir</td><td rowspan=\"9\">Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP</td></tr><tr><td>D4 T. Telekomunikasi</td></tr><tr><td>D4 T. Elektro Industri</td></tr><tr><td>D3 T. Elektronika</td></tr><tr><td>D3 T. Elektro Industri</td></tr><tr><td>D4 LJ T. Elektronika</td><td rowspan=\"2\">09.00-12.00</td><td rowspan=\"2\">Perpustakaan D4,Gedung D4Lantai 1</td></tr><tr><td>D4 LJ Teknik Elektro Industri</td></tr><tr><td>D4 LJ Teknik Telekomunikasi</td><td rowspan=\"2\">13.00-14.30</td><td rowspan=\"2\">BAK Gedung D4Lantai 1(jendela kaca)</td></tr><tr><td>D4 LJ PJJ Poltekbang</td></tr></table>"
+      },
+      "asset_refs": [
+        "c5e296a4c2da59ddac90236bce1da8ccff92d9176ab04f81ff8ce537ee251912"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a88e492ed8e310306932055005faf12e785b18c92cd1c4770069af0bb1ddd76a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.101,
+        0.514,
+        0.912,
+        0.685
+      ],
+      "raw_text": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KEGIATAN</td><td>KETERANGAN</td></tr><tr><td>D4 LJ Teknik Informatika</td><td rowspan=\"3\">09.00-10.00</td><td rowspan=\"3\">BAK Gedung D4 Lantai 1 (jendela kaca)</td><td rowspan=\"8\">Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat dan tanggal lahir, dan NIK)2. Judul Proyek Akhir</td><td rowspan=\"8\">Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP</td></tr><tr><td>D4 Teknik Komputer</td></tr><tr><td>D3 Teknik Informatika</td></tr><tr><td>D3 PJJ Teknik Informatika (AK)</td><td>09.00-12.00</td><td>Perpustakaan D4, Gedung D4 Lantai 1</td></tr><tr><td>D3 PJJ Teknik Informatika</td><td rowspan=\"4\">13.00-14.00</td><td rowspan=\"4\">BAK Gedung D4 Lantai 1 (jendela kaca)</td></tr><tr><td>D3 PJJ Teknik Informatika (CC)</td></tr><tr><td>D3 Teknologi MMB</td></tr><tr><td>D4 Teknologi Game</td></tr></table>",
+      "normalized_text": "PROGRAM STUDI WAKTU RUANG KEGIATAN KETERANGAN D4 LJ Teknik Informatika 09.00-10.00 BAK Gedung D4 Lantai 1 (jendela kaca) Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat dan tanggal lahir, dan NIK)2. Judul Proyek Akhir Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP D4 Teknik Komputer D3 Teknik Informatika D3 PJJ Teknik Informatika (AK) 09.00-12.00 Perpustakaan D4, Gedung D4 Lantai 1 D3 PJJ Teknik Informatika 13.00-14.00 BAK Gedung D4 Lantai 1 (jendela kaca) D3 PJJ Teknik Informatika (CC) D3 Teknologi MMB D4 Teknologi Game",
+      "offset_start": 1365,
+      "offset_end": 2017,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "PROGRAM STUDI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "WAKTU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUANG",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KETERANGAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-10.00",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4 Lantai 1 (jendela kaca)",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat dan tanggal lahir, dan NIK)2. Judul Proyek Akhir",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 PJJ Teknik Informatika (AK)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-12.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perpustakaan D4, Gedung D4 Lantai 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 PJJ Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.00-14.00",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4 Lantai 1 (jendela kaca)",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 PJJ Teknik Informatika (CC)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 Teknologi MMB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknologi Game",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KEGIATAN</td><td>KETERANGAN</td></tr><tr><td>D4 LJ Teknik Informatika</td><td rowspan=\"3\">09.00-10.00</td><td rowspan=\"3\">BAK Gedung D4 Lantai 1 (jendela kaca)</td><td rowspan=\"8\">Pengecekan DRAF pada Ijazah dan Transkrip :1. Biodata (ejaan nama, tempat dan tanggal lahir, dan NIK)2. Judul Proyek Akhir</td><td rowspan=\"8\">Calon wisudawan hadir dengan membawa :1. Formulir Wisuda,2. Ijazah terakhir,3. Foto TERBARU Hitam Putih uk. 3x4cm = 6 lembar4. Kartu Keluarga/ KTP</td></tr><tr><td>D4 Teknik Komputer</td></tr><tr><td>D3 Teknik Informatika</td></tr><tr><td>D3 PJJ Teknik Informatika (AK)</td><td>09.00-12.00</td><td>Perpustakaan D4, Gedung D4 Lantai 1</td></tr><tr><td>D3 PJJ Teknik Informatika</td><td rowspan=\"4\">13.00-14.00</td><td rowspan=\"4\">BAK Gedung D4 Lantai 1 (jendela kaca)</td></tr><tr><td>D3 PJJ Teknik Informatika (CC)</td></tr><tr><td>D3 Teknologi MMB</td></tr><tr><td>D4 Teknologi Game</td></tr></table>"
+      },
+      "asset_refs": [
+        "0c169080a6581953522b7d8ac3db3afafab6f77514ac142f769a8467f566263e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "153f26a34fb82e51cf1b00c3930e0c316049fa556d67cc3d8605fda91b442af9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "B. PENANDATANGANAN IJAZAH :"
+      ],
+      "bbox": [
+        0.099,
+        0.699,
+        0.441,
+        0.713
+      ],
+      "raw_text": "B. PENANDATANGANAN IJAZAH :",
+      "normalized_text": "B. PENANDATANGANAN IJAZAH :",
+      "offset_start": 2018,
+      "offset_end": 2045,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2ea2c5c12127e4592bda3c6a76961aa5cd358049ebc5178da5ffa75b2ec7806c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "B. PENANDATANGANAN IJAZAH :"
+      ],
+      "bbox": [
+        0.135,
+        0.724,
+        0.912,
+        0.849
+      ],
+      "raw_text": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KETERANGAN</td></tr><tr><td>D4 Teknik Elektronika</td><td rowspan=\"5\">09.00-10.00</td><td rowspan=\"5\">BAK Gedung D4Lantai 1</td><td rowspan=\"9\">Membawa dan menyerahkan :1. Bukti pembayaran IKAPENS2. Menyerahkan SMART-CARD</td></tr><tr><td>D4 Teknik Telekomunikasi</td></tr><tr><td>D4 Teknik Elektro Industri</td></tr><tr><td>D3 Teknik Elektronika</td></tr><tr><td>D3 Teknik Elektro Industri</td></tr><tr><td>D4 LJ Teknik Elektronika</td><td rowspan=\"2\">09.00-12.00</td><td rowspan=\"2\">Perpustakaan D4,Gedung D4 Lantai 1</td></tr><tr><td>D4 LJ Teknik Elektro Industri</td></tr><tr><td>D4 LJ Teknik Telekomunikasi</td><td rowspan=\"2\">13.00-14.30</td><td rowspan=\"2\">BAK Gedung D4 Lantai1</td></tr><tr><td>D4 LJ PJJ Poltekbang</td></tr></table>",
+      "normalized_text": "PROGRAM STUDI WAKTU RUANG KETERANGAN D4 Teknik Elektronika 09.00-10.00 BAK Gedung D4Lantai 1 Membawa dan menyerahkan :1. Bukti pembayaran IKAPENS2. Menyerahkan SMART-CARD D4 Teknik Telekomunikasi D4 Teknik Elektro Industri D3 Teknik Elektronika D3 Teknik Elektro Industri D4 LJ Teknik Elektronika 09.00-12.00 Perpustakaan D4,Gedung D4 Lantai 1 D4 LJ Teknik Elektro Industri D4 LJ Teknik Telekomunikasi 13.00-14.30 BAK Gedung D4 Lantai1 D4 LJ PJJ Poltekbang",
+      "offset_start": 2046,
+      "offset_end": 2502,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "PROGRAM STUDI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "WAKTU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUANG",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KETERANGAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-10.00",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4Lantai 1",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Membawa dan menyerahkan :1. Bukti pembayaran IKAPENS2. Menyerahkan SMART-CARD",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-12.00",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perpustakaan D4,Gedung D4 Lantai 1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.00-14.30",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4 Lantai1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ PJJ Poltekbang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KETERANGAN</td></tr><tr><td>D4 Teknik Elektronika</td><td rowspan=\"5\">09.00-10.00</td><td rowspan=\"5\">BAK Gedung D4Lantai 1</td><td rowspan=\"9\">Membawa dan menyerahkan :1. Bukti pembayaran IKAPENS2. Menyerahkan SMART-CARD</td></tr><tr><td>D4 Teknik Telekomunikasi</td></tr><tr><td>D4 Teknik Elektro Industri</td></tr><tr><td>D3 Teknik Elektronika</td></tr><tr><td>D3 Teknik Elektro Industri</td></tr><tr><td>D4 LJ Teknik Elektronika</td><td rowspan=\"2\">09.00-12.00</td><td rowspan=\"2\">Perpustakaan D4,Gedung D4 Lantai 1</td></tr><tr><td>D4 LJ Teknik Elektro Industri</td></tr><tr><td>D4 LJ Teknik Telekomunikasi</td><td rowspan=\"2\">13.00-14.30</td><td rowspan=\"2\">BAK Gedung D4 Lantai1</td></tr><tr><td>D4 LJ PJJ Poltekbang</td></tr></table>"
+      },
+      "asset_refs": [
+        "c8f1eab331119f033df3bc904412c333e0e4a322bb6dcb3daadb36ca19cbd158"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1536f73fd819f7c0f03e036e4cd9be327e3b7fcb87537e6a80c8940445e57d84",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "B. PENANDATANGANAN IJAZAH :"
+      ],
+      "bbox": [
+        0.05,
+        0.877,
+        0.246,
+        0.893
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 2503,
+      "offset_end": 2523,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7669f89ac7e898ca6cd1ebed85723c437cfc9e3b2c0a719c5622ea3d4d009b33",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "B. PENANDATANGANAN IJAZAH :"
+      ],
+      "bbox": [
+        0.132,
+        0.069,
+        0.909,
+        0.194
+      ],
+      "raw_text": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KETERANGAN</td></tr><tr><td>D4 LJ Teknik Informatika</td><td rowspan=\"3\">09.00-10.00</td><td rowspan=\"3\">BAK Gedung D4 Lantai 1 (jendela kaca)</td><td rowspan=\"8\">Membawa dan menyerahkan :1. Bukti pembayaran IKA PENS2. Menyerahkan SMART-CARD</td></tr><tr><td>D4 Teknik Komputer</td></tr><tr><td>D3 Teknik Informatika</td></tr><tr><td>D3 PJJ Teknik Informatika (AK)</td><td>09.00-12.00</td><td>Perpustakaan D4, Gedung D4 Lantai 1</td></tr><tr><td>D3 PJJ Teknik Informatika</td><td rowspan=\"4\">13.00-14.00</td><td rowspan=\"4\">BAK Gedung D4 Lantai 1</td></tr><tr><td>D3 PJJ Teknik Informatika (CC)</td></tr><tr><td>D3 Teknologi MMB</td></tr><tr><td>D4 Teknologi Game</td></tr></table>",
+      "normalized_text": "PROGRAM STUDI WAKTU RUANG KETERANGAN D4 LJ Teknik Informatika 09.00-10.00 BAK Gedung D4 Lantai 1 (jendela kaca) Membawa dan menyerahkan :1. Bukti pembayaran IKA PENS2. Menyerahkan SMART-CARD D4 Teknik Komputer D3 Teknik Informatika D3 PJJ Teknik Informatika (AK) 09.00-12.00 Perpustakaan D4, Gedung D4 Lantai 1 D3 PJJ Teknik Informatika 13.00-14.00 BAK Gedung D4 Lantai 1 D3 PJJ Teknik Informatika (CC) D3 Teknologi MMB D4 Teknologi Game",
+      "offset_start": 2524,
+      "offset_end": 2961,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "PROGRAM STUDI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "WAKTU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUANG",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KETERANGAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 LJ Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-10.00",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4 Lantai 1 (jendela kaca)",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Membawa dan menyerahkan :1. Bukti pembayaran IKA PENS2. Menyerahkan SMART-CARD",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 PJJ Teknik Informatika (AK)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09.00-12.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perpustakaan D4, Gedung D4 Lantai 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 PJJ Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.00-14.00",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BAK Gedung D4 Lantai 1",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 PJJ Teknik Informatika (CC)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3 Teknologi MMB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D4 Teknologi Game",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>PROGRAM STUDI</td><td>WAKTU</td><td>RUANG</td><td>KETERANGAN</td></tr><tr><td>D4 LJ Teknik Informatika</td><td rowspan=\"3\">09.00-10.00</td><td rowspan=\"3\">BAK Gedung D4 Lantai 1 (jendela kaca)</td><td rowspan=\"8\">Membawa dan menyerahkan :1. Bukti pembayaran IKA PENS2. Menyerahkan SMART-CARD</td></tr><tr><td>D4 Teknik Komputer</td></tr><tr><td>D3 Teknik Informatika</td></tr><tr><td>D3 PJJ Teknik Informatika (AK)</td><td>09.00-12.00</td><td>Perpustakaan D4, Gedung D4 Lantai 1</td></tr><tr><td>D3 PJJ Teknik Informatika</td><td rowspan=\"4\">13.00-14.00</td><td rowspan=\"4\">BAK Gedung D4 Lantai 1</td></tr><tr><td>D3 PJJ Teknik Informatika (CC)</td></tr><tr><td>D3 Teknologi MMB</td></tr><tr><td>D4 Teknologi Game</td></tr></table>"
+      },
+      "asset_refs": [
+        "7ebba53469d90fca5b4425a17dbe0e27d23c20aaf18a383a935fa4bf97274696"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b368ffb1a1c704887fb8a1d99cb7e8cd6b604df89fff35053abe93011752e11",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "C. KETENTUAN PENGECEKAN DAN TANDA TANGAN IJAZAH/TRANSKRIP"
+      ],
+      "bbox": [
+        0.096,
+        0.22,
+        0.818,
+        0.234
+      ],
+      "raw_text": "C. KETENTUAN PENGECEKAN DAN TANDA TANGAN IJAZAH/TRANSKRIP",
+      "normalized_text": "C. KETENTUAN PENGECEKAN DAN TANDA TANGAN IJAZAH/TRANSKRIP",
+      "offset_start": 2962,
+      "offset_end": 3019,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b3f481a98fb72af43086365aa510612ad600ca7e1b1699ad5c7994bd039bb33a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "C. KETENTUAN PENGECEKAN DAN TANDA TANGAN IJAZAH/TRANSKRIP"
+      ],
+      "bbox": [
+        0.132,
+        0.234,
+        0.916,
+        0.289
+      ],
+      "raw_text": "1. Memperhatikan kondisi pandemi COVID-19 dan pemberlakukan social distancing di lingkungan PENS, maka pelaksanaan pengecekan draf ijazah/transkrip dan penandatangan ijazah sesuai jadwal yang sudah ditentukan dan pihak BAK tidak akan melayani di luar jadwal tersebut.",
+      "normalized_text": "1. Memperhatikan kondisi pandemi COVID-19 dan pemberlakukan social distancing di lingkungan PENS, maka pelaksanaan pengecekan draf ijazah/transkrip dan penandatangan ijazah sesuai jadwal yang sudah ditentukan dan pihak BAK tidak akan melayani di luar jadwal tersebut.",
+      "offset_start": 3020,
+      "offset_end": 3287,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d9eace49db786bd7f3ac8805cc2f9b28f2979571f52b46b0ca59fb7e670c6699",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "C. KETENTUAN PENGECEKAN DAN TANDA TANGAN IJAZAH/TRANSKRIP"
+      ],
+      "bbox": [
+        0.13,
+        0.289,
+        0.916,
+        0.318
+      ],
+      "raw_text": "2. Calon wisudawan tetap mematuhi dan menerapkan protokol kesehatan yang diberlakukan di lingkungan Politeknik Elektronika Negeri Surabaya.",
+      "normalized_text": "2. Calon wisudawan tetap mematuhi dan menerapkan protokol kesehatan yang diberlakukan di lingkungan Politeknik Elektronika Negeri Surabaya.",
+      "offset_start": 3288,
+      "offset_end": 3427,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c5d368c25ef3817d0ff49802b04ee4a07a7c8543f060c3b2d371ec517451ca0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "D. PEMBEKALAN WISUDAWAN MENUNGGU INFORMASI LEBIH LANJUT"
+      ],
+      "bbox": [
+        0.096,
+        0.328,
+        0.806,
+        0.343
+      ],
+      "raw_text": "D. PEMBEKALAN WISUDAWAN MENUNGGU INFORMASI LEBIH LANJUT",
+      "normalized_text": "D. PEMBEKALAN WISUDAWAN MENUNGGU INFORMASI LEBIH LANJUT",
+      "offset_start": 3428,
+      "offset_end": 3483,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "461e8642eb63be1a3c10c51c631a3ec0bf69dc5c0888b745da3b501c8ca501b6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.096,
+        0.356,
+        0.373,
+        0.369
+      ],
+      "raw_text": "E. PEMBAYARAN IKA PENS",
+      "normalized_text": "E. PEMBAYARAN IKA PENS",
+      "offset_start": 3484,
+      "offset_end": 3506,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25ccf9cd7921027541a2bb92d755a8399fac251a2171167a7beb58bfb512735f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.122,
+        0.369,
+        0.916,
+        0.426
+      ],
+      "raw_text": "Pembayaran IKA PENS sebesar Rp. 100.000,- (Seratus Ribu Rupiah) dan disetorkan ke Rekening IKA PENS Bank Mandiri No. Rek. 142-001-161-9-698. Pembayaran dilaksanakan pada tanggal 23 Februari 2021 s.d 08 Maret 2021. Bukti pembayaran harap disimpan untuk diserahkan pada waktu penandatanganan ijazah.",
+      "normalized_text": "Pembayaran IKA PENS sebesar Rp. 100.000,- (Seratus Ribu Rupiah) dan disetorkan ke Rekening IKA PENS Bank Mandiri No. Rek. 142-001-161-9-698. Pembayaran dilaksanakan pada tanggal 23 Februari 2021 s.d 08 Maret 2021. Bukti pembayaran harap disimpan untuk diserahkan pada waktu penandatanganan ijazah.",
+      "offset_start": 3507,
+      "offset_end": 3804,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d2b7c219bdbf385371417849759e4dc37a46e14451ca9c20c50528cd0c4a83b2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.096,
+        0.438,
+        0.774,
+        0.455
+      ],
+      "raw_text": "Demikian atas perhatian dan kerjasamanya kami sampaikan terima kasih.",
+      "normalized_text": "Demikian atas perhatian dan kerjasamanya kami sampaikan terima kasih.",
+      "offset_start": 3805,
+      "offset_end": 3874,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e8bf4e0eae06d4498b4dc3e1b14500fe27de1d248b2e5e7b699255d16abfbc84",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.509,
+        0.517,
+        0.832,
+        0.534
+      ],
+      "raw_text": "Wakil Direktur Bidang Akademik,",
+      "normalized_text": "Wakil Direktur Bidang Akademik,",
+      "offset_start": 3875,
+      "offset_end": 3906,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6db431f32d0b7c5fe6b438ef19d960aa5e221c0b8533e8407f860c1537ad2360",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.454,
+        0.538,
+        0.655,
+        0.657
+      ],
+      "raw_text": "POLDEKNIK ELEKTRONKANEGRRI SURA\nNP",
+      "normalized_text": "POLDEKNIK ELEKTRONKANEGRRI SURA NP",
+      "offset_start": 3907,
+      "offset_end": 3941,
+      "table": null,
+      "asset_refs": [
+        "906915ac4cf74352f4714d2046d938e020b4bf726f62de9a595b703e7d3455b6"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ca044c7e637456e8f2d344951ffd666d804e2a26007027be44c85953a96eb5d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.511,
+        0.612,
+        0.771,
+        0.631
+      ],
+      "raw_text": "NIP 196705271994031018",
+      "normalized_text": "NIP 196705271994031018",
+      "offset_start": 3942,
+      "offset_end": 3964,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "064e1cc7a44b71d6de8f1068e2e5dae728d553845c9b2636535769b1c5ef77cc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: http://www.pens.ac.id; E-mail: info@pens.ac.id",
+        "E. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.587,
+        0.596,
+        0.91,
+        0.614
+      ],
+      "raw_text": "Indra Adji Sulistijono, ST, M.Eng.",
+      "normalized_text": "Indra Adji Sulistijono, ST, M.Eng.",
+      "offset_start": 3965,
+      "offset_end": 3999,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

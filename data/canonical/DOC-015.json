@@ -1,0 +1,1952 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-015",
+  "source_path": "data/documents_extracted/output_03_peraturan_keputusan_menteri/permenristekdikti-no-50-tahun-2018-tentang-perubahan-atas-permenristekdikti-no-44-tahun-2015-tentang-standar-nasional-pendidikan-tinggi.zip",
+  "source_sha256": "a1866de17b372022f683bb98cb69e49bdd620cf2fd847491a04b25fcde8f2fc2",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [],
+  "blocks": [
+    {
+      "id": "54ee7b745f447091c90579b51a03ea1634a924143bf344a054a5d4ce4f2cf636",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.117,
+        0.091,
+        0.21,
+        0.106
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 0,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "39aef4012a50fc3c25eb1ea8345adef9e627e347a8814172702e7299987225fa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.155,
+        0.245,
+        0.845,
+        0.397
+      ],
+      "raw_text": "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+      "normalized_text": "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+      "offset_start": 8,
+      "offset_end": 248,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3933fea07cc902ace85eb3d9ac76cd2fb946584981ee82d84e9456dd2001b70e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+      ],
+      "bbox": [
+        0.279,
+        0.425,
+        0.72,
+        0.441
+      ],
+      "raw_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "normalized_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "offset_start": 249,
+      "offset_end": 282,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "946020d630c31ec89adaf7602ab95a9132323a54b4e979d4e704f395904c539d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.215,
+        0.469,
+        0.783,
+        0.51
+      ],
+      "raw_text": "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+      "normalized_text": "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+      "offset_start": 283,
+      "offset_end": 350,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57cb861ac4a57e3a5391fc55e45d48babd168033dc8e861c152168cb5f02197e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.106,
+        0.561,
+        0.225,
+        0.578
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 351,
+      "offset_end": 360,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "66f6cac50c2e0b7858d24d23ff1aee94ce55940f1e9381ccbe859d374cc91bc3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.271,
+        0.561,
+        0.884,
+        0.669
+      ],
+      "raw_text": "a. bahwa untuk penyesuaian kebijakan penyelenggaraan pendidikan tinggi dan pengelolaan perguruan tinggi, perlu mengubah Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "a. bahwa untuk penyesuaian kebijakan penyelenggaraan pendidikan tinggi dan pengelolaan perguruan tinggi, perlu mengubah Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 361,
+      "offset_end": 602,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2dc645087bce2be0d2bc85c860fb7c42affc9fc8001b10eaeaecf8682d361a19",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.277,
+        0.673,
+        0.884,
+        0.805
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi tentang Perubahan atas Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi tentang Perubahan atas Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 603,
+      "offset_end": 892,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "10711ed6993bd158a65875018d5d81e5108861089093c9646be4dd72c1602f5a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.117,
+        0.832,
+        0.223,
+        0.849
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 893,
+      "offset_end": 902,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e15097e3a393d89bbdfa7a92aba6beb485b2ce0cd115d29197ca05e209eec42e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.247,
+        0.831,
+        0.885,
+        0.918
+      ],
+      "raw_text": ": 1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 903,
+      "offset_end": 1082,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "893eb8df743f2fce8cb3831bc90d46c4ecd57949d670b4943dbe3655a62062f7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.489,
+        0.039,
+        0.51,
+        0.052
+      ],
+      "raw_text": "2",
+      "normalized_text": "2",
+      "offset_start": 1083,
+      "offset_end": 1084,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9cb2c3fc5654bd795ea4baa43db281ef4d93d1542aa52225fafc7002d4394afe",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.09,
+        0.886,
+        0.199
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5500);",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5500);",
+      "offset_start": 1085,
+      "offset_end": 1316,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f8170f0040461d7f5059c41bfdf1e6f6f8a3e5ac2ba13a4243bbaefce09e473c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.204,
+        0.886,
+        0.289
+      ],
+      "raw_text": "3. Peraturan Presiden Nomor 13 Tahun 2015 tentang Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 14);",
+      "normalized_text": "3. Peraturan Presiden Nomor 13 Tahun 2015 tentang Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 14);",
+      "offset_start": 1317,
+      "offset_end": 1476,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2ad9218e83a7bd8a8877bf5b614be8a5bc66fe7f5f9323cd600ef9931da8bc2a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.294,
+        0.886,
+        0.402
+      ],
+      "raw_text": "4. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 15 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2015 Nomor 889);",
+      "normalized_text": "4. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 15 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Riset, Teknologi, dan Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2015 Nomor 889);",
+      "offset_start": 1477,
+      "offset_end": 1700,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f627b04facf7d5129332a0070062e30f11235594100100d285d6e13985243cc0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.419,
+        0.43,
+        0.58,
+        0.446
+      ],
+      "raw_text": "MEMUTUSKAN:",
+      "normalized_text": "MEMUTUSKAN:",
+      "offset_start": 1701,
+      "offset_end": 1712,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "586ea9d67d3b11bb960d63daab0c23d4f4d6bc7766a6eee42873519a3c99658b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Menetapkan : PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI."
+      ],
+      "bbox": [
+        0.115,
+        0.452,
+        0.883,
+        0.515
+      ],
+      "raw_text": "Menetapkan : PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI.",
+      "normalized_text": "Menetapkan : PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI.",
+      "offset_start": 1713,
+      "offset_end": 1862,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8514e1bbf350b23418475c0c3f067e4d1342de4864583194cdb8c764c8ff9ce6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal I"
+      ],
+      "bbox": [
+        0.544,
+        0.542,
+        0.618,
+        0.558
+      ],
+      "raw_text": "Pasal I",
+      "normalized_text": "Pasal I",
+      "offset_start": 1863,
+      "offset_end": 1870,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ffda972d0e46a04e65d743a2f11ab2f98cb7edb8e71c1c292533b6e5622d0033",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal I"
+      ],
+      "bbox": [
+        0.276,
+        0.565,
+        0.884,
+        0.65
+      ],
+      "raw_text": "Beberapa ketentuan dalam Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi diubah sebagai berikut:",
+      "normalized_text": "Beberapa ketentuan dalam Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi diubah sebagai berikut:",
+      "offset_start": 1871,
+      "offset_end": 2040,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c472c2eed61824047da4a2e152a2b076aae5cb8e74c1327a241c2eb2611316cc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal I"
+      ],
+      "bbox": [
+        0.279,
+        0.677,
+        0.882,
+        0.718
+      ],
+      "raw_text": "1. Ketentuan Pasal 28 ayat (4) dan ayat (5) diubah, sehingga Pasal 28 berbunyi sebagai berikut:",
+      "normalized_text": "1. Ketentuan Pasal 28 ayat (4) dan ayat (5) diubah, sehingga Pasal 28 berbunyi sebagai berikut:",
+      "offset_start": 2041,
+      "offset_end": 2136,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5064bdb1ab17bc79ac659b011e82d2d2c136eef46fd5d77477c459828ad2f05c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.553,
+        0.746,
+        0.643,
+        0.762
+      ],
+      "raw_text": "Pasal 28",
+      "normalized_text": "Pasal 28",
+      "offset_start": 2137,
+      "offset_end": 2145,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d1f9edb6d77e8f064a44710d099243d2b08255d957af6c55cce8204bd7d74aa",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.312,
+        0.767,
+        0.882,
+        0.808
+      ],
+      "raw_text": "(1) Penghitungan beban kerja dosen dapat didasarkan pada:",
+      "normalized_text": "(1) Penghitungan beban kerja dosen dapat didasarkan pada:",
+      "offset_start": 2146,
+      "offset_end": 2203,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38e1a3599f12da1a832ac2911d289759550b029c74a055a7e7d18b6280e46ffc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.358,
+        0.814,
+        0.725,
+        0.831
+      ],
+      "raw_text": "a. kegiatan pokok dosen mencakup:",
+      "normalized_text": "a. kegiatan pokok dosen mencakup:",
+      "offset_start": 2204,
+      "offset_end": 2237,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fa2f43f98d03bbea15dd2427735bf8c3c3300a214316bba48c2fe1a266b5cdd8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.394,
+        0.836,
+        0.882,
+        0.876
+      ],
+      "raw_text": "1. perencanaan, pelaksanaan, dan pengendalian proses pembelajaran;",
+      "normalized_text": "1. perencanaan, pelaksanaan, dan pengendalian proses pembelajaran;",
+      "offset_start": 2238,
+      "offset_end": 2304,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b7b2d32c46fbbbcb0710f7dbedf29c04c6788db0e87c7b9bc06eaf80d8c3bda7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.392,
+        0.881,
+        0.839,
+        0.899
+      ],
+      "raw_text": "2. pelaksanaan evaluasi hasil pembelajaran;",
+      "normalized_text": "2. pelaksanaan evaluasi hasil pembelajaran;",
+      "offset_start": 2305,
+      "offset_end": 2348,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d2c5b2ddcce972191c2fe5cd98a3005d8bdf61e96a95a149190eaf7f99e8651",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.393,
+        0.904,
+        0.725,
+        0.921
+      ],
+      "raw_text": "3. pembimbingan dan pelatihan;",
+      "normalized_text": "3. pembimbingan dan pelatihan;",
+      "offset_start": 2349,
+      "offset_end": 2379,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ce8433793bd48d9751f0341f9eee2a3148bffc6289842b1648267dd9f02e9d52",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.489,
+        0.039,
+        0.51,
+        0.052
+      ],
+      "raw_text": "3",
+      "normalized_text": "3",
+      "offset_start": 2380,
+      "offset_end": 2381,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff5cf6e129d76da652b4198999ba6e4d808f4f28d982b0c8edcd554b4c9f82b7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.393,
+        0.09,
+        0.581,
+        0.108
+      ],
+      "raw_text": "4. penelitian; dan",
+      "normalized_text": "4. penelitian; dan",
+      "offset_start": 2382,
+      "offset_end": 2400,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee09b18dbdb63751623c46b42c1eb3dd6a88ea4e059c0888be7c13191b697ec8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.393,
+        0.113,
+        0.75,
+        0.13
+      ],
+      "raw_text": "5. pengabdian kepada masyarakat;",
+      "normalized_text": "5. pengabdian kepada masyarakat;",
+      "offset_start": 2401,
+      "offset_end": 2433,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b3c61252d175aae49ac40fe0181ff6f9f1d9adf9afa33085e2d2a49aeecdafa",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.357,
+        0.135,
+        0.883,
+        0.176
+      ],
+      "raw_text": "b. kegiatan dalam bentuk pelaksanaan tugas tambahan; dan",
+      "normalized_text": "b. kegiatan dalam bentuk pelaksanaan tugas tambahan; dan",
+      "offset_start": 2434,
+      "offset_end": 2490,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bf6caa11c8a28f26fe0575835eb0d68578bb653a49fa4fa12d0d151a6ebe4b9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.359,
+        0.181,
+        0.598,
+        0.199
+      ],
+      "raw_text": "c. kegiatan penunjang.",
+      "normalized_text": "c. kegiatan penunjang.",
+      "offset_start": 2491,
+      "offset_end": 2513,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e41b49ea413fff3dd3dba22af206612cd38cf01cb61a700e72209c8f0b461cef",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.313,
+        0.203,
+        0.884,
+        0.289
+      ],
+      "raw_text": "(2) Beban kerja pada kegiatan pokok dosen sebagaimana dinyatakan pada ayat (1) huruf a disesuaikan dengan besarnya beban tugas tambahan, bagi dosen yang mendapatkan tugas tambahan.",
+      "normalized_text": "(2) Beban kerja pada kegiatan pokok dosen sebagaimana dinyatakan pada ayat (1) huruf a disesuaikan dengan besarnya beban tugas tambahan, bagi dosen yang mendapatkan tugas tambahan.",
+      "offset_start": 2514,
+      "offset_end": 2694,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "39636771ddcc3e7708fd0f6ce117368723127ac0cfea990de11b939029b771e0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.313,
+        0.293,
+        0.884,
+        0.402
+      ],
+      "raw_text": "(3) Beban kerja dosen sebagai pembimbing utama dalam penelitian terstruktur dalam rangka penyusunan skripsi/ tugas akhir, tesis, disertasi, atau karya desain/seni/ bentuk lain yang setara paling banyak 10 (sepuluh) mahasiswa.",
+      "normalized_text": "(3) Beban kerja dosen sebagai pembimbing utama dalam penelitian terstruktur dalam rangka penyusunan skripsi/ tugas akhir, tesis, disertasi, atau karya desain/seni/ bentuk lain yang setara paling banyak 10 (sepuluh) mahasiswa.",
+      "offset_start": 2695,
+      "offset_end": 2920,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c4b8a488b3bd3c2a051c4da0dce4747caa4249bc5882e9e670be9d0c42f9f88",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.313,
+        0.406,
+        0.882,
+        0.447
+      ],
+      "raw_text": "(4) Beban kerja dosen mengacu pada ekuivalen waktu mengajar penuh serta nisbah dosen dan mahasiswa.",
+      "normalized_text": "(4) Beban kerja dosen mengacu pada ekuivalen waktu mengajar penuh serta nisbah dosen dan mahasiswa.",
+      "offset_start": 2921,
+      "offset_end": 3020,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c069d7260b828ea9a9d83c42a2accdc2ae4c6b6f505b651d7a75300e9d9d48a8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.313,
+        0.451,
+        0.882,
+        0.515
+      ],
+      "raw_text": "(5) Ekuivalen waktu mengajar penuh serta nisbah dosen dan mahasiswa sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Menteri.",
+      "normalized_text": "(5) Ekuivalen waktu mengajar penuh serta nisbah dosen dan mahasiswa sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Menteri.",
+      "offset_start": 3021,
+      "offset_end": 3155,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "779df9edddbbc97249842ea9a1cd761496b6a8db87fbb10e22e77338c3def301",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 28"
+      ],
+      "bbox": [
+        0.277,
+        0.541,
+        0.884,
+        0.606
+      ],
+      "raw_text": "2. Ketentuan Pasal 29 ayat (4), ayat (5), dan ayat (6) diubah, dan di antara ayat (5) dan ayat (6) disisipkan 1 (satu) ayat yakni ayat (5a) sehingga Pasal 29 berbunyi sebagai berikut:",
+      "normalized_text": "2. Ketentuan Pasal 29 ayat (4), ayat (5), dan ayat (6) diubah, dan di antara ayat (5) dan ayat (6) disisipkan 1 (satu) ayat yakni ayat (5a) sehingga Pasal 29 berbunyi sebagai berikut:",
+      "offset_start": 3156,
+      "offset_end": 3339,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b22e715e7523fd5ac445c65565108bd52e8ec86fbf8604189372eaca379dce9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.554,
+        0.632,
+        0.643,
+        0.648
+      ],
+      "raw_text": "Pasal 29",
+      "normalized_text": "Pasal 29",
+      "offset_start": 3340,
+      "offset_end": 3348,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bfec950205bdfc8f321a373216537c65b4fc538c70c6e9f8a3af7345265f9f10",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.312,
+        0.655,
+        0.879,
+        0.673
+      ],
+      "raw_text": "(1) Dosen terdiri atas dosen tetap dan dosen tidak tetap.",
+      "normalized_text": "(1) Dosen terdiri atas dosen tetap dan dosen tidak tetap.",
+      "offset_start": 3349,
+      "offset_end": 3406,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6632b852a6d56234e64337a405657be2542a1ff50f72f5503b75bc49bf7a1ed9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.312,
+        0.677,
+        0.884,
+        0.785
+      ],
+      "raw_text": "(2) Dosen tetap sebagaimana dimaksud pada ayat (1) merupakan dosen berstatus sebagai pendidik tetap pada 1 (satu) perguruan tinggi dan tidak menjadi pegawai tetap pada satuan kerja atau satuan pendidikan lain.",
+      "normalized_text": "(2) Dosen tetap sebagaimana dimaksud pada ayat (1) merupakan dosen berstatus sebagai pendidik tetap pada 1 (satu) perguruan tinggi dan tidak menjadi pegawai tetap pada satuan kerja atau satuan pendidikan lain.",
+      "offset_start": 3407,
+      "offset_end": 3616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9165bae66e4d1b66b3b6a24b54e8679238e2999421e5be2fc0d4e8e08c9e2da9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.312,
+        0.79,
+        0.884,
+        0.852
+      ],
+      "raw_text": "(3) Jumlah dosen tetap pada perguruan tinggi paling sedikit 60% (enam puluh persen) dari jumlah seluruh dosen.",
+      "normalized_text": "(3) Jumlah dosen tetap pada perguruan tinggi paling sedikit 60% (enam puluh persen) dari jumlah seluruh dosen.",
+      "offset_start": 3617,
+      "offset_end": 3727,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "304dac54e88aefd79dd0825d52bdfe0329a7a69568d7d28606761101a4f4f04d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.312,
+        0.857,
+        0.885,
+        0.921
+      ],
+      "raw_text": "(4) Jumlah dosen yang ditugaskan untuk menjalankan proses pembelajaran pada setiap program studi paling sedikit 5 (lima) orang.",
+      "normalized_text": "(4) Jumlah dosen yang ditugaskan untuk menjalankan proses pembelajaran pada setiap program studi paling sedikit 5 (lima) orang.",
+      "offset_start": 3728,
+      "offset_end": 3855,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "645c0774b84c568ab2e42088fd38cdc181acbfb025a5d04eb2c7ec3c1a12aad5",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.489,
+        0.039,
+        0.51,
+        0.052
+      ],
+      "raw_text": "4",
+      "normalized_text": "4",
+      "offset_start": 3856,
+      "offset_end": 3857,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ed8635c18721f85c11ba4914526df390950983752f25331b0580f6d7ad10aaf",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.312,
+        0.091,
+        0.883,
+        0.131
+      ],
+      "raw_text": "(5) Dosen tetap untuk program doktor paling sedikit memiliki 2 (dua) orang profesor.",
+      "normalized_text": "(5) Dosen tetap untuk program doktor paling sedikit memiliki 2 (dua) orang profesor.",
+      "offset_start": 3858,
+      "offset_end": 3942,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4504b5bc0e3a5eb1e957ddca70e9045c046ebcdceec43f595574ade469ec34ef",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.313,
+        0.136,
+        0.885,
+        0.22
+      ],
+      "raw_text": "(5a) Dosen tetap untuk program doktor terapan paling sedikit memiliki 2 (dua) orang dosen dengan kualifikasi akademik doktor/doktor terapan yang memiliki:",
+      "normalized_text": "(5a) Dosen tetap untuk program doktor terapan paling sedikit memiliki 2 (dua) orang dosen dengan kualifikasi akademik doktor/doktor terapan yang memiliki:",
+      "offset_start": 3943,
+      "offset_end": 4097,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "46add1cf032691ee882c84ad4f570d6971c5ccea374e07bbba49508725ff6002",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.357,
+        0.226,
+        0.883,
+        0.266
+      ],
+      "raw_text": "a. karya monumental yang digunakan oleh industri atau masyarakat; atau",
+      "normalized_text": "a. karya monumental yang digunakan oleh industri atau masyarakat; atau",
+      "offset_start": 4098,
+      "offset_end": 4168,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9705a3486fc67aceed07f2d7cd2e1a482104fb51eca099e72fd19bf0f9888514",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.357,
+        0.271,
+        0.883,
+        0.311
+      ],
+      "raw_text": "b. 2 (dua) publikasi internasional pada jurnal internasional bereputasi.",
+      "normalized_text": "b. 2 (dua) publikasi internasional pada jurnal internasional bereputasi.",
+      "offset_start": 4169,
+      "offset_end": 4241,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "39c576047645a6260d5bd8e9eb84962bb37976e6ebcba3812f62b3a5a3ed5fe8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.313,
+        0.316,
+        0.883,
+        0.379
+      ],
+      "raw_text": "(6) Dosen sebagaimana dimaksud pada ayat (4) wajib memiliki keahlian di bidang ilmu yang sesuai dengan disiplin ilmu pada program studi.",
+      "normalized_text": "(6) Dosen sebagaimana dimaksud pada ayat (4) wajib memiliki keahlian di bidang ilmu yang sesuai dengan disiplin ilmu pada program studi.",
+      "offset_start": 4242,
+      "offset_end": 4378,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "97cd82450d6bc4eb140d8a522cb5640b89beae689a36f9dce8b9ad1163651e43",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 29"
+      ],
+      "bbox": [
+        0.277,
+        0.406,
+        0.882,
+        0.446
+      ],
+      "raw_text": "3. Ketentuan Pasal 34 ayat (2) diubah, sehingga Pasal 34 berbunyi sebagai berikut:",
+      "normalized_text": "3. Ketentuan Pasal 34 ayat (2) diubah, sehingga Pasal 34 berbunyi sebagai berikut:",
+      "offset_start": 4379,
+      "offset_end": 4461,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7ea85899a2aacfb992d01ff2fd3af491737f6d2a9fe3924a3dc9ab7f3ebca6e1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.553,
+        0.474,
+        0.643,
+        0.49
+      ],
+      "raw_text": "Pasal 34",
+      "normalized_text": "Pasal 34",
+      "offset_start": 4462,
+      "offset_end": 4470,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3cb5d722dbf8f2de7326c31a7ae753cf8f6763d23623d0df074f8b9cf64e069d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.312,
+        0.497,
+        0.884,
+        0.582
+      ],
+      "raw_text": "(1) Lahan sebagaimana dimaksud dalam Pasal 33 ayat (1) huruf a harus berada dalam lingkungan yang secara ekologis nyaman dan sehat untuk menunjang proses pembelajaran.",
+      "normalized_text": "(1) Lahan sebagaimana dimaksud dalam Pasal 33 ayat (1) huruf a harus berada dalam lingkungan yang secara ekologis nyaman dan sehat untuk menunjang proses pembelajaran.",
+      "offset_start": 4471,
+      "offset_end": 4638,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee69920692a8b1534fd611121f01a915ea0f58738ebbbd40e38184a039b079bf",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.313,
+        0.587,
+        0.883,
+        0.627
+      ],
+      "raw_text": "(2) Lahan pada saat perguruan tinggi didirikan wajib memiliki status:",
+      "normalized_text": "(2) Lahan pada saat perguruan tinggi didirikan wajib memiliki status:",
+      "offset_start": 4639,
+      "offset_end": 4708,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3206006106a254985f942c906a56b6e7167f6e1dbabc5be1f20ecfeb71372ce4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.358,
+        0.632,
+        0.884,
+        0.694
+      ],
+      "raw_text": "a. Hak Pakai atas nama Pemerintah sebagaimana dibuktikan dengan Sertipikat Hak Pakai bagi PTN; atau",
+      "normalized_text": "a. Hak Pakai atas nama Pemerintah sebagaimana dibuktikan dengan Sertipikat Hak Pakai bagi PTN; atau",
+      "offset_start": 4709,
+      "offset_end": 4808,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a4dd84d2b3d2eff24d1f5e68968af0aff5712d980eef7b518d8be8fffd1e16d4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.357,
+        0.7,
+        0.884,
+        0.786
+      ],
+      "raw_text": "b. Hak Milik, Hak Guna Bangunan, atau Hak Pakai atas nama Badan Penyelenggara sebagaimana dibuktikan dengan Sertipikat Hak Milik, Hak Guna Bangunan, atau Hak Pakai bagi PTS.",
+      "normalized_text": "b. Hak Milik, Hak Guna Bangunan, atau Hak Pakai atas nama Badan Penyelenggara sebagaimana dibuktikan dengan Sertipikat Hak Milik, Hak Guna Bangunan, atau Hak Pakai bagi PTS.",
+      "offset_start": 4809,
+      "offset_end": 4982,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0cc1eccc78698ced53b05b1a4e47906ccffa38f4618ca32042ad8f7fe17b2af0",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.49,
+        0.039,
+        0.51,
+        0.052
+      ],
+      "raw_text": "5",
+      "normalized_text": "5",
+      "offset_start": 4983,
+      "offset_end": 4984,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f0fe597eedb765890337f32a5ba329a124031b732c1e9243ccb60ec6208ff08",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 34"
+      ],
+      "bbox": [
+        0.277,
+        0.09,
+        0.882,
+        0.129
+      ],
+      "raw_text": "4. Ketentuan Pasal 66 diubah, sehingga berbunyi sebagai berikut:",
+      "normalized_text": "4. Ketentuan Pasal 66 diubah, sehingga berbunyi sebagai berikut:",
+      "offset_start": 4985,
+      "offset_end": 5049,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "68afcadf5235872a0cf4869c64844d632cb4427696519d151412334af7b70aa9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.553,
+        0.158,
+        0.644,
+        0.174
+      ],
+      "raw_text": "Pasal 66",
+      "normalized_text": "Pasal 66",
+      "offset_start": 5050,
+      "offset_end": 5058,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5dd7ed32d93b4a28059774463db76574f4c17cf02a3225e052ca95ceb64699c9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.312,
+        0.181,
+        0.774,
+        0.198
+      ],
+      "raw_text": "Pada saat Peraturan Menteri ini mulai berlaku:",
+      "normalized_text": "Pada saat Peraturan Menteri ini mulai berlaku:",
+      "offset_start": 5059,
+      "offset_end": 5105,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "98b0070065c30a4c4588f38728dd954591edac71f6c664faed6d6493851d9b7e",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.311,
+        0.204,
+        0.884,
+        0.379
+      ],
+      "raw_text": "a. rumusan pengetahuan dan keterampilan khusus sebagaimana dimaksud dalam Pasal 7 ayat (3) yang belum dikaji dan ditetapkan oleh Menteri, perguruan tinggi dapat menggunakan rumusan pengetahuan dan keterampilan khusus yang disusun secara mandiri untuk proses penjaminan mutu internal di perguruan tinggi dan proses penjaminan mutu eksternal melalui akreditasi;",
+      "normalized_text": "a. rumusan pengetahuan dan keterampilan khusus sebagaimana dimaksud dalam Pasal 7 ayat (3) yang belum dikaji dan ditetapkan oleh Menteri, perguruan tinggi dapat menggunakan rumusan pengetahuan dan keterampilan khusus yang disusun secara mandiri untuk proses penjaminan mutu internal di perguruan tinggi dan proses penjaminan mutu eksternal melalui akreditasi;",
+      "offset_start": 5106,
+      "offset_end": 5465,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "18844bf026624ab1dd4f4728a1f62f310e006ac16b983c96aeaaef7b2d09cea3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.312,
+        0.384,
+        0.885,
+        0.446
+      ],
+      "raw_text": "b. persyaratan pembimbing utama, wajib disesuaikan dengan ketentuan Pasal 27 ayat (15) huruf b paling lama 1 (satu) tahun;",
+      "normalized_text": "b. persyaratan pembimbing utama, wajib disesuaikan dengan ketentuan Pasal 27 ayat (15) huruf b paling lama 1 (satu) tahun;",
+      "offset_start": 5466,
+      "offset_end": 5588,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "43b51462e3eca7be19ea4d232d1a22f14cec97a4d4888f7296959e2238831d76",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.312,
+        0.452,
+        0.884,
+        0.538
+      ],
+      "raw_text": "c. lahan dan bangunan perguruan tinggi yang digunakan melalui perjanjian sewa menyewa wajib disesuaikan dengan ketentuan Pasal 34 dan Pasal 36 paling lama 10 (sepuluh) tahun;",
+      "normalized_text": "c. lahan dan bangunan perguruan tinggi yang digunakan melalui perjanjian sewa menyewa wajib disesuaikan dengan ketentuan Pasal 34 dan Pasal 36 paling lama 10 (sepuluh) tahun;",
+      "offset_start": 5589,
+      "offset_end": 5763,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ccfa3efed3d0eabc0569581dcf9f6c4566d59fc7af8e7bcd728d672bf0af993e",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.312,
+        0.542,
+        0.884,
+        0.605
+      ],
+      "raw_text": "d. pengelolaan dan penyelenggaraan perguruan tinggi wajib menyesuaikan dengan ketentuan Peraturan Menteri ini paling lama 2 (dua) tahun; dan",
+      "normalized_text": "d. pengelolaan dan penyelenggaraan perguruan tinggi wajib menyesuaikan dengan ketentuan Peraturan Menteri ini paling lama 2 (dua) tahun; dan",
+      "offset_start": 5764,
+      "offset_end": 5904,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b45b69ad8f15a47efd1b0b0759ec6e8f305ea5907702eb50266cbeda67ddb4f",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal 66"
+      ],
+      "bbox": [
+        0.312,
+        0.611,
+        0.884,
+        0.718
+      ],
+      "raw_text": "e. semua ketentuan mengenai kriteria minimum yang berfungsi sebagai standar pendidikan tinggi dinyatakan masih tetap berlaku, sepanjang ketentuan sebagaimana dimaksud dalam Pasal 65 belum ditetapkan.",
+      "normalized_text": "e. semua ketentuan mengenai kriteria minimum yang berfungsi sebagai standar pendidikan tinggi dinyatakan masih tetap berlaku, sepanjang ketentuan sebagaimana dimaksud dalam Pasal 65 belum ditetapkan.",
+      "offset_start": 5905,
+      "offset_end": 6104,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2b31c17700fcf0e9d14970467b0b4e000bd90d17791145335f27638604101697",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal II"
+      ],
+      "bbox": [
+        0.541,
+        0.745,
+        0.62,
+        0.761
+      ],
+      "raw_text": "Pasal II",
+      "normalized_text": "Pasal II",
+      "offset_start": 6105,
+      "offset_end": 6113,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5f1d624d735b86a56ee412d3aaa6e7a3c2db985835f09ae4be99e678e45ec3a",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal II"
+      ],
+      "bbox": [
+        0.277,
+        0.768,
+        0.882,
+        0.808
+      ],
+      "raw_text": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
+      "normalized_text": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.",
+      "offset_start": 6114,
+      "offset_end": 6175,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bec62e946bc4b906ef2df940d66a55bc3c9ee9d2514748fa923b8b4628919339",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal II"
+      ],
+      "bbox": [
+        0.49,
+        0.039,
+        0.51,
+        0.052
+      ],
+      "raw_text": "6",
+      "normalized_text": "6",
+      "offset_start": 6176,
+      "offset_end": 6177,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dfda8efddd38a8e579e98e346aa87b2ac48972cdc13a32f6dc782d3201c9fdf2",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal II"
+      ],
+      "bbox": [
+        0.276,
+        0.091,
+        0.883,
+        0.154
+      ],
+      "raw_text": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.",
+      "normalized_text": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.",
+      "offset_start": 6178,
+      "offset_end": 6320,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8304fa87f1c8176dd2ab57367b4946b71e7596b802e2b4daf54ba83c4fc1b5e9",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal II"
+      ],
+      "bbox": [
+        0.521,
+        0.196,
+        0.743,
+        0.213
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 6321,
+      "offset_end": 6342,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "78a20d8934a7bf3d8d39f73433e7db45caf7382916f330a6ad9ec6a8e5130ab4",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA NOMOR 50 TAHUN 2018 TENTANG PERUBAHAN ATAS PERATURAN MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI NOMOR 44 TAHUN 2015 TENTANG STANDAR NASIONAL PENDIDIKAN TINGGI",
+        "Pasal II"
+      ],
+      "bbox": [
+        0.52,
+        0.218,
+        0.822,
+        0.237
+      ],
+      "raw_text": "pada tanggal 15 Oktober 2018",
+      "normalized_text": "pada tanggal 15 Oktober 2018",
+      "offset_start": 6343,
+      "offset_end": 6371,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4edbbd2235cf9c366535e53676424fc2e5c203e3119de6c1b630a524a0d99687",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "doc_title",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.52,
+        0.263,
+        0.877,
+        0.326
+      ],
+      "raw_text": "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+      "normalized_text": "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+      "offset_start": 6372,
+      "offset_end": 6439,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bcf66f3b5151a52354f54e9d42b617ae7c526da0a17500be17785d95cccbb373",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.614,
+        0.354,
+        0.667,
+        0.37
+      ],
+      "raw_text": "TTD.",
+      "normalized_text": "TTD.",
+      "offset_start": 6440,
+      "offset_end": 6444,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cd4962d0708ba1a1d6708e97f13730aec6a0cb032f879446dbd002e02c4f96fb",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.545,
+        0.399,
+        0.73,
+        0.415
+      ],
+      "raw_text": "MOHAMAD NASIR",
+      "normalized_text": "MOHAMAD NASIR",
+      "offset_start": 6445,
+      "offset_end": 6458,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1ed6738f1a57037e55d697f3efc485ebf8af05b23b5533659ed74778b5c1e55",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.116,
+        0.444,
+        0.36,
+        0.461
+      ],
+      "raw_text": "Diundangkan di Jakarta",
+      "normalized_text": "Diundangkan di Jakarta",
+      "offset_start": 6459,
+      "offset_end": 6481,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d6e95802ede4514becb11a0d2b547b12a87b1ccb70fe2f5dadbe07dabd593796",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.116,
+        0.467,
+        0.417,
+        0.484
+      ],
+      "raw_text": "pada tanggal 30 Oktober 2018",
+      "normalized_text": "pada tanggal 30 Oktober 2018",
+      "offset_start": 6482,
+      "offset_end": 6510,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1a90c745fc3c1eab1379e0ed629cb63cb2e35d0575a01ffbf329554140db302",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.511,
+        0.348,
+        0.529
+      ],
+      "raw_text": "DIREKTUR JENDERAL",
+      "normalized_text": "DIREKTUR JENDERAL",
+      "offset_start": 6511,
+      "offset_end": 6528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac37c3b731f79e7094394bb5603ea52deeaf921e58d27af34b5e5cdd319b70bd",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.534,
+        0.509,
+        0.551
+      ],
+      "raw_text": "PERATURAN PERUNDANG-UNDANGAN",
+      "normalized_text": "PERATURAN PERUNDANG-UNDANGAN",
+      "offset_start": 6529,
+      "offset_end": 6557,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "955954a0de9d1b20819b003918d27c56c74d9f725a3b192c8ca0c7456e1513e3",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.556,
+        0.624,
+        0.574
+      ],
+      "raw_text": "KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA",
+      "normalized_text": "KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA",
+      "offset_start": 6558,
+      "offset_end": 6597,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79aac08055263eab7ded1cd422117df4a559352513b2c389f8c5d7704144507e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.116,
+        0.579,
+        0.353,
+        0.596
+      ],
+      "raw_text": "REPUBLIK INDONESIA,",
+      "normalized_text": "REPUBLIK INDONESIA,",
+      "offset_start": 6598,
+      "offset_end": 6617,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e7f714f821b1ce4ede44ad8a57f1788dbd3b35698e0e2acdf798e518ba8a39d",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.625,
+        0.168,
+        0.64
+      ],
+      "raw_text": "TTD.",
+      "normalized_text": "TTD.",
+      "offset_start": 6618,
+      "offset_end": 6622,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "42eb83e8f4f3c4e4b9b46f793fbeb79b0a05ca9ff3b5cf0d06de96157c038f98",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.116,
+        0.67,
+        0.366,
+        0.686
+      ],
+      "raw_text": "WIDODO EKATJAHJANA",
+      "normalized_text": "WIDODO EKATJAHJANA",
+      "offset_start": 6623,
+      "offset_end": 6641,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "412ae626becdfaa9f0de5e867f11212fbf66bcae9c6f5cf883fe15d6091b2c1c",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.737,
+        0.79,
+        0.754
+      ],
+      "raw_text": "BERITA NEGARA REPUBLIK INDONESIA TAHUN 2018 NOMOR 1496",
+      "normalized_text": "BERITA NEGARA REPUBLIK INDONESIA TAHUN 2018 NOMOR 1496",
+      "offset_start": 6642,
+      "offset_end": 6696,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f3f717dbfc0708dcec694cf7e85e9958df61bbf2e161ea8c3c582e4b07ffd62",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.775,
+        0.638,
+        0.824
+      ],
+      "raw_text": "Salinan sesuai dengan aslinya, Kepala Biro Hukum dan Organisasi Kementerian Riset, Teknologi, dan Pendidikan Tinggi,",
+      "normalized_text": "Salinan sesuai dengan aslinya, Kepala Biro Hukum dan Organisasi Kementerian Riset, Teknologi, dan Pendidikan Tinggi,",
+      "offset_start": 6697,
+      "offset_end": 6813,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "89369d9471c10df919ed4ab95f390a4944c2bac35b1ddf81346ae13039d84c8e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.835,
+        0.169,
+        0.851
+      ],
+      "raw_text": "TTD.",
+      "normalized_text": "TTD.",
+      "offset_start": 6814,
+      "offset_end": 6818,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "68a8d478061730034461593ab08b29902177a3d2d28c4234c97fdc52edb5291e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "MENTERI RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI REPUBLIK INDONESIA,",
+        "MOHAMAD NASIR"
+      ],
+      "bbox": [
+        0.115,
+        0.865,
+        0.382,
+        0.898
+      ],
+      "raw_text": "Ani Nurdiani Azizah NIP 195812011985032001",
+      "normalized_text": "Ani Nurdiani Azizah NIP 195812011985032001",
+      "offset_start": 6819,
+      "offset_end": 6861,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

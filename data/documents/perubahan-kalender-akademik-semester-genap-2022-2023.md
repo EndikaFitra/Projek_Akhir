@@ -1,0 +1,13 @@
+PENGUMUMAN Nomor 0466/PL14/DT.00.00/2023
+
+## TENTANG PERUBAHAN KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA SEMESTER GENAP TAHUN AKADEMIK 2022/2023
+
+Memperhatikan Keputusan Direktur Politeknik Elektronika Negeri Surabaya Nomor 0306/PL14/AK/2023, tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2023/2024.
+
+Bahwa untuk memperlancar pelaksanaan kegiatan akademik Semester Genap Tahun Akademik 2022/2023 di lingkungan Politeknik Elektronika Negeri Surabaya, terdapat perubahan pada Kalender Akademik sebagai berikut :
+
+<table><tbody><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan="5">1.</td><td>JULI 2023</td><td></td></tr><tr><td>10 Juli 2023</td><td>Rabid 1 : Yudisium 1</td></tr><tr><td>13 Juli 2023</td><td>Senat : Yudisium 1</td></tr><tr><td>31 Juli s.d. 11 Agustus 2023</td><td>Pekan 11 s.d. 13 : Semester Antara</td></tr><tr><td>31 Juli 2023</td><td>Rabid 1 : Yudisium 2</td></tr><tr><td rowspan="15">2.</td><td>AGUSTUS 2023</td><td></td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Seminar Kerja Praktek (KP) 6 bulan</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Pekan 14 : UAS Semester Antara (Genap 2022/2023)</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Pengisian dan Perwalian FRS online</td></tr><tr><td>15 Agustus 2023</td><td>Senat : Yudisium 2</td></tr><tr><td>14 s.d. 16 Agustus 2023</td><td>Rencana PKKMB Tahun Akademik 2023/2024</td></tr><tr><td>14 s.d. 18 Agustus 2023</td><td>Nilai Semester Antara di umumkan (di lihatkan ke publik)</td></tr><tr><td>18 Agustus 2023</td><td>Senat : Penerimaan Mahasiswa Baru</td></tr><tr><td>19 Agustus 2023</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>21 Agustus 2023</td><td>Rabid 1 : Hasil Pembelajaran Semester Antara</td></tr><tr><td>21 Agustus s.d. 01 September 2023</td><td>Pekan 1 dan 2 : Perkuliahan Semester Gasal 2023/2024</td></tr><tr><td>24 Agustus 2023</td><td>Senat : Hasil Pembelajaran Semester Antara</td></tr><tr><td>26 Agustus 2023</td><td>Batas Akhir Perubahan FRS</td></tr><tr><td>03 Juli s.d. 22 September 2023</td><td>Kerja Praktek 3 bulan</td></tr><tr><td>03 Juli s.d. 22 Desember 2023</td><td>Kerja Praktek 6 bulan</td></tr><tr><td rowspan="5">3.</td><td>SEPTEMBER 2023</td><td></td></tr><tr><td>04 s.d. 29 September 2023</td><td>Pekan 3 s.d. 6</td></tr><tr><td>25 s.d. 29 September 2023</td><td>Seminar Kerja Praktek (KP) 3 bulan</td></tr><tr><td>29 September 2023</td><td>Batas akhir pembatalan Mata kuliah (DROP FRS)</td></tr><tr><td>30 September 2023</td><td>Rencana Wisuda ke 21</td></tr></tbody></table>
+
+Demikian pengumuman ini disampaikan, untuk diperhatikan.
+
+27 Juni 2023 Wakil Direktur Bidang Akademik,

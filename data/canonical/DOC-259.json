@@ -1,0 +1,456 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-259",
+  "source_path": "data/documents_extracted/output_08_surat_keterangan_pernyataan_permohonan/surat-keterangan-mata-kuliah-bisnis-penyiaran-dan-publishing.zip",
+  "source_sha256": "4d638dfcad7c84a1eb9ebd3fc0d05f660be8aed155abb70aa43e19408c14bb59",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "10499f9835f58303119b6bade089f74027a65d6b710c7fdf900ecc911b049155",
+      "member": "images/page_0_image_16.jpg",
+      "size": 73635,
+      "sha256": "cf36836cab1dd1195e0e7cc4636cc57dc39ba3e14418f8da9d385942a88c0656"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "92ef1d9e9567c13b5a32140e4ca72b4a87a46b3cdc57aa5fe44844ea5940d082",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.056,
+        0.027,
+        0.206,
+        0.137
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7695d58720230c566f7c67c67e84e51b45f2c8028d2cd1c7dbceef7511ab7330",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.228,
+        0.042,
+        0.929,
+        0.138
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nKampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111\nTelepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114\nLaman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Kampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114 Laman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28c1969769c1c215d90cc8022f3100701774f82c4bcd09b3adb55f0694884b97",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.347,
+        0.161,
+        0.627,
+        0.197
+      ],
+      "raw_text": "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019",
+      "normalized_text": "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019",
+      "offset_start": 270,
+      "offset_end": 315,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "80d3aed57fb79e4287779e34216fa19ea54851de18790498d0029bca3ceee976",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.099,
+        0.245,
+        0.401,
+        0.264
+      ],
+      "raw_text": "Yang bertanda tangan di bawah ini :",
+      "normalized_text": "Yang bertanda tangan di bawah ini :",
+      "offset_start": 316,
+      "offset_end": 351,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d2c869dac41d9d05d59dade6690d507c01e175246d254e695f25c85966c4d40",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.098,
+        0.277,
+        0.675,
+        0.297
+      ],
+      "raw_text": "Nama : Dr. Indra Adji Sulistijono, ST., M.Eng",
+      "normalized_text": "Nama : Dr. Indra Adji Sulistijono, ST., M.Eng",
+      "offset_start": 352,
+      "offset_end": 397,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02ee58d21e65eb50d465513f4e9ac3fe13aec51c9935127617fdd8102800af61",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.098,
+        0.295,
+        0.546,
+        0.312
+      ],
+      "raw_text": "NIP : 196705271994031018",
+      "normalized_text": "NIP : 196705271994031018",
+      "offset_start": 398,
+      "offset_end": 422,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "89bc622a67e42d88313de7681b0c3ec112affa8ddf1c8d0b6b9300287e251178",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.098,
+        0.311,
+        0.551,
+        0.329
+      ],
+      "raw_text": "Pangkat (Gol./Ruang) : Penata Tingkat I (III/d)",
+      "normalized_text": "Pangkat (Gol./Ruang) : Penata Tingkat I (III/d)",
+      "offset_start": 423,
+      "offset_end": 470,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4140b0d7a9f210a0eede35a915ad7519289d66323a406bad5eab380cd113c309",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.099,
+        0.329,
+        0.17,
+        0.345
+      ],
+      "raw_text": "Jabatan",
+      "normalized_text": "Jabatan",
+      "offset_start": 471,
+      "offset_end": 478,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3f6d3cf59e718120c46039ec5d4dfca3a98032a0ce854830fb02099dead84fc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.33,
+        0.327,
+        0.64,
+        0.344
+      ],
+      "raw_text": ": Wakil Direktur Bidang Akademik",
+      "normalized_text": ": Wakil Direktur Bidang Akademik",
+      "offset_start": 479,
+      "offset_end": 511,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "afc843298757f40ffec2bcc57142aefd90af609894faef921d691cec4a550b22",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.098,
+        0.344,
+        0.687,
+        0.362
+      ],
+      "raw_text": "Instansi/Perguruan Tinggi : Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Instansi/Perguruan Tinggi : Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 512,
+      "offset_end": 578,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c7b64b0789c878d2715971625d1739665e9681e3812d92fc1038b627ab39f90",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.098,
+        0.36,
+        0.806,
+        0.379
+      ],
+      "raw_text": "Kementerian : Kementerian Riset, Teknologi, Dan Pendidikan Tinggi",
+      "normalized_text": "Kementerian : Kementerian Riset, Teknologi, Dan Pendidikan Tinggi",
+      "offset_start": 579,
+      "offset_end": 644,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "467c89762b388bb1a8376ea3cffcb640720da5c74a6fb89febaa6a5d7256a4bb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.097,
+        0.393,
+        0.879,
+        0.479
+      ],
+      "raw_text": "menerangkan bahwa Program Studi D3 Teknologi Multimedia Broadcasting sesuai penilaian oleh Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT), Keputusan Direktur Dewan Eksekutif Nomor 585/SK/BAN-PT/Akred/Dipl-III/II/2018, tanggal 27 Februari 2018, berlaku mulai tanggal 27 Februari 2018 sampai dengan 27 Februari 2023, dengan peringkat Akreditasi B, dan sesuai kurikulum terdapat Mata Kuliah Bisnis Penyiaran dan Publishing.",
+      "normalized_text": "menerangkan bahwa Program Studi D3 Teknologi Multimedia Broadcasting sesuai penilaian oleh Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT), Keputusan Direktur Dewan Eksekutif Nomor 585/SK/BAN-PT/Akred/Dipl-III/II/2018, tanggal 27 Februari 2018, berlaku mulai tanggal 27 Februari 2018 sampai dengan 27 Februari 2023, dengan peringkat Akreditasi B, dan sesuai kurikulum terdapat Mata Kuliah Bisnis Penyiaran dan Publishing.",
+      "offset_start": 645,
+      "offset_end": 1070,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51cf6480df2a01865e84a5ac0141e9fd66f830c6b1b2d8bb7cd36f1f2496217a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.098,
+        0.491,
+        0.769,
+        0.511
+      ],
+      "raw_text": "Demikian surat keterangan ini dibuat untuk dipergunakan sebagaimana mestinya.",
+      "normalized_text": "Demikian surat keterangan ini dibuat untuk dipergunakan sebagaimana mestinya.",
+      "offset_start": 1071,
+      "offset_end": 1148,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8631268dc45154ae5997f7776065056004172ea6109998b10607abd9168e34b5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.533,
+        0.557,
+        0.766,
+        0.574
+      ],
+      "raw_text": "Surabaya, 30 Oktober 2019",
+      "normalized_text": "Surabaya, 30 Oktober 2019",
+      "offset_start": 1149,
+      "offset_end": 1174,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "db0737c878fdb354bcffc33e3462eb0acb0a3638d237be4b98eb13b987f2af68",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.534,
+        0.573,
+        0.823,
+        0.593
+      ],
+      "raw_text": "Wakil Direktur Bidang Akademik,",
+      "normalized_text": "Wakil Direktur Bidang Akademik,",
+      "offset_start": 1175,
+      "offset_end": 1206,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20e70a506261e1131c80d50cf0b5b6ba20b058c5b1f89c8d4ad6cefc3702f57a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.531,
+        0.656,
+        0.858,
+        0.674
+      ],
+      "raw_text": "Dr. A## A#ji Solistijono, ST., M.Eng.",
+      "normalized_text": "Dr. A## A#ji Solistijono, ST., M.Eng.",
+      "offset_start": 1207,
+      "offset_end": 1244,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9231d6fcc120fe60f6d4dce14c4ae61c75d432457ac60e0d454f119899bdac08",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.498,
+        0.562,
+        0.714,
+        0.706
+      ],
+      "raw_text": "POLITEKNIKELEKTRONKANEGERSURABAYA\n0",
+      "normalized_text": "POLITEKNIKELEKTRONKANEGERSURABAYA 0",
+      "offset_start": 1245,
+      "offset_end": 1280,
+      "table": null,
+      "asset_refs": [
+        "10499f9835f58303119b6bade089f74027a65d6b710c7fdf900ecc911b049155"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5305e9e3f55d07d6e5f1c8e4bfc25968f79ca1be6bf95a5d0ee5cd0032e8e87e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.53,
+        0.672,
+        0.768,
+        0.69
+      ],
+      "raw_text": "NIP. 196705271994031018",
+      "normalized_text": "NIP. 196705271994031018",
+      "offset_start": 1281,
+      "offset_end": 1304,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a24a66c3c1c360def3cd5c384e91dea2b11622e346ccca6d1e9e64c4afbaa13f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 6714.01/PL14/AK/2019"
+      ],
+      "bbox": [
+        0.029,
+        0.95,
+        0.233,
+        0.971
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 1305,
+      "offset_end": 1325,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,1229 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-238",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/pendirian_izin_programstudi/pendirian-prodi-d4-spe.zip",
+  "source_sha256": "8aebba0cc020b02a4e2044013cb0d8460a43a37fd8eb361abbf457624c506638",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "0644db7e11cf02fed265c35783fa32b6152538c1f1c618e0136bbbee3a710212",
+      "member": "images/page_0_image_1.jpg",
+      "size": 24460,
+      "sha256": "d49b367a6ea384127f1eef618642e83a1ad3c4992c745b35fba5cffa1932b285"
+    },
+    {
+      "id": "7ead9687461e2c7fa068e150475b74cb73381d4583ca9cfe76836bbc128f8653",
+      "member": "images/page_0_image_14.jpg",
+      "size": 6036,
+      "sha256": "a8497a2d66b4b2e137de206256227f4d4f2c04f075c3adfaca5cdb71ff007457"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "9b15ffad3b69d24ec2d36b1b1cb5ae1afa7489e03b5dfad60f249f32be40a528",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.407,
+        0.008,
+        0.622,
+        0.036
+      ],
+      "raw_text": "bu. pin (BAK)",
+      "normalized_text": "bu. pin (BAK)",
+      "offset_start": 0,
+      "offset_end": 13,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "945a018c53b76d462be2f4e8be351fcaab222450ace5607bd1ea090020dbacbd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.099,
+        0.039,
+        0.23,
+        0.139
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 14,
+      "offset_end": 14,
+      "table": null,
+      "asset_refs": [
+        "0644db7e11cf02fed265c35783fa32b6152538c1f1c618e0136bbbee3a710212"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a82e7b727a01317908b74f7127645528e7c479537898a346306ab8a99e7c210b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.241,
+        0.046,
+        0.886,
+        0.09
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI",
+      "offset_start": 15,
+      "offset_end": 90,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23b058c3a61f2b319c33586e7310974daa04290e98cd3475de798adb06064e88",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.295,
+        0.088,
+        0.79,
+        0.135
+      ],
+      "raw_text": "Jln. Raya Jenderal Soedirman Pintu I Senayan, Jakarta 10270 Telp. (021) 57946100 (HUNTING) Fax. (021) 57946092 Laman : dikti.kemdiknas.go.id",
+      "normalized_text": "Jln. Raya Jenderal Soedirman Pintu I Senayan, Jakarta 10270 Telp. (021) 57946100 (HUNTING) Fax. (021) 57946092 Laman : dikti.kemdiknas.go.id",
+      "offset_start": 91,
+      "offset_end": 231,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c20e3b784eec04c00a837a3ded0d62b68c435444a92fa75e592db39db59705b2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.111,
+        0.165,
+        0.192,
+        0.215
+      ],
+      "raw_text": "Nomor Lampiran Perihal",
+      "normalized_text": "Nomor Lampiran Perihal",
+      "offset_start": 232,
+      "offset_end": 254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f0e660655c0c09ef87904daab853d9b74f04a7cb365503b269eeab5a9be25cb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.227,
+        0.165,
+        0.407,
+        0.185
+      ],
+      "raw_text": ": 2315/E1.3/HK/2012",
+      "normalized_text": ": 2315/E1.3/HK/2012",
+      "offset_start": 255,
+      "offset_end": 274,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f675a8a75871d01d724eaf49bea30b1340d20d2179e943540959f687930f15e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.228,
+        0.184,
+        0.365,
+        0.202
+      ],
+      "raw_text": ": 1 (satu) berkas",
+      "normalized_text": ": 1 (satu) berkas",
+      "offset_start": 275,
+      "offset_end": 292,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3728782a49890653282604c608c385c9fce8c4bf5d15033216408da2a111a1c9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.684,
+        0.166,
+        0.828,
+        0.186
+      ],
+      "raw_text": "8 Nopember 2012",
+      "normalized_text": "8 Nopember 2012",
+      "offset_start": 293,
+      "offset_end": 308,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f8fb6d774740b946aae03dc85e3927160d45fd22094153a84ec6bb8d71fdf06",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.227,
+        0.201,
+        0.704,
+        0.238
+      ],
+      "raw_text": ": Penyampaian Salinan Keputusan\nMenteri Pendidikan dan Kebudayaan Nomor 365/E/O/2012",
+      "normalized_text": ": Penyampaian Salinan Keputusan Menteri Pendidikan dan Kebudayaan Nomor 365/E/O/2012",
+      "offset_start": 309,
+      "offset_end": 393,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "69152ee1b5eff4faa40144a3b833063b5ec0f4b12fec33cf26d31f0b0b73fa47",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.116,
+        0.279,
+        0.699,
+        0.301
+      ],
+      "raw_text": "Yth. 1. Direktur Politeknik Elektronika Negeri Surabaya di Surabaya",
+      "normalized_text": "Yth. 1. Direktur Politeknik Elektronika Negeri Surabaya di Surabaya",
+      "offset_start": 394,
+      "offset_end": 461,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f507eb696e8927b32a204de699abdc0f404290a38ed08bb4d9f3a9d5405d7e9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.191,
+        0.298,
+        0.627,
+        0.319
+      ],
+      "raw_text": "2. Direktur Kelembagaan dan Kerja Sama Ditjen Dikti",
+      "normalized_text": "2. Direktur Kelembagaan dan Kerja Sama Ditjen Dikti",
+      "offset_start": 462,
+      "offset_end": 513,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5db05b436091dad95aecb0737e049a5cd76925ed62dda51a0d43530dc2d16a40",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.111,
+        0.36,
+        0.848,
+        0.445
+      ],
+      "raw_text": "Sehubungan dengan telah ditetapkan Keputusan Menteri Pendidikan dan Kebudayaan Nomor 365/E/O/2012 tanggal 7 Nopember 2012 tentang Penyelenggaraan Program Studi Sistem Pembangkit Energi (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya, bersama ini kami sampaikan salinan Keputusan Menteri Pendidikan dan Kebudayaan untuk digunakan sebagaimana mestinya.",
+      "normalized_text": "Sehubungan dengan telah ditetapkan Keputusan Menteri Pendidikan dan Kebudayaan Nomor 365/E/O/2012 tanggal 7 Nopember 2012 tentang Penyelenggaraan Program Studi Sistem Pembangkit Energi (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya, bersama ini kami sampaikan salinan Keputusan Menteri Pendidikan dan Kebudayaan untuk digunakan sebagaimana mestinya.",
+      "offset_start": 514,
+      "offset_end": 879,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "527a907875e4d57a605f150ea138c52f82748b68a12ee87c13385537e7e5a21a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.113,
+        0.456,
+        0.642,
+        0.478
+      ],
+      "raw_text": "Atas perhatian dan kerja sama yang baik, kami ucapkan terima kasih.",
+      "normalized_text": "Atas perhatian dan kerja sama yang baik, kami ucapkan terima kasih.",
+      "offset_start": 880,
+      "offset_end": 947,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3cbfcd77dc5ffa9fe701d360c860e5e15891b1c0bdf029c78b572afed812e1c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.43,
+        0.504,
+        0.813,
+        0.555
+      ],
+      "raw_text": "Kepala Bagian Hukum dan Kepegawaian Sekretariat Direktorat Jenderal Pendidikan Tinggi Kementerian Pendidikan dan Kebudayaan",
+      "normalized_text": "Kepala Bagian Hukum dan Kepegawaian Sekretariat Direktorat Jenderal Pendidikan Tinggi Kementerian Pendidikan dan Kebudayaan",
+      "offset_start": 948,
+      "offset_end": 1071,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "439414fdfb694fe901bc7c19bcdd7a8eb89d1563c6e4754f1914b98b052779f1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.455,
+        0.555,
+        0.56,
+        0.6
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1072,
+      "offset_end": 1072,
+      "table": null,
+      "asset_refs": [
+        "7ead9687461e2c7fa068e150475b74cb73381d4583ca9cfe76836bbc128f8653"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fb702e5bbf217e9a698636cdba2aa76d2068ee1e81780a6382efb4798a27797c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.338,
+        0.561,
+        0.452,
+        0.598
+      ],
+      "raw_text": "DIRECTORAT\nNEVERMAL\nPERIODIKAN TINGSI",
+      "normalized_text": "DIRECTORAT NEVERMAL PERIODIKAN TINGSI",
+      "offset_start": 1073,
+      "offset_end": 1110,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "408d26d364c039d5fd05cd75327913930665d30a208e75821ed818d853c2f1f2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.427,
+        0.599,
+        0.658,
+        0.633
+      ],
+      "raw_text": "Ani Nurdiani A\nNIP: 19581201 198503 2 001",
+      "normalized_text": "Ani Nurdiani A NIP: 19581201 198503 2 001",
+      "offset_start": 1111,
+      "offset_end": 1152,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4706da530584c841bc36d765f221b395bf441534068fc59e388b5c99e9933ed3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.694,
+        0.973,
+        0.949,
+        0.992
+      ],
+      "raw_text": "Scanned by CamScanner",
+      "normalized_text": "Scanned by CamScanner",
+      "offset_start": 1153,
+      "offset_end": 1174,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5e77c55166dfa183d3a678c25e5a0ec5a7965c6c98ac7191b90cd837600a3cbb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN DIREKTORAT JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.045,
+        0.0,
+        0.198,
+        0.086
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 1175,
+      "offset_end": 1182,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "283e450338109624e0be2d1457f14c9f422e2b573581c918705b8f194d9a76dc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA"
+      ],
+      "bbox": [
+        0.266,
+        0.083,
+        0.656,
+        0.133
+      ],
+      "raw_text": "KEPUTUSAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA",
+      "normalized_text": "KEPUTUSAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA",
+      "offset_start": 1183,
+      "offset_end": 1245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "086202d7194e0bcbc65679d962813c1ed9b4d63270b61771a9d4aa9d5d0e4206",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012"
+      ],
+      "bbox": [
+        0.371,
+        0.145,
+        0.57,
+        0.163
+      ],
+      "raw_text": "NOMOR: 365/E/O/2012",
+      "normalized_text": "NOMOR: 365/E/O/2012",
+      "offset_start": 1246,
+      "offset_end": 1265,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ed740a279f3cc6372cca563f20eb5711b4ae6d2b4f7b9b099e12a1ab4a1791c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012"
+      ],
+      "bbox": [
+        0.416,
+        0.17,
+        0.511,
+        0.189
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 1266,
+      "offset_end": 1273,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77b86f3c6e76ca923fdea4f8e815017999a285eb401364aafd5647cf5d15380d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "PENYELENGGARAAN PROGRAM STUDI SISTEM PEMBANGKIT ENERGI (D-IV) PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI SURABAYA"
+      ],
+      "bbox": [
+        0.113,
+        0.198,
+        0.811,
+        0.235
+      ],
+      "raw_text": "PENYELENGGARAAN PROGRAM STUDI SISTEM PEMBANGKIT ENERGI (D-IV) PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI SURABAYA",
+      "normalized_text": "PENYELENGGARAAN PROGRAM STUDI SISTEM PEMBANGKIT ENERGI (D-IV) PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI SURABAYA",
+      "offset_start": 1274,
+      "offset_end": 1391,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6358bab02917fe6af51a9e8492da6b0cbdac752ebceb5aee92df2770291a1adc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+      ],
+      "bbox": [
+        0.263,
+        0.247,
+        0.659,
+        0.266
+      ],
+      "raw_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "normalized_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "offset_start": 1392,
+      "offset_end": 1425,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bcf8ee227be3f5ee9942d146a169b2099b1fbf70c1e64e815856cd40f6f2f2b5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.165,
+        0.275,
+        0.759,
+        0.296
+      ],
+      "raw_text": "MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA,",
+      "normalized_text": "MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA,",
+      "offset_start": 1426,
+      "offset_end": 1479,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7daf04a5a84051e70b1e6b32165d0365891bdd2dcd49cf0da2bfd7fb4dfe64e4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.112,
+        0.328,
+        0.207,
+        0.346
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 1480,
+      "offset_end": 1489,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e148ad4a654890271a1701e81420897cf112281273ed41bfd0bd66c83e3e40ae",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.255,
+        0.327,
+        0.813,
+        0.408
+      ],
+      "raw_text": ": a. bahwa dalam rangka pemenuhan kebutuhan sumber daya manusia pada tingkat Diploma di bidang Sistem Pembangkit Energi, perlu memberikan ijin Penyelenggaraan Program Studi Sistem Pembangkit Energi jenjang program Diploma IV (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya;",
+      "normalized_text": ": a. bahwa dalam rangka pemenuhan kebutuhan sumber daya manusia pada tingkat Diploma di bidang Sistem Pembangkit Energi, perlu memberikan ijin Penyelenggaraan Program Studi Sistem Pembangkit Energi jenjang program Diploma IV (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya;",
+      "offset_start": 1490,
+      "offset_end": 1778,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f716e68bbb6b17d4e93b0db82e572064e77b8ddef1c4eb491ad8f2f583cc8cfb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.269,
+        0.416,
+        0.812,
+        0.495
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a perlu menetapkan Keputusan Menteri Pendidikan dan Kebudayaan tentang Penyelenggaraan Program Studi Sistem Pembangkit Energi jenjang program Diploma IV (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya.",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a perlu menetapkan Keputusan Menteri Pendidikan dan Kebudayaan tentang Penyelenggaraan Program Studi Sistem Pembangkit Energi jenjang program Diploma IV (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya.",
+      "offset_start": 1779,
+      "offset_end": 2061,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1113fcc55700449d3d3927a7a78681b86c10bd49c63c5d7cec5297d77e3b40ec",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.113,
+        0.509,
+        0.2,
+        0.528
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 2062,
+      "offset_end": 2071,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "328fc042a12416ffea88848fca19e7e348cd796bccff439f6a7f34f4a20259fd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.266,
+        0.508,
+        0.812,
+        0.573
+      ],
+      "raw_text": "1. Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "normalized_text": "1. Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "offset_start": 2072,
+      "offset_end": 2276,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b03b31d16506beaf8cd8094feaf11923f6473e341e008c8bdf1ab786256b5a26",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.581,
+        0.813,
+        0.708
+      ],
+      "raw_text": "2. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Tahun 2010 Nomor 23, Tambahan Lembaran Negara Nomor 5105) sebagaimana telah diubah dengan Peraturan Pemerintah Republik Indonesia Nomor 66 Tahun 2010 tentang Perubahan Atas Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Tahun 2010 Nomor 112, Tambahan Lembaran Negara Nomor 5157);",
+      "normalized_text": "2. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Tahun 2010 Nomor 23, Tambahan Lembaran Negara Nomor 5105) sebagaimana telah diubah dengan Peraturan Pemerintah Republik Indonesia Nomor 66 Tahun 2010 tentang Perubahan Atas Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara Tahun 2010 Nomor 112, Tambahan Lembaran Negara Nomor 5157);",
+      "offset_start": 2277,
+      "offset_end": 2749,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4af82aa1b0a22f32b6baa0431d86d2e10c04a4c7cc15f6ead3a6251b13f5ee8e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.269,
+        0.716,
+        0.815,
+        0.779
+      ],
+      "raw_text": "3. Peraturan Presiden Republik Indonesia Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Republik Indonesia Nomor 91 Tahun 2011;",
+      "normalized_text": "3. Peraturan Presiden Republik Indonesia Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Republik Indonesia Nomor 91 Tahun 2011;",
+      "offset_start": 2750,
+      "offset_end": 2978,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c6993d400ed0db0182d056add39a3703b8fe75d9cb1d30d1d6eea7d048a66873",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.694,
+        0.973,
+        0.949,
+        0.992
+      ],
+      "raw_text": "Scanned by CamScanner",
+      "normalized_text": "Scanned by CamScanner",
+      "offset_start": 2979,
+      "offset_end": 3000,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "31854fc1c1e91374797b859025d00431708de6afad77a1111cb0936218432ba1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.267,
+        0.074,
+        0.824,
+        0.204
+      ],
+      "raw_text": "4. Peraturan Presiden Republik Indonesia Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas dan Fungsi Eselon I Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Republik Indonesia Nomor 92 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 24 Tahun 2010 Tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara;",
+      "normalized_text": "4. Peraturan Presiden Republik Indonesia Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas dan Fungsi Eselon I Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Republik Indonesia Nomor 92 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 24 Tahun 2010 Tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara;",
+      "offset_start": 3001,
+      "offset_end": 3498,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d9359414f75e7cd494d110cacaa94e5795583378c5b2e7160ea724d9b6dbae0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.267,
+        0.21,
+        0.822,
+        0.276
+      ],
+      "raw_text": "5. Keputusan Presiden Republik Indonesia Nomor 84/P Tahun 2009 mengenai Kabinet Indonesia Bersatu II sebagaimana telah diubah dengan Keputusan Presiden Republik Indonesia Nomor 61/P Tahun 2012;",
+      "normalized_text": "5. Keputusan Presiden Republik Indonesia Nomor 84/P Tahun 2009 mengenai Kabinet Indonesia Bersatu II sebagaimana telah diubah dengan Keputusan Presiden Republik Indonesia Nomor 61/P Tahun 2012;",
+      "offset_start": 3499,
+      "offset_end": 3692,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6fd438849dc39ec124cfdf83af50260892400ae08c3e614859b6cd5e19567949",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.267,
+        0.278,
+        0.82,
+        0.329
+      ],
+      "raw_text": "6. Keputusan Presiden Republik Indonesia Nomor 77/M Tahun 2010 tentang Pengangkatan Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional;",
+      "normalized_text": "6. Keputusan Presiden Republik Indonesia Nomor 77/M Tahun 2010 tentang Pengangkatan Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional;",
+      "offset_start": 3693,
+      "offset_end": 3845,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "243d3e4857de1ffb8d697775097355fbd3d2ad95ce58df9256cd972ffb1a1f96",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.266,
+        0.33,
+        0.819,
+        0.38
+      ],
+      "raw_text": "7. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 1 Tahun 2012 tentang Organisasi dan Tata Kerja Kementerian Pendidikan dan Kebudayaan;",
+      "normalized_text": "7. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 1 Tahun 2012 tentang Organisasi dan Tata Kerja Kementerian Pendidikan dan Kebudayaan;",
+      "offset_start": 3846,
+      "offset_end": 3984,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e753993b932941f43468c48850a92ffc8cfb19993a139d7dda96d1860a9f82e2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.267,
+        0.383,
+        0.817,
+        0.432
+      ],
+      "raw_text": "8. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 48 Tahun 2011 tentang Perubahan Penggunaan Nama Kementerian Pendidikan Nasional menjadi Kementerian Pendidikan dan Kebudayaan;",
+      "normalized_text": "8. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 48 Tahun 2011 tentang Perubahan Penggunaan Nama Kementerian Pendidikan Nasional menjadi Kementerian Pendidikan dan Kebudayaan;",
+      "offset_start": 3985,
+      "offset_end": 4164,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "14bc08e5a59ea0cdc5a3f037e8b8cf8079ccec9c03223080aa5eaa1974518b35",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.267,
+        0.434,
+        0.815,
+        0.468
+      ],
+      "raw_text": "9. Keputusan Menteri Pendidikan Nasional Nomor 234/U/2000 tentang Pedoman Pendidiran Perguruan Tinggi.",
+      "normalized_text": "9. Keputusan Menteri Pendidikan Nasional Nomor 234/U/2000 tentang Pedoman Pendidiran Perguruan Tinggi.",
+      "offset_start": 4165,
+      "offset_end": 4267,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc746e2cf77b73db724eae141e9293bb5ea3a45bef6148d34446eca39aab7e2c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Memperhatikan"
+      ],
+      "bbox": [
+        0.107,
+        0.469,
+        0.229,
+        0.487
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 4268,
+      "offset_end": 4281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ed79ee2453bb123630e68214c19d61f211d9cef898e1f54fb5bda4117d8f1cb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Memperhatikan"
+      ],
+      "bbox": [
+        0.25,
+        0.47,
+        0.814,
+        0.504
+      ],
+      "raw_text": ": Surat pertimbangan Direktur Kelembagaan dan Kerja Sama Ditjen Pendidikan Tinggi Nomor 5487/E2.2/2012 tanggal 10 Agustus 2012;",
+      "normalized_text": ": Surat pertimbangan Direktur Kelembagaan dan Kerja Sama Ditjen Pendidikan Tinggi Nomor 5487/E2.2/2012 tanggal 10 Agustus 2012;",
+      "offset_start": 4282,
+      "offset_end": 4409,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d8084bdbf68f710d7111ca11848dc98d91ca394e437c3ff97ecd3847cdce3844",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.39,
+        0.518,
+        0.529,
+        0.537
+      ],
+      "raw_text": "MEMUTUSKAN:",
+      "normalized_text": "MEMUTUSKAN:",
+      "offset_start": 4410,
+      "offset_end": 4421,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "be3400e29205787e9143c5558941ea8e46e81f32db0b7ad8b9fdc762fc4d8454",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.107,
+        0.552,
+        0.203,
+        0.57
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 4422,
+      "offset_end": 4432,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a1562a65e5db9efdc065e3937b4bf1247224386fe73f850ba8cacae83c2905b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.25,
+        0.552,
+        0.815,
+        0.617
+      ],
+      "raw_text": ": KEPUTUSAN MENTERI PENDIDIKAN DAN KEBUDAYAAN TENTANG PENYELENGGARAAN PROGRAM STUDI SISTEM PEMBANGKIT ENERGI (D-IV) PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI SURABAYA.",
+      "normalized_text": ": KEPUTUSAN MENTERI PENDIDIKAN DAN KEBUDAYAAN TENTANG PENYELENGGARAAN PROGRAM STUDI SISTEM PEMBANGKIT ENERGI (D-IV) PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI SURABAYA.",
+      "offset_start": 4433,
+      "offset_end": 4605,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5a7474e18dd5bd723d763362a60751878d3f06420ba3635e180b3f88685c4847",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.105,
+        0.624,
+        0.198,
+        0.642
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 4606,
+      "offset_end": 4613,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0cf258d364433fd2984b2a548ffc1432d90d05829371d49e58a0604de45af26",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.247,
+        0.626,
+        0.814,
+        0.676
+      ],
+      "raw_text": ": Memberikan ijin penyelenggaraan Program Studi Sistem Pembangkit Energi jenjang program Diploma IV (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya.",
+      "normalized_text": ": Memberikan ijin penyelenggaraan Program Studi Sistem Pembangkit Energi jenjang program Diploma IV (D-IV) pada Politeknik Elektronika Negeri Surabaya di Surabaya.",
+      "offset_start": 4614,
+      "offset_end": 4777,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d96c62dd85d5d6d59fa662a2e7633096fe68862c9cac248d48f416dd910a4bc3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.103,
+        0.683,
+        0.173,
+        0.7
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 4778,
+      "offset_end": 4783,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cc9e00a819e13a9437acf8651f9979f81f63056c3d70828677c912a9fb2ba541",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.246,
+        0.684,
+        0.815,
+        0.736
+      ],
+      "raw_text": ": Politeknik Elektronika, Negeri Surabaya di Surabaya harus memenuhi persyaratan dosen tetap sesuai ketentuan yang dipersyaratkan pada Undang-Undang Nomor 14 Tahun 2005, paling lambat tahun 2014.",
+      "normalized_text": ": Politeknik Elektronika, Negeri Surabaya di Surabaya harus memenuhi persyaratan dosen tetap sesuai ketentuan yang dipersyaratkan pada Undang-Undang Nomor 14 Tahun 2005, paling lambat tahun 2014.",
+      "offset_start": 4784,
+      "offset_end": 4979,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "069d84d7d6b170667cadceaad5697fd97e9540a2f32d24f79602332b466b263b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.101,
+        0.741,
+        0.175,
+        0.76
+      ],
+      "raw_text": "KETIGA",
+      "normalized_text": "KETIGA",
+      "offset_start": 4980,
+      "offset_end": 4986,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "22fbc6968a86880c0605e5a281e1dd951b95e1384ccad408770abce6c2abb491",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.243,
+        0.743,
+        0.816,
+        0.794
+      ],
+      "raw_text": ": Ijin penyelenggaraan program studi sebagaimana dimaksud dalam Diktum PERTAMA diberikan untuk jangka waktu 2 (dua) tahun terhitung sejak tahun akademik pertama setelah ditetapkannya Keputusan ini.",
+      "normalized_text": ": Ijin penyelenggaraan program studi sebagaimana dimaksud dalam Diktum PERTAMA diberikan untuk jangka waktu 2 (dua) tahun terhitung sejak tahun akademik pertama setelah ditetapkannya Keputusan ini.",
+      "offset_start": 4987,
+      "offset_end": 5184,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2815123cab88538d60518d7ae3e2c11faf2b63bf8718670333b51272184fb05",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "NOMOR: 365/E/O/2012",
+        "KETIGA"
+      ],
+      "bbox": [
+        0.694,
+        0.973,
+        0.949,
+        0.992
+      ],
+      "raw_text": "Scanned by CamScanner",
+      "normalized_text": "Scanned by CamScanner",
+      "offset_start": 5185,
+      "offset_end": 5206,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,840 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-287",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/jadwal-pkkmb-pens-2022.zip",
+  "source_sha256": "fa22fd7694cd65a4fb9e3b138c4cd083f9cab4f5e1198057b04714351e3450e8",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "ff9ce5cfc92d702f4ce69e09aee074ead219f0fca0852799d04dc53377b79d08",
+      "member": "images/page_0_table_3.jpg",
+      "size": 288993,
+      "sha256": "3c393ef3c838c6a0d8978660b509f346ae648ee99c1f4521ddd5c73d5eabaeb0"
+    },
+    {
+      "id": "eb28f528123f3531d2712d628417e3840b109b3edc640c3202078f6dc8f2cf1d",
+      "member": "images/page_1_table_0.jpg",
+      "size": 297583,
+      "sha256": "c9567ba5428281f0ff43152111bad1f072dcd30f8a198d692675dac6b51e8058"
+    },
+    {
+      "id": "a3f58cdcabd2d118f8f41a448a300ec3aef69f3e32bd973d2ca7129d5caf788b",
+      "member": "images/page_2_table_0.jpg",
+      "size": 337678,
+      "sha256": "4814ae77a99d12381273385c1f3142111184454f282c772a8775b8a4af98ba0a"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "4a39c9071f069fb7f89efaf98787825bf6fa942f2de13fb8051f6b04846c8db6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.135,
+        0.094,
+        0.269,
+        0.247
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5c0dc847693aa67b854ad5b1f3010bcfbc09df4057224e13ae4ecd670abd97b5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.752,
+        0.099,
+        0.877,
+        0.239
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 1,
+      "offset_end": 5,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "656ed6b14c6ed8a45387d2c81e34db088f921067947aa711101daaa015d7d12e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Susunan Acara Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Politeknik Elektronika Negeri Surabaya (PENS) Program Ahli Madya (D3) dan Sarjana Terapan (D4) 3-5 Agustus 2022"
+      ],
+      "bbox": [
+        0.301,
+        0.123,
+        0.739,
+        0.258
+      ],
+      "raw_text": "Susunan Acara Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Politeknik Elektronika Negeri Surabaya (PENS) Program Ahli Madya (D3) dan Sarjana Terapan (D4) 3-5 Agustus 2022",
+      "normalized_text": "Susunan Acara Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Politeknik Elektronika Negeri Surabaya (PENS) Program Ahli Madya (D3) dan Sarjana Terapan (D4) 3-5 Agustus 2022",
+      "offset_start": 6,
+      "offset_end": 182,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7cfb2d4b020aa5e89eed91a2d2e224b6ce9c86ffb35efccbcaee61be9ceb17e8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "Susunan Acara Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Politeknik Elektronika Negeri Surabaya (PENS) Program Ahli Madya (D3) dan Sarjana Terapan (D4) 3-5 Agustus 2022"
+      ],
+      "bbox": [
+        0.117,
+        0.303,
+        0.909,
+        0.828
+      ],
+      "raw_text": "<table><tbody><tr><td>Hari, tanggal</td><td>Jam</td><td>Kegiatan</td><td>PIC / Pembicara</td><td>Tempat</td></tr><tr><td rowspan=\"8\">Rabu, 3 Agustus2022</td><td>06.30 - 08.00</td><td>Persiapan dan Pengkondisian Peserta</td><td>Panitia</td><td rowspan=\"8\">Offline Hall Gedung D4 dan Hybrid PSDKU</td></tr><tr><td>08.00 - 09.30</td><td>Bidang I. Akademik</td><td>Dr. Bambang Sumantri, S.T., M.Sc.</td></tr><tr><td>09.30 - 10.45</td><td>Bidang II. Administrasi Umum dan Keuangan</td><td>Tri Harsono, S.Si., M.Kom., Ph.D.</td></tr><tr><td>10.45 - 11.45</td><td>Bidang III. Kemahasiswaan dan SDM</td><td>Dr. Tri Budi Santoso, S.T., M.T.</td></tr><tr><td>11.45 - 12.45</td><td>Istirahat dan Sholat</td><td>Panitia</td></tr><tr><td>12.45 - 13.45</td><td>Komunikasi dan Pemrosesan Data Elektronik</td><td>Wiratmoko Yuwono, S.ST., M.Kom.</td></tr><tr><td>13.45 - 14.45</td><td>Bahaya NAPZA dan Perilaku Hidup Sehat serta Bahaya yang Mengancam Kesehatan Kita di Era Pandemi Covid19</td><td>Pemateri dari Luar</td></tr><tr><td>14.45 - 15.45</td><td>Perguruan Tinggi di Era Revolusi Industri 4.0 dan Kehidupan Baru Pasca Pandemi (New Normal)</td><td>Pemateri dari Luar</td></tr></tbody></table>",
+      "normalized_text": "Hari, tanggal Jam Kegiatan PIC / Pembicara Tempat Rabu, 3 Agustus2022 06.30 - 08.00 Persiapan dan Pengkondisian Peserta Panitia Offline Hall Gedung D4 dan Hybrid PSDKU 08.00 - 09.30 Bidang I. Akademik Dr. Bambang Sumantri, S.T., M.Sc. 09.30 - 10.45 Bidang II. Administrasi Umum dan Keuangan Tri Harsono, S.Si., M.Kom., Ph.D. 10.45 - 11.45 Bidang III. Kemahasiswaan dan SDM Dr. Tri Budi Santoso, S.T., M.T. 11.45 - 12.45 Istirahat dan Sholat Panitia 12.45 - 13.45 Komunikasi dan Pemrosesan Data Elektronik Wiratmoko Yuwono, S.ST., M.Kom. 13.45 - 14.45 Bahaya NAPZA dan Perilaku Hidup Sehat serta Bahaya yang Mengancam Kesehatan Kita di Era Pandemi Covid19 Pemateri dari Luar 14.45 - 15.45 Perguruan Tinggi di Era Revolusi Industri 4.0 dan Kehidupan Baru Pasca Pandemi (New Normal) Pemateri dari Luar",
+      "offset_start": 183,
+      "offset_end": 981,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Hari, tanggal",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PIC / Pembicara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tempat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Rabu, 3 Agustus2022",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06.30 - 08.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persiapan dan Pengkondisian Peserta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Panitia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Offline Hall Gedung D4 dan Hybrid PSDKU",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08.00 - 09.30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bidang I. Akademik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dr. Bambang Sumantri, S.T., M.Sc.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09.30 - 10.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bidang II. Administrasi Umum dan Keuangan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tri Harsono, S.Si., M.Kom., Ph.D.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10.45 - 11.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bidang III. Kemahasiswaan dan SDM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dr. Tri Budi Santoso, S.T., M.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11.45 - 12.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Istirahat dan Sholat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Panitia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12.45 - 13.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komunikasi dan Pemrosesan Data Elektronik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wiratmoko Yuwono, S.ST., M.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13.45 - 14.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bahaya NAPZA dan Perilaku Hidup Sehat serta Bahaya yang Mengancam Kesehatan Kita di Era Pandemi Covid19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pemateri dari Luar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14.45 - 15.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi di Era Revolusi Industri 4.0 dan Kehidupan Baru Pasca Pandemi (New Normal)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pemateri dari Luar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Hari, tanggal</td><td>Jam</td><td>Kegiatan</td><td>PIC / Pembicara</td><td>Tempat</td></tr><tr><td rowspan=\"8\">Rabu, 3 Agustus2022</td><td>06.30 - 08.00</td><td>Persiapan dan Pengkondisian Peserta</td><td>Panitia</td><td rowspan=\"8\">Offline Hall Gedung D4 dan Hybrid PSDKU</td></tr><tr><td>08.00 - 09.30</td><td>Bidang I. Akademik</td><td>Dr. Bambang Sumantri, S.T., M.Sc.</td></tr><tr><td>09.30 - 10.45</td><td>Bidang II. Administrasi Umum dan Keuangan</td><td>Tri Harsono, S.Si., M.Kom., Ph.D.</td></tr><tr><td>10.45 - 11.45</td><td>Bidang III. Kemahasiswaan dan SDM</td><td>Dr. Tri Budi Santoso, S.T., M.T.</td></tr><tr><td>11.45 - 12.45</td><td>Istirahat dan Sholat</td><td>Panitia</td></tr><tr><td>12.45 - 13.45</td><td>Komunikasi dan Pemrosesan Data Elektronik</td><td>Wiratmoko Yuwono, S.ST., M.Kom.</td></tr><tr><td>13.45 - 14.45</td><td>Bahaya NAPZA dan Perilaku Hidup Sehat serta Bahaya yang Mengancam Kesehatan Kita di Era Pandemi Covid19</td><td>Pemateri dari Luar</td></tr><tr><td>14.45 - 15.45</td><td>Perguruan Tinggi di Era Revolusi Industri 4.0 dan Kehidupan Baru Pasca Pandemi (New Normal)</td><td>Pemateri dari Luar</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "ff9ce5cfc92d702f4ce69e09aee074ead219f0fca0852799d04dc53377b79d08"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5dd414c6de94aa1a43c010749d50a4808276444a5c86acded97fcaebf90f3b1d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Susunan Acara Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Politeknik Elektronika Negeri Surabaya (PENS) Program Ahli Madya (D3) dan Sarjana Terapan (D4) 3-5 Agustus 2022"
+      ],
+      "bbox": [
+        0.116,
+        0.12,
+        0.91,
+        0.64
+      ],
+      "raw_text": "<table><tbody><tr><td>Hari, tanggal</td><td>Jam</td><td>Kegiatan</td><td>PIC / Pembicara</td><td>Tempat</td></tr><tr><td rowspan=\"9\">Kamis, 4 Agustus2022</td><td>06.30 - 08.00</td><td>Persiapan dan Pengkondisian Peserta</td><td>Panitia</td><td rowspan=\"9\">Offline Hall Gedung D4 dan Hybrid PSDKU</td></tr><tr><td>08.00 -09.00</td><td>Pembukaan PKKMB Tahun 2022 - Pengenalan Jajaran Wakil Direktur, Kadep dan Kaprodi</td><td>Aliridho Barakbah, S.Kom., Ph.D.</td></tr><tr><td>09.00 -10.00</td><td>Bidang IV. Kerjasama dan Kemitraan</td><td>Amang Sudarsono, S.T., Ph.D</td></tr><tr><td>10.00 - 10.45</td><td>Kantor Urusan Internasional (KUI)</td><td>Iwan Syarif, S.Kom., M.Kom., M.Sc., Ph.D.</td></tr><tr><td>10.45 - 11.45</td><td>Jaringan Internet Kampus</td><td>Idris Winarno, S.ST., M.Kom.</td></tr><tr><td>11.45 - 12.45</td><td>Istirahat dan Sholat</td><td>Panitia</td></tr><tr><td>12.45 - 13.45</td><td>Cinta Tanah Air dan Bela Bangsa dan Negara</td><td>Pemateri dari luar</td></tr><tr><td>13.45 - 14.45</td><td>Membangun Prestasi Mahasiswa untuk Indonesia</td><td>Pemateri dari luar</td></tr><tr><td>14.45 - 16.00</td><td>Presentasi Mahasiswa Berprestasi PENS</td><td>Tim Mahasiswa Berprestasi PENS</td></tr></tbody></table>",
+      "normalized_text": "Hari, tanggal Jam Kegiatan PIC / Pembicara Tempat Kamis, 4 Agustus2022 06.30 - 08.00 Persiapan dan Pengkondisian Peserta Panitia Offline Hall Gedung D4 dan Hybrid PSDKU 08.00 -09.00 Pembukaan PKKMB Tahun 2022 - Pengenalan Jajaran Wakil Direktur, Kadep dan Kaprodi Aliridho Barakbah, S.Kom., Ph.D. 09.00 -10.00 Bidang IV. Kerjasama dan Kemitraan Amang Sudarsono, S.T., Ph.D 10.00 - 10.45 Kantor Urusan Internasional (KUI) Iwan Syarif, S.Kom., M.Kom., M.Sc., Ph.D. 10.45 - 11.45 Jaringan Internet Kampus Idris Winarno, S.ST., M.Kom. 11.45 - 12.45 Istirahat dan Sholat Panitia 12.45 - 13.45 Cinta Tanah Air dan Bela Bangsa dan Negara Pemateri dari luar 13.45 - 14.45 Membangun Prestasi Mahasiswa untuk Indonesia Pemateri dari luar 14.45 - 16.00 Presentasi Mahasiswa Berprestasi PENS Tim Mahasiswa Berprestasi PENS",
+      "offset_start": 982,
+      "offset_end": 1792,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Hari, tanggal",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PIC / Pembicara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tempat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Kamis, 4 Agustus2022",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06.30 - 08.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persiapan dan Pengkondisian Peserta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Panitia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Offline Hall Gedung D4 dan Hybrid PSDKU",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08.00 -09.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembukaan PKKMB Tahun 2022 - Pengenalan Jajaran Wakil Direktur, Kadep dan Kaprodi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Aliridho Barakbah, S.Kom., Ph.D.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09.00 -10.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bidang IV. Kerjasama dan Kemitraan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Amang Sudarsono, S.T., Ph.D",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10.00 - 10.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kantor Urusan Internasional (KUI)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Iwan Syarif, S.Kom., M.Kom., M.Sc., Ph.D.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10.45 - 11.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jaringan Internet Kampus",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Idris Winarno, S.ST., M.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11.45 - 12.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Istirahat dan Sholat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Panitia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12.45 - 13.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Cinta Tanah Air dan Bela Bangsa dan Negara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pemateri dari luar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13.45 - 14.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Membangun Prestasi Mahasiswa untuk Indonesia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pemateri dari luar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14.45 - 16.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Presentasi Mahasiswa Berprestasi PENS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tim Mahasiswa Berprestasi PENS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Hari, tanggal</td><td>Jam</td><td>Kegiatan</td><td>PIC / Pembicara</td><td>Tempat</td></tr><tr><td rowspan=\"9\">Kamis, 4 Agustus2022</td><td>06.30 - 08.00</td><td>Persiapan dan Pengkondisian Peserta</td><td>Panitia</td><td rowspan=\"9\">Offline Hall Gedung D4 dan Hybrid PSDKU</td></tr><tr><td>08.00 -09.00</td><td>Pembukaan PKKMB Tahun 2022 - Pengenalan Jajaran Wakil Direktur, Kadep dan Kaprodi</td><td>Aliridho Barakbah, S.Kom., Ph.D.</td></tr><tr><td>09.00 -10.00</td><td>Bidang IV. Kerjasama dan Kemitraan</td><td>Amang Sudarsono, S.T., Ph.D</td></tr><tr><td>10.00 - 10.45</td><td>Kantor Urusan Internasional (KUI)</td><td>Iwan Syarif, S.Kom., M.Kom., M.Sc., Ph.D.</td></tr><tr><td>10.45 - 11.45</td><td>Jaringan Internet Kampus</td><td>Idris Winarno, S.ST., M.Kom.</td></tr><tr><td>11.45 - 12.45</td><td>Istirahat dan Sholat</td><td>Panitia</td></tr><tr><td>12.45 - 13.45</td><td>Cinta Tanah Air dan Bela Bangsa dan Negara</td><td>Pemateri dari luar</td></tr><tr><td>13.45 - 14.45</td><td>Membangun Prestasi Mahasiswa untuk Indonesia</td><td>Pemateri dari luar</td></tr><tr><td>14.45 - 16.00</td><td>Presentasi Mahasiswa Berprestasi PENS</td><td>Tim Mahasiswa Berprestasi PENS</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "eb28f528123f3531d2712d628417e3840b109b3edc640c3202078f6dc8f2cf1d"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "538be923bc5f6ebf35ac096cba8a2a45276393ffa2880e87a29228631b54f466",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "Susunan Acara Pengenalan Kehidupan Kampus Mahasiswa Baru (PKKMB) Politeknik Elektronika Negeri Surabaya (PENS) Program Ahli Madya (D3) dan Sarjana Terapan (D4) 3-5 Agustus 2022"
+      ],
+      "bbox": [
+        0.124,
+        0.141,
+        0.876,
+        0.744
+      ],
+      "raw_text": "<table><tbody><tr><td>Hari, tanggal</td><td>Jam</td><td>Kegiatan</td><td>PIC / Pembicara</td><td>Tempat</td></tr><tr><td rowspan=\"9\">Jumat, 5 Agustus2022</td><td>06.30 - 08.00</td><td>Persiapan dan Pengkondisian Peserta</td><td>Panitia</td><td rowspan=\"9\">Online Zoom dan Hybrid PSDKU</td></tr><tr><td>08.00 -09.00</td><td>Pengenalan Departemen dan Program Studi serta Kurikulum</td><td>Ketua Program Studi Breakout Room 1-15 (Nama Prodi)</td></tr><tr><td>09.00 - 10.00</td><td>Strategi Belajar Efektif</td><td>Kepala Departemen dan Koordinator PSDKU Breakout Room 1-5 (Nama Departemen)</td></tr><tr><td>10.00 - 11.00</td><td>Kegiatan Kemahasiswaan Pusat Penalaran, Kreatifitas dan Kewirausahaan</td><td>Dimas Okky A., S.T., M.T.</td></tr><tr><td>11.00 - 12.00</td><td>Kegiatan Kemahasiswaan Pusat Organisasi Mahasiswa, Kesejahteraan dan Minat Bakat</td><td>Novian Fajar Satria, S.ST., M.T.</td></tr><tr><td>12.00 - 13.00</td><td>Istirahat dan Sholat</td><td>Panitia</td></tr><tr><td>13.00 - 14.00</td><td>Menumbuhkan Dunia Kewirausahaan di Lingkungan PENS</td><td>Diah Septi Yuniarti, S.ST., M.T.</td></tr><tr><td>14.00 - 15.00</td><td>Etika dan Tata Krama Dalam Kehidupan Kampus</td><td>Hendrik Elvian Gayuh P, S.T., M.T.</td></tr><tr><td>15.00 - 15.45</td><td>Unit Karir dan Potensi Alumni</td><td>Nofria Hanafi, S.ST., M.T.</td></tr></tbody></table>",
+      "normalized_text": "Hari, tanggal Jam Kegiatan PIC / Pembicara Tempat Jumat, 5 Agustus2022 06.30 - 08.00 Persiapan dan Pengkondisian Peserta Panitia Online Zoom dan Hybrid PSDKU 08.00 -09.00 Pengenalan Departemen dan Program Studi serta Kurikulum Ketua Program Studi Breakout Room 1-15 (Nama Prodi) 09.00 - 10.00 Strategi Belajar Efektif Kepala Departemen dan Koordinator PSDKU Breakout Room 1-5 (Nama Departemen) 10.00 - 11.00 Kegiatan Kemahasiswaan Pusat Penalaran, Kreatifitas dan Kewirausahaan Dimas Okky A., S.T., M.T. 11.00 - 12.00 Kegiatan Kemahasiswaan Pusat Organisasi Mahasiswa, Kesejahteraan dan Minat Bakat Novian Fajar Satria, S.ST., M.T. 12.00 - 13.00 Istirahat dan Sholat Panitia 13.00 - 14.00 Menumbuhkan Dunia Kewirausahaan di Lingkungan PENS Diah Septi Yuniarti, S.ST., M.T. 14.00 - 15.00 Etika dan Tata Krama Dalam Kehidupan Kampus Hendrik Elvian Gayuh P, S.T., M.T. 15.00 - 15.45 Unit Karir dan Potensi Alumni Nofria Hanafi, S.ST., M.T.",
+      "offset_start": 1793,
+      "offset_end": 2729,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Hari, tanggal",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PIC / Pembicara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tempat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumat, 5 Agustus2022",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06.30 - 08.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persiapan dan Pengkondisian Peserta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Panitia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Online Zoom dan Hybrid PSDKU",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08.00 -09.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengenalan Departemen dan Program Studi serta Kurikulum",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ketua Program Studi Breakout Room 1-15 (Nama Prodi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09.00 - 10.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Strategi Belajar Efektif",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kepala Departemen dan Koordinator PSDKU Breakout Room 1-5 (Nama Departemen)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10.00 - 11.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan Kemahasiswaan Pusat Penalaran, Kreatifitas dan Kewirausahaan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dimas Okky A., S.T., M.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11.00 - 12.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan Kemahasiswaan Pusat Organisasi Mahasiswa, Kesejahteraan dan Minat Bakat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Novian Fajar Satria, S.ST., M.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12.00 - 13.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Istirahat dan Sholat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Panitia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13.00 - 14.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Menumbuhkan Dunia Kewirausahaan di Lingkungan PENS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Diah Septi Yuniarti, S.ST., M.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14.00 - 15.00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Etika dan Tata Krama Dalam Kehidupan Kampus",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Hendrik Elvian Gayuh P, S.T., M.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15.00 - 15.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Unit Karir dan Potensi Alumni",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nofria Hanafi, S.ST., M.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Hari, tanggal</td><td>Jam</td><td>Kegiatan</td><td>PIC / Pembicara</td><td>Tempat</td></tr><tr><td rowspan=\"9\">Jumat, 5 Agustus2022</td><td>06.30 - 08.00</td><td>Persiapan dan Pengkondisian Peserta</td><td>Panitia</td><td rowspan=\"9\">Online Zoom dan Hybrid PSDKU</td></tr><tr><td>08.00 -09.00</td><td>Pengenalan Departemen dan Program Studi serta Kurikulum</td><td>Ketua Program Studi Breakout Room 1-15 (Nama Prodi)</td></tr><tr><td>09.00 - 10.00</td><td>Strategi Belajar Efektif</td><td>Kepala Departemen dan Koordinator PSDKU Breakout Room 1-5 (Nama Departemen)</td></tr><tr><td>10.00 - 11.00</td><td>Kegiatan Kemahasiswaan Pusat Penalaran, Kreatifitas dan Kewirausahaan</td><td>Dimas Okky A., S.T., M.T.</td></tr><tr><td>11.00 - 12.00</td><td>Kegiatan Kemahasiswaan Pusat Organisasi Mahasiswa, Kesejahteraan dan Minat Bakat</td><td>Novian Fajar Satria, S.ST., M.T.</td></tr><tr><td>12.00 - 13.00</td><td>Istirahat dan Sholat</td><td>Panitia</td></tr><tr><td>13.00 - 14.00</td><td>Menumbuhkan Dunia Kewirausahaan di Lingkungan PENS</td><td>Diah Septi Yuniarti, S.ST., M.T.</td></tr><tr><td>14.00 - 15.00</td><td>Etika dan Tata Krama Dalam Kehidupan Kampus</td><td>Hendrik Elvian Gayuh P, S.T., M.T.</td></tr><tr><td>15.00 - 15.45</td><td>Unit Karir dan Potensi Alumni</td><td>Nofria Hanafi, S.ST., M.T.</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "a3f58cdcabd2d118f8f41a448a300ec3aef69f3e32bd973d2ca7129d5caf788b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

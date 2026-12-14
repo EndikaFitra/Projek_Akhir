@@ -1,0 +1,1183 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-329",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/rkt-pens-ta-2022.zip",
+  "source_sha256": "47ebe813760a380edf5afb62a8f9ed099faede7eee345034bb6b7b36475d43ee",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "b38ec40116d27be649bcf5e675a75cb7a45ba5ecafd74f57bf83dc40b9976856",
+      "member": "images/page_0_table_4.jpg",
+      "size": 666104,
+      "sha256": "3d59da1d985e6364b8dfc05141a953b36f2d2ffbb5e9c1395e516f22196561a8"
+    },
+    {
+      "id": "53c90117696fc831f4323e10c37fd7cae5036d144d58c86eca0d6cbdc637415a",
+      "member": "images/page_1_table_0.jpg",
+      "size": 637509,
+      "sha256": "8578bb8a47cb0213c7b745cb17afae716b3e068c4e58d28625720bb87634a875"
+    },
+    {
+      "id": "ddc2138229530b647dd9ecb52c55df7884cd7d42f8754b1a48eacaa6976b0839",
+      "member": "images/page_2_image_2.jpg",
+      "size": 16828,
+      "sha256": "374ed299fd5b61c1103b1a52c9f3138e3625ae402405882b33696f34301c4008"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "64fe4ade8c15805e994fb38e0a9fdbf461a05861217506dcd64b1e10e147067a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.452,
+        0.036,
+        0.547,
+        0.101
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac860c1a3ada8245a2f82d6393e87ffb74387e716c33f3d40b63b334560fea16",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.423,
+        0.111,
+        0.577,
+        0.132
+      ],
+      "raw_text": "Rencana Kinerja Tahunan Tahun 2022",
+      "normalized_text": "Rencana Kinerja Tahunan Tahun 2022",
+      "offset_start": 1,
+      "offset_end": 35,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "49d81c65ca510d0fd8975d4eb3aad7134d9cc9a71e2ff643c1c65cfd3a9126cd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.065,
+        0.173,
+        0.431,
+        0.184
+      ],
+      "raw_text": "**Satuan Kerja : POLITEKNIK ELEKTRONIKA NEGERI SURABAYA**",
+      "normalized_text": "**Satuan Kerja : POLITEKNIK ELEKTRONIKA NEGERI SURABAYA**",
+      "offset_start": 36,
+      "offset_end": 93,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c6b2e2ef0a0b65ea96956e16bb963e7f1cfee7a886f3acea5fdfb43b84f695f2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.065,
+        0.193,
+        0.327,
+        0.204
+      ],
+      "raw_text": "**Unit Utama : DITJEN PENDIDIKAN VOKASI**",
+      "normalized_text": "**Unit Utama : DITJEN PENDIDIKAN VOKASI**",
+      "offset_start": 94,
+      "offset_end": 135,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6cb08e456f97556a3606096c9a412d5cd2fc769704d0f8092aa3bea2123206ba",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.066,
+        0.238,
+        0.932,
+        0.789
+      ],
+      "raw_text": "<table><tbody><tr><td>Sasaran Kegiatan</td><td>Indikator Kinerja Kegiatan</td><td>Target Renstra</td><td>Kegiatan</td><td>Alokasi 2022</td></tr><tr><td rowspan=\"2\">[4261.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[4261.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>BB</td><td rowspan=\"2\">[4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi</td><td rowspan=\"2\">52.761.729.000</td></tr><tr><td>[4261.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr><tr><td rowspan=\"2\">[4466.01] Meningkatnya kualitas lulusan pendidikan tinggi</td><td>[4466.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta</td><td>55</td><td rowspan=\"7\">[4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td rowspan=\"7\">11.574.216.000</td></tr><tr><td>[4466.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>10</td></tr><tr><td>[4466.02] Meningkatnya kualitas dosen pendidikan tinggi</td><td>[4466.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.</td><td>15</td></tr><tr><td rowspan=\"2\">[4466.03] Meningkatnya kualitas kurikulum dan pembelajaran</td><td>[4466.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>35</td></tr><tr><td>[4466.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>2.5</td></tr><tr><td rowspan=\"2\">[4466.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[4466.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>BB</td></tr><tr><td>[4466.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr><tr><td rowspan=\"2\">[4467.01] Meningkatnya kualitas lulusan pendidikan tinggi</td><td>[4467.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta</td><td>55</td><td rowspan=\"10\">[4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td rowspan=\"10\">75.629.419.000</td></tr><tr><td>[4467.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>10</td></tr><tr><td rowspan=\"3\">[4467.02] Meningkatnya kualitas dosen pendidikan tinggi</td><td>[4467.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.</td><td>15</td></tr><tr><td>[4467.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.</td><td>30</td></tr><tr><td>[4467.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.</td><td>0.10</td></tr><tr><td rowspan=\"3\">[4467.03] Meningkatnya kualitas kurikulum dan pembelajaran</td><td>[4467.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra</td><td>35</td></tr><tr><td>[4467.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>35</td></tr><tr><td>[4467.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>2.5</td></tr><tr><td rowspan=\"2\">[4467.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[4467.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>BB</td></tr><tr><td>[4467.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr></tbody></table>",
+      "normalized_text": "Sasaran Kegiatan Indikator Kinerja Kegiatan Target Renstra Kegiatan Alokasi 2022 [4261.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi [4261.1] Rata-rata Predikat SAKIP Satker minimal BB BB [4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi 52.761.729.000 [4261.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93 93.5 [4466.01] Meningkatnya kualitas lulusan pendidikan tinggi [4466.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta 55 [4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi 11.574.216.000 [4466.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional. 10 [4466.02] Meningkatnya kualitas dosen pendidikan tinggi [4466.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir. 15 [4466.03] Meningkatnya kualitas kurikulum dan pembelajaran [4466.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi. 35 [4466.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah. 2.5 [4466.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi [4466.1] Rata-rata Predikat SAKIP Satker minimal BB BB [4466.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93 93.5 [4467.01] Meningkatnya kualitas lulusan pendidikan tinggi [4467.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta 55 [4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi 75.629.419.000 [4467.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional. 10 [4467.02] Meningkatnya kualitas dosen pendidikan tinggi [4467.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir. 15 [4467.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja. 30 [4467.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen. 0.10 [4467.03] Meningkatnya kualitas kurikulum dan pembelajaran [4467.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra 35 [4467.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi. 35 [4467.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah. 2.5 [4467.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi [4467.1] Rata-rata Predikat SAKIP Satker minimal BB BB [4467.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93 93.5",
+      "offset_start": 136,
+      "offset_end": 3871,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Sasaran Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator Kinerja Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Target Renstra",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Alokasi 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4261.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4261.1] Rata-rata Predikat SAKIP Satker minimal BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "52.761.729.000",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4261.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "93.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.01] Meningkatnya kualitas lulusan pendidikan tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11.574.216.000",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.02] Meningkatnya kualitas dosen pendidikan tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.03] Meningkatnya kualitas kurikulum dan pembelajaran",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "35",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.1] Rata-rata Predikat SAKIP Satker minimal BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "93.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.01] Meningkatnya kualitas lulusan pendidikan tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "75.629.419.000",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.02] Meningkatnya kualitas dosen pendidikan tinggi",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0.10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.03] Meningkatnya kualitas kurikulum dan pembelajaran",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "35",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "35",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.1] Rata-rata Predikat SAKIP Satker minimal BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "93.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Sasaran Kegiatan</td><td>Indikator Kinerja Kegiatan</td><td>Target Renstra</td><td>Kegiatan</td><td>Alokasi 2022</td></tr><tr><td rowspan=\"2\">[4261.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[4261.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>BB</td><td rowspan=\"2\">[4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi</td><td rowspan=\"2\">52.761.729.000</td></tr><tr><td>[4261.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr><tr><td rowspan=\"2\">[4466.01] Meningkatnya kualitas lulusan pendidikan tinggi</td><td>[4466.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta</td><td>55</td><td rowspan=\"7\">[4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td rowspan=\"7\">11.574.216.000</td></tr><tr><td>[4466.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>10</td></tr><tr><td>[4466.02] Meningkatnya kualitas dosen pendidikan tinggi</td><td>[4466.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.</td><td>15</td></tr><tr><td rowspan=\"2\">[4466.03] Meningkatnya kualitas kurikulum dan pembelajaran</td><td>[4466.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>35</td></tr><tr><td>[4466.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>2.5</td></tr><tr><td rowspan=\"2\">[4466.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[4466.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>BB</td></tr><tr><td>[4466.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr><tr><td rowspan=\"2\">[4467.01] Meningkatnya kualitas lulusan pendidikan tinggi</td><td>[4467.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta</td><td>55</td><td rowspan=\"10\">[4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td rowspan=\"10\">75.629.419.000</td></tr><tr><td>[4467.2] Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>10</td></tr><tr><td rowspan=\"3\">[4467.02] Meningkatnya kualitas dosen pendidikan tinggi</td><td>[4467.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.</td><td>15</td></tr><tr><td>[4467.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.</td><td>30</td></tr><tr><td>[4467.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.</td><td>0.10</td></tr><tr><td rowspan=\"3\">[4467.03] Meningkatnya kualitas kurikulum dan pembelajaran</td><td>[4467.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra</td><td>35</td></tr><tr><td>[4467.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>35</td></tr><tr><td>[4467.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>2.5</td></tr><tr><td rowspan=\"2\">[4467.04] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[4467.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>BB</td></tr><tr><td>[4467.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "b38ec40116d27be649bcf5e675a75cb7a45ba5ecafd74f57bf83dc40b9976856"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "131cf3c4a14c71f57780f2acf166137b652023511860c8645b8a7429912d8c36",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.066,
+        0.038,
+        0.932,
+        0.685
+      ],
+      "raw_text": "<table><tbody><tr><td>Kegiatan</td><td>Klasifikasi Rincian Output [KRO]</td><td>Target Klasifikasi Rincian Output [KRO]</td><td>Rincian Output [RO]</td><td>Komponen</td></tr><tr><td rowspan=\"2\">[4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi</td><td rowspan=\"2\">[4261.EBA] Layanan Dukungan Manajemen Internal</td><td rowspan=\"2\">1</td><td rowspan=\"2\">[4261.EBA.994] Layanan Perkantoran</td><td>[4261.EBA.994.001] Gaji dan Tunjangan</td></tr><tr><td>[4261.EBA.994.002] Operasional dan Pemeliharaan Kantor</td></tr><tr><td rowspan=\"6\">[4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td rowspan=\"6\">[4466.BEI] Bantuan Lembaga</td><td rowspan=\"6\">6</td><td>[4466.BEI.001] Dukungan Operasional PTN (BOPTN Vokasi)</td><td>[4466.BEI.001.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.002] Layanan Pembelajaran (BOPTN Vokasi)</td><td>[4466.BEI.002.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.003] Buku Pustaka (BOPTN Vokasi)</td><td>[4466.BEI.003.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.004] Laporan Kegiatan Mahasiswa (BOPTN Vokasi)</td><td>[4466.BEI.004.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.005] Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi)</td><td>[4466.BEI.005.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.006] Sarana dan Prasarana Pembelajaran (BOPTN Vokasi)</td><td>[4466.BEI.006.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td rowspan=\"31\">[4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td rowspan=\"17\">[4467.BEI] Bantuan Lembaga</td><td rowspan=\"17\">3</td><td rowspan=\"9\">[4467.BEI.002] Penelitian (PNBP/BLU Vokasi)</td><td>[4467.BEI.002.051] Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.053] Kemitraan dan Kerjasama Penelitian</td></tr><tr><td>[4467.BEI.002.053] Seleksi dan Penilaian Proposal Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.055] Pelaksanaan Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.057] Seminar dan Publikasi Penelitian - pnb</td></tr><tr><td>[4467.BEI.002.059] Monitoring dan Evaluasi Kegiatan Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.061] Penerbitan Jurnal - pnbp</td></tr><tr><td>[4467.BEI.002.063] Kemitraan dan Kerjasama Penelitian</td></tr><tr><td>[4467.BEI.002.064] Hak Kekayaan Intelektual (HKI) - pnbp</td></tr><tr><td rowspan=\"3\">[4467.BEI.003] Pengabdian Masyarakat (PNBP/BLU Vokasi)</td><td>[4467.BEI.003.052] Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat</td></tr><tr><td>[4467.BEI.003.053] Pelaksanaan Pengabdian kepada Masyarakat - pnbp</td></tr><tr><td>[4467.BEI.003.056] Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat</td></tr><tr><td rowspan=\"5\">[4467.BEI.004] Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi)</td><td>[4467.BEI.004.051] Penyelenggaraan Operasional Perkantoran - pnbp</td></tr><tr><td>[4467.BEI.004.053] Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp</td></tr><tr><td>[4467.BEI.004.057] Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp</td></tr><tr><td>[4467.BEI.004.059] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp</td></tr><tr><td>[4467.BEI.004.061] Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp</td></tr><tr><td rowspan=\"10\">[4467.DBA] Pendidikan Tinggi</td><td rowspan=\"10\">3519</td><td rowspan=\"10\">[4467.DBA.001] Layanan Pendidikan (PNBP/BLU)</td><td>[4467.DBA.001.051] Penerimaan Mahasiswa Baru - pnbp</td></tr><tr><td>[4467.DBA.001.053] Proses Belajar Mengajar - pnbp</td></tr><tr><td>[4467.DBA.001.055] Wisuda dan Yudisium - pnbp</td></tr><tr><td>[4467.DBA.001.057] Pemberian Beasiswa - pnbp</td></tr><tr><td>[4467.DBA.001.059] Pembinaan Karir Mahasiswa</td></tr><tr><td>[4467.DBA.001.066] Kegiatan Kemahasiswaan - pnbp</td></tr><tr><td>[4467.DBA.001.070] Kerjasama Berbasis Pendidikan - pnbp</td></tr><tr><td>[4467.DBA.001.072] Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp</td></tr><tr><td>[4467.DBA.001.074] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp</td></tr><tr><td>[4467.DBA.001.076] Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp</td></tr><tr><td rowspan=\"3\">[4467.RAA] Sarana Bidang Pendidikan</td><td rowspan=\"3\">3</td><td>[4467.RAA.001] Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi)</td><td>[4467.RAA.001.051] Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp</td></tr><tr><td rowspan=\"2\">[4467.RAA.002] Sarana Pendukung Perkantoran (PNBP/BLU Vokasi)</td><td>[4467.RAA.002.051] Pengadaan Peralatan Pendukung Perkantoran - pnbp</td></tr><tr><td>[4467.RAA.002.053] Pengadaan Meubelair Pendukung Perkantoran - pnbp</td></tr><tr><td>[4467.RBJ] Prasarana Bidang Pendidikan Tinggi</td><td>1</td><td>[4467.RBJ.003] Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN)</td><td>[4467.RBJ.003.053] Revitalisasi Prasarana Vokasi SBSN</td></tr></tbody></table>",
+      "normalized_text": "Kegiatan Klasifikasi Rincian Output [KRO] Target Klasifikasi Rincian Output [KRO] Rincian Output [RO] Komponen [4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi [4261.EBA] Layanan Dukungan Manajemen Internal 1 [4261.EBA.994] Layanan Perkantoran [4261.EBA.994.001] Gaji dan Tunjangan [4261.EBA.994.002] Operasional dan Pemeliharaan Kantor [4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi [4466.BEI] Bantuan Lembaga 6 [4466.BEI.001] Dukungan Operasional PTN (BOPTN Vokasi) [4466.BEI.001.004] Dukungan Operasional Penyelenggaraan Pendidikan [4466.BEI.002] Layanan Pembelajaran (BOPTN Vokasi) [4466.BEI.002.004] Dukungan Operasional Penyelenggaraan Pendidikan [4466.BEI.003] Buku Pustaka (BOPTN Vokasi) [4466.BEI.003.004] Dukungan Operasional Penyelenggaraan Pendidikan [4466.BEI.004] Laporan Kegiatan Mahasiswa (BOPTN Vokasi) [4466.BEI.004.004] Dukungan Operasional Penyelenggaraan Pendidikan [4466.BEI.005] Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi) [4466.BEI.005.004] Dukungan Operasional Penyelenggaraan Pendidikan [4466.BEI.006] Sarana dan Prasarana Pembelajaran (BOPTN Vokasi) [4466.BEI.006.004] Dukungan Operasional Penyelenggaraan Pendidikan [4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi [4467.BEI] Bantuan Lembaga 3 [4467.BEI.002] Penelitian (PNBP/BLU Vokasi) [4467.BEI.002.051] Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp [4467.BEI.002.053] Kemitraan dan Kerjasama Penelitian [4467.BEI.002.053] Seleksi dan Penilaian Proposal Penelitian - pnbp [4467.BEI.002.055] Pelaksanaan Penelitian - pnbp [4467.BEI.002.057] Seminar dan Publikasi Penelitian - pnb [4467.BEI.002.059] Monitoring dan Evaluasi Kegiatan Penelitian - pnbp [4467.BEI.002.061] Penerbitan Jurnal - pnbp [4467.BEI.002.063] Kemitraan dan Kerjasama Penelitian [4467.BEI.002.064] Hak Kekayaan Intelektual (HKI) - pnbp [4467.BEI.003] Pengabdian Masyarakat (PNBP/BLU Vokasi) [4467.BEI.003.052] Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat [4467.BEI.003.053] Pelaksanaan Pengabdian kepada Masyarakat - pnbp [4467.BEI.003.056] Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat [4467.BEI.004] Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi) [4467.BEI.004.051] Penyelenggaraan Operasional Perkantoran - pnbp [4467.BEI.004.053] Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp [4467.BEI.004.057] Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp [4467.BEI.004.059] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp [4467.BEI.004.061] Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp [4467.DBA] Pendidikan Tinggi 3519 [4467.DBA.001] Layanan Pendidikan (PNBP/BLU) [4467.DBA.001.051] Penerimaan Mahasiswa Baru - pnbp [4467.DBA.001.053] Proses Belajar Mengajar - pnbp [4467.DBA.001.055] Wisuda dan Yudisium - pnbp [4467.DBA.001.057] Pemberian Beasiswa - pnbp [4467.DBA.001.059] Pembinaan Karir Mahasiswa [4467.DBA.001.066] Kegiatan Kemahasiswaan - pnbp [4467.DBA.001.070] Kerjasama Berbasis Pendidikan - pnbp [4467.DBA.001.072] Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp [4467.DBA.001.074] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp [4467.DBA.001.076] Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp [4467.RAA] Sarana Bidang Pendidikan 3 [4467.RAA.001] Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi) [4467.RAA.001.051] Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp [4467.RAA.002] Sarana Pendukung Perkantoran (PNBP/BLU Vokasi) [4467.RAA.002.051] Pengadaan Peralatan Pendukung Perkantoran - pnbp [4467.RAA.002.053] Pengadaan Meubelair Pendukung Perkantoran - pnbp [4467.RBJ] Prasarana Bidang Pendidikan Tinggi 1 [4467.RBJ.003] Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN) [4467.RBJ.003.053] Revitalisasi Prasarana Vokasi SBSN",
+      "offset_start": 3872,
+      "offset_end": 7776,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Klasifikasi Rincian Output [KRO]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Target Klasifikasi Rincian Output [KRO]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rincian Output [RO]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4261.EBA] Layanan Dukungan Manajemen Internal",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4261.EBA.994] Layanan Perkantoran",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4261.EBA.994.001] Gaji dan Tunjangan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4261.EBA.994.002] Operasional dan Pemeliharaan Kantor",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI] Bantuan Lembaga",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.001] Dukungan Operasional PTN (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.001.004] Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.BEI.002] Layanan Pembelajaran (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.002.004] Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.BEI.003] Buku Pustaka (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.003.004] Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.BEI.004] Laporan Kegiatan Mahasiswa (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.004.004] Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.BEI.005] Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.005.004] Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4466.BEI.006] Sarana dan Prasarana Pembelajaran (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4466.BEI.006.004] Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi",
+              "rowspan": 31,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.BEI] Bantuan Lembaga",
+              "rowspan": 17,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 17,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.BEI.002] Penelitian (PNBP/BLU Vokasi)",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.BEI.002.051] Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.053] Kemitraan dan Kerjasama Penelitian",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.053] Seleksi dan Penilaian Proposal Penelitian - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.055] Pelaksanaan Penelitian - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.057] Seminar dan Publikasi Penelitian - pnb",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.059] Monitoring dan Evaluasi Kegiatan Penelitian - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.061] Penerbitan Jurnal - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.063] Kemitraan dan Kerjasama Penelitian",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.002.064] Hak Kekayaan Intelektual (HKI) - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.003] Pengabdian Masyarakat (PNBP/BLU Vokasi)",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.BEI.003.052] Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.003.053] Pelaksanaan Pengabdian kepada Masyarakat - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.003.056] Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.004] Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi)",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.BEI.004.051] Penyelenggaraan Operasional Perkantoran - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.004.053] Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.004.057] Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.004.059] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.BEI.004.061] Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA] Pendidikan Tinggi",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3519",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.DBA.001] Layanan Pendidikan (PNBP/BLU)",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.DBA.001.051] Penerimaan Mahasiswa Baru - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.053] Proses Belajar Mengajar - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.055] Wisuda dan Yudisium - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.057] Pemberian Beasiswa - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.059] Pembinaan Karir Mahasiswa",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.066] Kegiatan Kemahasiswaan - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.070] Kerjasama Berbasis Pendidikan - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.072] Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.074] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.DBA.001.076] Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.RAA] Sarana Bidang Pendidikan",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.RAA.001] Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.RAA.001.051] Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.RAA.002] Sarana Pendukung Perkantoran (PNBP/BLU Vokasi)",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.RAA.002.051] Pengadaan Peralatan Pendukung Perkantoran - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.RAA.002.053] Pengadaan Meubelair Pendukung Perkantoran - pnbp",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[4467.RBJ] Prasarana Bidang Pendidikan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.RBJ.003] Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[4467.RBJ.003.053] Revitalisasi Prasarana Vokasi SBSN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Kegiatan</td><td>Klasifikasi Rincian Output [KRO]</td><td>Target Klasifikasi Rincian Output [KRO]</td><td>Rincian Output [RO]</td><td>Komponen</td></tr><tr><td rowspan=\"2\">[4261] Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi</td><td rowspan=\"2\">[4261.EBA] Layanan Dukungan Manajemen Internal</td><td rowspan=\"2\">1</td><td rowspan=\"2\">[4261.EBA.994] Layanan Perkantoran</td><td>[4261.EBA.994.001] Gaji dan Tunjangan</td></tr><tr><td>[4261.EBA.994.002] Operasional dan Pemeliharaan Kantor</td></tr><tr><td rowspan=\"6\">[4466] Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td rowspan=\"6\">[4466.BEI] Bantuan Lembaga</td><td rowspan=\"6\">6</td><td>[4466.BEI.001] Dukungan Operasional PTN (BOPTN Vokasi)</td><td>[4466.BEI.001.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.002] Layanan Pembelajaran (BOPTN Vokasi)</td><td>[4466.BEI.002.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.003] Buku Pustaka (BOPTN Vokasi)</td><td>[4466.BEI.003.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.004] Laporan Kegiatan Mahasiswa (BOPTN Vokasi)</td><td>[4466.BEI.004.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.005] Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi)</td><td>[4466.BEI.005.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td>[4466.BEI.006] Sarana dan Prasarana Pembelajaran (BOPTN Vokasi)</td><td>[4466.BEI.006.004] Dukungan Operasional Penyelenggaraan Pendidikan</td></tr><tr><td rowspan=\"31\">[4467] Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td rowspan=\"17\">[4467.BEI] Bantuan Lembaga</td><td rowspan=\"17\">3</td><td rowspan=\"9\">[4467.BEI.002] Penelitian (PNBP/BLU Vokasi)</td><td>[4467.BEI.002.051] Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.053] Kemitraan dan Kerjasama Penelitian</td></tr><tr><td>[4467.BEI.002.053] Seleksi dan Penilaian Proposal Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.055] Pelaksanaan Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.057] Seminar dan Publikasi Penelitian - pnb</td></tr><tr><td>[4467.BEI.002.059] Monitoring dan Evaluasi Kegiatan Penelitian - pnbp</td></tr><tr><td>[4467.BEI.002.061] Penerbitan Jurnal - pnbp</td></tr><tr><td>[4467.BEI.002.063] Kemitraan dan Kerjasama Penelitian</td></tr><tr><td>[4467.BEI.002.064] Hak Kekayaan Intelektual (HKI) - pnbp</td></tr><tr><td rowspan=\"3\">[4467.BEI.003] Pengabdian Masyarakat (PNBP/BLU Vokasi)</td><td>[4467.BEI.003.052] Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat</td></tr><tr><td>[4467.BEI.003.053] Pelaksanaan Pengabdian kepada Masyarakat - pnbp</td></tr><tr><td>[4467.BEI.003.056] Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat</td></tr><tr><td rowspan=\"5\">[4467.BEI.004] Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi)</td><td>[4467.BEI.004.051] Penyelenggaraan Operasional Perkantoran - pnbp</td></tr><tr><td>[4467.BEI.004.053] Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp</td></tr><tr><td>[4467.BEI.004.057] Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp</td></tr><tr><td>[4467.BEI.004.059] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp</td></tr><tr><td>[4467.BEI.004.061] Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp</td></tr><tr><td rowspan=\"10\">[4467.DBA] Pendidikan Tinggi</td><td rowspan=\"10\">3519</td><td rowspan=\"10\">[4467.DBA.001] Layanan Pendidikan (PNBP/BLU)</td><td>[4467.DBA.001.051] Penerimaan Mahasiswa Baru - pnbp</td></tr><tr><td>[4467.DBA.001.053] Proses Belajar Mengajar - pnbp</td></tr><tr><td>[4467.DBA.001.055] Wisuda dan Yudisium - pnbp</td></tr><tr><td>[4467.DBA.001.057] Pemberian Beasiswa - pnbp</td></tr><tr><td>[4467.DBA.001.059] Pembinaan Karir Mahasiswa</td></tr><tr><td>[4467.DBA.001.066] Kegiatan Kemahasiswaan - pnbp</td></tr><tr><td>[4467.DBA.001.070] Kerjasama Berbasis Pendidikan - pnbp</td></tr><tr><td>[4467.DBA.001.072] Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp</td></tr><tr><td>[4467.DBA.001.074] Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp</td></tr><tr><td>[4467.DBA.001.076] Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp</td></tr><tr><td rowspan=\"3\">[4467.RAA] Sarana Bidang Pendidikan</td><td rowspan=\"3\">3</td><td>[4467.RAA.001] Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi)</td><td>[4467.RAA.001.051] Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp</td></tr><tr><td rowspan=\"2\">[4467.RAA.002] Sarana Pendukung Perkantoran (PNBP/BLU Vokasi)</td><td>[4467.RAA.002.051] Pengadaan Peralatan Pendukung Perkantoran - pnbp</td></tr><tr><td>[4467.RAA.002.053] Pengadaan Meubelair Pendukung Perkantoran - pnbp</td></tr><tr><td>[4467.RBJ] Prasarana Bidang Pendidikan Tinggi</td><td>1</td><td>[4467.RBJ.003] Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN)</td><td>[4467.RBJ.003.053] Revitalisasi Prasarana Vokasi SBSN</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "53c90117696fc831f4323e10c37fd7cae5036d144d58c86eca0d6cbdc637415a"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3199acdb56d66580641aa07ba44206d6d6be7d7171d54b40a003b3ba116f0c9c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.602,
+        0.037,
+        0.725,
+        0.049
+      ],
+      "raw_text": "Surabaya, 23 Juli 2021",
+      "normalized_text": "Surabaya, 23 Juli 2021",
+      "offset_start": 7777,
+      "offset_end": 7799,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "af47c4a5275069f17be99af6ab4ac1af5eec57eec289f024ef0332ac56b87e15",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.519,
+        0.067,
+        0.808,
+        0.079
+      ],
+      "raw_text": "**Direktur Politeknik Elektronika Negeri Surabaya**",
+      "normalized_text": "**Direktur Politeknik Elektronika Negeri Surabaya**",
+      "offset_start": 7800,
+      "offset_end": 7851,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5ab472778b9131d2f31a7209eff807932981dd942f0e9b8c83cb2fd18bb4273",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.593,
+        0.081,
+        0.763,
+        0.165
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 7852,
+      "offset_end": 7852,
+      "table": null,
+      "asset_refs": [
+        "ddc2138229530b647dd9ecb52c55df7884cd7d42f8754b1a48eacaa6976b0839"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "46e5fdf539152a547d76e0bbb84458f9dccb69202437c9ea306ad1d94847b9d1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Rencana Kinerja Tahunan Tahun 2022"
+      ],
+      "bbox": [
+        0.566,
+        0.167,
+        0.761,
+        0.179
+      ],
+      "raw_text": "**Aliridho Barakbah, S.Kom., P.hD**",
+      "normalized_text": "**Aliridho Barakbah, S.Kom., P.hD**",
+      "offset_start": 7853,
+      "offset_end": 7888,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

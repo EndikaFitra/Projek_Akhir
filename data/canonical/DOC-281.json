@@ -1,0 +1,793 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-281",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/jadwal-kegiatan-persiapan-wisuda-ke-23-calon-wisudawan.zip",
+  "source_sha256": "531bd85a14de0beddea48a07f851f2120fc71f9dfcf69ac9969a8fe21b21106d",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "a37935eeea97cd5642128873fd872d981ad3ab6783b1e662b2e3223616ea9983",
+      "member": "images/page_0_image_28.jpg",
+      "size": 37540,
+      "sha256": "d7029269852c3ef68b91db92f8cff0df288d2101beb132366de72dc6e3b1e8e4"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "f5cd539147fce7835f35f805d53bfcf60fdfbe53d66694dd1ff5b9e573c20cac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.06,
+        0.029,
+        0.209,
+        0.135
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "719a2d31543482381979c1392823d1914de42c8f01b7cde8d0021973b44c0ef6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.299,
+        0.024,
+        0.874,
+        0.141
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dcf57a7f22b5d9800ae92a2f86dc1c04f9b7383ca5f835d1f6b4a1c33b911ec2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.801,
+        0.186,
+        0.91,
+        0.202
+      ],
+      "raw_text": "16 Juli 2024",
+      "normalized_text": "16 Juli 2024",
+      "offset_start": 253,
+      "offset_end": 265,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c03332af31d558f86cb81af3ac83d2bcaafe1c5f188b31080248e2ca39e5d275",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.105,
+        0.216,
+        0.486,
+        0.232
+      ],
+      "raw_text": "Nomor : 848/PL14/WA.00.00/VII/2024",
+      "normalized_text": "Nomor : 848/PL14/WA.00.00/VII/2024",
+      "offset_start": 266,
+      "offset_end": 300,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64b0317ad0e017452e3c71ddcb0349302c8d65bb45c46950154001242a2484f7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.106,
+        0.232,
+        0.616,
+        0.248
+      ],
+      "raw_text": "Perihal : Jadwal Kegiatan Persiapan Wisuda PENS Ke 23",
+      "normalized_text": "Perihal : Jadwal Kegiatan Persiapan Wisuda PENS Ke 23",
+      "offset_start": 301,
+      "offset_end": 354,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f16be4836bea0f16e18829f2b020ad9b1a78a1b9879247104ce3d5cb76a3ac4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.105,
+        0.261,
+        0.431,
+        0.308
+      ],
+      "raw_text": "Yth.\nCalon Wisudawan\nPoliteknik Elektronika Negeri Surabaya",
+      "normalized_text": "Yth. Calon Wisudawan Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 355,
+      "offset_end": 414,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0f9e5753c9278431f40080bdee530d3c398fc8cabc14e6eec61cd670c1ddbc1c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.104,
+        0.321,
+        0.898,
+        0.368
+      ],
+      "raw_text": "Sehubungan dengan pelaksanaan Wisuda PENS ke 23, tanggal 05 Oktober 2024 di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini disampaikan jadwal kegiatan persiapan dan biaya IKA PENS, sebagai berikut:",
+      "normalized_text": "Sehubungan dengan pelaksanaan Wisuda PENS ke 23, tanggal 05 Oktober 2024 di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini disampaikan jadwal kegiatan persiapan dan biaya IKA PENS, sebagai berikut:",
+      "offset_start": 415,
+      "offset_end": 628,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f7b4f7e740cfb790e30c17108c3276e7a6680d9a4f077d43da76c81abd507f7c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.105,
+        0.38,
+        0.659,
+        0.396
+      ],
+      "raw_text": "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+      "normalized_text": "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+      "offset_start": 629,
+      "offset_end": 676,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c60679ad597e6ea2d9adc0d6d418813f6092c32cf8a25b439fdcbf43364245f1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 1 :"
+      ],
+      "bbox": [
+        0.142,
+        0.396,
+        0.276,
+        0.41
+      ],
+      "raw_text": "\\- Yudisium 1 :",
+      "normalized_text": "\\- Yudisium 1 :",
+      "offset_start": 677,
+      "offset_end": 692,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d8495bcfcbcfc9ddbcb401d0400a38342402a37297a889a9752fbbc7e728068",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 1 :"
+      ],
+      "bbox": [
+        0.164,
+        0.411,
+        0.39,
+        0.426
+      ],
+      "raw_text": "Hari : Selasa dan Rabu",
+      "normalized_text": "Hari : Selasa dan Rabu",
+      "offset_start": 693,
+      "offset_end": 715,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9134911d3ee20ea7deff6e21fe0814e0184dc661ed917a5cffab7f6a1da35261",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 1 :"
+      ],
+      "bbox": [
+        0.165,
+        0.426,
+        0.412,
+        0.442
+      ],
+      "raw_text": "Tanggal : 23 dan 24 Juli 2024",
+      "normalized_text": "Tanggal : 23 dan 24 Juli 2024",
+      "offset_start": 716,
+      "offset_end": 745,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "181ec018934fcf291ad79b3544ea072095503a36c4d736ec288091dca57b2cff",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 1 :"
+      ],
+      "bbox": [
+        0.165,
+        0.442,
+        0.385,
+        0.456
+      ],
+      "raw_text": "Jam : 09.00 s.d. 15.00",
+      "normalized_text": "Jam : 09.00 s.d. 15.00",
+      "offset_start": 746,
+      "offset_end": 768,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6aeaeb436ed8228cdf936ef068ab0b27221d5cf44d106d4c6dfd3f04ae7e6ac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 1 :"
+      ],
+      "bbox": [
+        0.165,
+        0.456,
+        0.512,
+        0.472
+      ],
+      "raw_text": "Tempat : Ruang BAK Gedung D3 Lantai 1",
+      "normalized_text": "Tempat : Ruang BAK Gedung D3 Lantai 1",
+      "offset_start": 769,
+      "offset_end": 806,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1ab1ea15a259ee330b0281d584bd00695b43edaa4c368db50e8461253d16323e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 2 :"
+      ],
+      "bbox": [
+        0.142,
+        0.475,
+        0.274,
+        0.49
+      ],
+      "raw_text": "\\- Yudisium 2 :",
+      "normalized_text": "\\- Yudisium 2 :",
+      "offset_start": 807,
+      "offset_end": 822,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d1243d2ddef298decd79361c1e0375646a409760af4ab4f62b5e7a6541b9153b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 2 :"
+      ],
+      "bbox": [
+        0.164,
+        0.49,
+        0.389,
+        0.505
+      ],
+      "raw_text": "Hari : Selasa dan Rabu",
+      "normalized_text": "Hari : Selasa dan Rabu",
+      "offset_start": 823,
+      "offset_end": 845,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7ccc5edb11df4197203175c9118434fea9fe2ac8cf5aa35340ea6894c85c363d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 2 :"
+      ],
+      "bbox": [
+        0.164,
+        0.506,
+        0.445,
+        0.521
+      ],
+      "raw_text": "Tanggal : 27 dan 28 Agustus 2024",
+      "normalized_text": "Tanggal : 27 dan 28 Agustus 2024",
+      "offset_start": 846,
+      "offset_end": 878,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2ddd0467e9527de823b21689b7a16cf77c5af983e997eebb2c491e1f1e3fc01c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 2 :"
+      ],
+      "bbox": [
+        0.165,
+        0.522,
+        0.384,
+        0.536
+      ],
+      "raw_text": "Jam : 09.00 s.d. 15.00",
+      "normalized_text": "Jam : 09.00 s.d. 15.00",
+      "offset_start": 879,
+      "offset_end": 901,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "820723e2bfc388699c57b03467e9440ce817dcba2b9583d746f71d559478b916",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "\\- Yudisium 2 :"
+      ],
+      "bbox": [
+        0.164,
+        0.537,
+        0.512,
+        0.553
+      ],
+      "raw_text": "Tempat : Ruang BAK Gedung D3 Lantai 1",
+      "normalized_text": "Tempat : Ruang BAK Gedung D3 Lantai 1",
+      "offset_start": 902,
+      "offset_end": 939,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9d4b4cea570c8f6733cdde4a36dba70776d1faa13941ce327cb00c957cb9a323",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.105,
+        0.558,
+        0.69,
+        0.573
+      ],
+      "raw_text": "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP",
+      "normalized_text": "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP",
+      "offset_start": 940,
+      "offset_end": 989,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f8a65c5d3bf26e8c01881c8b60b60943bda0c5dabc9c498aa79c5012f564533",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.141,
+        0.573,
+        0.897,
+        0.602
+      ],
+      "raw_text": "1. Pelaksanaan pengecekan draf ijazah/transkrip sesuai jadwal yang sudah di tentukan dan pihak BAK tidak akan melayani di luar jadwal tersebut",
+      "normalized_text": "1. Pelaksanaan pengecekan draf ijazah/transkrip sesuai jadwal yang sudah di tentukan dan pihak BAK tidak akan melayani di luar jadwal tersebut",
+      "offset_start": 990,
+      "offset_end": 1132,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c936af6789706b84b15255698d917950ed49e90f059dc8e9698f054f50695d76",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.14,
+        0.602,
+        0.897,
+        0.634
+      ],
+      "raw_text": "2. Calon Wisudawan tetap mematuhi dan menerapkan protokol kesehatan yang diberlakukan di lingkungan Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "2. Calon Wisudawan tetap mematuhi dan menerapkan protokol kesehatan yang diberlakukan di lingkungan Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 1133,
+      "offset_end": 1271,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c45c99a315c716d624499f6f14c7137c5d1272d6b4de134b7ec17ae55e4dae1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)"
+      ],
+      "bbox": [
+        0.105,
+        0.64,
+        0.558,
+        0.655
+      ],
+      "raw_text": "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)",
+      "normalized_text": "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)",
+      "offset_start": 1272,
+      "offset_end": 1310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "df0764ae7b9f7d4f9d514443d821e2b181871675b731864feccb291465dc0b60",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)"
+      ],
+      "bbox": [
+        0.141,
+        0.655,
+        0.349,
+        0.67
+      ],
+      "raw_text": "“JADWAL MENYUSUL”",
+      "normalized_text": "“JADWAL MENYUSUL”",
+      "offset_start": 1311,
+      "offset_end": 1328,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "07d419f8b93f9ff21e762e7a4240855ce7577ca3d9e6ce7427addf8913396d74",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.105,
+        0.675,
+        0.373,
+        0.69
+      ],
+      "raw_text": "D. PEMBAYARAN İKA PENS",
+      "normalized_text": "D. PEMBAYARAN İKA PENS",
+      "offset_start": 1329,
+      "offset_end": 1351,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca3f4cb654f9c3870c11c9887dc5221efe88659c17332b7bd2fd90f86de8c964",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.136,
+        0.69,
+        0.898,
+        0.737
+      ],
+      "raw_text": "Pembayaran IKA PENS sebesar Rp. 100.000,- (Seratus Ribu Rupiah) dan disetorkan ke Rekening IKA PENS Bank Mandiri No. Rek. 142-001-161-9-698. Pembayaran dilaksanakan pada tanggal 22 Juli s.d. 28 Agustus 2024.",
+      "normalized_text": "Pembayaran IKA PENS sebesar Rp. 100.000,- (Seratus Ribu Rupiah) dan disetorkan ke Rekening IKA PENS Bank Mandiri No. Rek. 142-001-161-9-698. Pembayaran dilaksanakan pada tanggal 22 Juli s.d. 28 Agustus 2024.",
+      "offset_start": 1352,
+      "offset_end": 1559,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f82d72f69771c2afd85bba20731a0b3beaf64423891cba1c9f3744939514a34",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.103,
+        0.751,
+        0.692,
+        0.768
+      ],
+      "raw_text": "Demikian pemberitahuan kami. Atas perhatian dan kerjasamanya terima kasih.",
+      "normalized_text": "Demikian pemberitahuan kami. Atas perhatian dan kerjasamanya terima kasih.",
+      "offset_start": 1560,
+      "offset_end": 1634,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5a09afcf19f3c39ecd9dfe0ee208c80fbe1e732b2536b70bc46a6f9ef5ad69e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.558,
+        0.781,
+        0.855,
+        0.797
+      ],
+      "raw_text": "Wakil Dicatur Bidang Akademik,",
+      "normalized_text": "Wakil Dicatur Bidang Akademik,",
+      "offset_start": 1635,
+      "offset_end": 1665,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4258fdb56f2e57a0b996d2fceff56bc1930030053f8b8f354257bfc3dcca98c0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.528,
+        0.816,
+        0.807,
+        0.842
+      ],
+      "raw_text": "KEMEN POLYMA BIOLOGY",
+      "normalized_text": "KEMEN POLYMA BIOLOGY",
+      "offset_start": 1666,
+      "offset_end": 1686,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5495e155a5bc03c33d5eb87ae39100f1790836627394f2e3c5c5732101796189",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.528,
+        0.763,
+        0.707,
+        0.885
+      ],
+      "raw_text": "POLMANEORSURABAYA\nC\n2\nT\n司\nNIP.",
+      "normalized_text": "POLMANEORSURABAYA C 2 T 司 NIP.",
+      "offset_start": 1687,
+      "offset_end": 1717,
+      "table": null,
+      "asset_refs": [
+        "a37935eeea97cd5642128873fd872d981ad3ab6783b1e662b2e3223616ea9983"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d76610f9badfcccf56b03e23d20ad7dd46e455efca5b73c499b974d2018d4543",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.567,
+        0.841,
+        0.88,
+        0.858
+      ],
+      "raw_text": "PARS, Tambang Sumantri, S.T., M.Sc.",
+      "normalized_text": "PARS, Tambang Sumantri, S.T., M.Sc.",
+      "offset_start": 1718,
+      "offset_end": 1753,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe84007b91d0f9f166e0a5b332ec39435929105f34b10b1902a09a68ea5aef0b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.591,
+        0.857,
+        0.805,
+        0.873
+      ],
+      "raw_text": "NIP. 197812102003121002",
+      "normalized_text": "NIP. 197812102003121002",
+      "offset_start": 1754,
+      "offset_end": 1777,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c78797a97f1ad2fe5d1aa1d6beb6cb11e2f7da1de59485fe65066d2e5b4e992",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.037,
+        0.95,
+        0.238,
+        0.969
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 1778,
+      "offset_end": 1798,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f8b26c0c0f0db4200ccd634e61c0d3c4e46be85aa48a6101b67db491a6f29cc6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [
+        "A. PÉNGECEKAN BIÓDATA DRAF IJAZAH DAN TRANSKRIP",
+        "D. PEMBAYARAN İKA PENS"
+      ],
+      "bbox": [
+        0.985,
+        0.982,
+        0.994,
+        0.995
+      ],
+      "raw_text": "|",
+      "normalized_text": "|",
+      "offset_start": 1799,
+      "offset_end": 1800,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

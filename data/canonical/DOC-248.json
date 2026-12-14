@@ -1,0 +1,1566 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-248",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/pendirian_izin_programstudi/sk-pendirian-s3.zip",
+  "source_sha256": "6aa55d96bd1ca63177901b94cbd460909cf4b1e9d1168678b1f3926c0219057e",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "8efb7fe13d77f6fe40c1113f06a2b0fd8fc6f6250f1bab7c5a0cdda1c5c5784b",
+      "member": "images/page_0_image_19.jpg",
+      "size": 98137,
+      "sha256": "8434a1a055b12b9e1d54abb97e3d8a9e606c3bc06c2ab03a4b43b0db18740f09"
+    },
+    {
+      "id": "60527b287ad7f19dc0edcc5f0738793018ea5a76868033db110b995621bfb9b0",
+      "member": "images/page_3_image_15.jpg",
+      "size": 86828,
+      "sha256": "5a1e87f93b789d030add21f8237ae251d4ca61f113836ae3cd1fbff667f7b47a"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "c910d67e135313843f856d726c5619d6554583ad1c163d61ff243c2b22014c7d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.119,
+        0.038,
+        0.286,
+        0.139
+      ],
+      "raw_text": "TUT WURI HANDAYANI",
+      "normalized_text": "TUT WURI HANDAYANI",
+      "offset_start": 0,
+      "offset_end": 18,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0dd18c2e629654d17a36e25fdf9262707a6a1e81f260cfb17f758c9de27a0847",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.328,
+        0.036,
+        0.868,
+        0.072
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI",
+      "offset_start": 19,
+      "offset_end": 75,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8daa7de8f7de3ba7e8cd6a17a0813d6e7abce8b344d9da7c79566ce3179bf7e0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.341,
+        0.085,
+        0.859,
+        0.143
+      ],
+      "raw_text": "DIREKTORAT JENDERAL PENDIDIKAN VOKASI\nJalan Jenderal Sudirman, Senayan, Jakarta 10270\nTelepon (021) 5725061, Faksimile (021) 5725484\nLaman www.vokasi.kemdikbud.go.id",
+      "normalized_text": "DIREKTORAT JENDERAL PENDIDIKAN VOKASI Jalan Jenderal Sudirman, Senayan, Jakarta 10270 Telepon (021) 5725061, Faksimile (021) 5725484 Laman www.vokasi.kemdikbud.go.id",
+      "offset_start": 76,
+      "offset_end": 241,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8bf2510655ba12ae05b95607681273031641e7a57b4039882deddcd855c98172",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.092,
+        0.155,
+        0.442,
+        0.169
+      ],
+      "raw_text": "Nomor : Manual.1581/D1/HK/03.00/2024",
+      "normalized_text": "Nomor : Manual.1581/D1/HK/03.00/2024",
+      "offset_start": 242,
+      "offset_end": 278,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c39770ec65bc617bd12c186fea6ebdb3376e5df971cd594c678d4341fa48289b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.789,
+        0.153,
+        0.888,
+        0.167
+      ],
+      "raw_text": "24 Juli 2024",
+      "normalized_text": "24 Juli 2024",
+      "offset_start": 279,
+      "offset_end": 291,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ef27a721ffc474ef9eeddb5548382d12b6cc1c7bdb054673d70761c5153f87d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.093,
+        0.17,
+        0.278,
+        0.183
+      ],
+      "raw_text": "Lampiran : Satu berkas",
+      "normalized_text": "Lampiran : Satu berkas",
+      "offset_start": 292,
+      "offset_end": 314,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "928cb78dd40ab89384eafcd821ac1affa65a89f6f4f62677cc94166396fdb133",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.093,
+        0.183,
+        0.594,
+        0.213
+      ],
+      "raw_text": "Hal : Salinan Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 199/D/O/2024",
+      "normalized_text": "Hal : Salinan Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 199/D/O/2024",
+      "offset_start": 315,
+      "offset_end": 410,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b28fea139841201a34675c9309b4f2c52bacf750268ed32a4e1bb5147777ab51",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.095,
+        0.239,
+        0.133,
+        0.252
+      ],
+      "raw_text": "Yth.",
+      "normalized_text": "Yth.",
+      "offset_start": 411,
+      "offset_end": 415,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a7894ffa33b82da1b3fa7f376d0d43fb0cccf5d75d955bcf352c6037f4fec74",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.095,
+        0.252,
+        0.428,
+        0.266
+      ],
+      "raw_text": "1. Sekretaris Jenderal, Kemendikbudristek",
+      "normalized_text": "1. Sekretaris Jenderal, Kemendikbudristek",
+      "offset_start": 416,
+      "offset_end": 457,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "162292adad1d32b9f52ae7735235f9c4133f8b7fef005f6c68034b3e115c8a39",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.094,
+        0.266,
+        0.728,
+        0.28
+      ],
+      "raw_text": "2. Direktur Jenderal Pendidikan Tinggi, Riset, dan Teknologi, Kemendikbudristek",
+      "normalized_text": "2. Direktur Jenderal Pendidikan Tinggi, Riset, dan Teknologi, Kemendikbudristek",
+      "offset_start": 458,
+      "offset_end": 537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d5d056e12de8b9f02e5c8d9764234cb81dcc92e795ec44bf892acb79a02e1a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.095,
+        0.28,
+        0.797,
+        0.295
+      ],
+      "raw_text": "3. Direktur Kelembagaan dan Sumber Daya Pendidikan Tinggi Vokasi, Kemendikbudristek",
+      "normalized_text": "3. Direktur Kelembagaan dan Sumber Daya Pendidikan Tinggi Vokasi, Kemendikbudristek",
+      "offset_start": 538,
+      "offset_end": 621,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cee9832cc4d9bb014ac30881f629d67bb7a75d05a31e67714e5e1e0225634cc2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.095,
+        0.295,
+        0.568,
+        0.309
+      ],
+      "raw_text": "4. Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII",
+      "normalized_text": "4. Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII",
+      "offset_start": 622,
+      "offset_end": 677,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4d6763633a78f92c06c623ea0d2871335f559efd4cbc4ccdeefc914302771a30",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.095,
+        0.31,
+        0.498,
+        0.324
+      ],
+      "raw_text": "5. Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "5. Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 678,
+      "offset_end": 728,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "346e15bf71ef10170e66bddf22bc651c6ca9b23e6616bf32fdd76b1ec4e67897",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.095,
+        0.349,
+        0.889,
+        0.407
+      ],
+      "raw_text": "Berkenaan dengan telah diterbitkannya Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 199/D/O/2024 tentang Izin Pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya, dengan hormat kami sampaikan salinan keputusan menteri tersebut untuk digunakan sebagaimana mestinya.",
+      "normalized_text": "Berkenaan dengan telah diterbitkannya Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 199/D/O/2024 tentang Izin Pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya, dengan hormat kami sampaikan salinan keputusan menteri tersebut untuk digunakan sebagaimana mestinya.",
+      "offset_start": 729,
+      "offset_end": 1091,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9baf0ec35017dc7b12eff51769ac20a3a88e93fbbd02af9e13ef723e586a852",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.097,
+        0.418,
+        0.543,
+        0.434
+      ],
+      "raw_text": "Atas perhatian Bapak dan lbu, kami ucapkan terima kasih.",
+      "normalized_text": "Atas perhatian Bapak dan lbu, kami ucapkan terima kasih.",
+      "offset_start": 1092,
+      "offset_end": 1148,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bdcda5135d83a91f97037ed2fbb02a65767d36820f368c5040c670f682feceba",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.1,
+        0.539,
+        0.188,
+        0.552
+      ],
+      "raw_text": "Tembusan:",
+      "normalized_text": "Tembusan:",
+      "offset_start": 1149,
+      "offset_end": 1158,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff8de295379537b73ad7f635fffb93aa3f3b70727e8ea8b241f39bbcb6ceb801",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.099,
+        0.553,
+        0.384,
+        0.568
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 1159,
+      "offset_end": 1194,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4acb0e604b7a6db73cb471761c712aa70e5b83a4ca4b3f21478ef522380a5f70",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.624,
+        0.458,
+        0.72,
+        0.471
+      ],
+      "raw_text": "Sekretaris,",
+      "normalized_text": "Sekretaris,",
+      "offset_start": 1195,
+      "offset_end": 1206,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f14bd12dbffc3a0a0ad2b8e82638f60fa2a500f6ebe4ef97ec7d3da1db6bf21",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.6,
+        0.473,
+        0.661,
+        0.487
+      ],
+      "raw_text": "KEBUDA",
+      "normalized_text": "KEBUDA",
+      "offset_start": 1207,
+      "offset_end": 1213,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d84827bdd7884d7b674fe5e8e5ff8cebac7db99ced305dfa86402e49ddc370f1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.52,
+        0.456,
+        0.816,
+        0.592
+      ],
+      "raw_text": "7\n7\nieres191222003\nRENDIDIKAIA\nadi\nOO",
+      "normalized_text": "7 7 ieres191222003 RENDIDIKAIA adi OO",
+      "offset_start": 1214,
+      "offset_end": 1251,
+      "table": null,
+      "asset_refs": [
+        "8efb7fe13d77f6fe40c1113f06a2b0fd8fc6f6250f1bab7c5a0cdda1c5c5784b"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b76113945c29196f51a97af1d20d8063347925dae2ef9397b81947bc91f1726d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.564,
+        0.517,
+        0.721,
+        0.532
+      ],
+      "raw_text": "DIREKTORAT Sarvadi",
+      "normalized_text": "DIREKTORAT Sarvadi",
+      "offset_start": 1252,
+      "offset_end": 1270,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1dc64c8942896c9f0100eee3c8d539ef8458d6f559200ff9c3eec44809450aef",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.635,
+        0.534,
+        0.848,
+        0.549
+      ],
+      "raw_text": "NIP 197711222003121002",
+      "normalized_text": "NIP 197711222003121002",
+      "offset_start": 1271,
+      "offset_end": 1293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7159330be6e2f2472c77c36c2ba2ebf3a6d4c7afd9122589b917e6deac1a839",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.114,
+        0.068,
+        0.206,
+        0.083
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 1294,
+      "offset_end": 1301,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08da63294f7ad22d61158d1bfee23f91454feee5141369c924925080784cf317",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.757,
+        0.039,
+        0.9,
+        0.127
+      ],
+      "raw_text": "TUT HUR XANDAYANI",
+      "normalized_text": "TUT HUR XANDAYANI",
+      "offset_start": 1302,
+      "offset_end": 1319,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2e866d60c310f95f0bf03d08d5d268056f41cdc3c57bc2e7d72b562e3483e059",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024"
+      ],
+      "bbox": [
+        0.117,
+        0.205,
+        0.887,
+        0.249
+      ],
+      "raw_text": "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+      "normalized_text": "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+      "offset_start": 1320,
+      "offset_end": 1420,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "47ce431248249ff49dbf47848cf6e6225b1719e18781c96d8885c0d19e414e11",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "IZIN PEMBUKAAN PROGRAM STUDI SISTEM SIBER-FISIK PROGRAM DOKTOR TERAPAN PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KOTA SURABAYA"
+      ],
+      "bbox": [
+        0.122,
+        0.261,
+        0.883,
+        0.306
+      ],
+      "raw_text": "IZIN PEMBUKAAN PROGRAM STUDI SISTEM SIBER-FISIK PROGRAM DOKTOR TERAPAN PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KOTA SURABAYA",
+      "normalized_text": "IZIN PEMBUKAAN PROGRAM STUDI SISTEM SIBER-FISIK PROGRAM DOKTOR TERAPAN PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KOTA SURABAYA",
+      "offset_start": 1421,
+      "offset_end": 1552,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d69edf07a00f8c476de69455448fd0993b9aa0aa905dbc8dd5125d2c2ecd352c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.181,
+        0.317,
+        0.825,
+        0.348
+      ],
+      "raw_text": "MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA,",
+      "normalized_text": "MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA,",
+      "offset_start": 1553,
+      "offset_end": 1625,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a94af735b2ff3ca1f35c7bab9c986c4e1638bee2502effb6dd5ff2ae36f3f874",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.117,
+        0.375,
+        0.3,
+        0.391
+      ],
+      "raw_text": "Menimbang : a.",
+      "normalized_text": "Menimbang : a.",
+      "offset_start": 1626,
+      "offset_end": 1640,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ea44fc48f076fb0d221883b7bec3db53b659fe534b35c2f812462c025be38b98",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.319,
+        0.374,
+        0.893,
+        0.501
+      ],
+      "raw_text": "bahwa berdasarkan surat permohonan Direktur Politeknik Elektronika Negeri Surabaya Nomor 8928.01/PL14/KR/2023 tanggal 21 November 2023 dan surat Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII Nomor 3351/LL7/DT.03.03/2023 tanggal 21 Desember 2023 perlu memberikan izin pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya;",
+      "normalized_text": "bahwa berdasarkan surat permohonan Direktur Politeknik Elektronika Negeri Surabaya Nomor 8928.01/PL14/KR/2023 tanggal 21 November 2023 dan surat Kepala Lembaga Layanan Pendidikan Tinggi Wilayah VII Nomor 3351/LL7/DT.03.03/2023 tanggal 21 Desember 2023 perlu memberikan izin pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya;",
+      "offset_start": 1641,
+      "offset_end": 2042,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f236fbe1964446dc9abc8ae989b0b067ccfba6921d924d35fa4c16d6b52caae8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.278,
+        0.5,
+        0.895,
+        0.615
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 33 ayat (3) Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, perlu menetapkan Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi tentang Izin Pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya;",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 33 ayat (3) Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, perlu menetapkan Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi tentang Izin Pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya;",
+      "offset_start": 2043,
+      "offset_end": 2444,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ab31607c07499f63574691c9b0c416bd6c6ca2452d9009eea3e412670ba736ef",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.121,
+        0.627,
+        0.227,
+        0.643
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 2445,
+      "offset_end": 2454,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ffc0274c5cf55af22472236d717f9c64e4762501a98cb4c23b533feeb74036ec",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.283,
+        0.625,
+        0.896,
+        0.683
+      ],
+      "raw_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 2455,
+      "offset_end": 2632,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6b95ba6ff0acacfbe4678e2dceb05ed6dfd36167693960f3939ce5915a66e80",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.682,
+        0.896,
+        0.752
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5500);",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5500);",
+      "offset_start": 2633,
+      "offset_end": 2864,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "173d6fc40038dbfcadffaec990ef9b00593d368fe2aff68f84171e1a2f2cbbf8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.282,
+        0.751,
+        0.898,
+        0.808
+      ],
+      "raw_text": "3. Peraturan Presiden Nomor 62 Tahun 2021 tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 156);",
+      "normalized_text": "3. Peraturan Presiden Nomor 62 Tahun 2021 tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 156);",
+      "offset_start": 2865,
+      "offset_end": 3030,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5daf40a147c6f07d7a6bfa61b5c48e74e5b5a4b3731f068b6404c2d044f9ad71",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.283,
+        0.807,
+        0.9,
+        0.853
+      ],
+      "raw_text": "4. Keputusan Presiden Nomor 72/P Tahun 2021 tentang Pembentukan dan Pengubahan Kementerian serta Pengangkatan Beberapa Menteri Negara Kabinet Indonesia",
+      "normalized_text": "4. Keputusan Presiden Nomor 72/P Tahun 2021 tentang Pembentukan dan Pengubahan Kementerian serta Pengangkatan Beberapa Menteri Negara Kabinet Indonesia",
+      "offset_start": 3031,
+      "offset_end": 3182,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ae6c357174cc02063242415723f005b24c97b00497e432376c1d3d910ee457d6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.486,
+        0.033,
+        0.506,
+        0.045
+      ],
+      "raw_text": "2",
+      "normalized_text": "2",
+      "offset_start": 3183,
+      "offset_end": 3184,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f58397a5ca6aa3216a6e960138eb72a22b9c3072f2e9587d69f8aa1bd5b39e8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.126,
+        0.738,
+        0.204,
+        0.752
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 3185,
+      "offset_end": 3190,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9cf64121a4e4db636aef5f7b2460732b5f452de6764c2228b26e039047d22db2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.317,
+        0.066,
+        0.636,
+        0.082
+      ],
+      "raw_text": "Maju Periode Tahun 2019-2024;",
+      "normalized_text": "Maju Periode Tahun 2019-2024;",
+      "offset_start": 3191,
+      "offset_end": 3220,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efbc3966d42252a28939e3671f130c4c59ec4465c666948dc8cdd8c98b0d327b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.27,
+        0.079,
+        0.886,
+        0.137
+      ],
+      "raw_text": "5. Keputusan Presiden Nomor 82/TPA Tahun 2022 tentang Pengangkatan Pejabat Pimpinan Tinggi Madya di Lingkungan Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi;",
+      "normalized_text": "5. Keputusan Presiden Nomor 82/TPA Tahun 2022 tentang Pengangkatan Pejabat Pimpinan Tinggi Madya di Lingkungan Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi;",
+      "offset_start": 3221,
+      "offset_end": 3388,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a18550ca0fd1016829023f359446c91539dc8543843ccf4dc50367490bbc3ee2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.135,
+        0.887,
+        0.206
+      ],
+      "raw_text": "6. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 51);",
+      "normalized_text": "6. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 51);",
+      "offset_start": 3389,
+      "offset_end": 3642,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "88ba5f2aa18d4cc4c2b3a7f834e496888b0dbb50bbef156f701d06ffc3a788bb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.272,
+        0.205,
+        0.89,
+        0.374
+      ],
+      "raw_text": "7. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 28 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Berita Negara Republik Indonesia Tahun 2021 Nomor 963) sebagaimana telah diubah dengan Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 16 Tahun 2024 tentang Perubahan atas Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 28 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Berita Negara Republik Indonesia Tahun 2024 Nomor 198);",
+      "normalized_text": "7. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 28 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Berita Negara Republik Indonesia Tahun 2021 Nomor 963) sebagaimana telah diubah dengan Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 16 Tahun 2024 tentang Perubahan atas Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 28 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Berita Negara Republik Indonesia Tahun 2024 Nomor 198);",
+      "offset_start": 3643,
+      "offset_end": 4244,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca6d2640179cc1c72eb06be916e3ce83f7f741cc4c3d37ba73a27f6b24f4a326",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.277,
+        0.373,
+        0.892,
+        0.43
+      ],
+      "raw_text": "8. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2023 Nomor 638);",
+      "normalized_text": "8. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2023 Nomor 638);",
+      "offset_start": 4245,
+      "offset_end": 4429,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "73e224fa3a6a7093a4ea9c90cf3cd2940c91ab41bd14468be1342401c5d8ec3b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.277,
+        0.429,
+        0.895,
+        0.571
+      ],
+      "raw_text": "9. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 227/P/2021 tentang Pemberian Kuasa kepada Direktur Jenderal Pendidikan Tinggi, Riset, dan Teknologi dan Direktur Jenderal Pendidikan Vokasi Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Untuk dan Atas Nama Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Menandatangani Keputusan Mengenai Pemberian dan Pencabutan Izin di Direktorat Jenderal Pendidikan Tinggi, Riset, dan Teknologi dan Direktorat Jenderal Pendidikan Vokasi;",
+      "normalized_text": "9. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 227/P/2021 tentang Pemberian Kuasa kepada Direktur Jenderal Pendidikan Tinggi, Riset, dan Teknologi dan Direktur Jenderal Pendidikan Vokasi Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Untuk dan Atas Nama Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Menandatangani Keputusan Mengenai Pemberian dan Pencabutan Izin di Direktorat Jenderal Pendidikan Tinggi, Riset, dan Teknologi dan Direktorat Jenderal Pendidikan Vokasi;",
+      "offset_start": 4430,
+      "offset_end": 4941,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ce9491a8809cd631d35843217e857353d0c1340c4ad9a1686c3800053388233e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.427,
+        0.583,
+        0.588,
+        0.596
+      ],
+      "raw_text": "MEMUTUSKAN:",
+      "normalized_text": "MEMUTUSKAN:",
+      "offset_start": 4942,
+      "offset_end": 4953,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a8c575314659f3915aa61b77b6b9ce0f7503aee11f8543562e672c73ce6d648",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "MEMUTUSKAN:"
+      ],
+      "bbox": [
+        0.12,
+        0.596,
+        0.897,
+        0.669
+      ],
+      "raw_text": "Menetapkan : KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI TENTANG IZIN PEMBUKAAN PROGRAM STUDI SISTEM SIBER-FISIK PROGRAM DOKTOR TERAPAN PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KOTA SURABAYA.",
+      "normalized_text": "Menetapkan : KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI TENTANG IZIN PEMBUKAAN PROGRAM STUDI SISTEM SIBER-FISIK PROGRAM DOKTOR TERAPAN PADA POLITEKNIK ELEKTRONIKA NEGERI SURABAYA DI KOTA SURABAYA.",
+      "offset_start": 4954,
+      "offset_end": 5170,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2112b37cd10429c1f3b9533026dfef88639a2f1bcff105f7a08f0707df2630c7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KESATU"
+      ],
+      "bbox": [
+        0.125,
+        0.683,
+        0.211,
+        0.697
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 5171,
+      "offset_end": 5177,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2f58576454b67d1c1c34ec2537ea0eb25ce602a3b364128f6a47bcda8b799f0a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KESATU"
+      ],
+      "bbox": [
+        0.251,
+        0.679,
+        0.9,
+        0.725
+      ],
+      "raw_text": ": Memberikan izin pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya.",
+      "normalized_text": ": Memberikan izin pembukaan Program Studi Sistem Siber-Fisik Program Doktor Terapan pada Politeknik Elektronika Negeri Surabaya di Kota Surabaya.",
+      "offset_start": 5178,
+      "offset_end": 5323,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e47984d55bc7781cfffd91edd6ac831e1df8e606706c146a9fab9c4c1e5f701",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KESATU"
+      ],
+      "bbox": [
+        0.25,
+        0.734,
+        0.898,
+        0.766
+      ],
+      "raw_text": ": Program Studi sebagaimana dimaksud dalam Diktum KESATU dinyatakan memenuhi persyaratan minimum akreditasi.",
+      "normalized_text": ": Program Studi sebagaimana dimaksud dalam Diktum KESATU dinyatakan memenuhi persyaratan minimum akreditasi.",
+      "offset_start": 5324,
+      "offset_end": 5432,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "515079f03942c7b57bb4537b809d7364886a8d5fada39800a771c57d112a21c6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KESATU"
+      ],
+      "bbox": [
+        0.268,
+        0.776,
+        0.904,
+        0.852
+      ],
+      "raw_text": "Politeknik Elektronika Negeri Surabaya di Kota Surabaya sebagaimana dimaksud dalam Diktum KESATU wajib:\na. memenuhi standar nasional pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan; dan\nb. melaporkan hasil penyelenggaraan Program Studi",
+      "normalized_text": "Politeknik Elektronika Negeri Surabaya di Kota Surabaya sebagaimana dimaksud dalam Diktum KESATU wajib: a. memenuhi standar nasional pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan; dan b. melaporkan hasil penyelenggaraan Program Studi",
+      "offset_start": 5433,
+      "offset_end": 5691,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b2819d796f1973d4ea4c439e98ca6fecbe16997c76f8dfd2f24d46ec93a6d11a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KESATU"
+      ],
+      "bbox": [
+        0.49,
+        0.034,
+        0.51,
+        0.046
+      ],
+      "raw_text": "3",
+      "normalized_text": "3",
+      "offset_start": 5692,
+      "offset_end": 5693,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1ab7f4d70c0674da7dff71574a8d77ea890a9de395db00e78dac36e86ccae71",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KESATU"
+      ],
+      "bbox": [
+        0.32,
+        0.067,
+        0.888,
+        0.111
+      ],
+      "raw_text": "sebagaimana dimaksud dalam Diktum KESATU paling lambat 1 (satu) bulan setelah akhir setiap semester kepada Menteri.",
+      "normalized_text": "sebagaimana dimaksud dalam Diktum KESATU paling lambat 1 (satu) bulan setelah akhir setiap semester kepada Menteri.",
+      "offset_start": 5694,
+      "offset_end": 5809,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6eb1509bc1159912fdb4b8b0665e6e7b8a8ede1a58de7d96699dfe7baeac307",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KEEMPAT"
+      ],
+      "bbox": [
+        0.115,
+        0.124,
+        0.218,
+        0.139
+      ],
+      "raw_text": "KEEMPAT",
+      "normalized_text": "KEEMPAT",
+      "offset_start": 5810,
+      "offset_end": 5817,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e44d54a80ee29d14032497fa3f56567ae2096726ccbe2c3161e4d7c2a980a426",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KEEMPAT"
+      ],
+      "bbox": [
+        0.271,
+        0.123,
+        0.889,
+        0.223
+      ],
+      "raw_text": "Direktur Politeknik Elektronika Negeri Surabaya bertanggung jawab untuk menyelenggarakan Program Studi sebagaimana dimaksud dalam Diktum KESATU sesuai dengan ketentuan peraturan perundang-undangan dan menanggung semua akibat apabila dilakukan pencabutan izin pembukaan program studi setelah dinyatakan tidak layak berdasarkan hasil evaluasi.",
+      "normalized_text": "Direktur Politeknik Elektronika Negeri Surabaya bertanggung jawab untuk menyelenggarakan Program Studi sebagaimana dimaksud dalam Diktum KESATU sesuai dengan ketentuan peraturan perundang-undangan dan menanggung semua akibat apabila dilakukan pencabutan izin pembukaan program studi setelah dinyatakan tidak layak berdasarkan hasil evaluasi.",
+      "offset_start": 5818,
+      "offset_end": 6159,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5cd2375090bfd907477ef51d2c212358c6ebf830df8f393c69dc0f29b90305b5",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.116,
+        0.236,
+        0.199,
+        0.251
+      ],
+      "raw_text": "KELIMA",
+      "normalized_text": "KELIMA",
+      "offset_start": 6160,
+      "offset_end": 6166,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ce1ab2f9a15ce0685d78827f3eb76989aaa1674fd9331a74fa30fde1e8063592",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.242,
+        0.234,
+        0.889,
+        0.308
+      ],
+      "raw_text": ": Apabila Politeknik Elektronika Negeri Surabaya di Kota Surabaya tidak melaksanakan kewajibannya sebagaimana dimaksud dalam Diktum KETIGA, akan dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang- undangan.",
+      "normalized_text": ": Apabila Politeknik Elektronika Negeri Surabaya di Kota Surabaya tidak melaksanakan kewajibannya sebagaimana dimaksud dalam Diktum KETIGA, akan dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang- undangan.",
+      "offset_start": 6167,
+      "offset_end": 6395,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "726460d15030d2a205e1ad07af31dc0e06bf2a250e040ffaffcc2c2bec400cff",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.116,
+        0.319,
+        0.884,
+        0.335
+      ],
+      "raw_text": "KEENAM : Keputusan Menteri ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "KEENAM : Keputusan Menteri ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 6396,
+      "offset_end": 6465,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "880b74d34c0bc2a6eac04630cc8c4da26b2973729c6c263ff9678290edf2082a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.388,
+        0.361,
+        0.608,
+        0.375
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 6466,
+      "offset_end": 6487,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "993c8663647f17fee6a518df1bd399e7293ca1359593817b672376df9d08eee3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.388,
+        0.375,
+        0.646,
+        0.391
+      ],
+      "raw_text": "pada tanggal 24 Juli 2024",
+      "normalized_text": "pada tanggal 24 Juli 2024",
+      "offset_start": 6488,
+      "offset_end": 6513,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4947fb7301800e73083d1958481937e1b37f7af27849d3454aeb3814f146e8a7",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.387,
+        0.402,
+        0.872,
+        0.446
+      ],
+      "raw_text": "a.n. MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA, DIREKTUR JENDERAL PENDIDIKAN VOKASI,",
+      "normalized_text": "a.n. MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA, DIREKTUR JENDERAL PENDIDIKAN VOKASI,",
+      "offset_start": 6514,
+      "offset_end": 6628,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9f42a01e2480e12175ab1a05a76418d9ccbd8eef0e36b198b974b34636e2c056",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.389,
+        0.463,
+        0.441,
+        0.477
+      ],
+      "raw_text": "TTD.",
+      "normalized_text": "TTD.",
+      "offset_start": 6629,
+      "offset_end": 6633,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "36ccc00155c17d8a270ed2263350cfd925480ce873b4e75ac3d5618f11a1c743",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.39,
+        0.493,
+        0.523,
+        0.51
+      ],
+      "raw_text": "KIKI YULIATI",
+      "normalized_text": "KIKI YULIATI",
+      "offset_start": 6634,
+      "offset_end": 6646,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cabd42814b6292e556d657ed32bf0f670daec948b4ab2880746c839f89baf0a2",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.12,
+        0.523,
+        0.424,
+        0.538
+      ],
+      "raw_text": "Salinan sesuai dengan aslinya,",
+      "normalized_text": "Salinan sesuai dengan aslinya,",
+      "offset_start": 6647,
+      "offset_end": 6677,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6729002042f1abbc0a15eee39c9b52e3f45ef86b28a0898d3087414636901515",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.12,
+        0.536,
+        0.603,
+        0.552
+      ],
+      "raw_text": "Sekretaris Direktorat Jenderal Pendidikan Vokasi",
+      "normalized_text": "Sekretaris Direktorat Jenderal Pendidikan Vokasi",
+      "offset_start": 6678,
+      "offset_end": 6726,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a9cf7ed3093f3d8185ccd4ee060eeaf4b878153e137c87163d6a9a4c11a57252",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.119,
+        0.551,
+        0.701,
+        0.566
+      ],
+      "raw_text": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+      "normalized_text": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+      "offset_start": 6727,
+      "offset_end": 6783,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c78f162e7b11b9f664bc4c99e000626dee0d363031f7e9eea2f058ff3532d23",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.039,
+        0.537,
+        0.252,
+        0.664
+      ],
+      "raw_text": "KEEUMAENte, RISET,\n2\nTA\nNIP 19N",
+      "normalized_text": "KEEUMAENte, RISET, 2 TA NIP 19N",
+      "offset_start": 6784,
+      "offset_end": 6815,
+      "table": null,
+      "asset_refs": [
+        "60527b287ad7f19dc0edcc5f0738793018ea5a76868033db110b995621bfb9b0"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc53c057b06ea99024cb012682a66cef92f7187d4b4fc17a770926caf430b215",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.122,
+        0.615,
+        0.232,
+        0.629
+      ],
+      "raw_text": "Saryadi",
+      "normalized_text": "Saryadi",
+      "offset_start": 6816,
+      "offset_end": 6823,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d4edcf46143e5b03ba4140fd9566d432b3f298f61618731e809b0aab3b936c6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN MENTERI PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI REPUBLIK INDONESIA NOMOR 199/D/O/2024",
+        "KELIMA"
+      ],
+      "bbox": [
+        0.121,
+        0.628,
+        0.385,
+        0.643
+      ],
+      "raw_text": "NIP 197711222003121002",
+      "normalized_text": "NIP 197711222003121002",
+      "offset_start": 6824,
+      "offset_end": 6846,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

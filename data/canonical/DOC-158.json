@@ -1,0 +1,2357 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-158",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-d4-telkom-9-jan-2004-9-jan-2009.zip",
+  "source_sha256": "2ce92696fa75487b7c870a0ead7c34bddff5344cecbd8c1c6a89c5ec0e0e4e30",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "55dcef534d36d94c6dff7f6864ccf41cbb703213fb8d3c55d0cd7f7479725b2f",
+      "member": "images/page_0_image_3.jpg",
+      "size": 51292,
+      "sha256": "f7629e5b79045be3d6853176178568ee35cd1e37d6eb44321d3279efe0748a07"
+    },
+    {
+      "id": "cd3a5d5497e1e935a2c2a19c40b41f308157ce00f5a9febb5b49051cf1a94884",
+      "member": "images/page_2_image_12.jpg",
+      "size": 77429,
+      "sha256": "8dc7a305a0f232e90445559f19e67e585366743239787d1d98e6e688e8363335"
+    },
+    {
+      "id": "f1d4c062149aa186ddee76a2084a609bf75908304e371e7a671b193751bdce92",
+      "member": "images/page_3_image_5.jpg",
+      "size": 74528,
+      "sha256": "393638d06c66322f1820a27cdb02d3b2f4f9b8165e68d4c3d9fbf5058dfc269a"
+    },
+    {
+      "id": "e5bb17db63691155372df1166990a5395d9d3dba7a44835a0c84e2e1462f34f1",
+      "member": "images/page_3_table_3.jpg",
+      "size": 395041,
+      "sha256": "cfc3eb706248adb4c7a4f58dc64a8595bdf119b0b221df13af068891285fedf0"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6b051764d770f8ea591fe61c2779691c531efa2bed1df41e5f250c9692b32727",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.71,
+        0.008,
+        0.85,
+        0.04
+      ],
+      "raw_text": "kayur. elun",
+      "normalized_text": "kayur. elun",
+      "offset_start": 0,
+      "offset_end": 11,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d971a96ad411b0e2ba1e3279a88ec63fce9561d8a99314608749e1c615886103",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "aside_text",
+      "heading_path": [],
+      "bbox": [
+        0.133,
+        0.463,
+        0.228,
+        0.481
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 12,
+      "offset_end": 21,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02bcfd62987201e14d2a50ad5e34fce5fa7c76e5f7db2edcfcda127b012975c2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "aside_text",
+      "heading_path": [],
+      "bbox": [
+        0.134,
+        0.762,
+        0.219,
+        0.78
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 22,
+      "offset_end": 31,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2c16677a3854c2c7aeff78f5deffafbe7fc10b1128b5f5adef3dec7a7310888d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.388,
+        0.094,
+        0.562,
+        0.225
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 32,
+      "offset_end": 32,
+      "table": null,
+      "asset_refs": [
+        "55dcef534d36d94c6dff7f6864ccf41cbb703213fb8d3c55d0cd7f7479725b2f"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7088f95984bb4f9e33ec5c171a003566180315346d8945bbab7158d3152ca305",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.418,
+        0.25,
+        0.529,
+        0.27
+      ],
+      "raw_text": "KEPUTUSAN",
+      "normalized_text": "KEPUTUSAN",
+      "offset_start": 33,
+      "offset_end": 42,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c93d74110f07a86a76f996737923b020a918078a284ddeddd76559afc5df2a68",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.245,
+        0.279,
+        0.704,
+        0.346
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI\nDEPARTEMEN PENDIDIKAN NASIONAL,\nREPUBLIK INDONESIA\nNOMOR : 001/BAN-PT/Ak-I/Dpl-IV/I/2004",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DEPARTEMEN PENDIDIKAN NASIONAL, REPUBLIK INDONESIA NOMOR : 001/BAN-PT/Ak-I/Dpl-IV/I/2004",
+      "offset_start": 43,
+      "offset_end": 174,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "31ea3d21f97287b0a96e61e3ec25639577648d2e06d9ece5c206e6683716f73e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.428,
+        0.355,
+        0.519,
+        0.376
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 175,
+      "offset_end": 182,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e38d77241f384df895de3d96b3506ccf4cbd45a706603bfa9e5398874eabaa6d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.271,
+        0.386,
+        0.677,
+        0.434
+      ],
+      "raw_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "normalized_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "offset_start": 183,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2ebe5f7269effedd92a29fa6373f692b27e5fee674ef9dd5615de4db251c5afb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.335,
+        0.462,
+        0.818,
+        0.524
+      ],
+      "raw_text": "a. bahwa Badan Akreditasi Nasional Perguruan Tinggi dalam tahun anggaran 2003 telah mengirimkan ujicoba instrumen akreditasi program studi diploma pada berbagai perguruan tinggi sasaran pelaksanaan akreditasi;",
+      "normalized_text": "a. bahwa Badan Akreditasi Nasional Perguruan Tinggi dalam tahun anggaran 2003 telah mengirimkan ujicoba instrumen akreditasi program studi diploma pada berbagai perguruan tinggi sasaran pelaksanaan akreditasi;",
+      "offset_start": 270,
+      "offset_end": 479,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e8801407fd0192bb7790a79f4fc3b7ae6133e3d89675bdebaf3e4a2331ae027a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.337,
+        0.53,
+        0.819,
+        0.619
+      ],
+      "raw_text": "b. bahwa sebagai tindak lanjut dari penerimaan usulan tersebut dalam diklum (a) di atas Badan Akreditasi Nasional Perguruan Tinggi telah melakukan penilaian dan verifikasi terhadap data dan informasi, evaluasi diri, dan isian borang akreditasi program studi dimaksud melalui kunjungan pada perguruan tinggi sasaran;",
+      "normalized_text": "b. bahwa sebagai tindak lanjut dari penerimaan usulan tersebut dalam diklum (a) di atas Badan Akreditasi Nasional Perguruan Tinggi telah melakukan penilaian dan verifikasi terhadap data dan informasi, evaluasi diri, dan isian borang akreditasi program studi dimaksud melalui kunjungan pada perguruan tinggi sasaran;",
+      "offset_start": 480,
+      "offset_end": 795,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "84201be1819ce89585dd7e5428d0f7eed5c75713f0acf00215c5d6fc796e6da7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.338,
+        0.626,
+        0.82,
+        0.7
+      ],
+      "raw_text": "c. bahwa penilaian dan verifikasi sebagaimana tersebut dalam diklum (b) di atas adalah dalam rangka untuk menentukan akurasi data dan informasi evaluasi diri, dan isian borang akreditasi dan untuk menentukan hasil dan peringkat akreditasinya;",
+      "normalized_text": "c. bahwa penilaian dan verifikasi sebagaimana tersebut dalam diklum (b) di atas adalah dalam rangka untuk menentukan akurasi data dan informasi evaluasi diri, dan isian borang akreditasi dan untuk menentukan hasil dan peringkat akreditasinya;",
+      "offset_start": 796,
+      "offset_end": 1038,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec9806ec71189bb865c877c62c6757c21b6d8840d7da4efd8e14605a50f6b78d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.338,
+        0.708,
+        0.82,
+        0.754
+      ],
+      "raw_text": "d. bahwa berhubung dengan itu perlu ditetapkan hasil dan peringkat akreditasinya bagi program studi yang bersangkutan;",
+      "normalized_text": "d. bahwa berhubung dengan itu perlu ditetapkan hasil dan peringkat akreditasinya bagi program studi yang bersangkutan;",
+      "offset_start": 1039,
+      "offset_end": 1157,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "359a1c32794226bb618efac26ffd3d8f5617b3dc003c8112d8960395f71610c1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.306,
+        0.761,
+        0.819,
+        0.792
+      ],
+      "raw_text": "1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional.",
+      "normalized_text": "1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional.",
+      "offset_start": 1158,
+      "offset_end": 1230,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "099926a9d5cc64ce722d57b096768cae9a923441ce328de4d6071a21277b6414",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.305,
+        0.79,
+        0.82,
+        0.822
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 60 Tahun 1999\\* tenlang Pendidikan Tinggi",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 60 Tahun 1999\\* tenlang Pendidikan Tinggi",
+      "offset_start": 1231,
+      "offset_end": 1302,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a531729db9ec43174cc228445650eb58aee566166bf1026abde1c4f94417c407",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.123,
+        0.28,
+        0.251,
+        0.301
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 1303,
+      "offset_end": 1316,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6524b1a735010f4b4234c1185152b24ca4b454a98dcb6d388ab5ef11b8646a79",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.123,
+        0.364,
+        0.224,
+        0.382
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1317,
+      "offset_end": 1327,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3765dc15022b57926f954fad67a21b163d424535425a07576d2ecdabc0e28bde",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.124,
+        0.388,
+        0.192,
+        0.409
+      ],
+      "raw_text": "Pertama",
+      "normalized_text": "Pertama",
+      "offset_start": 1328,
+      "offset_end": 1335,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "690ba0170b2074b532207d0e5db2c2fa5265e2902fae39167af5c44d3659e6c5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.122,
+        0.459,
+        0.177,
+        0.478
+      ],
+      "raw_text": "Kedua",
+      "normalized_text": "Kedua",
+      "offset_start": 1336,
+      "offset_end": 1341,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02e789c2e4cb5b17fba3a23a745cfbb7959ff6931d5030a4f88398bb154de443",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.122,
+        0.528,
+        0.175,
+        0.55
+      ],
+      "raw_text": "Ketiga",
+      "normalized_text": "Ketiga",
+      "offset_start": 1342,
+      "offset_end": 1348,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc5d9aed4115151a4ed46c7b9b052576820c589e4831a7a186d39e21f0547edb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.121,
+        0.569,
+        0.191,
+        0.589
+      ],
+      "raw_text": "Keempat",
+      "normalized_text": "Keempat",
+      "offset_start": 1349,
+      "offset_end": 1356,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c510225a9e1ed87926b1b903191a9f0fd7a70b670f76f4f883bc96a04a984bae",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.12,
+        0.596,
+        0.179,
+        0.629
+      ],
+      "raw_text": "$^{1}$\nKelirha",
+      "normalized_text": "$^{1}$ Kelirha",
+      "offset_start": 1357,
+      "offset_end": 1371,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cafccecc87e462a750d93528db7b71c8493f2e58a5eef5bdbc079476c8a02611",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.117,
+        0.692,
+        0.183,
+        0.711
+      ],
+      "raw_text": "Keenam",
+      "normalized_text": "Keenam",
+      "offset_start": 1372,
+      "offset_end": 1378,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "996246bdf4b172c9c638e5aaa67e01acd0fb4231ba48f8a1bb36727093f5c6c7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.298,
+        0.081,
+        0.71,
+        0.099
+      ],
+      "raw_text": "3. Keputusan Menteri Pendidikan Nasional Nomor :",
+      "normalized_text": "3. Keputusan Menteri Pendidikan Nasional Nomor :",
+      "offset_start": 1379,
+      "offset_end": 1427,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "74fd1d12365b0b0b49e046482211a6a45a2f74ea4dd7e8d64471637f018e99fb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.333,
+        0.098,
+        0.815,
+        0.126
+      ],
+      "raw_text": "a. 118/U/2003 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "a. 118/U/2003 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1428,
+      "offset_end": 1493,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9835ba8521c35d54e55f9d714dbd3ec93813500dd38791f9623d3c3bd11f65da",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.333,
+        0.124,
+        0.814,
+        0.154
+      ],
+      "raw_text": "b. 119/P/2003 tentang Pengangkatan Ketua, Sekretaris dan Anggota Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "b. 119/P/2003 tentang Pengangkatan Ketua, Sekretaris dan Anggota Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1494,
+      "offset_end": 1602,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d75f74d1783fb479d696330eafd39902ff5a5bec53e8a853828319e415a4a315",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.332,
+        0.151,
+        0.814,
+        0.194
+      ],
+      "raw_text": "c. 184/U/2001 tentang Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana dan pascasarjana di Perguruan Tinggi",
+      "normalized_text": "c. 184/U/2001 tentang Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana dan pascasarjana di Perguruan Tinggi",
+      "offset_start": 1603,
+      "offset_end": 1732,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3890fcb55758916ea4d1b9a749a1695f8895f9798a77a53b74613737446ab1b8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.331,
+        0.191,
+        0.814,
+        0.223
+      ],
+      "raw_text": "d. 004/U/2002 tentang Akreditasi Program Studi pada Perguruan Tinggi;",
+      "normalized_text": "d. 004/U/2002 tentang Akreditasi Program Studi pada Perguruan Tinggi;",
+      "offset_start": 1733,
+      "offset_end": 1802,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "05f81a0e062436eda4176e1a1cddf9a14ae0a5e45157fe20691428d4cd36aa20",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.293,
+        0.229,
+        0.814,
+        0.279
+      ],
+      "raw_text": "4. Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 003/BAN-PT/II/2002 tentang Penilaian dan Pemeringkatan Akreditasi Program Studi Jenjang Diploma.",
+      "normalized_text": "4. Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 003/BAN-PT/II/2002 tentang Penilaian dan Pemeringkatan Akreditasi Program Studi Jenjang Diploma.",
+      "offset_start": 1803,
+      "offset_end": 1969,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "de15bf326b5c4c658ce2c65f0589e21aa8fa1519b6fdbbc3671577e0676b2c68",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.326,
+        0.283,
+        0.813,
+        0.319
+      ],
+      "raw_text": "Hasil Keputusan Rapat Pleno Badan Akreditasi Nasional Perguruan Tinggi tanggal 8 Januari 2004.",
+      "normalized_text": "Hasil Keputusan Rapat Pleno Badan Akreditasi Nasional Perguruan Tinggi tanggal 8 Januari 2004.",
+      "offset_start": 1970,
+      "offset_end": 2064,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d9c261324ef1c384c871c4636b1c825ee5301849273368d8ebe6b71ae6f0ffc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.405,
+        0.339,
+        0.534,
+        0.358
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2065,
+      "offset_end": 2075,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3330fc1f8e6f7446a8862ebf7aa3f3809011bd0c81ac4945da4a8f03fb0282f4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.301,
+        0.394,
+        0.812,
+        0.454
+      ],
+      "raw_text": "Menetapkan program studi untuk program diploma yang terakreditasi dan yang tidak terakreditasi dengan peringkat akreditasinya, sebagaiman tercantum pada lampiran I keputusan ini.",
+      "normalized_text": "Menetapkan program studi untuk program diploma yang terakreditasi dan yang tidak terakreditasi dengan peringkat akreditasinya, sebagaiman tercantum pada lampiran I keputusan ini.",
+      "offset_start": 2076,
+      "offset_end": 2254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4bc44ab17ec9a1aa879ad11271bc75953e54fde7f6f57f40d36ef5d6c0a8bc96",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.304,
+        0.462,
+        0.812,
+        0.527
+      ],
+      "raw_text": "Ketentuan akreditasi ini berlaku selama 5 (lima) tahun untuk program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkan nya keputusan ini.",
+      "normalized_text": "Ketentuan akreditasi ini berlaku selama 5 (lima) tahun untuk program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkan nya keputusan ini.",
+      "offset_start": 2255,
+      "offset_end": 2452,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51a6ae96c2550e1a29537e45e7f9adeec2e14a9c453181ac18ac139f7b2a62ca",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.303,
+        0.531,
+        0.81,
+        0.568
+      ],
+      "raw_text": "Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri.",
+      "normalized_text": "Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri.",
+      "offset_start": 2453,
+      "offset_end": 2544,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "300c26d3e8ce8a4c8de3798715fb956c70e75c72a76fe036add7edb9e73de49f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.302,
+        0.572,
+        0.809,
+        0.608
+      ],
+      "raw_text": "Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku.",
+      "normalized_text": "Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku.",
+      "offset_start": 2545,
+      "offset_end": 2652,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e65c042e8304a3a2ae31b910c0d24a94ed9fba1c32fb396e4fafa9399cb100c0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.3,
+        0.613,
+        0.808,
+        0.692
+      ],
+      "raw_text": "Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 2653,
+      "offset_end": 2923,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edff15ea1ea8fffcef55c29558131c64188b689c393bf7731957ef747f5b5be1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.298,
+        0.696,
+        0.806,
+        0.771
+      ],
+      "raw_text": "a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang, dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkannya keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasi dapat dinyatakan gugur.",
+      "normalized_text": "a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang, dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkannya keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasi dapat dinyatakan gugur.",
+      "offset_start": 2924,
+      "offset_end": 3180,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "417347e8ee1ea23565209011ae89866c5bac2a5a03cad2af28b92ae23b16f29d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.298,
+        0.768,
+        0.804,
+        0.798
+      ],
+      "raw_text": "b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang.",
+      "normalized_text": "b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang.",
+      "offset_start": 3181,
+      "offset_end": 3250,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7462da4b125ddb2b9a3912782a28b8b3674d26123ec5c2c130167208373a3f2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.298,
+        0.796,
+        0.804,
+        0.827
+      ],
+      "raw_text": "c. Semua abiaya pemeriksaan ulang akan dibebankan pada program studi.",
+      "normalized_text": "c. Semua abiaya pemeriksaan ulang akan dibebankan pada program studi.",
+      "offset_start": 3251,
+      "offset_end": 3320,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3723a812320c0dca2824d97118821ae760b7c60d1ee344cbad77db06034858c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.082,
+        0.187,
+        0.1
+      ],
+      "raw_text": "Ketujuh",
+      "normalized_text": "Ketujuh",
+      "offset_start": 3321,
+      "offset_end": 3328,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55c3b363c20c334b9aa6a95b4a8c03816221fb251b0b3ce325ad70cb7ff616bf",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.304,
+        0.084,
+        0.811,
+        0.169
+      ],
+      "raw_text": "a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaiah kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.",
+      "normalized_text": "a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaiah kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.",
+      "offset_start": 3329,
+      "offset_end": 3622,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5bf21cc5c79cd882d0f9872c9b1e6739db81ecd6538a4e96844912ae88146dc7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.303,
+        0.166,
+        0.809,
+        0.196
+      ],
+      "raw_text": "b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.",
+      "normalized_text": "b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.",
+      "offset_start": 3623,
+      "offset_end": 3701,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "975cdb2d2aa3e4d75d305ffb53863132273df83458786ddc0bce627db4b817bb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.303,
+        0.195,
+        0.809,
+        0.236
+      ],
+      "raw_text": "c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.",
+      "normalized_text": "c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.",
+      "offset_start": 3702,
+      "offset_end": 3825,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "15cc8cd32d7c64d4f2edaa405087d00250c3735bba15a56ee6379f851552d59e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.303,
+        0.234,
+        0.809,
+        0.267
+      ],
+      "raw_text": "d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyalakan gugur.",
+      "normalized_text": "d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyalakan gugur.",
+      "offset_start": 3826,
+      "offset_end": 3936,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9476908ec4f3db20266e2212db7f83092efce127d0a77eeb787b2aba734466b4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.12,
+        0.271,
+        0.205,
+        0.291
+      ],
+      "raw_text": "Kedelapan",
+      "normalized_text": "Kedelapan",
+      "offset_start": 3937,
+      "offset_end": 3946,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e6a9c4e16da0468b38aa3cfd75398f577812882acc531ea793b15ebec4cded37",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.266,
+        0.274,
+        0.809,
+        0.347
+      ],
+      "raw_text": "Pernyataan tentang status akreditasi program studi dalam berbagai brosur, katalog, penerbitan, dan bahan prōmosi harus disusun secara jelas dan benar, dengan memperhatikan kaidah-kaidah etika akademik, sehingga tidak dapat menimbulkan pengertian keliru pada masyarakat.",
+      "normalized_text": "Pernyataan tentang status akreditasi program studi dalam berbagai brosur, katalog, penerbitan, dan bahan prōmosi harus disusun secara jelas dan benar, dengan memperhatikan kaidah-kaidah etika akademik, sehingga tidak dapat menimbulkan pengertian keliru pada masyarakat.",
+      "offset_start": 3947,
+      "offset_end": 4216,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "739a713e30302b8b553ce8908664bd4a5cbffcce7cfbea378bbc7391e3259986",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.301,
+        0.354,
+        0.808,
+        0.388
+      ],
+      "raw_text": "Hal-hal lain yang belum diatur dalam Surat Keputusan ini akan diatur lebih lanjut dalam ketentuan tersendiri.",
+      "normalized_text": "Hal-hal lain yang belum diatur dalam Surat Keputusan ini akan diatur lebih lanjut dalam ketentuan tersendiri.",
+      "offset_start": 4217,
+      "offset_end": 4326,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92b65e447a7205a57f26efa3038b21fa7cc8c8a56df790910b76522947e46f7f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.3,
+        0.395,
+        0.808,
+        0.43
+      ],
+      "raw_text": "Jika ternyata terdapat kekeliruan dalam Keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "Jika ternyata terdapat kekeliruan dalam Keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 4327,
+      "offset_end": 4426,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51e055bbe0d613b714ad48fd3ead07e116c63ecb066a111b401edebcfd8df6ab",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.117,
+        0.435,
+        0.705,
+        0.459
+      ],
+      "raw_text": "Kesebelas : .. Keputusan ini mulai berlaku pada tanggal diletapkan.",
+      "normalized_text": "Kesebelas : .. Keputusan ini mulai berlaku pada tanggal diletapkan.",
+      "offset_start": 4427,
+      "offset_end": 4494,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d42a2ba60fceddb94aec3c57c026030d33a6957afbd4d2db42a600183ebe784b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.49,
+        0.481,
+        0.653,
+        0.498
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 4495,
+      "offset_end": 4516,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f38b95e6291cb3ce9f82035e6ec58cadd34fe0cc9c82c69eb5449862bf45afd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.489,
+        0.496,
+        0.707,
+        0.512
+      ],
+      "raw_text": "Fada tanggal 9 Januari 2004",
+      "normalized_text": "Fada tanggal 9 Januari 2004",
+      "offset_start": 4517,
+      "offset_end": 4544,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "216e6d591b58da94201d9cf4acad15fd5f30a319eef1b64a32472dc16aecb5a3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.396,
+        0.491,
+        0.619,
+        0.625
+      ],
+      "raw_text": "PARTEMENAC\nn 'Tingg",
+      "normalized_text": "PARTEMENAC n 'Tingg",
+      "offset_start": 4545,
+      "offset_end": 4564,
+      "table": null,
+      "asset_refs": [
+        "cd3a5d5497e1e935a2c2a19c40b41f308157ce00f5a9febb5b49051cf1a94884"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "89e43993d98b35fb1049ff1a56caefac0c6b8f85a598b34cc0472afe4b7eae8d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.451,
+        0.511,
+        0.69,
+        0.526
+      ],
+      "raw_text": ", EN Dlladan Akreditasi Nasional",
+      "normalized_text": ", EN Dlladan Akreditasi Nasional",
+      "offset_start": 4565,
+      "offset_end": 4597,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a3c0c1806d8de14d0632bc093de3636d3c48a6395f1d1a2e0750a18831621718",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.491,
+        0.524,
+        0.624,
+        0.54
+      ],
+      "raw_text": "Pergrivan Tinggi",
+      "normalized_text": "Pergrivan Tinggi",
+      "offset_start": 4598,
+      "offset_end": 4614,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9047e28f36fb81dd4cddef4dd3c5a08e980191e245b1fc23c081eafa84ff63f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Kedelapan"
+      ],
+      "bbox": [
+        0.465,
+        0.602,
+        0.665,
+        0.622
+      ],
+      "raw_text": "★ Prof. dr. M.K. 't'adjudin",
+      "normalized_text": "★ Prof. dr. M.K. 't'adjudin",
+      "offset_start": 4615,
+      "offset_end": 4642,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ef6d44679ad53dbbd08b1ca5be0255ee5c6cb0f976cc4174c2744bcbc2c4102",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.114,
+        0.627,
+        0.207,
+        0.644
+      ],
+      "raw_text": "Tembusan :",
+      "normalized_text": "Tembusan :",
+      "offset_start": 4643,
+      "offset_end": 4653,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64df603c950039ab3c40462a32fd477b70b80319fa6822d87bc137b46a575716",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.115,
+        0.654,
+        0.368,
+        0.671
+      ],
+      "raw_text": "1. Menteri Pendidikan Nasional",
+      "normalized_text": "1. Menteri Pendidikan Nasional",
+      "offset_start": 4654,
+      "offset_end": 4684,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8443b82f94eb2c5516f9d9aa965dfc89669a331aa8e177102a920042fa7de921",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.115,
+        0.67,
+        0.448,
+        0.686
+      ],
+      "raw_text": "2. Sekretaris Jenderal Pendidikan Nasional",
+      "normalized_text": "2. Sekretaris Jenderal Pendidikan Nasional",
+      "offset_start": 4685,
+      "offset_end": 4727,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fa2f2009f1e000cde51c16e366217cd95e14524fda72207919e699205185e018",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.114,
+        0.684,
+        0.445,
+        0.7
+      ],
+      "raw_text": "3. Inspektur Jenderal Pendidikan Nasional",
+      "normalized_text": "3. Inspektur Jenderal Pendidikan Nasional",
+      "offset_start": 4728,
+      "offset_end": 4769,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e785f1fb66900ba0df1bc4b5274474ce5cd9695b34eede713b83005ced4515f6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.114,
+        0.698,
+        0.671,
+        0.716
+      ],
+      "raw_text": "4. Direktur Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "4. Direktur Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4770,
+      "offset_end": 4839,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf2f0a5043440a8b82f58be80695da453502e7c41e4d5eda77b25dc765b63321",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.114,
+        0.712,
+        0.762,
+        0.73
+      ],
+      "raw_text": "5. Sekretaris Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "5. Sekretaris Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4840,
+      "offset_end": 4922,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff2f2ee8fc95df7b969b276fd46c179722ddd8f8be67b6a1636ffd3c17a018fa",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.113,
+        0.726,
+        0.803,
+        0.756
+      ],
+      "raw_text": "6. Direktur Pembinaan Akademik dan Kemahasiswaan, Direktoral Jenderal Perndidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "6. Direktur Pembinaan Akademik dan Kemahasiswaan, Direktoral Jenderal Perndidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4923,
+      "offset_end": 5042,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a89bd0768dd6d4db466bb78cd066ffcd80339a1aa87d1f0051050eb17f5e908e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.113,
+        0.753,
+        0.802,
+        0.782
+      ],
+      "raw_text": "7. Semua Rektor Universitas/Institut, Ketua Sekolah Tinggi Negeri, Swasta, Agama dan Kedinasan.",
+      "normalized_text": "7. Semua Rektor Universitas/Institut, Ketua Sekolah Tinggi Negeri, Swasta, Agama dan Kedinasan.",
+      "offset_start": 5043,
+      "offset_end": 5138,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a1a71ca292ae24d06b6274f66457a1b3ee6082ec933adacff19a6f60ff85cc3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.113,
+        0.78,
+        0.476,
+        0.797
+      ],
+      "raw_text": "8. Asosiasi Perguruan Tinggi Swasta Indonesia",
+      "normalized_text": "8. Asosiasi Perguruan Tinggi Swasta Indonesia",
+      "offset_start": 5139,
+      "offset_end": 5184,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dd8dc7efd1d80dad1f9d9663fd4121a03e7c596560d1e52ab3a3b9761012d253",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.113,
+        0.794,
+        0.566,
+        0.812
+      ],
+      "raw_text": "9. Semua Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "normalized_text": "9. Semua Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "offset_start": 5185,
+      "offset_end": 5240,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9effd91c2b5d0a164b831a6fb87269ac8564629e07a8233611660359d71449c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.113,
+        0.806,
+        0.291,
+        0.823
+      ],
+      "raw_text": "10. Komisi VI DPR - RI",
+      "normalized_text": "10. Komisi VI DPR - RI",
+      "offset_start": 5241,
+      "offset_end": 5263,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "14e51f55daa125b0080608b100815ca165716dd1fcd78e1dcd30e0fd7dc27d4f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "header",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.07,
+        0.078,
+        0.525,
+        0.108
+      ],
+      "raw_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor : 001/BAN-PT/Ak-I/Dpl-IV/I/2004",
+      "normalized_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor : 001/BAN-PT/Ak-I/Dpl-IV/I/2004",
+      "offset_start": 5264,
+      "offset_end": 5366,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d043844939ebb8033aa2931ddc6d2e51c9c0df50e56930db810b37c06b193635",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.155,
+        0.11,
+        0.339,
+        0.126
+      ],
+      "raw_text": "Tanggal : 09 Januari 2004",
+      "normalized_text": "Tanggal : 09 Januari 2004",
+      "offset_start": 5367,
+      "offset_end": 5392,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d2fc39dd0f313e3e97b3335d79d99222a87d06a73de416d26344a2898365a8d7",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.219,
+        0.138,
+        0.639,
+        0.182
+      ],
+      "raw_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003",
+      "normalized_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003",
+      "offset_start": 5393,
+      "offset_end": 5496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a28035688c8afb637bc4ab87f2b8bf9aeeaa8e461fc417a5db5d6908643b7a8b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.068,
+        0.186,
+        0.889,
+        0.453
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>03</td><td>ST. Pariwisata Trisakti</td><td>1</td><td>Perhotelan</td><td>353</td><td>B</td><td>09-01-2009</td></tr><tr><td>2</td><td></td><td></td><td>2</td><td>Usaha Perjalanan Wisata</td><td>348</td><td>B</td><td>09-01-2009</td></tr><tr><td>3</td><td></td><td>ST. Administrasi &amp; Sekretari &quot;ASMI&quot; (STAdS &quot;ASMI&quot;), Jakarta</td><td>1</td><td>Sekretari</td><td>317</td><td>B</td><td>09-01-2009</td></tr><tr><td>4</td><td>04</td><td>ST. Pariwisata Bandung</td><td>1</td><td>Manajemen Bisnis Perjalanan</td><td>361</td><td>A</td><td>09-01-2009</td></tr><tr><td>5</td><td>07</td><td>Politeknik Elektranika Surabaya</td><td>1</td><td>Teknik Elektronika</td><td>319</td><td>B</td><td>09-01-2009</td></tr><tr><td>6</td><td></td><td></td><td>2</td><td>Teknik Listrik Industri</td><td>267</td><td>C</td><td>09-01-2007</td></tr><tr><td>7</td><td></td><td></td><td>3</td><td>Teknik Telekomunikasi</td><td>319</td><td>B</td><td>09-01-2009</td></tr><tr><td>8</td><td></td><td>Univ. Airlangga, Surabaya</td><td>1</td><td>Perawat Pendidik</td><td>272</td><td>C</td><td>09-01-2007</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 1 03 ST. Pariwisata Trisakti 1 Perhotelan 353 B 09-01-2009 2   2 Usaha Perjalanan Wisata 348 B 09-01-2009 3  ST. Administrasi & Sekretari \"ASMI\" (STAdS \"ASMI\"), Jakarta 1 Sekretari 317 B 09-01-2009 4 04 ST. Pariwisata Bandung 1 Manajemen Bisnis Perjalanan 361 A 09-01-2009 5 07 Politeknik Elektranika Surabaya 1 Teknik Elektronika 319 B 09-01-2009 6   2 Teknik Listrik Industri 267 C 09-01-2007 7   3 Teknik Telekomunikasi 319 B 09-01-2009 8  Univ. Airlangga, Surabaya 1 Perawat Pendidik 272 C 09-01-2007",
+      "offset_start": 5497,
+      "offset_end": 6083,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ST. Pariwisata Trisakti",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perhotelan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "353",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Usaha Perjalanan Wisata",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "348",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ST. Administrasi & Sekretari \"ASMI\" (STAdS \"ASMI\"), Jakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekretari",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "317",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ST. Pariwisata Bandung",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Bisnis Perjalanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "361",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektranika Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "319",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Listrik Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "267",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2007",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "319",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Airlangga, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perawat Pendidik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "272",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09-01-2007",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>03</td><td>ST. Pariwisata Trisakti</td><td>1</td><td>Perhotelan</td><td>353</td><td>B</td><td>09-01-2009</td></tr><tr><td>2</td><td></td><td></td><td>2</td><td>Usaha Perjalanan Wisata</td><td>348</td><td>B</td><td>09-01-2009</td></tr><tr><td>3</td><td></td><td>ST. Administrasi &amp; Sekretari &quot;ASMI&quot; (STAdS &quot;ASMI&quot;), Jakarta</td><td>1</td><td>Sekretari</td><td>317</td><td>B</td><td>09-01-2009</td></tr><tr><td>4</td><td>04</td><td>ST. Pariwisata Bandung</td><td>1</td><td>Manajemen Bisnis Perjalanan</td><td>361</td><td>A</td><td>09-01-2009</td></tr><tr><td>5</td><td>07</td><td>Politeknik Elektranika Surabaya</td><td>1</td><td>Teknik Elektronika</td><td>319</td><td>B</td><td>09-01-2009</td></tr><tr><td>6</td><td></td><td></td><td>2</td><td>Teknik Listrik Industri</td><td>267</td><td>C</td><td>09-01-2007</td></tr><tr><td>7</td><td></td><td></td><td>3</td><td>Teknik Telekomunikasi</td><td>319</td><td>B</td><td>09-01-2009</td></tr><tr><td>8</td><td></td><td>Univ. Airlangga, Surabaya</td><td>1</td><td>Perawat Pendidik</td><td>272</td><td>C</td><td>09-01-2007</td></tr></table>"
+      },
+      "asset_refs": [
+        "e5bb17db63691155372df1166990a5395d9d3dba7a44835a0c84e2e1462f34f1"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b9c7fbf9b13d12943fd9473367dce4db68a940bc5fbb21127442a982e347537",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.329,
+        0.454,
+        0.726,
+        0.571
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi\nKetua,\nBADAN AKREDITASI NATIONAL PERGURUAN TINGGI\nMAL K DEPARTEMEN PENDIKARNA",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi Ketua, BADAN AKREDITASI NATIONAL PERGURUAN TINGGI MAL K DEPARTEMEN PENDIKARNA",
+      "offset_start": 6084,
+      "offset_end": 6204,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0429a4b248c302f825a02027701ff10058f83c31c78f0c1880e0827c1fb56d7",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.33,
+        0.453,
+        0.58,
+        0.574
+      ],
+      "raw_text": "ditasi Nasior\ntua,\nBOEL\nΓadjudin\nVnO",
+      "normalized_text": "ditasi Nasior tua, BOEL Γadjudin VnO",
+      "offset_start": 6205,
+      "offset_end": 6241,
+      "table": null,
+      "asset_refs": [
+        "f1d4c062149aa186ddee76a2084a609bf75908304e371e7a671b193751bdce92"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44b179d7b58cc0714d4ed8a14ed1d95d8af90a40693117c12445b3aa28b962dd",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.069,
+        0.927,
+        0.646,
+        0.945
+      ],
+      "raw_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300; D (Tidak Terakreditasi) : <200",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300; D (Tidak Terakreditasi) : <200",
+      "offset_start": 6242,
+      "offset_end": 6349,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bfbbd9f2003199336318f5955c427dac73a382c8a4b2e46be3c315ada59378f4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.716,
+        0.933,
+        0.792,
+        0.946
+      ],
+      "raw_text": "llal. 1 dari 1",
+      "normalized_text": "llal. 1 dari 1",
+      "offset_start": 6350,
+      "offset_end": 6364,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ef601f8a89bfb08860af0fb9cb184cb543051bb14f9c5cf0079879bdaa1e2da",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.557,
+        0.127,
+        0.647,
+        0.924
+      ],
+      "raw_text": "Sertifikat akreditasi program diploma IV ini berlaku 5 (lima) tahun, sejak tanggal 09 Januari 2004 sampai dengan 09 Januari 2009 Perguruan tinggi penyelenggara program studi tersebut mempunyai wewenang dan kewajiban dalam penyelenggaraan program studi, sesuai dengan peraturan perundang-undangan yang berlaku.",
+      "normalized_text": "Sertifikat akreditasi program diploma IV ini berlaku 5 (lima) tahun, sejak tanggal 09 Januari 2004 sampai dengan 09 Januari 2009 Perguruan tinggi penyelenggara program studi tersebut mempunyai wewenang dan kewajiban dalam penyelenggaraan program studi, sesuai dengan peraturan perundang-undangan yang berlaku.",
+      "offset_start": 6365,
+      "offset_end": 6674,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e71239991ee6ebac837ac7823ccdbad8815dc95092d80a87df3f00b5b9f1a033",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.334,
+        0.412,
+        0.372,
+        0.625
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 6675,
+      "offset_end": 6696,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "acbbcde8c4e2a899ae5b29c60e8c8b1d9cb3004ee60e4ee12544282aa805f741",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.259,
+        0.294,
+        0.289,
+        0.739
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 6697,
+      "offset_end": 6739,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "13d8e04ea7a9429609f389a6474dc2c16746b570ca5637a8c37b1e989fb1264c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.188,
+        0.361,
+        0.239,
+        0.674
+      ],
+      "raw_text": "DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA",
+      "normalized_text": "DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA",
+      "offset_start": 6740,
+      "offset_end": 6789,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c84423c5c1e6a28c73c19e8229aadc66c3d6f0b253fe00d2aef98b7a4576af7",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.121,
+        0.141,
+        0.149,
+        0.446
+      ],
+      "raw_text": "Nomor : 0000/A-I-J-1-Y/W/10000",
+      "normalized_text": "Nomor : 0000/A-I-J-1-Y/W/10000",
+      "offset_start": 6790,
+      "offset_end": 6820,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "95d2d500b9776586dcfe4ef5e518056c4eade7e809456d160b9f1c3b57af7f9b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA IV (D-IV) DALAM PENILAIAN TAHUN 2003"
+      ],
+      "bbox": [
+        0.126,
+        0.861,
+        0.17,
+        0.924
+      ],
+      "raw_text": "★",
+      "normalized_text": "★",
+      "offset_start": 6821,
+      "offset_end": 6822,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

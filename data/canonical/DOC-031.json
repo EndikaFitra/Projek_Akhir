@@ -1,0 +1,586 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-031",
+  "source_path": "data/documents_extracted/output_03_peraturan_keputusan_menteri/perpanjangan-akreditasi-otomatis-4.zip",
+  "source_sha256": "5a9831c84c6a802cb07e827b2f7f56ceefaa699a1a0e1c36020f4eb5c9e3491c",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [],
+  "blocks": [
+    {
+      "id": "d019e81b05870ec92dbe7a4ad86585ab24648f86d5731984677856f64dfdce98",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.112,
+        0.092,
+        0.205,
+        0.106
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 0,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b3c743af4718049796ffe3acc5afa78354bb3a95e2406938b2983c3d524b113",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.216,
+        0.238,
+        0.785,
+        0.346
+      ],
+      "raw_text": "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+      "normalized_text": "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+      "offset_start": 8,
+      "offset_end": 143,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edaefe06392afbbc6af6d9178e38b619915629984e90fa9e95097557cd6c21b0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "DENGAN RAHMAT TUHAN YANG MAHA ESA"
+      ],
+      "bbox": [
+        0.278,
+        0.374,
+        0.72,
+        0.39
+      ],
+      "raw_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "normalized_text": "DENGAN RAHMAT TUHAN YANG MAHA ESA",
+      "offset_start": 144,
+      "offset_end": 177,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e53c5b5ee52314796d9463011034f3d7f8ad03340e09a3fbecc763cf263893af",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA,"
+      ],
+      "bbox": [
+        0.166,
+        0.418,
+        0.832,
+        0.436
+      ],
+      "raw_text": "MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA,",
+      "normalized_text": "MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA,",
+      "offset_start": 178,
+      "offset_end": 231,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9a07171c709839d9f263e80cd1c2b9eebddd06e993f0e46870ffbeda1e731e5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.112,
+        0.487,
+        0.233,
+        0.504
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 232,
+      "offset_end": 241,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a422058af50fa9916901fe7b6cc9e0eb2480a17f77d9bb35ef09571859b7beb8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.252,
+        0.487,
+        0.888,
+        0.596
+      ],
+      "raw_text": ": bahwa untuk melaksanakan ketentuan Pasal 55 ayat (8) Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, perlu menetapkan Peraturan Menteri Pendidikan dan Kebudayaan tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "normalized_text": ": bahwa untuk melaksanakan ketentuan Pasal 55 ayat (8) Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, perlu menetapkan Peraturan Menteri Pendidikan dan Kebudayaan tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "offset_start": 242,
+      "offset_end": 473,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "522a57e12af5d0f23162f2a21ce4e00413ada9ce738af51dd74009fae5ec54b8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.112,
+        0.623,
+        0.22,
+        0.64
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 474,
+      "offset_end": 483,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "184bf6c3c342149cd070833072e711e11d9ee974693c46fe7486eb930a086229",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.25,
+        0.622,
+        0.888,
+        0.662
+      ],
+      "raw_text": ": 1. Pasal 17 Ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "normalized_text": ": 1. Pasal 17 Ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;",
+      "offset_start": 484,
+      "offset_end": 564,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7213ec45b467727bd7683569fffd06cdc37d66bde0a0d43acc1901fdcd88eaa5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.272,
+        0.667,
+        0.889,
+        0.753
+      ],
+      "raw_text": "2. Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916);",
+      "normalized_text": "2. Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916);",
+      "offset_start": 565,
+      "offset_end": 743,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ba04c70ff99d980c4ced72b11b36e5e38ea2c97db4f7c0ebefbe543728fdcde9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.272,
+        0.757,
+        0.889,
+        0.844
+      ],
+      "raw_text": "3. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "3. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 744,
+      "offset_end": 921,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d800201f2a75de7e6a1f60ab3371dc2bcbb9d142dbbb6ad59ca87921345b4600",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.272,
+        0.848,
+        0.889,
+        0.912
+      ],
+      "raw_text": "4. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia",
+      "normalized_text": "4. Peraturan Pemerintah Nomor 4 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi (Lembaran Negara Republik Indonesia",
+      "offset_start": 922,
+      "offset_end": 1075,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "485bfab1c4bd4bdeaff0fcf86b737332fb9a85057703ac67a5171788c2ceee3e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.76,
+        0.96,
+        0.885,
+        0.973
+      ],
+      "raw_text": "jdih.kemdikbud.go.id",
+      "normalized_text": "jdih.kemdikbud.go.id",
+      "offset_start": 1076,
+      "offset_end": 1096,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec7c2cac28b21194159be583ef2b140b3e5fb4824716593778508d361aab1556",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.491,
+        0.04,
+        0.509,
+        0.053
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1097,
+      "offset_end": 1097,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a652f3e918b8663ab4077778fec06d9a5a5a1fca865d67ffc3f3d2ed60d68bd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.542,
+        0.091,
+        0.62,
+        0.106
+      ],
+      "raw_text": "Pasal 5",
+      "normalized_text": "Pasal 5",
+      "offset_start": 1098,
+      "offset_end": 1105,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62ccdaafb792c0eb9c59dd102301146f0dd652ed3ee07fb0c930d2652940b626",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.272,
+        0.114,
+        0.889,
+        0.2
+      ],
+      "raw_text": "Pelaksanaan Akreditasi untuk pendirian Perguruan Tinggi oleh BAN-PT sebagaimana dimaksud dalam Pasal 4 ayat (1) bersamaan dengan pelaksanaan Akreditasi terhadap semua Program Studi yang ada baik oleh LAM atau BAN-PT.",
+      "normalized_text": "Pelaksanaan Akreditasi untuk pendirian Perguruan Tinggi oleh BAN-PT sebagaimana dimaksud dalam Pasal 4 ayat (1) bersamaan dengan pelaksanaan Akreditasi terhadap semua Program Studi yang ada baik oleh LAM atau BAN-PT.",
+      "offset_start": 1106,
+      "offset_end": 1322,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5a055efdae12937826204a077148a1f999becbffcda611d568c885edcbcaed27",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.541,
+        0.227,
+        0.621,
+        0.242
+      ],
+      "raw_text": "Pasal 6",
+      "normalized_text": "Pasal 6",
+      "offset_start": 1323,
+      "offset_end": 1330,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51f0c180cd7f904f0cac620b0d315ae77bd06c672d1183ad8e39d9b7b26c1ab5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.273,
+        0.249,
+        0.889,
+        0.311
+      ],
+      "raw_text": "(1) Jangka waktu berlakunya Akreditasi untuk Proram Studi atau Perguruan Tinggi yang dilakukan oleh BAN-PT selama 5 (lima) tahun.",
+      "normalized_text": "(1) Jangka waktu berlakunya Akreditasi untuk Proram Studi atau Perguruan Tinggi yang dilakukan oleh BAN-PT selama 5 (lima) tahun.",
+      "offset_start": 1331,
+      "offset_end": 1460,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a21642e8606ca133a18820e035326b14d1e5646337d4490124bf53fb8a40ea10",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.273,
+        0.317,
+        0.889,
+        0.424
+      ],
+      "raw_text": "(2) Dalam hal jangka waktu Akreditasi sebagaimana dimaksud ayat (1) berakhir maka BAN-PT akan memperpanjang kembali jangka waktu Akreditasi selama 5 (lima) tahun tanpa melalui permohonan perpanjangan Akreditasi.",
+      "normalized_text": "(2) Dalam hal jangka waktu Akreditasi sebagaimana dimaksud ayat (1) berakhir maka BAN-PT akan memperpanjang kembali jangka waktu Akreditasi selama 5 (lima) tahun tanpa melalui permohonan perpanjangan Akreditasi.",
+      "offset_start": 1461,
+      "offset_end": 1672,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "064a947bcddf857bd5aa01a894528503956eb2270edcd4a7eb5982d8cddd0771",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.273,
+        0.429,
+        0.889,
+        0.561
+      ],
+      "raw_text": "(3) Perpanjangan Akreditasi sebagaimana dimaksud pada ayat (2) dapat dilakukan berdasarkan evaluasi oleh Kementerian dan/atau laporan Masyarakat tentang dugaan pelanggaraan peraturan perundang-undangan dan/atau penurunan mutu dalam penyelenggaraan pendidikan tinggi.",
+      "normalized_text": "(3) Perpanjangan Akreditasi sebagaimana dimaksud pada ayat (2) dapat dilakukan berdasarkan evaluasi oleh Kementerian dan/atau laporan Masyarakat tentang dugaan pelanggaraan peraturan perundang-undangan dan/atau penurunan mutu dalam penyelenggaraan pendidikan tinggi.",
+      "offset_start": 1673,
+      "offset_end": 1939,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "88aa4a10691d9919026304814baa39c7e63caaf854a3f3e5c7c14f0018540e3e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.274,
+        0.565,
+        0.888,
+        0.628
+      ],
+      "raw_text": "(4) Peringkat Akreditasi yang telah diberikan dapat ditinjau kembali oleh BAN-PT sebelum jangka waktu Akreditasi berakhir apabila terdapat penurunan mutu dalam hal:",
+      "normalized_text": "(4) Peringkat Akreditasi yang telah diberikan dapat ditinjau kembali oleh BAN-PT sebelum jangka waktu Akreditasi berakhir apabila terdapat penurunan mutu dalam hal:",
+      "offset_start": 1940,
+      "offset_end": 2104,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c4e1cbc842168a99f3d5dca3546484292fbba1d90e6a896f198340dd780dd05b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.318,
+        0.634,
+        0.889,
+        0.718
+      ],
+      "raw_text": "a. menurunnya jumlah peminat/pendaftar dan/atau lulusan pada Program Studi yang ada selama 5 (lima) tahun berturut-turut berdasarkan data pada PDDikti; dan/atau",
+      "normalized_text": "a. menurunnya jumlah peminat/pendaftar dan/atau lulusan pada Program Studi yang ada selama 5 (lima) tahun berturut-turut berdasarkan data pada PDDikti; dan/atau",
+      "offset_start": 2105,
+      "offset_end": 2265,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e59d494a415397715b4f33056425f50324a7a642ac2bc8679ea36e7b0ada0239",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.319,
+        0.723,
+        0.889,
+        0.809
+      ],
+      "raw_text": "b. terdapat laporan pengaduan Masyarakat atas dugaan pelanggaran penyelenggaraan pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan.",
+      "normalized_text": "b. terdapat laporan pengaduan Masyarakat atas dugaan pelanggaran penyelenggaraan pendidikan tinggi sesuai dengan ketentuan peraturan perundang-undangan.",
+      "offset_start": 2266,
+      "offset_end": 2418,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf3e64af1c873a5c7c546e774bb14d676229c23145dc1cee11192ccfaad6ff28",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.274,
+        0.813,
+        0.889,
+        0.899
+      ],
+      "raw_text": "(5) Ketentuan lebih lanjut mengenai peninjauan kembali Akreditasi sebagaimana dimaksud pada ayat (4) diatur oleh direktur jenderal terkait sesuai dengan kewenangannya.",
+      "normalized_text": "(5) Ketentuan lebih lanjut mengenai peninjauan kembali Akreditasi sebagaimana dimaksud pada ayat (4) diatur oleh direktur jenderal terkait sesuai dengan kewenangannya.",
+      "offset_start": 2419,
+      "offset_end": 2586,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f9010402ddbe69f9a4d63b0bfa1a81abe259d7f31a9d3ff3761276984e568f5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "PERATURAN MENTERI PENDIDIKAN DAN KEBUDAYAAN REPUBLIK INDONESIA NOMOR 5 TAHUN 2020 TENTANG AKREDITASI PROGRAM STUDI DAN PERGURUAN TINGGI",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.76,
+        0.96,
+        0.885,
+        0.973
+      ],
+      "raw_text": "jdih.kemdikbud.go.id",
+      "normalized_text": "jdih.kemdikbud.go.id",
+      "offset_start": 2587,
+      "offset_end": 2607,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

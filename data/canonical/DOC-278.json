@@ -1,0 +1,703 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-278",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/jadwal-kegiatan-persiapan-wisuda-ke-21-wisudawan-yud-2.zip",
+  "source_sha256": "1988c93721bdf671f8764599b220f1cb7808c62b921f324b97c22f40a6ef6fe2",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "8c43dfdbb3f0df4b0080817e2057f9bd95c425314f9a405aab13707b78cfab0b",
+      "member": "images/page_0_image_25.jpg",
+      "size": 58914,
+      "sha256": "9c1956b989cf556336ebfe20e9b4cf21a4700f12a5a9b77cda6e4af6d542482d"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "d50843f04ea8ffac7f672b22f591017d06e9aae5dcd47cf32da1a2214ca8e3d1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.068,
+        0.032,
+        0.217,
+        0.139
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da7c3dfa87c5f2fde752bdd77ebda4f30f0ef411ac0276c72c95da2f1c7dc146",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.309,
+        0.027,
+        0.883,
+        0.144
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d623c4f00a99d4862c918024b6b9a3a4cff953883fca13b889268fdbfcf7d426",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.767,
+        0.186,
+        0.904,
+        0.204
+      ],
+      "raw_text": "15 Agustus 2023",
+      "normalized_text": "15 Agustus 2023",
+      "offset_start": 253,
+      "offset_end": 268,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2de8ac1afa4019fa8e63d3d94c8d69a1a69e68ecbb7841ccc20e82857c8249f7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.112,
+        0.218,
+        0.428,
+        0.233
+      ],
+      "raw_text": "Nomor : 6833/PL14/AK/2023",
+      "normalized_text": "Nomor : 6833/PL14/AK/2023",
+      "offset_start": 269,
+      "offset_end": 294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9aa233ee760f4d0c13092009940279613ec433298d38ef6cbc47f587a3a3ad5a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.111,
+        0.233,
+        0.637,
+        0.251
+      ],
+      "raw_text": "Perihal : Jadwal Kegiatan Persiapan Wisuda PENS Ke 21",
+      "normalized_text": "Perihal : Jadwal Kegiatan Persiapan Wisuda PENS Ke 21",
+      "offset_start": 295,
+      "offset_end": 348,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "33c2baca14ad6abe65bc5c9e58fdb8946c1f15f3eb47423f2abd4477d1e7bf92",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth."
+      ],
+      "bbox": [
+        0.113,
+        0.265,
+        0.154,
+        0.28
+      ],
+      "raw_text": "Yth.",
+      "normalized_text": "Yth.",
+      "offset_start": 349,
+      "offset_end": 353,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "abb668c75cbf7884216381a4d807f51da63dfe97b69164c8ebb4541e8216f8e5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth.",
+        "Calon Wisudawan"
+      ],
+      "bbox": [
+        0.112,
+        0.281,
+        0.272,
+        0.297
+      ],
+      "raw_text": "Calon Wisudawan",
+      "normalized_text": "Calon Wisudawan",
+      "offset_start": 354,
+      "offset_end": 369,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c49a063e53c7ae9a9f36e77551450423b9c4964a445034fbc7112d771d30eb95",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth.",
+        "Politeknik Elektronika Negeri Surabaya"
+      ],
+      "bbox": [
+        0.111,
+        0.297,
+        0.451,
+        0.314
+      ],
+      "raw_text": "Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 370,
+      "offset_end": 408,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f8b8d102cab3f584b9a39188f23671b5953fba6c0a828cebfaea25285a254919",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "Politeknik Elektronika Negeri Surabaya"
+      ],
+      "bbox": [
+        0.11,
+        0.327,
+        0.904,
+        0.376
+      ],
+      "raw_text": "Sehubungan dengan pelaksanaan Wisuda PENS ke 21, tanggal 30 September 2023 di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini disampaikan jadwal kegiatan persiapan dan biaya IKA PENS untuk Yudisium 2, sebagai berikut:",
+      "normalized_text": "Sehubungan dengan pelaksanaan Wisuda PENS ke 21, tanggal 30 September 2023 di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini disampaikan jadwal kegiatan persiapan dan biaya IKA PENS untuk Yudisium 2, sebagai berikut:",
+      "offset_start": 409,
+      "offset_end": 641,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b49ff12af514a2f08a01dfa6c3b8dead9c365f4b4921242475a6d5fddd90bef4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth.",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.111,
+        0.388,
+        0.688,
+        0.406
+      ],
+      "raw_text": "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP",
+      "normalized_text": "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP",
+      "offset_start": 642,
+      "offset_end": 689,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1f2a54e67ceca21721751ede95c7d010c78bb2eaef92beff97e01d24d0c2a120",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.147,
+        0.405,
+        0.38,
+        0.421
+      ],
+      "raw_text": "Hari : Selasa dan Rabu",
+      "normalized_text": "Hari : Selasa dan Rabu",
+      "offset_start": 690,
+      "offset_end": 712,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "475ac7db541d5e04aa9cb2bf56eb46e5bda8b4a6c3b5dfbb425acabc1a6a1e34",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.148,
+        0.421,
+        0.439,
+        0.437
+      ],
+      "raw_text": "Tanggal : 22 dan 23 Agustus 2023",
+      "normalized_text": "Tanggal : 22 dan 23 Agustus 2023",
+      "offset_start": 713,
+      "offset_end": 745,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1f0bb322772fce7197f607b3bd21fec47f391c9f73b964702759bcafa005a45e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.148,
+        0.436,
+        0.374,
+        0.451
+      ],
+      "raw_text": "Jam : 09.00 s.d. 15.00",
+      "normalized_text": "Jam : 09.00 s.d. 15.00",
+      "offset_start": 746,
+      "offset_end": 768,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0da081985a050accce79bd5388d358b2f37d54aaeb681b304704a27bfc8c05c1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.148,
+        0.451,
+        0.521,
+        0.468
+      ],
+      "raw_text": "Tempat : - Ruang BAK Gedung D3 Lantai 1",
+      "normalized_text": "Tempat : - Ruang BAK Gedung D3 Lantai 1",
+      "offset_start": 769,
+      "offset_end": 808,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "53b6996b5f2e137bb0b7147d59f63e6a84edf3883da01d6659b3d553336d85a7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "A. PENGECEKAN BIODATA DRAF IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.241,
+        0.467,
+        0.606,
+        0.484
+      ],
+      "raw_text": "\\- PSDKU di Kampus PSDKU masing-masing",
+      "normalized_text": "\\- PSDKU di Kampus PSDKU masing-masing",
+      "offset_start": 809,
+      "offset_end": 847,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bcb81ebf941ac1439e0436b6a8cb6b704d3a7133b7ffb502911141abb1a81abd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth.",
+        "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.111,
+        0.497,
+        0.721,
+        0.513
+      ],
+      "raw_text": "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP",
+      "normalized_text": "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP",
+      "offset_start": 848,
+      "offset_end": 897,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5f16cbb2449ea637006205740c3edeb87ba1956b6f86e6ad69bee78934fcec36",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.148,
+        0.514,
+        0.903,
+        0.545
+      ],
+      "raw_text": "1. Pelaksanaan pengecekan draf ijazah/transkrip sesuai jadwal yang sudah di tentukan dan pihak BAK tidak akan melayani di luar jadwal tersebut",
+      "normalized_text": "1. Pelaksanaan pengecekan draf ijazah/transkrip sesuai jadwal yang sudah di tentukan dan pihak BAK tidak akan melayani di luar jadwal tersebut",
+      "offset_start": 898,
+      "offset_end": 1040,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "122378ccfaf95d432590aa7a8c7c9d91cb7b1bb93cfe670e6e55636ce08c329e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "B. KETENTUAN PENGECEKAN DATA IJAZAH DAN TRANSKRIP"
+      ],
+      "bbox": [
+        0.146,
+        0.545,
+        0.904,
+        0.577
+      ],
+      "raw_text": "2. Calon Wisudawan tetap mematuhi dan menerapkan protokol kesehatan yang diberlakukan di lingkungan Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "2. Calon Wisudawan tetap mematuhi dan menerapkan protokol kesehatan yang diberlakukan di lingkungan Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 1041,
+      "offset_end": 1179,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d960ab1a2ebd6bc782a4fd97a2a817dfbbcd9a17bceec9369d5f4b5ff06fff9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth.",
+        "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)"
+      ],
+      "bbox": [
+        0.111,
+        0.589,
+        0.583,
+        0.606
+      ],
+      "raw_text": "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)",
+      "normalized_text": "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)",
+      "offset_start": 1180,
+      "offset_end": 1218,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "60d15c8bfd510e9197e677963e2243c9933b069ea3b85393db5122a5b31fe343",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "C. PEMBEKALAN WISUDAWAN (GLADI BERSIH)"
+      ],
+      "bbox": [
+        0.148,
+        0.606,
+        0.364,
+        0.622
+      ],
+      "raw_text": "“JADWAL MENYUSUL”",
+      "normalized_text": "“JADWAL MENYUSUL”",
+      "offset_start": 1219,
+      "offset_end": 1236,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "91588dbba55b2d2d082966705a2c8bbe6e54447ad07992eccb225dbd026ec143",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.111,
+        0.636,
+        0.391,
+        0.652
+      ],
+      "raw_text": "D. PEMBAYARAN IKA PENS",
+      "normalized_text": "D. PEMBAYARAN IKA PENS",
+      "offset_start": 1237,
+      "offset_end": 1259,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8a1d805abed8fed8414142d4b9e56b16db3700d4a32637fc68815cdc7f0fd59e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.142,
+        0.652,
+        0.905,
+        0.702
+      ],
+      "raw_text": "Pembayaran IKA PENS sebesar Rp. 100.000,- (Seratus Ribu Rupiah) dan disetorkan ke Rekening IKA PENS Bank Mandiri No. Rek. 142-001-161-9-698. Pembayaran dilaksanakan pada tanggal 17 s.d. 22 Agustus 2023.",
+      "normalized_text": "Pembayaran IKA PENS sebesar Rp. 100.000,- (Seratus Ribu Rupiah) dan disetorkan ke Rekening IKA PENS Bank Mandiri No. Rek. 142-001-161-9-698. Pembayaran dilaksanakan pada tanggal 17 s.d. 22 Agustus 2023.",
+      "offset_start": 1260,
+      "offset_end": 1462,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3048acda3f4fc61e79a66eea0f7dd6e67218f7ca7b48a097c93cae22c2c7c597",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.11,
+        0.715,
+        0.726,
+        0.732
+      ],
+      "raw_text": "Demikian pemberitahuan kami. Atas perhatian dan kerjasamanya terima kasih.",
+      "normalized_text": "Demikian pemberitahuan kami. Atas perhatian dan kerjasamanya terima kasih.",
+      "offset_start": 1463,
+      "offset_end": 1537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "807629da1bdd82344dfea8e2a55f1d49823b408646f86c2286838782731c630b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.57,
+        0.762,
+        0.884,
+        0.779
+      ],
+      "raw_text": "Wakai Direkung Bidang Akademik,",
+      "normalized_text": "Wakai Direkung Bidang Akademik,",
+      "offset_start": 1538,
+      "offset_end": 1569,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25b968acc75a04754c93b23229b658ffcd00abe00e92e0fa580c47b6db934dc4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.59,
+        0.839,
+        0.894,
+        0.856
+      ],
+      "raw_text": "Dr. Bambang Sumantri, S.T., M.Sc.",
+      "normalized_text": "Dr. Bambang Sumantri, S.T., M.Sc.",
+      "offset_start": 1570,
+      "offset_end": 1603,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d422c0f7659ced0fc10de22a53b4bf4a0b1efdfe0996070fffd3038a0c0830d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.567,
+        0.729,
+        0.76,
+        0.871
+      ],
+      "raw_text": "NS",
+      "normalized_text": "NS",
+      "offset_start": 1604,
+      "offset_end": 1606,
+      "table": null,
+      "asset_refs": [
+        "8c43dfdbb3f0df4b0080817e2057f9bd95c425314f9a405aab13707b78cfab0b"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b3ccfa52f91900daca5ce08d23934b4f34f21df60a5e0288bc39fbcde238ce05",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.611,
+        0.855,
+        0.832,
+        0.87
+      ],
+      "raw_text": "NIP: 197812102003121002",
+      "normalized_text": "NIP: 197812102003121002",
+      "offset_start": 1607,
+      "offset_end": 1630,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a198ec8f8ba818db6d1e96f78533ac653e73b15f1609d201d04995f7e2e53887",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.047,
+        0.948,
+        0.247,
+        0.967
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 1631,
+      "offset_end": 1651,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6bb415a75ce8795f951eb9aec1c85a7a38bb3d01504b0be2e9dd4849288941be",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [
+        "Yth.",
+        "D. PEMBAYARAN IKA PENS"
+      ],
+      "bbox": [
+        0.0,
+        0.981,
+        0.01,
+        0.991
+      ],
+      "raw_text": "L",
+      "normalized_text": "L",
+      "offset_start": 1652,
+      "offset_end": 1653,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

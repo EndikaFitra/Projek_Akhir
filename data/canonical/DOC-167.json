@@ -1,0 +1,1397 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-167",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-mmb-31-jan-2013-31-jan-2018.zip",
+  "source_sha256": "278aa1f54821a2dc9bee2db6ff0be418f23918d20868226f94aa6b43ff62174f",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "a73a90681b4722b37b6343425796646a7c4596cdebf1f7edf11d184c2ed11469",
+      "member": "images/page_2_image_10.jpg",
+      "size": 69513,
+      "sha256": "fd809a2039dc169c185ab0fc2c1ac3888399ecae5c429ba5c769c2b712502cb9"
+    },
+    {
+      "id": "85f34f2ba7b532c82bab3d965847109b1964516788a246a937d24d6f7cbd58e9",
+      "member": "images/page_3_image_4.jpg",
+      "size": 53241,
+      "sha256": "0bf52ab939c39312038782a528097526dffba17dbb51b120d2ce96bb60adde9e"
+    },
+    {
+      "id": "25faa7f81bddb88cf250b8fc512b05094cccbc546e43357d68e64ee792417434",
+      "member": "images/page_3_table_2.jpg",
+      "size": 212870,
+      "sha256": "17ed70733a0e83495ce51d2f75bf26cdb0c1e1163ad0d61b158ad1d3a8660e3a"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "d56993506ea3aa783f31e2779c3e968cce018bb5b0f5953dba108e52c2fce03b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.398,
+        0.051,
+        0.56,
+        0.121
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b6737efdcc684bd9fc24a5493b1615db8e6fbf8bbac7dbb11b2e1bbfc78e3b0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "aside_text",
+      "heading_path": [],
+      "bbox": [
+        0.086,
+        0.594,
+        0.181,
+        0.619
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1,
+      "offset_end": 10,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e63b757c8fe4cafce831f3c36999cdd56132e69535e659e4716eee753ca88275",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.418,
+        0.123,
+        0.545,
+        0.149
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 11,
+      "offset_end": 17,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7137aa9a552a4daa103fb995e4f10f977a680f380b55676a6e630550add5855f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III"
+      ],
+      "bbox": [
+        0.218,
+        0.181,
+        0.743,
+        0.329
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+      "offset_start": 18,
+      "offset_end": 192,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a5e171925a0c404fd58e32b272e3ffe54052044d9b3b47488ff7b5839fa2007",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III"
+      ],
+      "bbox": [
+        0.215,
+        0.348,
+        0.738,
+        0.369
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 193,
+      "offset_end": 235,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d7ce86ad3d4342baf9310cc8ab26baca9aa70ddc8607afd5b49e60709bc70a7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.087,
+        0.391,
+        0.193,
+        0.411
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 236,
+      "offset_end": 245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "df4a1c5f8c319d1055425196ef938e2d77bc8b3f04943d0bc5e3badcf16c072e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.283,
+        0.394,
+        0.861,
+        0.512
+      ],
+      "raw_text": ": a. bahwa untuk melaksanakan ketentuan Pasal 12 ayat (1) Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional, Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) telah melakukan akreditasi terhadap program studi pada Program Diploma-III yang diusulkan dan telah ditetapkan hasilnya;",
+      "normalized_text": ": a. bahwa untuk melaksanakan ketentuan Pasal 12 ayat (1) Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional, Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) telah melakukan akreditasi terhadap program studi pada Program Diploma-III yang diusulkan dan telah ditetapkan hasilnya;",
+      "offset_start": 246,
+      "offset_end": 594,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64345525f77af765b988bc5745ccf602e557bca7053aa542cc2adc446a51e3ce",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.307,
+        0.519,
+        0.859,
+        0.589
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu ditetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Nilai dan Peringkat Akreditasi program studi pada Program Diploma-III;",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu ditetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Nilai dan Peringkat Akreditasi program studi pada Program Diploma-III;",
+      "offset_start": 595,
+      "offset_end": 812,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a708a6895ff6a3f11f3e51edae70f7e1dc2775869847bdfabd072a742b24fedb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.287,
+        0.595,
+        0.859,
+        0.664
+      ],
+      "raw_text": ": 1. Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "normalized_text": ": 1. Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "offset_start": 813,
+      "offset_end": 1000,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8999c188d3a26e908216575bbc3f773bed0b9d30f4a8a60274b4e4a5e7591f59",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.305,
+        0.671,
+        0.859,
+        0.741
+      ],
+      "raw_text": "2. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "2. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 1001,
+      "offset_end": 1178,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b13e3b97cbaa7a1292dd3758043c96203ed9ccd3b94df4112cc827b616ee988c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.305,
+        0.748,
+        0.859,
+        0.817
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "offset_start": 1179,
+      "offset_end": 1372,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2ffb4232407b26e93558f559d0cd4f62ca12903f66385af24ca201c9b53ac379",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.306,
+        0.824,
+        0.859,
+        0.908
+      ],
+      "raw_text": "4. Peraturan Presiden Republik Indonesia Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Republik Indonesia Nomor 91 Tahun 2011;",
+      "normalized_text": "4. Peraturan Presiden Republik Indonesia Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Republik Indonesia Nomor 91 Tahun 2011;",
+      "offset_start": 1373,
+      "offset_end": 1621,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "444004023817ad6b636d7acfb769e44d2767473d7420c65bf11e7a547dcfa665",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.485,
+        0.05,
+        0.502,
+        0.064
+      ],
+      "raw_text": "-2-",
+      "normalized_text": "-2-",
+      "offset_start": 1622,
+      "offset_end": 1625,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e3083d8b2472b8698819819a350218ddd347b2d7dcad4a4a0e68e5bb816220b8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.324,
+        0.098,
+        0.877,
+        0.249
+      ],
+      "raw_text": "5. Peraturan Presiden Republik Indonesia Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah diubah dengan Peraturan Presiden Nomor 92 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 24 Tahun 2010 Tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara;",
+      "normalized_text": "5. Peraturan Presiden Republik Indonesia Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah diubah dengan Peraturan Presiden Nomor 92 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 24 Tahun 2010 Tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara;",
+      "offset_start": 1626,
+      "offset_end": 2082,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec1fe9702d80dc01b59cbb7035969153dee6608c5a28155e25bcaf950bdd04eb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.32,
+        0.256,
+        0.874,
+        0.327
+      ],
+      "raw_text": "6. Keputusan Presiden Republik Indonesia Nomor 84/P Tahun 2009 mengenai Pembentukan Kabinet Indonesia Bersatu II sebagaimana telah beberapa kali diubah, terakhir dengan Keputusan Presiden Nomor 61/P Tahun 2012;",
+      "normalized_text": "6. Keputusan Presiden Republik Indonesia Nomor 84/P Tahun 2009 mengenai Pembentukan Kabinet Indonesia Bersatu II sebagaimana telah beberapa kali diubah, terakhir dengan Keputusan Presiden Nomor 61/P Tahun 2012;",
+      "offset_start": 2083,
+      "offset_end": 2293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2bb1efdaff176e604a6d4f2e7743c88bd2c79d996698a878d1fc1f7d8ebcceec",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.322,
+        0.331,
+        0.873,
+        0.383
+      ],
+      "raw_text": "7. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional;",
+      "normalized_text": "7. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional;",
+      "offset_start": 2294,
+      "offset_end": 2414,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "940a255dbd48ac0cc0fc26f6ffc95194e286d39cce105bc9600bc81c05b08fb2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.32,
+        0.391,
+        0.874,
+        0.61
+      ],
+      "raw_text": "8. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017, sebagaimana telah diubah dengan Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 193/P/2012 tentang Perubahan Atas Keputusan Menteri Pendidikan dan Kebudayaan Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "normalized_text": "8. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017, sebagaimana telah diubah dengan Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 193/P/2012 tentang Perubahan Atas Keputusan Menteri Pendidikan dan Kebudayaan Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "offset_start": 2415,
+      "offset_end": 3057,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1658dbfae58976ea744247294879664af2b1fccfd0f9a37f9ee30e6c4d7231db",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.32,
+        0.616,
+        0.873,
+        0.719
+      ],
+      "raw_text": "9. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 207/P/2012 tentang Ketua dan Sekretaris Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "normalized_text": "9. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 207/P/2012 tentang Ketua dan Sekretaris Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "offset_start": 3058,
+      "offset_end": 3335,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "50cea79bb08e1ce5575a5a061b2376198a58391ada8f7dc5b605c97455b149fd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.322,
+        0.726,
+        0.872,
+        0.78
+      ],
+      "raw_text": "10. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/IV/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "normalized_text": "10. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/IV/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "offset_start": 3336,
+      "offset_end": 3477,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc9e61819ec89e37cf6c65ac43ba2f826b1aefed9ad90abf56c3e01a04d0ce99",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.322,
+        0.786,
+        0.874,
+        0.854
+      ],
+      "raw_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/IV/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "normalized_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/IV/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "offset_start": 3478,
+      "offset_end": 3685,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "222cb8d9b96334f20964733d3615a9692d3c41e90dde0383576f6bd0e5fad80b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.1,
+        0.885,
+        0.237,
+        0.904
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 3686,
+      "offset_end": 3699,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f2fa60700ae7742282182307162b659e8044f15e3881ed3a4025fd81583b8f94",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.299,
+        0.882,
+        0.872,
+        0.92
+      ],
+      "raw_text": ": Hasil keputusan rapat pleno Badan Akreditasi Nasional Perguruan Tinggi tanggal 11 April 2013",
+      "normalized_text": ": Hasil keputusan rapat pleno Badan Akreditasi Nasional Perguruan Tinggi tanggal 11 April 2013",
+      "offset_start": 3700,
+      "offset_end": 3794,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fbc4261f8fdb8a2cf19067b076642c2ddd499a3a0c5ace306410d7dfe39cdbed",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.487,
+        0.05,
+        0.505,
+        0.064
+      ],
+      "raw_text": "-3-",
+      "normalized_text": "-3-",
+      "offset_start": 3795,
+      "offset_end": 3798,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f15cd0d1f9a029f6f8e2735ee7fabbe3dd1f791ef92a39da70331b35f0c1afc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.547,
+        0.083,
+        0.702,
+        0.101
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 3799,
+      "offset_end": 3809,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5c1c0615e468d3f3cad1fb4d7fb273c0d993e730e3a9b46874287f01262c9f60",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.104,
+        0.112,
+        0.878,
+        0.183
+      ],
+      "raw_text": "Menetapkan : KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+      "normalized_text": "Menetapkan : KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+      "offset_start": 3810,
+      "offset_end": 3952,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "42770455a168b693c415ca359061979b9e2ca9a6e1027a0070cfdea4f313dc2c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.104,
+        0.193,
+        0.877,
+        0.248
+      ],
+      "raw_text": "PERTAMA : Menetapkan nilai dan peringkat akreditasi program studi yang terakreditasi sebagaimana tercantum pada lampiran keputusan ini\\~",
+      "normalized_text": "PERTAMA : Menetapkan nilai dan peringkat akreditasi program studi yang terakreditasi sebagaimana tercantum pada lampiran keputusan ini\\~",
+      "offset_start": 3953,
+      "offset_end": 4089,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8e9df680054056970921b8811f1c42081c3b3306410c31be5bffd7189ebf0dff",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.103,
+        0.258,
+        0.876,
+        0.331
+      ],
+      "raw_text": "KEDUA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, perundang-undangan yang berlaku.",
+      "normalized_text": "KEDUA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, perundang-undangan yang berlaku.",
+      "offset_start": 4090,
+      "offset_end": 4290,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1120c1130a4f0e6d2ee28c5471f601993d57da7e0eb5973f266273e6a22d0079",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.1,
+        0.341,
+        0.875,
+        0.446
+      ],
+      "raw_text": "KETIGA : Dengan berlakunya keputusan ini, maka status akreditasi program studi Teknologi Multimedia dan Broadcasting di Politeknik Elektronika Negeri Surabaya, Surabaya pada Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor : 029/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013, tanggal : 31 Januari 2013 tidak berlaku lagi.",
+      "normalized_text": "KETIGA : Dengan berlakunya keputusan ini, maka status akreditasi program studi Teknologi Multimedia dan Broadcasting di Politeknik Elektronika Negeri Surabaya, Surabaya pada Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor : 029/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013, tanggal : 31 Januari 2013 tidak berlaku lagi.",
+      "offset_start": 4291,
+      "offset_end": 4606,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f0c51c70e23588e44477c2258d58365e8d076d7ab1b0b9189d20f4d38354676",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.1,
+        0.457,
+        0.832,
+        0.478
+      ],
+      "raw_text": "KEEMPAT : Keputusan ini berlaku surut sejak tanggal 31 Januari 2013.",
+      "normalized_text": "KEEMPAT : Keputusan ini berlaku surut sejak tanggal 31 Januari 2013.",
+      "offset_start": 4607,
+      "offset_end": 4675,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b98fb3cf0e7ce76de0b77c1dd6c7158209b3a0647a22e13f09e1b6659812e394",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.364,
+        0.496,
+        0.548,
+        0.514
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 4676,
+      "offset_end": 4697,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ba6dfe1b5fafb9958370fe643f11a1eef613e59ae9f71d4c2482655b91e9db5f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.363,
+        0.513,
+        0.595,
+        0.533
+      ],
+      "raw_text": "pada tanggal 11 April 2013",
+      "normalized_text": "pada tanggal 11 April 2013",
+      "offset_start": 4698,
+      "offset_end": 4724,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5678e5dd8884bc54d1d225c6e8087f2c38b4638a54d941025b6f975d440cb3e8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.363,
+        0.539,
+        0.755,
+        0.574
+      ],
+      "raw_text": "KETUA BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "normalized_text": "KETUA BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "offset_start": 4725,
+      "offset_end": 4774,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ec921829e9dc2b3b69f3500ccfebac9b25fda896243705be2a16e2a3dc36974",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.221,
+        0.56,
+        0.581,
+        0.661
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4775,
+      "offset_end": 4775,
+      "table": null,
+      "asset_refs": [
+        "a73a90681b4722b37b6343425796646a7c4596cdebf1f7edf11d184c2ed11469"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2f04b7a5c3fe09e19f6edd22b0c6b89f564bc5cc2413b1ff49c6113b0da6f8cd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.749,
+        0.406,
+        0.769
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth;",
+      "normalized_text": "Salinan disampaikan kepada Yth;",
+      "offset_start": 4776,
+      "offset_end": 4807,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9e1a3a046caae8e0a0f02ae14fcc1c2cc9bd87c3e306fb69562b7589476c424d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.776,
+        0.47,
+        0.796
+      ],
+      "raw_text": "1. Menteri Pendidikan dan Kebudayaan",
+      "normalized_text": "1. Menteri Pendidikan dan Kebudayaan",
+      "offset_start": 4808,
+      "offset_end": 4844,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e7db6b284b77936d8b82602bba6c559ce61a507c1043d7fdedd8fedf15ebad5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.799,
+        0.71,
+        0.819
+      ],
+      "raw_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "normalized_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "offset_start": 4845,
+      "offset_end": 4909,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e62bf5db4bcb077d765d6ca658b4e815a1d17f32171a26d2369cd2a6c79f95ed",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.823,
+        0.463,
+        0.842
+      ],
+      "raw_text": "3. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "3. Kepala Badan Kepegawaian Negara",
+      "offset_start": 4910,
+      "offset_end": 4944,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9e638371e9ac1a1801ecf925b016d266f4f021505ffde8d48b1491cd1e428fd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.845,
+        0.812,
+        0.864
+      ],
+      "raw_text": "4. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan dan Kebudayaan",
+      "normalized_text": "4. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan dan Kebudayaan",
+      "offset_start": 4945,
+      "offset_end": 5021,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3dce7bc07218939d4178710c9ccb43a7349bb6e718917591a41a945b4bd12cf7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.868,
+        0.616,
+        0.888
+      ],
+      "raw_text": "5. Para Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "normalized_text": "5. Para Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "offset_start": 5022,
+      "offset_end": 5076,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44cc8ce0bf3703cefcbe6f29d48fe1a14675d0dce558cad0b35832be3cff1e7f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.122,
+        0.892,
+        0.659,
+        0.912
+      ],
+      "raw_text": "6. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "normalized_text": "6. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "offset_start": 5077,
+      "offset_end": 5136,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2bca39182b0614ba0be7e681a88b573e2fe6c5f82ead5d060676827759fd23b2",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.03,
+        0.064,
+        0.586,
+        0.171
+      ],
+      "raw_text": "LAMPIRAN\nKEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI\nTENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III\nNOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013\nTANGGAL : 11 APRIL 2013",
+      "normalized_text": "LAMPIRAN KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TANGGAL : 11 APRIL 2013",
+      "offset_start": 5137,
+      "offset_end": 5344,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cfc90fc00b653e924f547774342ad2530aae157fde1d6c698484389df904c490",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.016,
+        0.281,
+        0.976,
+        0.432
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td colspan=\"7\">PENULISAN JENJANG YANG KELIRU</td><td colspan=\"6\">PENULISAN JENJANG YANG BENAR</td></tr><tr><td>Wilayah</td><td>Perguruan Tinggi</td><td>Jenjang</td><td>Program Studi</td><td>Nomor Keputusan</td><td>Nilai</td><td>Peringkat</td><td>Wilayah</td><td>Perguruan Tinggi</td><td>Jenjang</td><td>Program</td><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Diploma-IV</td><td>Teknologi Multimedia dan Broadcasting</td><td>Nomor : 029/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013, 31 Januari 2013</td><td>318</td><td>B</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Diploma-III</td><td>Teknologi Multimedia dan Broadcasting</td><td>318</td><td>B</td></tr></table>",
+      "normalized_text": "No. PENULISAN JENJANG YANG KELIRU PENULISAN JENJANG YANG BENAR Wilayah Perguruan Tinggi Jenjang Program Studi Nomor Keputusan Nilai Peringkat Wilayah Perguruan Tinggi Jenjang Program Nilai Peringkat 1 07 Politeknik Elektronika Negeri Surabaya, Surabaya Diploma-IV Teknologi Multimedia dan Broadcasting Nomor : 029/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013, 31 Januari 2013 318 B 07 Politeknik Elektronika Negeri Surabaya, Surabaya Diploma-III Teknologi Multimedia dan Broadcasting 318 B",
+      "offset_start": 5345,
+      "offset_end": 5819,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PENULISAN JENJANG YANG KELIRU",
+              "rowspan": 1,
+              "colspan": 7,
+              "header": false
+            },
+            {
+              "text": "PENULISAN JENJANG YANG BENAR",
+              "rowspan": 1,
+              "colspan": 6,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Wilayah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jenjang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nomor Keputusan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jenjang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Diploma-IV",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Multimedia dan Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nomor : 029/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013, 31 Januari 2013",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "318",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Diploma-III",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Multimedia dan Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "318",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td colspan=\"7\">PENULISAN JENJANG YANG KELIRU</td><td colspan=\"6\">PENULISAN JENJANG YANG BENAR</td></tr><tr><td>Wilayah</td><td>Perguruan Tinggi</td><td>Jenjang</td><td>Program Studi</td><td>Nomor Keputusan</td><td>Nilai</td><td>Peringkat</td><td>Wilayah</td><td>Perguruan Tinggi</td><td>Jenjang</td><td>Program</td><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Diploma-IV</td><td>Teknologi Multimedia dan Broadcasting</td><td>Nomor : 029/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013, 31 Januari 2013</td><td>318</td><td>B</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Diploma-III</td><td>Teknologi Multimedia dan Broadcasting</td><td>318</td><td>B</td></tr></table>"
+      },
+      "asset_refs": [
+        "25faa7f81bddb88cf250b8fc512b05094cccbc546e43357d68e64ee792417434"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "71511899a1532fba0536981f13f47a01dff9ba2c79ca6d97ce2d68a24d66dadb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.525,
+        0.451,
+        0.797,
+        0.472
+      ],
+      "raw_text": "ADAN AKREDITASI NASIONAL",
+      "normalized_text": "ADAN AKREDITASI NASIONAL",
+      "offset_start": 5820,
+      "offset_end": 5844,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "920932b697ecabc348667ff1f7cb94db8fa64ae7d1bdcc57a40629b5efabbcb3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.516,
+        0.429,
+        0.675,
+        0.566
+      ],
+      "raw_text": "* BADANAKREDTASIHASIONAL\nPERGURU\nMNGGI",
+      "normalized_text": "* BADANAKREDTASIHASIONAL PERGURU MNGGI",
+      "offset_start": 5845,
+      "offset_end": 5883,
+      "table": null,
+      "asset_refs": [
+        "85f34f2ba7b532c82bab3d965847109b1964516788a246a937d24d6f7cbd58e9"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "13f89966b2e7112154d4d48d5717983efeca08a41c509eea71c35c991fe776ba",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.631,
+        0.471,
+        0.716,
+        0.49
+      ],
+      "raw_text": "SHUAN TINGGI,",
+      "normalized_text": "SHUAN TINGGI,",
+      "offset_start": 5884,
+      "offset_end": 5897,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d3f1853bc7f7289028eceaa9f0534f843bb1d08904b94b3ec76fde952948157",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.067,
+        0.953,
+        0.348,
+        0.972
+      ],
+      "raw_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300.",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361-400; B (Baik) : 301-360; C (Cukup) : 200-300.",
+      "offset_start": 5898,
+      "offset_end": 5974,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32990d8dce3f4e289290fccbd362f284e08801827feda23cb418c62ad026857b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.906,
+        0.947,
+        0.932,
+        0.961
+      ],
+      "raw_text": "1 of 1",
+      "normalized_text": "1 of 1",
+      "offset_start": 5975,
+      "offset_end": 5981,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38a3f2e1fbaac754b3668eed7c926b396a37c3bfa7fb052732031d5b2d488d40",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.078,
+        0.067,
+        0.195,
+        0.876
+      ],
+      "raw_text": "1. 2023.1.16, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80,",
+      "normalized_text": "1. 2023.1.16, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80, 2023.1.87, 2023.1.94, 2023.1.10, 2023.1.17, 2023.1.24, 2023.1.31, 2023.1.38, 2023.1.45, 2023.1.52, 2023.1.59, 2023.1.66, 2023.1.73, 2023.1.80,",
+      "offset_start": 5982,
+      "offset_end": 13673,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f10b6e81da20f326d1bb6ef448b9847f55a80ec09382669dd418daab12570802",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 114/SK/BAN-PT/Ak-XII/Dpl-III/IV/2013 TENTANG RALAT PENULISAN JENJANG DI PERGURUAN TINGGI PADA PROGRAM DIPLOMA-III",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.703,
+        0.532,
+        0.881,
+        0.883
+      ],
+      "raw_text": "PSD-Ⅱ",
+      "normalized_text": "PSD-Ⅱ",
+      "offset_start": 13674,
+      "offset_end": 13679,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

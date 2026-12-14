@@ -1,0 +1,316 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-265",
+  "source_path": "data/documents_extracted/output_09_formulir/form-berita-acara-fpc-1.zip",
+  "source_sha256": "1b2acfc270845cceed53a9a63915b7cfeb3f26648a1a0db97d218b67c2bd5453",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "a317319ff0b8b6820b9bf4aa2b309652c677db20a0dfc92b4e90ba8c4963e016",
+      "member": "images/page_0_table_0.jpg",
+      "size": 91667,
+      "sha256": "cea8444de2ab0bafea3abfdad77cbeec5891374b978de8fca2b5017bbd411216"
+    },
+    {
+      "id": "1caa0dacde58a014f616ef0dac4af794bf987222cd70d28a46f453abc3ceae18",
+      "member": "images/page_0_table_4.jpg",
+      "size": 45177,
+      "sha256": "93a65695dd92b5ef254342826c4071715b2279e3465e007b958d4582d34dee04"
+    },
+    {
+      "id": "4c98fea4b390c03e737de41cca317dc6ed1b58281dfdf79dbe43ebffe856606b",
+      "member": "images/page_0_table_5.jpg",
+      "size": 46091,
+      "sha256": "a6e646ee5ce138bf50bfc9feb53683a88c829293db39720c13e9814cb11c4f16"
+    },
+    {
+      "id": "60ec3f534649807965e3528472bbd3693e3d199eee2d719e3521506cc8f078bb",
+      "member": "images/page_0_table_image_0_1.jpg",
+      "size": 4859,
+      "sha256": "836b9c586cdd7f91e8e25bc8fc8dde91ad78f7b1f76ae9c50147eb91bf941ed3"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "d39e832eb46cd31ef0ce6dbaa34f4694e1c4cc50562d34f3f29611d034fa642f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.102,
+        0.058,
+        0.931,
+        0.168
+      ],
+      "raw_text": "<table><tr><td rowspan=\"4\"><img src=\"images/page_0_table_image_0_1.jpg\"/>FM.BAK-11.Rev.00</td><td>FORM 11UNIT AKADEMIK</td><td>No. Identifikasi</td><td>FM.BAK-12</td></tr><tr><td rowspan=\"2\">BERITA ACARAFINAL PROJECT COMPETITION (FPC)</td><td>No. Revisi</td><td>00</td></tr><tr><td>Tanggal Terbit</td><td>12 Juni 2024</td></tr><tr><td>Area: Semua Departemen &amp; Program Studi</td><td>Halaman</td><td>-</td></tr></table>",
+      "normalized_text": "FM.BAK-11.Rev.00 FORM 11UNIT AKADEMIK No. Identifikasi FM.BAK-12 BERITA ACARAFINAL PROJECT COMPETITION (FPC) No. Revisi 00 Tanggal Terbit 12 Juni 2024 Area: Semua Departemen & Program Studi Halaman -",
+      "offset_start": 0,
+      "offset_end": 199,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "FM.BAK-11.Rev.00",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FORM 11UNIT AKADEMIK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Identifikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FM.BAK-12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "BERITA ACARAFINAL PROJECT COMPETITION (FPC)",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Revisi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Tanggal Terbit",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "12 Juni 2024",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Area: Semua Departemen & Program Studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Halaman",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"4\">FM.BAK-11.Rev.00</td><td>FORM 11UNIT AKADEMIK</td><td>No. Identifikasi</td><td>FM.BAK-12</td></tr><tr><td rowspan=\"2\">BERITA ACARAFINAL PROJECT COMPETITION (FPC)</td><td>No. Revisi</td><td>00</td></tr><tr><td>Tanggal Terbit</td><td>12 Juni 2024</td></tr><tr><td>Area: Semua Departemen &amp; Program Studi</td><td>Halaman</td><td>-</td></tr></table>"
+      },
+      "asset_refs": [
+        "a317319ff0b8b6820b9bf4aa2b309652c677db20a0dfc92b4e90ba8c4963e016"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1490bc3c32fd5e3f58ba9087beef4db3eeef9df7e577465016d28e6808bb4168",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BERITA ACARA"
+      ],
+      "bbox": [
+        0.409,
+        0.19,
+        0.62,
+        0.212
+      ],
+      "raw_text": "BERITA ACARA",
+      "normalized_text": "BERITA ACARA",
+      "offset_start": 200,
+      "offset_end": 212,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "976aa61cc6ab244b250ab87e9379c8c2d34c7ffbd364ac9b4c2ef6a0536239d7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "BERITA ACARA",
+        "FINAL PROJECT COMPETITION (FPC)"
+      ],
+      "bbox": [
+        0.272,
+        0.226,
+        0.757,
+        0.249
+      ],
+      "raw_text": "FINAL PROJECT COMPETITION (FPC)",
+      "normalized_text": "FINAL PROJECT COMPETITION (FPC)",
+      "offset_start": 213,
+      "offset_end": 244,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44f9d529ecb2c7df95d547f4a08fbf33e7c2e54dbf5fdd95f1d934e30eef151a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "BERITA ACARA",
+        "FINAL PROJECT COMPETITION (FPC)"
+      ],
+      "bbox": [
+        0.119,
+        0.369,
+        0.931,
+        0.409
+      ],
+      "raw_text": "**Mahasiswa** : ……………………………………………………………………........................... NRP : ……………………………………………………………………................................",
+      "normalized_text": "**Mahasiswa** : ……………………………………………………………………........................... NRP : ……………………………………………………………………................................",
+      "offset_start": 245,
+      "offset_end": 379,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "35e9c906eb67c0225827291c16ccb1f7159022423a5d81d93613a8ca9cd26214",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "BERITA ACARA",
+        "FINAL PROJECT COMPETITION (FPC)"
+      ],
+      "bbox": [
+        0.188,
+        0.51,
+        0.843,
+        0.663
+      ],
+      "raw_text": "| Dosen Penguji 1 | Dosen Penguji 2 |\n| --- | --- |\n| (…………………………………….) | (…………………………………….) |\n| NIP. | NIP. |",
+      "normalized_text": "| Dosen Penguji 1 | Dosen Penguji 2 | | --- | --- | | (…………………………………….) | (…………………………………….) | | NIP. | NIP. |",
+      "offset_start": 380,
+      "offset_end": 489,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "Dosen Penguji 1",
+              "Dosen Penguji 2"
+            ]
+          },
+          {
+            "cells": [
+              "(…………………………………….)",
+              "(…………………………………….)"
+            ]
+          },
+          {
+            "cells": [
+              "NIP.",
+              "NIP."
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "1caa0dacde58a014f616ef0dac4af794bf987222cd70d28a46f453abc3ceae18"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6fc6f2b5a1f9db44c3279ba6de22060756d22d5d3b052d26117ae9b2b014dad5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "BERITA ACARA",
+        "FINAL PROJECT COMPETITION (FPC)"
+      ],
+      "bbox": [
+        0.188,
+        0.69,
+        0.843,
+        0.846
+      ],
+      "raw_text": "| Dosen Pembimbing Utama | Dosen Pembimbing Pendamping |\n| --- | --- |\n| (…………………………………….) | (…………………………………….) |\n| NIP. | NIP. |",
+      "normalized_text": "| Dosen Pembimbing Utama | Dosen Pembimbing Pendamping | | --- | --- | | (…………………………………….) | (…………………………………….) | | NIP. | NIP. |",
+      "offset_start": 490,
+      "offset_end": 618,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "Dosen Pembimbing Utama",
+              "Dosen Pembimbing Pendamping"
+            ]
+          },
+          {
+            "cells": [
+              "(…………………………………….)",
+              "(…………………………………….)"
+            ]
+          },
+          {
+            "cells": [
+              "NIP.",
+              "NIP."
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "4c98fea4b390c03e737de41cca317dc6ed1b58281dfdf79dbe43ebffe856606b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

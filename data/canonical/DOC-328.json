@@ -1,0 +1,2856 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-328",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/rkt-pens-ta-2021.zip",
+  "source_sha256": "72c39ddcdcd3d6767257b8ddc0d63ec012b44c690ec49cfb8f34cad01d86043f",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "72b5ba1a6eacf9c6d5917e4d9b9703cc27a56870512f12279322f453a3995985",
+      "member": "images/page_1_table_0.jpg",
+      "size": 458034,
+      "sha256": "1eb308b603f857c37b60a51e52df2f6f6157a0c752f0492aa0669cd7f7dc105a"
+    },
+    {
+      "id": "26376c7836e49700af68cf16e2e01e504ffb478a5205452bb9739361b3462494",
+      "member": "images/page_2_table_0.jpg",
+      "size": 453343,
+      "sha256": "1f5680c7577071c051a1b0ddf210f3d0773bb2d442d882ae723f985ad82f9fd9"
+    },
+    {
+      "id": "878722f690bf9a04a33605490177941d2d12d9aea6f51691f69ca6c4a3f32571",
+      "member": "images/page_3_table_0.jpg",
+      "size": 516101,
+      "sha256": "6428edf15425f4853c45dea7a24f085af624e40fc6c68e7464470e9bb139a3c7"
+    },
+    {
+      "id": "0eca98d102aebdcb005ce99fb58ade458e12a450d08b3ec4292898870897d1b5",
+      "member": "images/page_4_table_0.jpg",
+      "size": 643008,
+      "sha256": "4a2db35696bb82ae1c55e571eec7ed1c68291cd08ebda11bfae2faaad11379dc"
+    },
+    {
+      "id": "a72585846f1bfd68a25f598d9c094e0612698e8dffd00965acd7fd6052c3ad42",
+      "member": "images/page_5_table_0.jpg",
+      "size": 530829,
+      "sha256": "0ce7c01eaa0b2407df7b18c13f2709c7def8fbe68cf5f55f66ccf0e1e11f1ef0"
+    },
+    {
+      "id": "aace35858713a203979f6a22ed6b0debb96b29436bea7bada4d01da38e28088e",
+      "member": "images/page_6_image_2.jpg",
+      "size": 57158,
+      "sha256": "bd09c83fced2050d21518760c4210cbd6bb22c2fcdad2282e288ffb509e6bbd5"
+    },
+    {
+      "id": "bf23907ca893a47facffa28d9cbef342bb47b6adbc63fe1c3eca697580dc9452",
+      "member": "images/page_6_table_0.jpg",
+      "size": 247487,
+      "sha256": "90726cd3814de25a0340d13bb8aa818cc7d4a34b263bd423c9e642234ffeb9f0"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "0eecb464ae7f75d7420c2433b8eaf14cc98a083c63978adbff3fd059fd5a377d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.238,
+        0.1,
+        0.752,
+        0.159
+      ],
+      "raw_text": "RENCANA KINERJA TAHUNAN (RKT)",
+      "normalized_text": "RENCANA KINERJA TAHUNAN (RKT)",
+      "offset_start": 0,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "73d787021295c241cf03692845361a690ce5e3e8ab57e2e77c1f1083dd16ee4a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.347,
+        0.404,
+        0.632,
+        0.584
+      ],
+      "raw_text": "空pens",
+      "normalized_text": "空pens",
+      "offset_start": 30,
+      "offset_end": 35,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3930d940385c2f7bdf0d9f01ecc817cec5e8da16ae7f93180ab3054c874c42eb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.213,
+        0.815,
+        0.787,
+        0.858
+      ],
+      "raw_text": "**POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2021**",
+      "normalized_text": "**POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2021**",
+      "offset_start": 36,
+      "offset_end": 89,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c2a423241f0f25e7f120f13f034781b7b4b42fa80cffc4cc53c823ff7ddaf1c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.155,
+        0.045,
+        0.841,
+        0.955
+      ],
+      "raw_text": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"13\">000.256.568.09</td></tr><tr><td><sup>nataige</sup>K</td><td>a w <sup>sisa</sup>h a m isnetepmo kisakifitreS )iridna m/PSNB (</td><td><sup>irts</sup>u d <sup>n</sup> I na dPSN Bnagne dDGF</td><td><sup>irts</sup>u d <sup>n</sup> I na dPSN Bnagne dDGF</td><td><sup>idor</sup> <sup>pisatiderk</sup>A</td><td>n e so dn a <sup>g</sup>n <sup>nanaya</sup>L <sup>ipm</sup>adneP/nakid<sup>idne</sup> P <sup>ila</sup> <sub>w</sub></td><td><sup>M</sup><sub>I</sub> <sub>Snataubme</sub>P</td><td><sup>M</sup><sub>B</sub>P</td><td></td><td><sup>n</sup><sub>ai</sub>r e <sup>t</sup>n eme kneso disakifitreS</td><td><sup>i</sup>s akifitre sna dnahitaleP isnetepmo k</td><td><sup>LP</sup>R</td><td><sup>ydut</sup> <sup>srecar</sup>T</td><td><sup>irts</sup>u d <sup>n</sup> I i dneso dnagnagameP</td></tr><tr><td>K K I <sup>te</sup>g r a T</td><td>006</td><td><sup>1</sup>1</td><td><sup>1</sup>1</td><td><sup>1</sup>2</td><td>%<sup>7</sup>7</td><td><sup>7</sup>2</td><td><sup>2</sup>4,3</td><td><sup>1</sup>5</td><td><sup>5</sup><sub>3</sub>1</td><td><sup>0</sup><sub>2</sub>1</td><td><sup>5</sup>1</td><td>%<sup>7</sup>7</td><td>8</td></tr><tr><td>P K I t e g r a T</td><td colspan=\"3\">%56</td><td colspan=\"4\">%57</td><td colspan=\"4\">%54</td><td colspan=\"2\">%58</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td><sup>gna</sup> <sup>yawsisaha</sup> <sup>mhalmu</sup>J <sup>isakifitre</sup> <sup>situkigne</sup> m <sup>isnetepmo</sup> k</td><td>i aynupme mgna yidor phalmuJ iause sisnetepmo kamek s irtsudn inahutube knagne d</td><td>i aynupme mgna yidor phalmuJ iause sisnetepmo kij utapme t irtsudn inahutube knagne d</td><td><sup>isatiderkare</sup> <sup>tidor</sup> <sup>phalmu</sup>J \"<sup>ilake</sup> <sup>Skia</sup>B \"<sup>lamini</sup> M</td><td>u tka wtape tnasulu lesatnesreP</td><td><sup>gna</sup> <sup>yisamrofn</sup> <sup>imetsi</sup> <sup>shalmu</sup>J <sup>sesor</sup> <sup>pgnajnune</sup> m <sup>narajalebme</sup> p</td><td><sup>nasulu</sup> <sup>lKP</sup> <sup>Iata</sup>r-<sup>ata</sup>R</td><td>isakifilaukre Bneso DhalmuJ rotko D</td><td>gna yneso dhalmuJ kididne ptakifitresre b</td><td>gna yneso dhalmuJ isnetepmo ktakifitresre b</td><td>gna ykinketilo pneso dhalmuJ irtsudn iira dlasare b</td><td><sup>naurugre</sup> <sup>Pnasulu</sup> <sup>Lesatnesre</sup>P <sup>ajreke</sup> <sup>Bgnusgna</sup> <sup>Lgna</sup> <sup>yiggni</sup> T</td><td>i rtsudn ignaga mneso dhalmuJ</td></tr><tr><td><sup>m</sup><sub>argor</sub> <sub>Pajreni</sub> <sub>Krotakidn</sub>I )<sub>PK</sub>I (</td><td colspan=\"3\">t a kifitresre bnasulu lesatnesreP isefor pna disnetepmo k</td><td colspan=\"4\">i <sup>satiderkare</sup> <sup>Tidor</sup> <sup>Pesatnesre</sup>P \"<sup>ilake</sup> <sup>Skia</sup>B \"<sup>lamini</sup> M</td><td colspan=\"4\">i s:pate tneso desatnesre P)* ;3 Skimedak aisakifilaukre b.a takifitre sikilime m.b gna yisefor p/isnetepmo k ainu dna dirtsudn ihel oiukai d uat a;ajre k itkar pnagnala kira dlasare b.c ,irtsudn iainu d,lanoisefor p</td><td colspan=\"2\">na d1 Snasulu lesatnesre P) * :lisahre bgna y2D/3D/4 D ;naajreke ptapadne m.a uat a;idut snaktujnale m.b .atsawsari widajne m.c</td></tr><tr><td>m <sup>a</sup>r g o r P <sup>n</sup>a r a s a S</td><td colspan=\"13\">k i m e d <sup>a</sup>k a. 1 u t: u m m ar n g <sup>a</sup> o <sup>k</sup> r <sup>t</sup> P <sup>a</sup> n <sup>k</sup>g a n r <sup>i</sup> a n s <sub>e</sub> <sup>a</sup>S M</td></tr><tr><td>n <sup>a</sup>u <sup>ju</sup>T</td><td colspan=\"13\">u t u n m ak g n lis ni a a a kt h s a <sup>g</sup> <sub>a</sub> <sub>k</sub> <sup>n</sup> <sup>y</sup> g <sub>e</sub> <sub>a</sub> <sup>n</sup>i m <sup>d</sup><sub>r</sub> ne M. 1 kutn u e bgna: a <sup>y</sup> n m <sup>n</sup> .l a <sup>r</sup> <sup>a</sup> a <sup>uju</sup>T <sup>adir</sup> t <sup>sulu</sup> l <sup>bol</sup> g</td></tr></tbody></table>",
+      "normalized_text": ")p R (n a r a g g n A 000.256.568.09 nataigeK a w sisah a m isnetepmo kisakifitreS )iridna m/PSNB ( irtsu d n I na dPSN Bnagne dDGF irtsu d n I na dPSN Bnagne dDGF idor pisatiderkA n e so dn a gn nanayaL ipmadneP/nakididne P ila w MI SnataubmeP MBP  nair e tn eme kneso disakifitreS is akifitre sna dnahitaleP isnetepmo k LPR ydut srecarT irtsu d n I i dneso dnagnagameP K K I teg r a T 006 11 11 12 %77 72 24,3 15 531 021 51 %77 8 P K I t e g r a T %56 %57 %54 %58 nataige Kajreni KrotakidnI )KKI ( gna yawsisaha mhalmuJ isakifitre situkigne m isnetepmo k i aynupme mgna yidor phalmuJ iause sisnetepmo kamek s irtsudn inahutube knagne d i aynupme mgna yidor phalmuJ iause sisnetepmo kij utapme t irtsudn inahutube knagne d isatiderkare tidor phalmuJ \"ilake SkiaB \"lamini M u tka wtape tnasulu lesatnesreP gna yisamrofn imetsi shalmuJ sesor pgnajnune m narajalebme p nasulu lKP Iatar-ataR isakifilaukre Bneso DhalmuJ rotko D gna yneso dhalmuJ kididne ptakifitresre b gna yneso dhalmuJ isnetepmo ktakifitresre b gna ykinketilo pneso dhalmuJ irtsudn iira dlasare b naurugre Pnasulu LesatnesreP ajreke Bgnusgna Lgna yiggni T i rtsudn ignaga mneso dhalmuJ margor Pajreni KrotakidnI )PKI ( t a kifitresre bnasulu lesatnesreP isefor pna disnetepmo k i satiderkare Tidor PesatnesreP \"ilake SkiaB \"lamini M i s:pate tneso desatnesre P)* ;3 Skimedak aisakifilaukre b.a takifitre sikilime m.b gna yisefor p/isnetepmo k ainu dna dirtsudn ihel oiukai d uat a;ajre k itkar pnagnala kira dlasare b.c ,irtsudn iainu d,lanoisefor p na d1 Snasulu lesatnesre P) * :lisahre bgna y2D/3D/4 D ;naajreke ptapadne m.a uat a;idut snaktujnale m.b .atsawsari widajne m.c m ar g o r P na r a s a S k i m e d ak a. 1 u t: u m m ar n g a o k r t P a n kg a n r i a n s e aS M n au juT u t u n m ak g n lis ni a a a kt h s a g a k n y g e a ni m dr ne M. 1 kutn u e bgna: a y n m n .l a r a a ujuT adir t sulu l bol g",
+      "offset_start": 90,
+      "offset_end": 1976,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": ")p R (n a r a g g n A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "000.256.568.09",
+              "rowspan": 1,
+              "colspan": 13,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "a w sisah a m isnetepmo kisakifitreS )iridna m/PSNB (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "irtsu d n I na dPSN Bnagne dDGF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "irtsu d n I na dPSN Bnagne dDGF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "idor pisatiderkA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n e so dn a gn nanayaL ipmadneP/nakididne P ila w",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MI SnataubmeP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nair e tn eme kneso disakifitreS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "is akifitre sna dnahitaleP isnetepmo k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LPR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ydut srecarT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "irtsu d n I i dneso dnagnagameP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "K K I teg r a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "006",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%77",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "72",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "24,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "531",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "51",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%77",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "P K I t e g r a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%56",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "%57",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            },
+            {
+              "text": "%54",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            },
+            {
+              "text": "%58",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataige Kajreni KrotakidnI )KKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna yawsisaha mhalmuJ isakifitre situkigne m isnetepmo k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "i aynupme mgna yidor phalmuJ iause sisnetepmo kamek s irtsudn inahutube knagne d",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "i aynupme mgna yidor phalmuJ iause sisnetepmo kij utapme t irtsudn inahutube knagne d",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isatiderkare tidor phalmuJ \"ilake SkiaB \"lamini M",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u tka wtape tnasulu lesatnesreP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna yisamrofn imetsi shalmuJ sesor pgnajnune m narajalebme p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nasulu lKP Iatar-ataR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isakifilaukre Bneso DhalmuJ rotko D",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna yneso dhalmuJ kididne ptakifitresre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna yneso dhalmuJ isnetepmo ktakifitresre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna ykinketilo pneso dhalmuJ irtsudn iira dlasare b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naurugre Pnasulu LesatnesreP ajreke Bgnusgna Lgna yiggni T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "i rtsudn ignaga mneso dhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "margor Pajreni KrotakidnI )PKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "t a kifitresre bnasulu lesatnesreP isefor pna disnetepmo k",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "i satiderkare Tidor PesatnesreP \"ilake SkiaB \"lamini M",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            },
+            {
+              "text": "i s:pate tneso desatnesre P)* ;3 Skimedak aisakifilaukre b.a takifitre sikilime m.b gna yisefor p/isnetepmo k ainu dna dirtsudn ihel oiukai d uat a;ajre k itkar pnagnala kira dlasare b.c ,irtsudn iainu d,lanoisefor p",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            },
+            {
+              "text": "na d1 Snasulu lesatnesre P) * :lisahre bgna y2D/3D/4 D ;naajreke ptapadne m.a uat a;idut snaktujnale m.b .atsawsari widajne m.c",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "m ar g o r P na r a s a S",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "k i m e d ak a. 1 u t: u m m ar n g a o k r t P a n kg a n r i a n s e aS M",
+              "rowspan": 1,
+              "colspan": 13,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "n au juT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u t u n m ak g n lis ni a a a kt h s a g a k n y g e a ni m dr ne M. 1 kutn u e bgna: a y n m n .l a r a a ujuT adir t sulu l bol g",
+              "rowspan": 1,
+              "colspan": 13,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"13\">000.256.568.09</td></tr><tr><td>nataigeK</td><td>a w sisah a m isnetepmo kisakifitreS )iridna m/PSNB (</td><td>irtsu d n I na dPSN Bnagne dDGF</td><td>irtsu d n I na dPSN Bnagne dDGF</td><td>idor pisatiderkA</td><td>n e so dn a gn nanayaL ipmadneP/nakididne P ila w</td><td>MI SnataubmeP</td><td>MBP</td><td></td><td>nair e tn eme kneso disakifitreS</td><td>is akifitre sna dnahitaleP isnetepmo k</td><td>LPR</td><td>ydut srecarT</td><td>irtsu d n I i dneso dnagnagameP</td></tr><tr><td>K K I teg r a T</td><td>006</td><td>11</td><td>11</td><td>12</td><td>%77</td><td>72</td><td>24,3</td><td>15</td><td>531</td><td>021</td><td>51</td><td>%77</td><td>8</td></tr><tr><td>P K I t e g r a T</td><td colspan=\"3\">%56</td><td colspan=\"4\">%57</td><td colspan=\"4\">%54</td><td colspan=\"2\">%58</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>gna yawsisaha mhalmuJ isakifitre situkigne m isnetepmo k</td><td>i aynupme mgna yidor phalmuJ iause sisnetepmo kamek s irtsudn inahutube knagne d</td><td>i aynupme mgna yidor phalmuJ iause sisnetepmo kij utapme t irtsudn inahutube knagne d</td><td>isatiderkare tidor phalmuJ &quot;ilake SkiaB &quot;lamini M</td><td>u tka wtape tnasulu lesatnesreP</td><td>gna yisamrofn imetsi shalmuJ sesor pgnajnune m narajalebme p</td><td>nasulu lKP Iatar-ataR</td><td>isakifilaukre Bneso DhalmuJ rotko D</td><td>gna yneso dhalmuJ kididne ptakifitresre b</td><td>gna yneso dhalmuJ isnetepmo ktakifitresre b</td><td>gna ykinketilo pneso dhalmuJ irtsudn iira dlasare b</td><td>naurugre Pnasulu LesatnesreP ajreke Bgnusgna Lgna yiggni T</td><td>i rtsudn ignaga mneso dhalmuJ</td></tr><tr><td>margor Pajreni KrotakidnI )PKI (</td><td colspan=\"3\">t a kifitresre bnasulu lesatnesreP isefor pna disnetepmo k</td><td colspan=\"4\">i satiderkare Tidor PesatnesreP &quot;ilake SkiaB &quot;lamini M</td><td colspan=\"4\">i s:pate tneso desatnesre P)* ;3 Skimedak aisakifilaukre b.a takifitre sikilime m.b gna yisefor p/isnetepmo k ainu dna dirtsudn ihel oiukai d uat a;ajre k itkar pnagnala kira dlasare b.c ,irtsudn iainu d,lanoisefor p</td><td colspan=\"2\">na d1 Snasulu lesatnesre P) * :lisahre bgna y2D/3D/4 D ;naajreke ptapadne m.a uat a;idut snaktujnale m.b .atsawsari widajne m.c</td></tr><tr><td>m ar g o r P na r a s a S</td><td colspan=\"13\">k i m e d ak a. 1 u t: u m m ar n g a o k r t P a n kg a n r i a n s e aS M</td></tr><tr><td>n au juT</td><td colspan=\"13\">u t u n m ak g n lis ni a a a kt h s a g a k n y g e a ni m dr ne M. 1 kutn u e bgna: a y n m n .l a r a a ujuT adir t sulu l bol g</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "72b5ba1a6eacf9c6d5917e4d9b9703cc27a56870512f12279322f453a3995985"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9fe6adf5f1beba4ee6394cd20bb56f4fa823170d852ae069f3340a9bdf6ca91d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.063,
+        0.042,
+        0.806,
+        0.955
+      ],
+      "raw_text": "<table><tbody><tr><td>)p R(n a r a g g n A</td><td colspan=\"13\"></td></tr><tr><td><sup>n</sup><sub>at</sub>a <sup>ige</sup>K</td><td><sup>m</sup><sub>ulukiru</sub> <sub>kisi</sub>v e R</td><td><sup>y</sup><sub>evru</sub> <sub>sr</sub>e s U</td><td>l a nois anretn iisatider k A</td><td><sup>n</sup><sub>a</sub>r <sup>o</sup><sub>tnakre</sub> <sub>Pnana</sub>y a L</td><td>u <sup>ra</sup> b <sup>idor</sup> <sup>pnaakub</sup>m e P</td><td>u <sup>ra</sup> b <sup>idor</sup> <sup>pnaakub</sup>m e P</td><td>u <sup>ra</sup> b <sup>idor</sup> <sup>pnaakub</sup>m e P</td><td>u <sup>ra</sup> b <sup>idor</sup> <sup>pnaakub</sup>m e P</td><td>u <sup>ra</sup> b <sup>idor</sup> <sup>pnaakub</sup>m e P</td><td>u <sup>ra</sup> b <sup>idor</sup> <sup>pnaakub</sup>m e P</td><td><sup>n</sup>a pare t2 Smargo r P</td><td>n a p a r e t2S <sup>e</sup><sub>e</sub>r ge dlau dmargo r P</td><td>a <sup>w</sup><sub>si</sub>s aha Mnaanibm e P</td></tr><tr><td>K K Itegr a T</td><td><sup>3</sup>1</td><td><sup>5</sup>0,3</td><td>0</td><td>5016</td><td>5</td><td><sup>3</sup>1</td><td>3</td><td>1</td><td>4</td><td>2</td><td>1</td><td>0</td><td>%<sup>5</sup>2</td></tr><tr><td>P <sup>K</sup> I tegr a T</td><td>%<sup>0</sup>2</td><td><sup>5</sup>0,3</td><td>%0</td><td colspan=\"9\">%<sup>82</sup>0,0</td><td>%<sup>5</sup>2</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>nakparene mgna yidor phalmuJ yrtsudn ignihcae t</td><td>anuggne pnasaupe kskednI ) 4alaks(nasulu l</td><td>isatiderkare tidor phalmuJ lanoisanretn i</td><td>SNE Pawsisaha mhalmuJ</td><td>3 Didor PhalmuJ</td><td>4 Didor PhalmuJ</td><td>napare T2 Sidor PhalmuJ</td><td>napare T3 Sidor PhalmuJ</td><td>UKDS Pidor PhalmuJ</td><td>JJ Pidor PhalmuJ</td><td>lanoisanretn isale khalmuJ</td><td>nioJ/eerge Dlau Didor PhalmuJ eerge D</td><td><sup>gna</sup> <sup>yneso</sup> <sup>desatnesre</sup> P)* <sup>i</sup> <sup>damradir</sup> <sup>tnataigekre</sup> <sub>b</sub> <sup>001S</sup> <sup>Qi</sup> d,<sup>nia</sup> <sup>lsupma</sup> <sub>k</sub> <sup>uml</sup> <sup>ignadi</sup> <sup>bnakrasadre</sup> <sub>b</sub> <sup>ajreke</sup> b,<sup>tcejbu</sup> <sup>sg</sup> <sup>b001S</sup>Q ( <sup>ainu</sup> <sup>di</sup> <sup>disitkar</sup> <sup>piagabe</sup> <sub>s</sub> <sup>anibme</sup> <sup>muat</sup> a,<sup>irtsudn</sup> <sub>i</sub> <sup>lisahre</sup> <sup>bgna</sup> <sup>yawsisaha</sup> <sub>m</sub> <sup>hadne</sup> <sup>rgnila</sup> <sup>pisatser</sup> <sup>phiare</sup> <sub>m</sub> )<sup>ami</sup>l ( <sup>5mala</sup> <sup>dlanoisa</sup> <sup>ntakgni</sup> <sub>t</sub> .<sup>rihkare</sup> <sup>tnuha</sup> t</td></tr><tr><td><sup>m</sup><sub>argor</sub> <sub>Pajreni</sub> <sub>Krotakidn</sub>I )<sub>PK</sub>I (</td><td>t na d1 Snasulu lesatnesre P)* :gna y2D/3D/4 D ikide sgnila pnaksibahgne m.a rau li dsk s)hulu paud (0 2 uat a;supma k gnila pisatser phiare m. b .lanoisa ntakgni thadne r</td><td>anuggne pnasaupe kskednI nasulu l</td><td>1Sidut smargor pesatnesre P)* ikilime mgna y2D/3D/4 Dna d takifitre suat aisatiderk a iukai dgna ylanoisanretn i .hatnireme p</td><td colspan=\"9\"><sup>i</sup>s <sup>utitsn</sup> <sup>Irasa</sup> <sup>kisapisitra</sup> <sup>pakgn</sup>A</td><td>)<sup>gna</sup> <sup>yneso</sup> <sup>desatnesre</sup> P)* <sup>i</sup> <sup>damradir</sup> <sup>tnataigekre</sup> <sub>b</sub> <sup>001S</sup> <sup>Qi</sup> d,<sup>nia</sup> <sup>lsupma</sup> <sub>k</sub> <sup>uml</sup> <sup>ignadi</sup> <sup>bnakrasadre</sup> <sub>b</sub> <sup>ajreke</sup> b,<sup>tcejbu</sup> <sup>sg</sup> <sup>b001S</sup>Q ( <sup>ainu</sup> <sup>di</sup> <sup>disitkar</sup> <sup>piagabe</sup> <sub>s</sub> <sup>anibme</sup> <sup>muat</sup> a,<sup>irtsudn</sup> <sub>i</sub> <sup>lisahre</sup> <sup>bgna</sup> <sup>yawsisaha</sup> <sub>m</sub> <sup>hadne</sup> <sup>rgnila</sup> <sup>pisatser</sup> <sup>phiare</sup> <sub>m</sub> <sup>ami</sup>l ( <sup>5mala</sup> <sup>dlanoisa</sup> <sup>ntakgni</sup> <sub>t</sub> .<sup>rihkare</sup> <sup>tnuha</sup> <sub>t</sub></td></tr><tr><td colspan=\"14\">m a r g o r P n a r a s a S</td></tr><tr><td colspan=\"14\">n a u j u T</td></tr></tbody></table>",
+      "normalized_text": ")p R(n a r a g g n A  nata igeK mulukiru kisiv e R yevru sre s U l a nois anretn iisatider k A nar otnakre Pnanay a L u ra b idor pnaakubm e P u ra b idor pnaakubm e P u ra b idor pnaakubm e P u ra b idor pnaakubm e P u ra b idor pnaakubm e P u ra b idor pnaakubm e P na pare t2 Smargo r P n a p a r e t2S eer ge dlau dmargo r P a wsis aha Mnaanibm e P K K Itegr a T 31 50,3 0 5016 5 31 3 1 4 2 1 0 %52 P K I tegr a T %02 50,3 %0 %820,0 %52 nataige Kajreni KrotakidnI )KKI ( nakparene mgna yidor phalmuJ yrtsudn ignihcae t anuggne pnasaupe kskednI ) 4alaks(nasulu l isatiderkare tidor phalmuJ lanoisanretn i SNE Pawsisaha mhalmuJ 3 Didor PhalmuJ 4 Didor PhalmuJ napare T2 Sidor PhalmuJ napare T3 Sidor PhalmuJ UKDS Pidor PhalmuJ JJ Pidor PhalmuJ lanoisanretn isale khalmuJ nioJ/eerge Dlau Didor PhalmuJ eerge D gna yneso desatnesre P)* i damradir tnataigekre b 001S Qi d,nia lsupma k uml ignadi bnakrasadre b ajreke b,tcejbu sg b001SQ ( ainu di disitkar piagabe s anibme muat a,irtsudn i lisahre bgna yawsisaha m hadne rgnila pisatser phiare m )amil ( 5mala dlanoisa ntakgni t .rihkare tnuha t margor Pajreni KrotakidnI )PKI ( t na d1 Snasulu lesatnesre P)* :gna y2D/3D/4 D ikide sgnila pnaksibahgne m.a rau li dsk s)hulu paud (0 2 uat a;supma k gnila pisatser phiare m. b .lanoisa ntakgni thadne r anuggne pnasaupe kskednI nasulu l 1Sidut smargor pesatnesre P)* ikilime mgna y2D/3D/4 Dna d takifitre suat aisatiderk a iukai dgna ylanoisanretn i .hatnireme p is utitsn Irasa kisapisitra pakgnA )gna yneso desatnesre P)* i damradir tnataigekre b 001S Qi d,nia lsupma k uml ignadi bnakrasadre b ajreke b,tcejbu sg b001SQ ( ainu di disitkar piagabe s anibme muat a,irtsudn i lisahre bgna yawsisaha m hadne rgnila pisatser phiare m amil ( 5mala dlanoisa ntakgni t .rihkare tnuha t m a r g o r P n a r a s a S n a u j u T",
+      "offset_start": 1977,
+      "offset_end": 3793,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": ")p R(n a r a g g n A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 13,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nata igeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "mulukiru kisiv e R",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "yevru sre s U",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "l a nois anretn iisatider k A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nar otnakre Pnanay a L",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u ra b idor pnaakubm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u ra b idor pnaakubm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u ra b idor pnaakubm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u ra b idor pnaakubm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u ra b idor pnaakubm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "u ra b idor pnaakubm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "na pare t2 Smargo r P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n a p a r e t2S eer ge dlau dmargo r P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "a wsis aha Mnaanibm e P",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "K K Itegr a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "31",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "50,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "31",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%52",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "P K I tegr a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%02",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "50,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%820,0",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            },
+            {
+              "text": "%52",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataige Kajreni KrotakidnI )KKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nakparene mgna yidor phalmuJ yrtsudn ignihcae t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "anuggne pnasaupe kskednI ) 4alaks(nasulu l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isatiderkare tidor phalmuJ lanoisanretn i",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SNE Pawsisaha mhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3 Didor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4 Didor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "napare T2 Sidor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "napare T3 Sidor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UKDS Pidor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JJ Pidor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanoisanretn isale khalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nioJ/eerge Dlau Didor PhalmuJ eerge D",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna yneso desatnesre P)* i damradir tnataigekre b 001S Qi d,nia lsupma k uml ignadi bnakrasadre b ajreke b,tcejbu sg b001SQ ( ainu di disitkar piagabe s anibme muat a,irtsudn i lisahre bgna yawsisaha m hadne rgnila pisatser phiare m )amil ( 5mala dlanoisa ntakgni t .rihkare tnuha t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "margor Pajreni KrotakidnI )PKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "t na d1 Snasulu lesatnesre P)* :gna y2D/3D/4 D ikide sgnila pnaksibahgne m.a rau li dsk s)hulu paud (0 2 uat a;supma k gnila pisatser phiare m. b .lanoisa ntakgni thadne r",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "anuggne pnasaupe kskednI nasulu l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1Sidut smargor pesatnesre P)* ikilime mgna y2D/3D/4 Dna d takifitre suat aisatiderk a iukai dgna ylanoisanretn i .hatnireme p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "is utitsn Irasa kisapisitra pakgnA",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            },
+            {
+              "text": ")gna yneso desatnesre P)* i damradir tnataigekre b 001S Qi d,nia lsupma k uml ignadi bnakrasadre b ajreke b,tcejbu sg b001SQ ( ainu di disitkar piagabe s anibme muat a,irtsudn i lisahre bgna yawsisaha m hadne rgnila pisatser phiare m amil ( 5mala dlanoisa ntakgni t .rihkare tnuha t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "m a r g o r P n a r a s a S",
+              "rowspan": 1,
+              "colspan": 14,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "n a u j u T",
+              "rowspan": 1,
+              "colspan": 14,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>)p R(n a r a g g n A</td><td colspan=\"13\"></td></tr><tr><td>nata igeK</td><td>mulukiru kisiv e R</td><td>yevru sre s U</td><td>l a nois anretn iisatider k A</td><td>nar otnakre Pnanay a L</td><td>u ra b idor pnaakubm e P</td><td>u ra b idor pnaakubm e P</td><td>u ra b idor pnaakubm e P</td><td>u ra b idor pnaakubm e P</td><td>u ra b idor pnaakubm e P</td><td>u ra b idor pnaakubm e P</td><td>na pare t2 Smargo r P</td><td>n a p a r e t2S eer ge dlau dmargo r P</td><td>a wsis aha Mnaanibm e P</td></tr><tr><td>K K Itegr a T</td><td>31</td><td>50,3</td><td>0</td><td>5016</td><td>5</td><td>31</td><td>3</td><td>1</td><td>4</td><td>2</td><td>1</td><td>0</td><td>%52</td></tr><tr><td>P K I tegr a T</td><td>%02</td><td>50,3</td><td>%0</td><td colspan=\"9\">%820,0</td><td>%52</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>nakparene mgna yidor phalmuJ yrtsudn ignihcae t</td><td>anuggne pnasaupe kskednI ) 4alaks(nasulu l</td><td>isatiderkare tidor phalmuJ lanoisanretn i</td><td>SNE Pawsisaha mhalmuJ</td><td>3 Didor PhalmuJ</td><td>4 Didor PhalmuJ</td><td>napare T2 Sidor PhalmuJ</td><td>napare T3 Sidor PhalmuJ</td><td>UKDS Pidor PhalmuJ</td><td>JJ Pidor PhalmuJ</td><td>lanoisanretn isale khalmuJ</td><td>nioJ/eerge Dlau Didor PhalmuJ eerge D</td><td>gna yneso desatnesre P)* i damradir tnataigekre b 001S Qi d,nia lsupma k uml ignadi bnakrasadre b ajreke b,tcejbu sg b001SQ ( ainu di disitkar piagabe s anibme muat a,irtsudn i lisahre bgna yawsisaha m hadne rgnila pisatser phiare m )amil ( 5mala dlanoisa ntakgni t .rihkare tnuha t</td></tr><tr><td>margor Pajreni KrotakidnI )PKI (</td><td>t na d1 Snasulu lesatnesre P)* :gna y2D/3D/4 D ikide sgnila pnaksibahgne m.a rau li dsk s)hulu paud (0 2 uat a;supma k gnila pisatser phiare m. b .lanoisa ntakgni thadne r</td><td>anuggne pnasaupe kskednI nasulu l</td><td>1Sidut smargor pesatnesre P)* ikilime mgna y2D/3D/4 Dna d takifitre suat aisatiderk a iukai dgna ylanoisanretn i .hatnireme p</td><td colspan=\"9\">is utitsn Irasa kisapisitra pakgnA</td><td>)gna yneso desatnesre P)* i damradir tnataigekre b 001S Qi d,nia lsupma k uml ignadi bnakrasadre b ajreke b,tcejbu sg b001SQ ( ainu di disitkar piagabe s anibme muat a,irtsudn i lisahre bgna yawsisaha m hadne rgnila pisatser phiare m amil ( 5mala dlanoisa ntakgni t .rihkare tnuha t</td></tr><tr><td colspan=\"14\">m a r g o r P n a r a s a S</td></tr><tr><td colspan=\"14\">n a u j u T</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "26376c7836e49700af68cf16e2e01e504ffb478a5205452bb9739361b3462494"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a0b48a2815b19791301e7d174520cf20c175cc218e6a560f17f19a7c97916acb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.064,
+        0.044,
+        0.902,
+        0.953
+      ],
+      "raw_text": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td></td><td colspan=\"20\">000.841.204.3</td></tr><tr><td><sup>nataige</sup>K</td><td><sup>M</sup><sub>B</sub>P</td><td>ranime sisartsige rnautnaB</td><td><sup>lanru</sup> <sup>jisakilbu</sup> <sup>pnautna</sup>B</td><td>lanru jisakilbu pfitnesnI</td><td>l a n r <sup>u</sup> j isakilbu pna dnaalolegneP RETIMM E</td><td>lako lnaitileneP</td><td>na dnasilune pisasilaisoS IK Hnaujagne p</td><td>f itnesn Ina dnagnipmadneP IK Hamirene p</td><td>TBP Pna dITP P,TBPPC</td><td><sup>naidbgane</sup> <sup>pna</sup> <sup>dnaitilene</sup>P <sup>takaraysa</sup> m</td><td>isasilaisoS</td><td>isasilaisoS</td><td>cinortcel Elanoitanretn I )SEI (muisopmy S</td><td>ranime sisartsige rnautnaB</td><td><sup>lanru</sup> <sup>jisakilbu</sup> <sup>pnautna</sup>B</td><td>lanru jisakilbu pfitnesnI</td><td>lako lnaitileneP</td><td>isasilaisoS</td><td><sup>naidbagne</sup> <sup>pnaanadne</sup>P <sup>takaraysa</sup> m</td><td><sup>naani</sup> <sup>Base</sup>D</td><td>n a <sup>i</sup>t i <sup>l</sup>e ne plisa hhabi hnairebmeP</td></tr><tr><td>K K Itegr a T</td><td>%<sup>5</sup>5</td><td colspan=\"5\"><sup>5</sup>3</td><td><sup>5</sup>4</td><td><sup>4</sup>3</td><td colspan=\"2\"><sup>7</sup>1</td><td><sup>3</sup>2</td><td><sup>0</sup><sub>03</sub>2</td><td colspan=\"5\"><sup>7</sup><sub>5</sub>1</td><td><sup>3</sup>3</td><td><sup>3</sup>3</td><td><sup>2</sup>1</td><td>8</td></tr><tr><td>P K Itegr a T</td><td>%<sup>5</sup>5</td><td colspan=\"5\"><sup>5</sup>3</td><td><sup>5</sup>4</td><td><sup>4</sup>3</td><td colspan=\"2\"><sup>7</sup>1</td><td><sup>3</sup>2</td><td><sup>0</sup><sub>03</sub>2</td><td colspan=\"9\"><sup>5</sup>4,0</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>s 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m usa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b</td><td colspan=\"5\">lanoisa nisakilbu phalmuJ</td><td>lautkeletn Inaayake KhalmuJ nakratfadi Dgna y</td><td>lautkeletn Inaayake KhalmuJ detnar Ggna y</td><td colspan=\"2\">naitilene Pepitotor PhalmuJ hcraeseR (nagnabmegne Pna d )D&amp; R/tnempoleve Ddn a</td><td>isatupere Blanru JhalmuJ lanoisa Nskednire T</td><td>haiml Iayra Kisati ShalmuJ</td><td colspan=\"5\">lanoisanretn Iisakilbu phalmu J</td><td>isatupere Blanru JhalmuJ labol Gskednire T</td><td><sup>gna</sup> <sup>ynaitilene</sup> <sup>phalmu</sup> J <sup>ada</sup> <sup>pnaidbagne</sup> <sup>psisabre</sup> b <sup>takaraysa</sup> m</td><td>naani base dhalmuJ</td><td>t akaraysa mnaidbagne phalmuJ nakisakilpai dgna y</td></tr><tr><td><sup>m</sup><sub>argor</sub> <sub>Pajreni</sub> <sub>Krotakidn</sub>I )<sub>PK</sub>I (</td><td>s u 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m sa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b</td><td colspan=\"5\">lanoisa Nisakilbu PhalmuJ</td><td>lautkeletn Inaayake KhalmuJ nakratfadi Dgna y</td><td>lautkeletn Inaayake KhalmuJ detnar Ggna y</td><td colspan=\"2\">h naitilene Pepitotor PhalmuJ craeseR (nagnabmegne Pna d )D&amp; R/tnempoleve Ddn a</td><td>isatupere Blanru JhalmuJ lanoisa Nskednire T</td><td>haiml Iayra Kisati Shalmu J</td><td colspan=\"9\"><sup>naitilene</sup> <sup>pnaraule</sup> <sup>khalmu</sup> J)* <sup>adape</sup> <sup>knaidbagne</sup> <sup>pna</sup> <sub>d</sub> <sup>lisahre</sup> <sup>bgna</sup> <sup>ytakaraysa</sup> <sub>m</sub> <sup>isingoke</sup> <sup>rtapadne</sup> <sub>m</sub> <sup>nakpareti</sup> <sup>duat</sup> <sup>alanoisanretn</sup> <sub>i</sub> <sup>halmu</sup> <sup>jre</sup> <sup>ptakaraysa</sup> <sup>mhel</sup> <sub>o</sub> .<sup>neso</sup> <sub>d</sub></td></tr><tr><td colspan=\"2\">m a <sup>r</sup>g <sup>o</sup>r P <sup>n</sup>a r a s a S</td><td colspan=\"20\">n a <sup>i</sup>d b. <sup>u</sup> <sup>a</sup> 2 t <sub>g</sub>: u <sub>n</sub> m <sup>m</sup> <sup>e</sup> p ar na n g k <sup>a</sup> o <sup>t</sup> <sup>d</sup> <sup>t</sup> r a a P <sup>k</sup> <sup>n</sup> <sup>k</sup> n gn ait ar a i il a ras nre en ysa <sup>a</sup> S M <sup>e</sup> p m</td></tr><tr><td colspan=\"22\">n a u j u T</td></tr></tbody></table>",
+      "normalized_text": ")p R (n a r a g g n A  000.841.204.3 nataigeK MBP ranime sisartsige rnautnaB lanru jisakilbu pnautnaB lanru jisakilbu pfitnesnI l a n r u j isakilbu pna dnaalolegneP RETIMM E lako lnaitileneP na dnasilune pisasilaisoS IK Hnaujagne p f itnesn Ina dnagnipmadneP IK Hamirene p TBP Pna dITP P,TBPPC naidbgane pna dnaitileneP takaraysa m isasilaisoS isasilaisoS cinortcel Elanoitanretn I )SEI (muisopmy S ranime sisartsige rnautnaB lanru jisakilbu pnautnaB lanru jisakilbu pfitnesnI lako lnaitileneP isasilaisoS naidbagne pnaanadneP takaraysa m naani BaseD n a it i le ne plisa hhabi hnairebmeP K K Itegr a T %55 53 54 43 71 32 0032 751 33 33 21 8 P K Itegr a T %55 53 54 43 71 32 0032 54,0 nataige Kajreni KrotakidnI )KKI ( s 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m usa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b lanoisa nisakilbu phalmuJ lautkeletn Inaayake KhalmuJ nakratfadi Dgna y lautkeletn Inaayake KhalmuJ detnar Ggna y naitilene Pepitotor PhalmuJ hcraeseR (nagnabmegne Pna d )D& R/tnempoleve Ddn a isatupere Blanru JhalmuJ lanoisa Nskednire T haiml Iayra Kisati ShalmuJ lanoisanretn Iisakilbu phalmu J isatupere Blanru JhalmuJ labol Gskednire T gna ynaitilene phalmu J ada pnaidbagne psisabre b takaraysa m naani base dhalmuJ t akaraysa mnaidbagne phalmuJ nakisakilpai dgna y margor Pajreni KrotakidnI )PKI ( s u 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m sa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b lanoisa Nisakilbu PhalmuJ lautkeletn Inaayake KhalmuJ nakratfadi Dgna y lautkeletn Inaayake KhalmuJ detnar Ggna y h naitilene Pepitotor PhalmuJ craeseR (nagnabmegne Pna d )D& R/tnempoleve Ddn a isatupere Blanru JhalmuJ lanoisa Nskednire T haiml Iayra Kisati Shalmu J naitilene pnaraule khalmu J)* adape knaidbagne pna d lisahre bgna ytakaraysa m isingoke rtapadne m nakpareti duat alanoisanretn i halmu jre ptakaraysa mhel o .neso d m a rg or P na r a s a S n a id b. u a 2 t g: u n m m e p ar na n g k a o t d t r a a P k n k n gn ait ar a i il a ras nre en ysa a S M e p m n a u j u T",
+      "offset_start": 3794,
+      "offset_end": 6035,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": ")p R (n a r a g g n A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "000.841.204.3",
+              "rowspan": 1,
+              "colspan": 20,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ranime sisartsige rnautnaB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanru jisakilbu pnautnaB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanru jisakilbu pfitnesnI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "l a n r u j isakilbu pna dnaalolegneP RETIMM E",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lako lnaitileneP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "na dnasilune pisasilaisoS IK Hnaujagne p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "f itnesn Ina dnagnipmadneP IK Hamirene p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "TBP Pna dITP P,TBPPC",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naidbgane pna dnaitileneP takaraysa m",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isasilaisoS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isasilaisoS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "cinortcel Elanoitanretn I )SEI (muisopmy S",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ranime sisartsige rnautnaB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanru jisakilbu pnautnaB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanru jisakilbu pfitnesnI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lako lnaitileneP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isasilaisoS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naidbagne pnaanadneP takaraysa m",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naani BaseD",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n a it i le ne plisa hhabi hnairebmeP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "K K Itegr a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "53",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            },
+            {
+              "text": "54",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "43",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "71",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "32",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0032",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "751",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            },
+            {
+              "text": "33",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "33",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "P K Itegr a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "53",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            },
+            {
+              "text": "54",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "43",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "71",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "32",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0032",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "54,0",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataige Kajreni KrotakidnI )KKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "s 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m usa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanoisa nisakilbu phalmuJ",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            },
+            {
+              "text": "lautkeletn Inaayake KhalmuJ nakratfadi Dgna y",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lautkeletn Inaayake KhalmuJ detnar Ggna y",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naitilene Pepitotor PhalmuJ hcraeseR (nagnabmegne Pna d )D& R/tnempoleve Ddn a",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "isatupere Blanru JhalmuJ lanoisa Nskednire T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "haiml Iayra Kisati ShalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanoisanretn Iisakilbu phalmu J",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            },
+            {
+              "text": "isatupere Blanru JhalmuJ labol Gskednire T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna ynaitilene phalmu J ada pnaidbagne psisabre b takaraysa m",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naani base dhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "t akaraysa mnaidbagne phalmuJ nakisakilpai dgna y",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "margor Pajreni KrotakidnI )PKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "s u 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m sa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lanoisa Nisakilbu PhalmuJ",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            },
+            {
+              "text": "lautkeletn Inaayake KhalmuJ nakratfadi Dgna y",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "lautkeletn Inaayake KhalmuJ detnar Ggna y",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "h naitilene Pepitotor PhalmuJ craeseR (nagnabmegne Pna d )D& R/tnempoleve Ddn a",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "isatupere Blanru JhalmuJ lanoisa Nskednire T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "haiml Iayra Kisati Shalmu J",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naitilene pnaraule khalmu J)* adape knaidbagne pna d lisahre bgna ytakaraysa m isingoke rtapadne m nakpareti duat alanoisanretn i halmu jre ptakaraysa mhel o .neso d",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "m a rg or P na r a s a S",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "n a id b. u a 2 t g: u n m m e p ar na n g k a o t d t r a a P k n k n gn ait ar a i il a ras nre en ysa a S M e p m",
+              "rowspan": 1,
+              "colspan": 20,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "n a u j u T",
+              "rowspan": 1,
+              "colspan": 22,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td></td><td colspan=\"20\">000.841.204.3</td></tr><tr><td>nataigeK</td><td>MBP</td><td>ranime sisartsige rnautnaB</td><td>lanru jisakilbu pnautnaB</td><td>lanru jisakilbu pfitnesnI</td><td>l a n r u j isakilbu pna dnaalolegneP RETIMM E</td><td>lako lnaitileneP</td><td>na dnasilune pisasilaisoS IK Hnaujagne p</td><td>f itnesn Ina dnagnipmadneP IK Hamirene p</td><td>TBP Pna dITP P,TBPPC</td><td>naidbgane pna dnaitileneP takaraysa m</td><td>isasilaisoS</td><td>isasilaisoS</td><td>cinortcel Elanoitanretn I )SEI (muisopmy S</td><td>ranime sisartsige rnautnaB</td><td>lanru jisakilbu pnautnaB</td><td>lanru jisakilbu pfitnesnI</td><td>lako lnaitileneP</td><td>isasilaisoS</td><td>naidbagne pnaanadneP takaraysa m</td><td>naani BaseD</td><td>n a it i le ne plisa hhabi hnairebmeP</td></tr><tr><td>K K Itegr a T</td><td>%55</td><td colspan=\"5\">53</td><td>54</td><td>43</td><td colspan=\"2\">71</td><td>32</td><td>0032</td><td colspan=\"5\">751</td><td>33</td><td>33</td><td>21</td><td>8</td></tr><tr><td>P K Itegr a T</td><td>%55</td><td colspan=\"5\">53</td><td>54</td><td>43</td><td colspan=\"2\">71</td><td>32</td><td>0032</td><td colspan=\"9\">54,0</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>s 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m usa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b</td><td colspan=\"5\">lanoisa nisakilbu phalmuJ</td><td>lautkeletn Inaayake KhalmuJ nakratfadi Dgna y</td><td>lautkeletn Inaayake KhalmuJ detnar Ggna y</td><td colspan=\"2\">naitilene Pepitotor PhalmuJ hcraeseR (nagnabmegne Pna d )D&amp; R/tnempoleve Ddn a</td><td>isatupere Blanru JhalmuJ lanoisa Nskednire T</td><td>haiml Iayra Kisati ShalmuJ</td><td colspan=\"5\">lanoisanretn Iisakilbu phalmu J</td><td>isatupere Blanru JhalmuJ labol Gskednire T</td><td>gna ynaitilene phalmu J ada pnaidbagne psisabre b takaraysa m</td><td>naani base dhalmuJ</td><td>t akaraysa mnaidbagne phalmuJ nakisakilpai dgna y</td></tr><tr><td>margor Pajreni KrotakidnI )PKI (</td><td>s u 1 Shailu kata mesatnesre P)* gna y2D/3D/4 Dna d edote mnakanuggne m sa klahaceme pnarajalebme p uat aedohte mesac ( kopmole knarajalebme p desa bmaet (kejor psisabre b naigabe siagabe s/tcejor p .isaulav etobo b</td><td colspan=\"5\">lanoisa Nisakilbu PhalmuJ</td><td>lautkeletn Inaayake KhalmuJ nakratfadi Dgna y</td><td>lautkeletn Inaayake KhalmuJ detnar Ggna y</td><td colspan=\"2\">h naitilene Pepitotor PhalmuJ craeseR (nagnabmegne Pna d )D&amp; R/tnempoleve Ddn a</td><td>isatupere Blanru JhalmuJ lanoisa Nskednire T</td><td>haiml Iayra Kisati Shalmu J</td><td colspan=\"9\">naitilene pnaraule khalmu J)* adape knaidbagne pna d lisahre bgna ytakaraysa m isingoke rtapadne m nakpareti duat alanoisanretn i halmu jre ptakaraysa mhel o .neso d</td></tr><tr><td colspan=\"2\">m a rg or P na r a s a S</td><td colspan=\"20\">n a id b. u a 2 t g: u n m m e p ar na n g k a o t d t r a a P k n k n gn ait ar a i il a ras nre en ysa a S M e p m</td></tr><tr><td colspan=\"22\">n a u j u T</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "878722f690bf9a04a33605490177941d2d12d9aea6f51691f69ca6c4a3f32571"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "15aefe5749b203fb9d1de335c543d969bd8b58cf211d66ee7c680604af087ad7",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.062,
+        0.044,
+        0.885,
+        0.955
+      ],
+      "raw_text": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"12\">000.000.558</td><td colspan=\"5\">000.838.667.252</td></tr><tr><td><sup>nataige</sup>K</td><td><sub>a</sub>l <sup>n</sup><sub>a</sub> <sup>o</sup><sub>l</sub>e <sup>k</sup><sub>id</sub> kata tutu mnanimajneP idne pna dnaagabmele k</td><td><sup>isutitsn</sup> <sup>Iisatiderk</sup>A</td><td><sup>M</sup><sub>I</sub> <sub>Snataubme</sub>P</td><td>IP SnataigeK</td><td>IP SnataigeK</td><td>IP SnataigeK</td><td><sup>y</sup><sub>evru</sub>S</td><td><sup>y</sup><sub>evru</sub>S</td><td><sup>O</sup><sub>S</sub>I</td><td><sup>i</sup>s <sup>a</sup><sub>r</sub>k ori Bisamrofe RnataigeK</td><td>P <sup>I</sup>K <sup>A</sup> S tiakre Tiridna MisaulavE</td><td><sup>n</sup>a dnaraggn AnaalolegneP nataige K</td><td><sup>nataba</sup> <sup>Jnakiane</sup>K</td><td>r <sup>a</sup>s <sup>e</sup> b uru gneso dnaratfadneP</td><td>isakifitre sna dnahitaleP isnetepmo k</td><td>isakifitre sna dnahitaleP isnetepmo k</td><td>isakifitre sna dnahitaleP isnetepmo k</td></tr><tr><td>K K Itegra T</td><td>1</td><td>l <sup>uggn</sup>U</td><td><sup>2</sup>2</td><td>1</td><td>1</td><td><sup>PT</sup>W</td><td><sup>1</sup>,3</td><td><sup>4</sup>1,3</td><td>3</td><td>6</td><td><sup>B</sup>B</td><td><sup>7</sup>9</td><td><sup>9</sup>7</td><td>4</td><td><sup>0</sup>3</td><td>4</td><td>4</td></tr><tr><td>P K Itegra T</td><td>1</td><td colspan=\"2\">l <sup>uggn</sup>U</td><td>1</td><td>1</td><td><sup>PT</sup>W</td><td colspan=\"2\"><sup>2</sup>1,3</td><td>3</td><td>1</td><td><sup>B</sup>B</td><td><sup>7</sup>9</td><td>%<sup>4</sup>3</td><td>%2</td><td colspan=\"3\"><sup>2</sup> 5</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>l anoisa Nkinketilo PT PgniknaR</td><td><sup>isutitsn</sup> <sup>Iisatiderk</sup>A</td><td><sup>gna</sup> <sup>yisamrofn</sup> <sup>imetsi</sup> <sup>Shalmu</sup>J <sup>nataige</sup> <sup>kgnajnune</sup> m <sup>narotnakre</sup> p</td><td>kadni tsatitnau kesatnesreP KP Bnaume ttujna l</td><td>tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b</td><td><sup>naropa</sup> <sup>lnaialine</sup> <sup>pinip</sup>O <sup>kilbu</sup> <sup>protidu</sup> <sup>ahel</sup> <sup>onagnaue</sup> k</td><td>awsisaha mnasaupe kkednI ) 4alakS (</td><td>na dneso dnasaupe kkednI ) 4alakS (nakididnepe kagane t</td><td>n aagabmele Kisakifitre ShalmuJ</td><td>isamrofe rmargor phalmuJ isarkori b</td><td>PIKA Stakider patar-ata R)* B Blamini mrekta S</td><td>ajreni Kiali natar-ata R)* naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R</td><td>nataba jnagne dneso dhalmuJ alape krotke l</td><td>nataba jnagne dneso dhalmuJ rase buru g</td><td>takifitresre bMD ShalmuJ naadagne prasa dtakgni t hatnireme pasaj/gnara b</td><td>takifitresre bMD ShalmuJ naadagne pisnetepmo k hatnireme pasaj/gnara b</td><td>t <sup>idu</sup> <sup>atakifitresre</sup> <sup>bMD</sup> <sup>Shalmu</sup>J <sup>utu</sup> m</td></tr><tr><td><sup>m</sup><sub>argor</sub> <sub>Pajreni</sub> <sub>Krotakidn</sub>I )<sub>PK</sub>I (</td><td>l a noisa Nkinketilo PT PgniknaR</td><td colspan=\"2\"><sup>isutitsn</sup> <sup>Iisatiderk</sup>A</td><td>kadni tsatitnau kesatnesreP KP Bnaume ttujna l</td><td>tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b</td><td><sup>naropa</sup> <sup>lnaialine</sup> <sup>pinip</sup>O <sup>kilbu</sup> <sup>protidu</sup> <sup>ahel</sup> <sup>onagnaue</sup> k</td><td colspan=\"2\">redlohekat snasaupe kkednI ) 4alakS (lanretn I</td><td>n a agabmele Kisakifitre ShalmuJ</td><td>naanaskale pesatnesreP ano Znanugnabme pmargor p satirgetn I</td><td>PIKA Stakider patar-ata R)* B Blamini mrekta S</td><td>ajreni Kiali natar-ata R) * naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R</td><td>nagne dneso desatnesre P alape krotke lnataba j</td><td>nagne dneso desatnesre P rase buru gnataba j</td><td colspan=\"3\">takifitresre bMD ShalmuJ nagne diause sisnetepmo k nailhae kna dsagu tgnadi b</td></tr><tr><td>m a r <sup>g</sup>o <sup>r</sup> P <sup>n</sup><sub>ara</sub>s <sup>a</sup>S</td><td colspan=\"12\">a l <sup>o</sup>l <sup>e</sup> k <sub>is</sub> a a t. 1 ut a t mr:m <sup>u</sup> M <sup>na</sup> <sup>of</sup>e <sub>argo</sub>r <sub>nakt</sub> <sup>d</sup><sub>naa</sub> <sup>r</sup><sub>akg</sub> <sub>P</sub>n <sup>a</sup><sub>kg</sub> <sup>g</sup><sub>ab</sub> <sup>n</sup><sub>a</sub> <sub>r</sub> <sub>isa</sub> <sup>arasa</sup> S <sup>nine</sup> M <sup>mele</sup> K <sup>mala</sup> d <sup>rkori</sup> b</td><td colspan=\"5\">r e b <sup>m</sup>u S. 2 ut:m <sup>u</sup> M argor nakt <sup>P</sup>n <sup>ak</sup>g <sup>arasa</sup>S <sup>nine</sup> M <sup>aya</sup> D</td></tr><tr><td>nauju T</td><td colspan=\"17\">s a a t t a <sup>i</sup><sub>r</sub> t g si <sup>na</sup>k <sup>na</sup><sub>g</sub> <sup>n</sup><sub>a</sub> <sup>etn</sup> <sub>i</sub> <sup>sab</sup> <sup>ajr</sup> dujuwe ne dkia kisatne ano zn re bnet eni kna M. 2 :nauju T bgna yalole k melpmigne m anugnabme p sisno karace s dnaluggnue k isutitsn i</td></tr></tbody></table>",
+      "normalized_text": ")p R (n a r a g g n A 000.000.558 000.838.667.252 nataigeK al na ole kid kata tutu mnanimajneP idne pna dnaagabmele k isutitsn IisatiderkA MI SnataubmeP IP SnataigeK IP SnataigeK IP SnataigeK yevruS yevruS OSI is ark ori Bisamrofe RnataigeK P IK A S tiakre Tiridna MisaulavE na dnaraggn AnaalolegneP nataige K nataba JnakianeK r as e b uru gneso dnaratfadneP isakifitre sna dnahitaleP isnetepmo k isakifitre sna dnahitaleP isnetepmo k isakifitre sna dnahitaleP isnetepmo k K K Itegra T 1 l uggnU 22 1 1 PTW 1,3 41,3 3 6 BB 79 97 4 03 4 4 P K Itegra T 1 l uggnU 1 1 PTW 21,3 3 1 BB 79 %43 %2 2 5 nataige Kajreni KrotakidnI )KKI ( l anoisa Nkinketilo PT PgniknaR isutitsn IisatiderkA gna yisamrofn imetsi ShalmuJ nataige kgnajnune m narotnakre p kadni tsatitnau kesatnesreP KP Bnaume ttujna l tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b naropa lnaialine pinipO kilbu protidu ahel onagnaue k awsisaha mnasaupe kkednI ) 4alakS ( na dneso dnasaupe kkednI ) 4alakS (nakididnepe kagane t n aagabmele Kisakifitre ShalmuJ isamrofe rmargor phalmuJ isarkori b PIKA Stakider patar-ata R)* B Blamini mrekta S ajreni Kiali natar-ata R)* naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R nataba jnagne dneso dhalmuJ alape krotke l nataba jnagne dneso dhalmuJ rase buru g takifitresre bMD ShalmuJ naadagne prasa dtakgni t hatnireme pasaj/gnara b takifitresre bMD ShalmuJ naadagne pisnetepmo k hatnireme pasaj/gnara b t idu atakifitresre bMD ShalmuJ utu m margor Pajreni KrotakidnI )PKI ( l a noisa Nkinketilo PT PgniknaR isutitsn IisatiderkA kadni tsatitnau kesatnesreP KP Bnaume ttujna l tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b naropa lnaialine pinipO kilbu protidu ahel onagnaue k redlohekat snasaupe kkednI ) 4alakS (lanretn I n a agabmele Kisakifitre ShalmuJ naanaskale pesatnesreP ano Znanugnabme pmargor p satirgetn I PIKA Stakider patar-ata R)* B Blamini mrekta S ajreni Kiali natar-ata R) * naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R nagne dneso desatnesre P alape krotke lnataba j nagne dneso desatnesre P rase buru gnataba j takifitresre bMD ShalmuJ nagne diause sisnetepmo k nailhae kna dsagu tgnadi b m a r go r P naras aS a l ol e k is a a t. 1 ut a t mr:m u M na ofe argor nakt dnaa rakg Pn akg gab na r isa arasa S nine M mele K mala d rkori b r e b mu S. 2 ut:m u M argor nakt Pn akg arasaS nine M aya D nauju T s a a t t a ir t g si nak nag na etn i sab ajr dujuwe ne dkia kisatne ano zn re bnet eni kna M. 2 :nauju T bgna yalole k melpmigne m anugnabme p sisno karace s dnaluggnue k isutitsn i",
+      "offset_start": 6036,
+      "offset_end": 8568,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": ")p R (n a r a g g n A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "000.000.558",
+              "rowspan": 1,
+              "colspan": 12,
+              "header": false
+            },
+            {
+              "text": "000.838.667.252",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "al na ole kid kata tutu mnanimajneP idne pna dnaagabmele k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isutitsn IisatiderkA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MI SnataubmeP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "IP SnataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "IP SnataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "IP SnataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "yevruS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "yevruS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "OSI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "is ark ori Bisamrofe RnataigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "P IK A S tiakre Tiridna MisaulavE",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "na dnaraggn AnaalolegneP nataige K",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nataba JnakianeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "r as e b uru gneso dnaratfadneP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isakifitre sna dnahitaleP isnetepmo k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isakifitre sna dnahitaleP isnetepmo k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isakifitre sna dnahitaleP isnetepmo k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "K K Itegra T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "l uggnU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PTW",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "41,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "79",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "97",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "P K Itegra T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "l uggnU",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PTW",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21,3",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "79",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%43",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2 5",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataige Kajreni KrotakidnI )KKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "l anoisa Nkinketilo PT PgniknaR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isutitsn IisatiderkA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gna yisamrofn imetsi ShalmuJ nataige kgnajnune m narotnakre p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "kadni tsatitnau kesatnesreP KP Bnaume ttujna l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naropa lnaialine pinipO kilbu protidu ahel onagnaue k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "awsisaha mnasaupe kkednI ) 4alakS (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "na dneso dnasaupe kkednI ) 4alakS (nakididnepe kagane t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n aagabmele Kisakifitre ShalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isamrofe rmargor phalmuJ isarkori b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PIKA Stakider patar-ata R)* B Blamini mrekta S",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ajreni Kiali natar-ata R)* naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nataba jnagne dneso dhalmuJ alape krotke l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nataba jnagne dneso dhalmuJ rase buru g",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "takifitresre bMD ShalmuJ naadagne prasa dtakgni t hatnireme pasaj/gnara b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "takifitresre bMD ShalmuJ naadagne pisnetepmo k hatnireme pasaj/gnara b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "t idu atakifitresre bMD ShalmuJ utu m",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "margor Pajreni KrotakidnI )PKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "l a noisa Nkinketilo PT PgniknaR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isutitsn IisatiderkA",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "kadni tsatitnau kesatnesreP KP Bnaume ttujna l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naropa lnaialine pinipO kilbu protidu ahel onagnaue k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "redlohekat snasaupe kkednI ) 4alakS (lanretn I",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "n a agabmele Kisakifitre ShalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naanaskale pesatnesreP ano Znanugnabme pmargor p satirgetn I",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PIKA Stakider patar-ata R)* B Blamini mrekta S",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ajreni Kiali natar-ata R) * naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nagne dneso desatnesre P alape krotke lnataba j",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nagne dneso desatnesre P rase buru gnataba j",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "takifitresre bMD ShalmuJ nagne diause sisnetepmo k nailhae kna dsagu tgnadi b",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "m a r go r P naras aS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "a l ol e k is a a t. 1 ut a t mr:m u M na ofe argor nakt dnaa rakg Pn akg gab na r isa arasa S nine M mele K mala d rkori b",
+              "rowspan": 1,
+              "colspan": 12,
+              "header": false
+            },
+            {
+              "text": "r e b mu S. 2 ut:m u M argor nakt Pn akg arasaS nine M aya D",
+              "rowspan": 1,
+              "colspan": 5,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nauju T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "s a a t t a ir t g si nak nag na etn i sab ajr dujuwe ne dkia kisatne ano zn re bnet eni kna M. 2 :nauju T bgna yalole k melpmigne m anugnabme p sisno karace s dnaluggnue k isutitsn i",
+              "rowspan": 1,
+              "colspan": 17,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"12\">000.000.558</td><td colspan=\"5\">000.838.667.252</td></tr><tr><td>nataigeK</td><td>al na ole kid kata tutu mnanimajneP idne pna dnaagabmele k</td><td>isutitsn IisatiderkA</td><td>MI SnataubmeP</td><td>IP SnataigeK</td><td>IP SnataigeK</td><td>IP SnataigeK</td><td>yevruS</td><td>yevruS</td><td>OSI</td><td>is ark ori Bisamrofe RnataigeK</td><td>P IK A S tiakre Tiridna MisaulavE</td><td>na dnaraggn AnaalolegneP nataige K</td><td>nataba JnakianeK</td><td>r as e b uru gneso dnaratfadneP</td><td>isakifitre sna dnahitaleP isnetepmo k</td><td>isakifitre sna dnahitaleP isnetepmo k</td><td>isakifitre sna dnahitaleP isnetepmo k</td></tr><tr><td>K K Itegra T</td><td>1</td><td>l uggnU</td><td>22</td><td>1</td><td>1</td><td>PTW</td><td>1,3</td><td>41,3</td><td>3</td><td>6</td><td>BB</td><td>79</td><td>97</td><td>4</td><td>03</td><td>4</td><td>4</td></tr><tr><td>P K Itegra T</td><td>1</td><td colspan=\"2\">l uggnU</td><td>1</td><td>1</td><td>PTW</td><td colspan=\"2\">21,3</td><td>3</td><td>1</td><td>BB</td><td>79</td><td>%43</td><td>%2</td><td colspan=\"3\">2 5</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>l anoisa Nkinketilo PT PgniknaR</td><td>isutitsn IisatiderkA</td><td>gna yisamrofn imetsi ShalmuJ nataige kgnajnune m narotnakre p</td><td>kadni tsatitnau kesatnesreP KP Bnaume ttujna l</td><td>tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b</td><td>naropa lnaialine pinipO kilbu protidu ahel onagnaue k</td><td>awsisaha mnasaupe kkednI ) 4alakS (</td><td>na dneso dnasaupe kkednI ) 4alakS (nakididnepe kagane t</td><td>n aagabmele Kisakifitre ShalmuJ</td><td>isamrofe rmargor phalmuJ isarkori b</td><td>PIKA Stakider patar-ata R)* B Blamini mrekta S</td><td>ajreni Kiali natar-ata R)* naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R</td><td>nataba jnagne dneso dhalmuJ alape krotke l</td><td>nataba jnagne dneso dhalmuJ rase buru g</td><td>takifitresre bMD ShalmuJ naadagne prasa dtakgni t hatnireme pasaj/gnara b</td><td>takifitresre bMD ShalmuJ naadagne pisnetepmo k hatnireme pasaj/gnara b</td><td>t idu atakifitresre bMD ShalmuJ utu m</td></tr><tr><td>margor Pajreni KrotakidnI )PKI (</td><td>l a noisa Nkinketilo PT PgniknaR</td><td colspan=\"2\">isutitsn IisatiderkA</td><td>kadni tsatitnau kesatnesreP KP Bnaume ttujna l</td><td>tujna lkadni tesatnesreP KP Bnaume thaipu rialinre b</td><td>naropa lnaialine pinipO kilbu protidu ahel onagnaue k</td><td colspan=\"2\">redlohekat snasaupe kkednI ) 4alakS (lanretn I</td><td>n a agabmele Kisakifitre ShalmuJ</td><td>naanaskale pesatnesreP ano Znanugnabme pmargor p satirgetn I</td><td>PIKA Stakider patar-ata R)* B Blamini mrekta S</td><td>ajreni Kiali natar-ata R) * naanaskale Psat anaraggn A 3 9lamini mrekta SL/K-AK R</td><td>nagne dneso desatnesre P alape krotke lnataba j</td><td>nagne dneso desatnesre P rase buru gnataba j</td><td colspan=\"3\">takifitresre bMD ShalmuJ nagne diause sisnetepmo k nailhae kna dsagu tgnadi b</td></tr><tr><td>m a r go r P naras aS</td><td colspan=\"12\">a l ol e k is a a t. 1 ut a t mr:m u M na ofe argor nakt dnaa rakg Pn akg gab na r isa arasa S nine M mele K mala d rkori b</td><td colspan=\"5\">r e b mu S. 2 ut:m u M argor nakt Pn akg arasaS nine M aya D</td></tr><tr><td>nauju T</td><td colspan=\"17\">s a a t t a ir t g si nak nag na etn i sab ajr dujuwe ne dkia kisatne ano zn re bnet eni kna M. 2 :nauju T bgna yalole k melpmigne m anugnabme p sisno karace s dnaluggnue k isutitsn i</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "0eca98d102aebdcb005ce99fb58ade458e12a450d08b3ec4292898870897d1b5"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "27bbeac9088939421777b8a6cacc587cf0e4488e39b83d50f0c235b68f2b56a9",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "table",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.063,
+        0.043,
+        0.885,
+        0.954
+      ],
+      "raw_text": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"13\"></td><td colspan=\"3\">000.333.600.3</td><td>000.000.002.2</td></tr><tr><td><sup>n</sup>a <sup>taige</sup>K</td><td>isaki fitre sna i <sup>dnahita</sup>l <sup>snetep</sup>m <sup>e</sup> <sup>o</sup> P <sub>k</sub></td><td>isaki fitre sna i <sup>dnahita</sup>l <sup>snetep</sup>m <sup>e</sup> <sup>o</sup> P <sub>k</sub></td><td>isaki fitre sna i <sup>dnahita</sup>l <sup>snetep</sup>m <sup>e</sup> <sup>o</sup> P <sub>k</sub></td><td><sup>ura</sup> b <sup>g</sup><sub>nude</sub> g naadagn <sup>e</sup>P</td><td><sup>ura</sup> b <sup>g</sup><sub>nude</sub> g naadagn <sup>e</sup>P</td><td><sup>ura</sup> b <sup>g</sup><sub>nude</sub> g naadagn <sup>e</sup>P</td><td>s i <sup>a</sup><sub>r</sub> sarbi pra s la k,sa naada rpra sna gne pna <sup>arahile</sup>m <sup>dnatala</sup>r <sup>e</sup> <sup>e</sup> P <sub>p</sub></td><td>m uirot aroba l sarpra s naadagn <sup>e</sup>P</td><td><sup>g</sup><sub>na</sub>j nune p sarpra s naadagn <sup>e</sup>P</td><td>na dsa rpra sna sarpra s <sup>arahile</sup>m <sup>naadag</sup>n <sup>e</sup> <sup>e</sup> P <sub>p</sub></td><td>pohskro W</td><td><sup>y</sup><sub>ev</sub>r <sup>u</sup>S</td><td><sup>y</sup><sub>ev</sub>r <sup>u</sup>S</td><td><sup>naa</sup>h <sup>asuari</sup>w <sup>e</sup> <sup>knatai</sup>g <sup>e</sup>K</td><td><sup>t</sup>a ka bt <sup>ani</sup> m, <sup>narala</sup>n <sup>is</sup><sub>a</sub> <sup>e</sup> <sup>pnatai</sup>g <sup>sinagr</sup> <sup>o</sup>n <sup>e</sup> <sup>a</sup> K d</td><td><sup>t</sup>a ka bt <sup>ani</sup> m, <sup>narala</sup>n <sup>is</sup><sub>a</sub> <sup>e</sup> <sup>pnatai</sup>g <sup>sinagr</sup> <sup>o</sup>n <sup>e</sup> <sup>a</sup> K d</td><td><sup>T</sup>B P Pna dI <sup>T</sup><sub>P</sub> P,<sub>TB</sub>P <sup>P</sup>C</td></tr><tr><td>K K Itegr a T</td><td>4</td><td>4</td><td>6</td><td>5,1</td><td>3</td><td>4</td><td><sup>7</sup>7,0</td><td><sup>7</sup>7,0</td><td><sup>3</sup>1</td><td><sup>7</sup>7,0</td><td>3</td><td><sup>9</sup>1,3</td><td><sup>5</sup><sub>1</sub>1,3</td><td><sup>0</sup>7</td><td><sup>12</sup>3</td><td>9</td><td><sup>8</sup>1</td></tr><tr><td>P K I <sup>te</sup>g r a T</td><td colspan=\"3\"></td><td colspan=\"10\"><sup>5</sup>1,3</td><td><sup>0</sup>7</td><td colspan=\"2\"><sup>0</sup><sub>3</sub>3</td><td><sup>8</sup>1</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>tidu atakifitresre bMD ShalmuJ rasa dtakgni t</td><td>takifitresre bMD ShalmuJ isarbila k</td><td>nakididnepe kagane thalmuJ arahadne btakifitresre b</td><td><sup>halmu</sup> <sup>jre</sup> <sup>psale</sup> <sup>kgnau</sup> <sup>rsau</sup>L )<sup>2</sup>m (<sup>awsisaha</sup> m</td><td>re pmuirotaroba lgnau rsauL )2m (awsisaha mhalmu j</td><td>halmu jre protna kgnau rsauL )2m (MD S</td><td>sarpra sesatnesreP isidno knagne dmuirotaroba l kia b</td><td>napakgnele kesatnesreP muirotaroba lsarpra s</td><td>gnajnune psatilisa fhalmuJ narotnakre pna dnakididne p</td><td>nagne dsarpra SesatnesreP kia bisidno k</td><td>hama rmargor phalmuJ nagnukgni l</td><td>awsisaha mnasaupe kkednI ) 4alakS (sarpra spadahre t</td><td>na dneso dnasaupe kkednI padahre tnakididnepe kagane t ) 4alakS(sarpra s</td><td>awsisaha mhalmuJ ahasuariwre b</td><td>isatserpre bawsisaha mhalmuJ lanoisa ntakgni t</td><td>isatserpre bawsisaha mhalmuJ lanoisanretn Itakgni t</td><td>- 8TKT (isavon ikudor phalmu J</td></tr><tr><td colspan=\"4\"><sup>m</sup><sub>a</sub>r gor Pajr ) <sup>eni</sup> K <sup>PK</sup>I (rota kidnI</td><td colspan=\"10\">red na d <sup>loheka</sup>t <sup>anara</sup> <sup>s</sup> ) <sub>4</sub> <sup>s</sup><sub>na</sub>s <sup>p</sup><sub>ada</sub> <sub>alak</sub> <sup>aup</sup>e <sup>hre</sup> <sup>t</sup>l <sup>S</sup> (<sup>an</sup> <sup>kkedn</sup>I <sup>anretn</sup> i <sup>arasar</sup> p</td><td>a <sup>w</sup><sub>sis</sub>a <sub>a</sub> <sup>ha</sup> m <sup>has</sup>u halmuJ ariwre b</td><td colspan=\"2\">i s <sup>ats</sup>e rpre ba <sup>w</sup><sub>sis</sub>a <sup>ha</sup> m halmuJ</td><td><sup>isav</sup>o <sup>n</sup> <sup>Ik</sup>u dor P halmu J</td></tr><tr><td colspan=\"14\">m <sup>arg</sup>o r Pn <sup>a</sup>r <sup>asa</sup>S</td><td colspan=\"3\">n <sup>a</sup> d <sup>a</sup>. 1 <sub>ut</sub>u <sup>w</sup><sub>sis</sub>:ma mn aha rg ak m <sup>or</sup> <sup>P</sup>n <sup>atak</sup>g <sup>isnet</sup> a n <sup>e</sup> r <sup>i</sup> p as ne m <sup>a</sup> S M <sup>o</sup> k</td><td>. 1:<sup>m</sup>a <sup>r</sup>g <sup>o</sup><sub>r</sub> <sub>P</sub>n a r <sup>a</sup>s <sup>a</sup>S</td></tr><tr><td colspan=\"14\"><sup>nauju</sup>T</td><td colspan=\"3\">u t l u <sup>a</sup><sub>r</sub> m o . n n m ta a a a k kt d ki ar <sup>akgnine</sup> M <sup>iulale</sup> <sup>m</sup> <sup>llikstfo</sup> <sup>s</sup>n <sup>t</sup> <sup>eiali</sup> <sup>nis</sup><sub>a</sub> <sup>aysa</sup> <sup>mna</sup>. a <sup>a</sup> <sup>t</sup> <sup>d</sup> 3 :n <sup>wsi</sup><sub>s</sub> <sup>tak</sup><sub>g</sub> <sup>ne</sup><sub>m</sub> <sup>sim</sup> a a n e <sup>e</sup> uj ha in lp da <sup>u</sup>T m <sup>e</sup> p <sup>m</sup> i <sup>k</sup> a</td><td>n a <sup>k</sup>t <sup>akgnine</sup> M.4 :n a <sup>u</sup>j <sup>u</sup>T</td></tr></tbody></table>",
+      "normalized_text": ")p R (n a r a g g n A  000.333.600.3 000.000.002.2 na taigeK isaki fitre sna i dnahital snetepm e o P k isaki fitre sna i dnahital snetepm e o P k isaki fitre sna i dnahital snetepm e o P k ura b gnude g naadagn eP ura b gnude g naadagn eP ura b gnude g naadagn eP s i ar sarbi pra s la k,sa naada rpra sna gne pna arahilem dnatalar e e P p m uirot aroba l sarpra s naadagn eP gnaj nune p sarpra s naadagn eP na dsa rpra sna sarpra s arahilem naadagn e e P p pohskro W yevr uS yevr uS naah asuariw e knataig eK ta ka bt ani m, naralan isa e pnataig sinagr on e a K d ta ka bt ani m, naralan isa e pnataig sinagr on e a K d TB P Pna dI TP P,TBP PC K K Itegr a T 4 4 6 5,1 3 4 77,0 77,0 31 77,0 3 91,3 511,3 07 123 9 81 P K I teg r a T  51,3 07 033 81 nataige Kajreni KrotakidnI )KKI ( tidu atakifitresre bMD ShalmuJ rasa dtakgni t takifitresre bMD ShalmuJ isarbila k nakididnepe kagane thalmuJ arahadne btakifitresre b halmu jre psale kgnau rsauL )2m (awsisaha m re pmuirotaroba lgnau rsauL )2m (awsisaha mhalmu j halmu jre protna kgnau rsauL )2m (MD S sarpra sesatnesreP isidno knagne dmuirotaroba l kia b napakgnele kesatnesreP muirotaroba lsarpra s gnajnune psatilisa fhalmuJ narotnakre pna dnakididne p nagne dsarpra SesatnesreP kia bisidno k hama rmargor phalmuJ nagnukgni l awsisaha mnasaupe kkednI ) 4alakS (sarpra spadahre t na dneso dnasaupe kkednI padahre tnakididnepe kagane t ) 4alakS(sarpra s awsisaha mhalmuJ ahasuariwre b isatserpre bawsisaha mhalmuJ lanoisa ntakgni t isatserpre bawsisaha mhalmuJ lanoisanretn Itakgni t - 8TKT (isavon ikudor phalmu J mar gor Pajr ) eni K PKI (rota kidnI red na d lohekat anara s ) 4 snas pada alak aupe hre tl S (an kkednI anretn i arasar p a wsisa a ha m hasu halmuJ ariwre b i s atse rpre ba wsisa ha m halmuJ isavo n Iku dor P halmu J m argo r Pn ar asaS n a d a. 1 utu wsis:ma mn aha rg ak m or Pn atakg isnet a n e r i p as ne m a S M o k . 1:ma rg or Pn a r as aS naujuT u t l u ar m o . n n m ta a a a k kt d ki ar akgnine M iulale m llikstfo sn t eiali nisa aysa mna. a a t d 3 :n wsis takg nem sim a a n e e uj ha in lp da uT m e p m i k a n a kt akgnine M.4 :n a uj uT",
+      "offset_start": 8569,
+      "offset_end": 10696,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": ")p R (n a r a g g n A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 13,
+              "header": false
+            },
+            {
+              "text": "000.333.600.3",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "000.000.002.2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "na taigeK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isaki fitre sna i dnahital snetepm e o P k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isaki fitre sna i dnahital snetepm e o P k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isaki fitre sna i dnahital snetepm e o P k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ura b gnude g naadagn eP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ura b gnude g naadagn eP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ura b gnude g naadagn eP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "s i ar sarbi pra s la k,sa naada rpra sna gne pna arahilem dnatalar e e P p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "m uirot aroba l sarpra s naadagn eP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gnaj nune p sarpra s naadagn eP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "na dsa rpra sna sarpra s arahilem naadagn e e P p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "pohskro W",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "yevr uS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "yevr uS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "naah asuariw e knataig eK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ta ka bt ani m, naralan isa e pnataig sinagr on e a K d",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ta ka bt ani m, naralan isa e pnataig sinagr on e a K d",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "TB P Pna dI TP P,TBP PC",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "K K Itegr a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5,1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "77,0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "77,0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "31",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "77,0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "91,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "511,3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "123",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "81",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "P K I teg r a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "51,3",
+              "rowspan": 1,
+              "colspan": 10,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "033",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "81",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "nataige Kajreni KrotakidnI )KKI (",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "tidu atakifitresre bMD ShalmuJ rasa dtakgni t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "takifitresre bMD ShalmuJ isarbila k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nakididnepe kagane thalmuJ arahadne btakifitresre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "halmu jre psale kgnau rsauL )2m (awsisaha m",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "re pmuirotaroba lgnau rsauL )2m (awsisaha mhalmu j",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "halmu jre protna kgnau rsauL )2m (MD S",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "sarpra sesatnesreP isidno knagne dmuirotaroba l kia b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "napakgnele kesatnesreP muirotaroba lsarpra s",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "gnajnune psatilisa fhalmuJ narotnakre pna dnakididne p",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nagne dsarpra SesatnesreP kia bisidno k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "hama rmargor phalmuJ nagnukgni l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "awsisaha mnasaupe kkednI ) 4alakS (sarpra spadahre t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "na dneso dnasaupe kkednI padahre tnakididnepe kagane t ) 4alakS(sarpra s",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "awsisaha mhalmuJ ahasuariwre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isatserpre bawsisaha mhalmuJ lanoisa ntakgni t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "isatserpre bawsisaha mhalmuJ lanoisanretn Itakgni t",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- 8TKT (isavon ikudor phalmu J",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "mar gor Pajr ) eni K PKI (rota kidnI",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            },
+            {
+              "text": "red na d lohekat anara s ) 4 snas pada alak aupe hre tl S (an kkednI anretn i arasar p",
+              "rowspan": 1,
+              "colspan": 10,
+              "header": false
+            },
+            {
+              "text": "a wsisa a ha m hasu halmuJ ariwre b",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "i s atse rpre ba wsisa ha m halmuJ",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "isavo n Iku dor P halmu J",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "m argo r Pn ar asaS",
+              "rowspan": 1,
+              "colspan": 14,
+              "header": false
+            },
+            {
+              "text": "n a d a. 1 utu wsis:ma mn aha rg ak m or Pn atakg isnet a n e r i p as ne m a S M o k",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": ". 1:ma rg or Pn a r as aS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "naujuT",
+              "rowspan": 1,
+              "colspan": 14,
+              "header": false
+            },
+            {
+              "text": "u t l u ar m o . n n m ta a a a k kt d ki ar akgnine M iulale m llikstfo sn t eiali nisa aysa mna. a a t d 3 :n wsis takg nem sim a a n e e uj ha in lp da uT m e p m i k a",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "n a kt akgnine M.4 :n a uj uT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"13\"></td><td colspan=\"3\">000.333.600.3</td><td>000.000.002.2</td></tr><tr><td>na taigeK</td><td>isaki fitre sna i dnahital snetepm e o P k</td><td>isaki fitre sna i dnahital snetepm e o P k</td><td>isaki fitre sna i dnahital snetepm e o P k</td><td>ura b gnude g naadagn eP</td><td>ura b gnude g naadagn eP</td><td>ura b gnude g naadagn eP</td><td>s i ar sarbi pra s la k,sa naada rpra sna gne pna arahilem dnatalar e e P p</td><td>m uirot aroba l sarpra s naadagn eP</td><td>gnaj nune p sarpra s naadagn eP</td><td>na dsa rpra sna sarpra s arahilem naadagn e e P p</td><td>pohskro W</td><td>yevr uS</td><td>yevr uS</td><td>naah asuariw e knataig eK</td><td>ta ka bt ani m, naralan isa e pnataig sinagr on e a K d</td><td>ta ka bt ani m, naralan isa e pnataig sinagr on e a K d</td><td>TB P Pna dI TP P,TBP PC</td></tr><tr><td>K K Itegr a T</td><td>4</td><td>4</td><td>6</td><td>5,1</td><td>3</td><td>4</td><td>77,0</td><td>77,0</td><td>31</td><td>77,0</td><td>3</td><td>91,3</td><td>511,3</td><td>07</td><td>123</td><td>9</td><td>81</td></tr><tr><td>P K I teg r a T</td><td colspan=\"3\"></td><td colspan=\"10\">51,3</td><td>07</td><td colspan=\"2\">033</td><td>81</td></tr><tr><td>nataige Kajreni KrotakidnI )KKI (</td><td>tidu atakifitresre bMD ShalmuJ rasa dtakgni t</td><td>takifitresre bMD ShalmuJ isarbila k</td><td>nakididnepe kagane thalmuJ arahadne btakifitresre b</td><td>halmu jre psale kgnau rsauL )2m (awsisaha m</td><td>re pmuirotaroba lgnau rsauL )2m (awsisaha mhalmu j</td><td>halmu jre protna kgnau rsauL )2m (MD S</td><td>sarpra sesatnesreP isidno knagne dmuirotaroba l kia b</td><td>napakgnele kesatnesreP muirotaroba lsarpra s</td><td>gnajnune psatilisa fhalmuJ narotnakre pna dnakididne p</td><td>nagne dsarpra SesatnesreP kia bisidno k</td><td>hama rmargor phalmuJ nagnukgni l</td><td>awsisaha mnasaupe kkednI ) 4alakS (sarpra spadahre t</td><td>na dneso dnasaupe kkednI padahre tnakididnepe kagane t ) 4alakS(sarpra s</td><td>awsisaha mhalmuJ ahasuariwre b</td><td>isatserpre bawsisaha mhalmuJ lanoisa ntakgni t</td><td>isatserpre bawsisaha mhalmuJ lanoisanretn Itakgni t</td><td>- 8TKT (isavon ikudor phalmu J</td></tr><tr><td colspan=\"4\">mar gor Pajr ) eni K PKI (rota kidnI</td><td colspan=\"10\">red na d lohekat anara s ) 4 snas pada alak aupe hre tl S (an kkednI anretn i arasar p</td><td>a wsisa a ha m hasu halmuJ ariwre b</td><td colspan=\"2\">i s atse rpre ba wsisa ha m halmuJ</td><td>isavo n Iku dor P halmu J</td></tr><tr><td colspan=\"14\">m argo r Pn ar asaS</td><td colspan=\"3\">n a d a. 1 utu wsis:ma mn aha rg ak m or Pn atakg isnet a n e r i p as ne m a S M o k</td><td>. 1:ma rg or Pn a r as aS</td></tr><tr><td colspan=\"14\">naujuT</td><td colspan=\"3\">u t l u ar m o . n n m ta a a a k kt d ki ar akgnine M iulale m llikstfo sn t eiali nisa aysa mna. a a t d 3 :n wsis takg nem sim a a n e e uj ha in lp da uT m e p m i k a</td><td>n a kt akgnine M.4 :n a uj uT</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "a72585846f1bfd68a25f598d9c094e0612698e8dffd00965acd7fd6052c3ad42"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a3718ac0ad6e1b243f76c680d5869ed1467acca827717ee6689da41675d3b36d",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "table",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.065,
+        0.045,
+        0.418,
+        0.953
+      ],
+      "raw_text": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"3\"></td><td colspan=\"7\">000.000.003.3</td></tr><tr><td>n a taige K</td><td>n a i d b g ane p n a dn tak <sup>a</sup>i <sub>a</sub> <sup>tilene</sup>P <sup>raysa</sup> m</td><td><sup>irts</sup>u d <sup>n</sup> <sub>In</sub>a g <sup>nujnu</sup>K</td><td>DGF</td><td><sup>Uo</sup>M</td><td><sup>irts</sup>u d <sup>n</sup> <sub>In</sub>a g <sup>nujnu</sup>K</td><td><sup>Uo</sup>M</td><td><sup>Uo</sup>M</td><td><sup>e</sup>g n acx E t nedutS</td><td><sup>Uo</sup>M</td><td>a <sup>has</sup> u <sup>t</sup>i n un a iridneP</td></tr><tr><td>K K I <sup>te</sup>g r a T</td><td></td><td colspan=\"2\"><sup>2</sup>1</td><td colspan=\"2\"><sup>7</sup>2</td><td><sup>1</sup>1</td><td><sup>1</sup>2</td><td>7</td><td><sup>1,0</sup>3</td><td>2</td></tr><tr><td>P K I <sup>te</sup>g r a T</td><td></td><td colspan=\"2\"><sup>2</sup>1</td><td colspan=\"3\">%<sup>5</sup>5</td><td><sup>8</sup>2</td><td></td><td><sup>1,0</sup>3</td><td>2</td></tr><tr><td colspan=\"2\">n <sup>a</sup>t <sup>aige</sup> K a jreni Krotaki )KKI (<sup>d</sup><sub>n</sub>I )<sub>9</sub></td><td colspan=\"2\"><sup>irtsu</sup>d n Iepirotor Ph almuJ</td><td colspan=\"2\">nagne d amasajre kh almu J IDU D</td><td>nagne d h amasajre kh atnireme pis almuJ natsn i</td><td>n <sup>a</sup>k <sup>ididn</sup>e p amasajre kh irege n almuJ mala d</td><td>n <sup>a</sup>k <sup>ididn</sup>e p amasajre kh irege almuj nrau l</td><td><sup>l</sup>i <sup>s</sup>a <sup>hira</sup> d n atapadne ph ama almuJ sajre k</td><td>ahas utin uh almuJ</td></tr><tr><td colspan=\"2\"><sup>m</sup>a rgor P ajreni KrotakidnI )PKI (</td><td colspan=\"2\"><sup>irtsu</sup>d n Iepirotor PhalmuJ</td><td colspan=\"3\">1S <sup>i</sup>d ut sma ama s <sup>rgor</sup> <sup>pesatnesre</sup> P)* <sup>g</sup>na y2D/3D/4 Dna d <sup>ajre</sup> <sup>knakanaskale</sup> <sub>m</sub> .<sup>arti</sup> <sup>mnagne</sup> <sub>d</sub></td><td colspan=\"2\"><sup>g</sup><sub>nad</sub>i bamasajre khalmuJ amradir t</td><td>l <sup>is</sup>a <sup>hira</sup> d )<sup>rayl</sup>i natapadne phalmuJ mmalad (amasajre k</td><td>ahas utin uhalmuJ</td></tr><tr><td colspan=\"4\">n a d ma sat r i gor tna P <sup>u</sup> <sub>k</sub> narasaS naktakg isavon <sup>ni</sup>n <sup>iu</sup>t e u M m</td><td colspan=\"7\">n a. <sup>2</sup> : <sup>d</sup>u <sup>a</sup><sub>m</sub> m <sup>t</sup>u <sup>a</sup>s argor Pn Mnatak ajre ksat <sub>ar</sub>a <sup>g</sup><sub>ni</sub> <sup>i</sup><sub>tn</sub> s <sup>n</sup> <sup>a</sup> <sup>a</sup> <sup>e</sup> <sup>u</sup> S P k</td></tr><tr><td colspan=\"11\">g n a y a a n y <sub>m</sub> <sup>a</sup> r <sub>a</sub> h a s u k <sub>a</sub> <sup>t</sup> nau utu jre k ube k ju m iu n T n la a a l g t d <sup>e</sup> n <sub>a</sub> s <sub>m</sub> <sup>e</sup> <sup>k</sup> a d a t <sup>i</sup> <sub>i</sub> <sup>r</sup> <sup>itnau</sup>k <sup>savon</sup> i <sup>greni</sup> s <sup>aysa</sup> m</td></tr></tbody></table>",
+      "normalized_text": ")p R (n a r a g g n A  000.000.003.3 n a taige K n a i d b g ane p n a dn tak ai a tileneP raysa m irtsu d n Ina g nujnuK DGF UoM irtsu d n Ina g nujnuK UoM UoM eg n acx E t nedutS UoM a has u ti n un a iridneP K K I teg r a T  21 72 11 12 7 1,03 2 P K I teg r a T  21 %55 82  1,03 2 n at aige K a jreni Krotaki )KKI (dnI )9 irtsud n Iepirotor Ph almuJ nagne d amasajre kh almu J IDU D nagne d h amasajre kh atnireme pis almuJ natsn i n ak ididne p amasajre kh irege n almuJ mala d n ak ididne p amasajre kh irege almuj nrau l li sa hira d n atapadne ph ama almuJ sajre k ahas utin uh almuJ ma rgor P ajreni KrotakidnI )PKI ( irtsud n Iepirotor PhalmuJ 1S id ut sma ama s rgor pesatnesre P)* gna y2D/3D/4 Dna d ajre knakanaskale m .arti mnagne d gnadi bamasajre khalmuJ amradir t l isa hira d )rayli natapadne phalmuJ mmalad (amasajre k ahas utin uhalmuJ n a d ma sat r i gor tna P u k narasaS naktakg isavon nin iut e u M m n a. 2 : du am m tu as argor Pn Mnatak ajre ksat ara gni itn s n a a e u S P k g n a y a a n y m a r a h a s u k a t nau utu jre k ube k ju m iu n T n la a a l g t d e n a s m e k a d a t i i r itnauk savon i greni s aysa m",
+      "offset_start": 10697,
+      "offset_end": 11845,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": ")p R (n a r a g g n A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "000.000.003.3",
+              "rowspan": 1,
+              "colspan": 7,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "n a taige K",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n a i d b g ane p n a dn tak ai a tileneP raysa m",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "irtsu d n Ina g nujnuK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DGF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UoM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "irtsu d n Ina g nujnuK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UoM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UoM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "eg n acx E t nedutS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UoM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "a has u ti n un a iridneP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "K K I teg r a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "72",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1,03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "P K I teg r a T",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "%55",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "82",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1,03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "n at aige K a jreni Krotaki )KKI (dnI )9",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "irtsud n Iepirotor Ph almuJ",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "nagne d amasajre kh almu J IDU D",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "nagne d h amasajre kh atnireme pis almuJ natsn i",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n ak ididne p amasajre kh irege n almuJ mala d",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "n ak ididne p amasajre kh irege almuj nrau l",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "li sa hira d n atapadne ph ama almuJ sajre k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ahas utin uh almuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "ma rgor P ajreni KrotakidnI )PKI (",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "irtsud n Iepirotor PhalmuJ",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "1S id ut sma ama s rgor pesatnesre P)* gna y2D/3D/4 Dna d ajre knakanaskale m .arti mnagne d",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "gnadi bamasajre khalmuJ amradir t",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "l isa hira d )rayli natapadne phalmuJ mmalad (amasajre k",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "ahas utin uhalmuJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "n a d ma sat r i gor tna P u k narasaS naktakg isavon nin iut e u M m",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            },
+            {
+              "text": "n a. 2 : du am m tu as argor Pn Mnatak ajre ksat ara gni itn s n a a e u S P k",
+              "rowspan": 1,
+              "colspan": 7,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "g n a y a a n y m a r a h a s u k a t nau utu jre k ube k ju m iu n T n la a a l g t d e n a s m e k a d a t i i r itnauk savon i greni s aysa m",
+              "rowspan": 1,
+              "colspan": 11,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>)p R (n a r a g g n A</td><td colspan=\"3\"></td><td colspan=\"7\">000.000.003.3</td></tr><tr><td>n a taige K</td><td>n a i d b g ane p n a dn tak ai a tileneP raysa m</td><td>irtsu d n Ina g nujnuK</td><td>DGF</td><td>UoM</td><td>irtsu d n Ina g nujnuK</td><td>UoM</td><td>UoM</td><td>eg n acx E t nedutS</td><td>UoM</td><td>a has u ti n un a iridneP</td></tr><tr><td>K K I teg r a T</td><td></td><td colspan=\"2\">21</td><td colspan=\"2\">72</td><td>11</td><td>12</td><td>7</td><td>1,03</td><td>2</td></tr><tr><td>P K I teg r a T</td><td></td><td colspan=\"2\">21</td><td colspan=\"3\">%55</td><td>82</td><td></td><td>1,03</td><td>2</td></tr><tr><td colspan=\"2\">n at aige K a jreni Krotaki )KKI (dnI )9</td><td colspan=\"2\">irtsud n Iepirotor Ph almuJ</td><td colspan=\"2\">nagne d amasajre kh almu J IDU D</td><td>nagne d h amasajre kh atnireme pis almuJ natsn i</td><td>n ak ididne p amasajre kh irege n almuJ mala d</td><td>n ak ididne p amasajre kh irege almuj nrau l</td><td>li sa hira d n atapadne ph ama almuJ sajre k</td><td>ahas utin uh almuJ</td></tr><tr><td colspan=\"2\">ma rgor P ajreni KrotakidnI )PKI (</td><td colspan=\"2\">irtsud n Iepirotor PhalmuJ</td><td colspan=\"3\">1S id ut sma ama s rgor pesatnesre P)* gna y2D/3D/4 Dna d ajre knakanaskale m .arti mnagne d</td><td colspan=\"2\">gnadi bamasajre khalmuJ amradir t</td><td>l isa hira d )rayli natapadne phalmuJ mmalad (amasajre k</td><td>ahas utin uhalmuJ</td></tr><tr><td colspan=\"4\">n a d ma sat r i gor tna P u k narasaS naktakg isavon nin iut e u M m</td><td colspan=\"7\">n a. 2 : du am m tu as argor Pn Mnatak ajre ksat ara gni itn s n a a e u S P k</td></tr><tr><td colspan=\"11\">g n a y a a n y m a r a h a s u k a t nau utu jre k ube k ju m iu n T n la a a l g t d e n a s m e k a d a t i i r itnauk savon i greni s aysa m</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "bf23907ca893a47facffa28d9cbef342bb47b6adbc63fe1c3eca697580dc9452"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "511739a0c708f574e952663576bebc4b03eb29abc2d129003d4736bfbb1e384f",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.589,
+        0.165,
+        0.609,
+        0.304
+      ],
+      "raw_text": "P. 19670128199003",
+      "normalized_text": "P. 19670128199003",
+      "offset_start": 11846,
+      "offset_end": 11863,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "136e0f320a691815ef2d060f5dadcfbcfddce9758cb92fdee55fa0294b8ff79e",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "image",
+      "heading_path": [
+        "RENCANA KINERJA TAHUNAN (RKT)"
+      ],
+      "bbox": [
+        0.453,
+        0.113,
+        0.645,
+        0.347
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 11864,
+      "offset_end": 11864,
+      "table": null,
+      "asset_refs": [
+        "aace35858713a203979f6a22ed6b0debb96b29436bea7bada4d01da38e28088e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}
