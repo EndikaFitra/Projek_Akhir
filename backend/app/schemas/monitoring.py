@@ -73,6 +73,9 @@ class ChunkingSettings(BaseModel):
     """`/admin/settings` payload."""
 
     active_chunking_method: ChunkMethod
+    available_methods: list[ChunkMethod] = Field(
+        description="Metode yang memiliki chunk pada dokumen aktif"
+    )
 
 
 class ChunkingSettingsUpdate(BaseModel):

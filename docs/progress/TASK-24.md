@@ -76,3 +76,20 @@ Login sebagai admin: `/admin` untuk dashboard, `/admin/conversations` untuk log.
 - Belum ada ekspor CSV/JSON log atau tautan langsung ke sesi chat.
 - Recharts masuk ke bundel utama; halaman admin belum di-`lazy()`.
 - Belum ada uji browser/Playwright; verifikasi lewat jsdom, typecheck, dan build produksi.
+
+## Tindak lanjut (2026-12-14): guard metode chunking belum terindeks
+
+**Masalah.** `PATCH /admin/settings` hanya mengganti override runtime tanpa memeriksa ketersediaan data. Pada DB dev hanya metode `hierarchical` yang punya chunk di PostgreSQL, sehingga memilih `recursive`/`semantic` membuat chat gagal 503 `KNOWLEDGE_BASE_EMPTY` ("Belum ada dokumen aktif yang terindeks untuk metode ini"). Artefak Chroma/BM25 ketiga metode dari eksperimen tidak menolong karena pipeline produk membaca teks chunk dari PostgreSQL.
+
+**Perubahan.**
+- `GET /admin/settings` kini mengembalikan `available_methods`: metode yang punya minimal satu chunk pada dokumen aktif (`rag_pipeline.indexed_methods`, query distinct + join `documents.is_active`).
+- `PATCH /admin/settings` menolak 409 `METHOD_NOT_INDEXED` bila metode tujuan tidak ada di `available_methods`, dengan `details.available_methods` agar klien bisa menampilkan pilihan yang valid. Pesan menyarankan impor korpus lebih dulu.
+- `ActiveMethodCard` menonaktifkan opsi yang tidak tersedia dan memberi label "belum diindeks"; bila metode aktif saat ini tidak terindeks, muncul peringatan agar memilih metode lain atau impor korpus.
+- Kontrak diperbarui di `docs/API_SPEC.md`, `docs/openapi.json`, `docs/FRONTEND_SPEC.md`, dan `frontend/src/api/schema.d.ts` (regenerasi `uv run python -m app.openapi_export` + `pnpm gen:api`).
+
+**Verifikasi.**
+- `uv run pytest tests/integration/test_admin_monitoring.py::test_settings_read_and_switch_active_method` — `available_methods` hanya memuat metode pada dokumen aktif (dokumen nonaktif diabaikan), PATCH ke metode terindeks 200, PATCH ke metode tanpa indeks 409 `METHOD_NOT_INDEXED`, nilai enum tak dikenal tetap 422.
+- `pnpm vitest run src/features/evaluation/EvaluationPage.test.tsx` — opsi `Recursive (belum diindeks)` disabled, `Hierarchical`/`Semantic` enabled, alur ganti metode tetap berjalan.
+- Quality gate penuh dijalankan setelah perubahan (ruff/format/mypy + pytest, lint/typecheck + vitest).
+
+**Cara mengaktifkan metode lain.** Impor korpus untuk metode tersebut lebih dulu, misalnya `uv run python -m app.scripts.import_corpus --method all` (atau `--method recursive` / `--method semantic`), lalu pilih di halaman `/admin/evaluation`.

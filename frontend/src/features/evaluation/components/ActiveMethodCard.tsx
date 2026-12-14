@@ -55,6 +55,7 @@ export function ActiveMethodCard() {
   })
 
   const current = settingsQuery.data?.active_chunking_method
+  const available = settingsQuery.data?.available_methods ?? []
 
   return (
     <Card>
@@ -64,8 +65,8 @@ export function ActiveMethodCard() {
           {current && <Badge variant="secondary">{methodLabel(current)}</Badge>}
         </CardTitle>
         <CardDescription>
-          Mengubah metode akan mengganti koleksi retrieval yang dipakai chatbot. Pastikan indeks
-          metode tujuan sudah dibangun.
+          Hanya metode yang sudah diimpor ke database yang dapat dipilih. Metode lain ditandai
+          &ldquo;belum diindeks&rdquo;.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -83,27 +84,38 @@ export function ActiveMethodCard() {
         ) : settingsQuery.isPending ? (
           <div className="h-9 w-full animate-pulse rounded-md bg-muted" aria-hidden="true" />
         ) : (
-          <div className="flex items-center gap-3">
-            <NativeSelect
-              aria-label="Metode chunking aktif"
-              value={current}
-              disabled={mutation.isPending}
-              onChange={(event) => {
-                const method = event.target.value as ChunkingMethod
-                if (method !== current) setPending(method)
-              }}
-            >
-              {METHODS.map((entry) => (
-                <option key={entry.value} value={entry.value}>
-                  {entry.label}
-                </option>
-              ))}
-            </NativeSelect>
-            {mutation.isPending && (
-              <span className="flex items-center gap-1 text-xs text-muted-foreground">
-                <LoaderCircle className="size-3.5 animate-spin" aria-hidden="true" />
-                Menyimpan…
-              </span>
+          <div className="space-y-2">
+            <div className="flex items-center gap-3">
+              <NativeSelect
+                aria-label="Metode chunking aktif"
+                value={current}
+                disabled={mutation.isPending}
+                onChange={(event) => {
+                  const method = event.target.value as ChunkingMethod
+                  if (method !== current) setPending(method)
+                }}
+              >
+                {METHODS.map((entry) => {
+                  const indexed = available.includes(entry.value)
+                  return (
+                    <option key={entry.value} value={entry.value} disabled={!indexed}>
+                      {indexed ? entry.label : `${entry.label} (belum diindeks)`}
+                    </option>
+                  )
+                })}
+              </NativeSelect>
+              {mutation.isPending && (
+                <span className="flex items-center gap-1 text-xs text-muted-foreground">
+                  <LoaderCircle className="size-3.5 animate-spin" aria-hidden="true" />
+                  Menyimpan…
+                </span>
+              )}
+            </div>
+            {current && !available.includes(current) && (
+              <p className="text-xs text-destructive">
+                {methodLabel(current)} belum memiliki indeks untuk dokumen aktif. Impor korpus untuk
+                metode ini atau pilih metode lain.
+              </p>
             )}
           </div>
         )}

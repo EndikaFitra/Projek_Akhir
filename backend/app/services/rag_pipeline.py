@@ -194,6 +194,18 @@ def active_method(settings: Settings | None = None) -> ChunkMethod:
     return runtime.active_method(cfg)
 
 
+async def indexed_methods(session: AsyncSession) -> list[ChunkMethod]:
+    """Chunking methods that have at least one chunk on an active document."""
+    stmt = (
+        select(Chunk.method)
+        .join(Document, Chunk.document_id == Document.id)
+        .where(Document.is_active.is_(True))
+        .distinct()
+        .order_by(Chunk.method)
+    )
+    return list(await session.scalars(stmt))
+
+
 @lru_cache
 def get_pipeline_provider() -> PipelineProvider:
     """Process-wide provider (tests override the FastAPI dependency instead)."""

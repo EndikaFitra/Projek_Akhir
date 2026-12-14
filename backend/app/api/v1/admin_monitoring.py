@@ -8,7 +8,7 @@ from fastapi import APIRouter, Depends, Query
 
 from app.api.deps import AppSettings, DbSession, require_role
 from app.core import runtime
-from app.core.errors import ApiError
+from app.core.errors import ApiError, ConflictError
 from app.models.enums import UserRole
 from app.schemas.common import Page
 from app.schemas.monitoring import (
@@ -19,7 +19,7 @@ from app.schemas.monitoring import (
     ConversationMessage,
 )
 from app.services import monitoring
-from app.services.rag_pipeline import active_method
+from app.services.rag_pipeline import active_method, indexed_methods
 
 router = APIRouter(
     prefix="/admin",
@@ -69,13 +69,27 @@ async def get_conversation(message_id: uuid.UUID, session: DbSession) -> Convers
 
 
 @router.get("/settings", response_model=ChunkingSettings)
-async def get_chunking_settings(settings: AppSettings) -> ChunkingSettings:
+async def get_chunking_settings(settings: AppSettings, session: DbSession) -> ChunkingSettings:
     """Active chunking method (admin override, else `ACTIVE_CHUNKING_METHOD`)."""
-    return ChunkingSettings(active_chunking_method=active_method(settings))
+    return ChunkingSettings(
+        active_chunking_method=active_method(settings),
+        available_methods=await indexed_methods(session),
+    )
 
 
 @router.patch("/settings", response_model=ChunkingSettings)
-async def update_chunking_settings(body: ChunkingSettingsUpdate) -> ChunkingSettings:
+async def update_chunking_settings(
+    body: ChunkingSettingsUpdate, settings: AppSettings, session: DbSession
+) -> ChunkingSettings:
     """Switch the method used by the chatbot (process-local, resets on restart)."""
-    runtime.set_active_method(body.active_chunking_method)
-    return ChunkingSettings(active_chunking_method=body.active_chunking_method)
+    available = await indexed_methods(session)
+    method = body.active_chunking_method
+    if method not in available:
+        raise ConflictError(
+            "METHOD_NOT_INDEXED",
+            f"Metode {method.value} belum diindeks untuk dokumen aktif. "
+            "Impor korpus untuk metode ini sebelum mengaktifkannya.",
+            {"method": method.value, "available_methods": [item.value for item in available]},
+        )
+    runtime.set_active_method(method)
+    return ChunkingSettings(active_chunking_method=method, available_methods=available)

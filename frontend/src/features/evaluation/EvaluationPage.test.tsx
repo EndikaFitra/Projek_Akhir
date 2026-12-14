@@ -108,12 +108,18 @@ const server = setupServer(
     })
   }),
   http.get('*/api/v1/admin/settings', () =>
-    HttpResponse.json({ active_chunking_method: 'hierarchical' }),
+    HttpResponse.json({
+      active_chunking_method: 'hierarchical',
+      available_methods: ['hierarchical', 'semantic'],
+    }),
   ),
   http.patch('*/api/v1/admin/settings', async ({ request }) => {
     patchCalls += 1
     patchBody = (await request.json()) as Record<string, unknown>
-    return HttpResponse.json({ active_chunking_method: patchBody.active_chunking_method })
+    return HttpResponse.json({
+      active_chunking_method: patchBody.active_chunking_method,
+      available_methods: ['hierarchical', 'semantic'],
+    })
   }),
   http.post('*/api/v1/admin/evaluations/online', async ({ request }) => {
     onlineCalls += 1
@@ -257,6 +263,16 @@ describe('EvaluationPage', () => {
     await waitFor(() => expect(patchCalls).toBe(1))
     expect(patchBody).toEqual({ active_chunking_method: 'semantic' })
     expect(await screen.findByText('Metode chunking diperbarui')).toBeInTheDocument()
+  })
+
+  it('disables chunking methods that are not indexed', async () => {
+    renderEvaluationPage()
+
+    const select = await screen.findByLabelText('Metode chunking aktif')
+    expect(screen.getByRole('option', { name: 'Recursive (belum diindeks)' })).toBeDisabled()
+    expect(screen.getByRole('option', { name: 'Hierarchical' })).toBeEnabled()
+    expect(screen.getByRole('option', { name: 'Semantic' })).toBeEnabled()
+    expect(select).toHaveValue('hierarchical')
   })
 
   it('filters the run history by type', async () => {
