@@ -1,0 +1,1671 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-149",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-d4-komputer-4-jan-2013-4-jan-2018.zip",
+  "source_sha256": "1e88b3ea75a924e7a2f48f37a7488049d831cb16ccc1ef1407044ec8fab54a50",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "76adcf5a3320ca0373ac1292f231cf0712d0d46ccfa615a198782cbba4b08189",
+      "member": "images/page_2_image_9.jpg",
+      "size": 49405,
+      "sha256": "95301169000c4792ac5e3c905407f54a3376650d00c6e1ac36dc183a3d01b78f"
+    },
+    {
+      "id": "8239819b27b16503183ee5b321e1cb1a23681d8857338594aba51c3c5c50b34a",
+      "member": "images/page_3_table_2.jpg",
+      "size": 358337,
+      "sha256": "a59e953655e3f29df37e94f103546a756acb88bf94ff41dd45f17c97535e2b5b"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "cb4f977c9fccaa4ef72e86f87faace8177b86671212a132445cdeffd62db7c27",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.442,
+        0.056,
+        0.589,
+        0.106
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "582addba2e9b42bb6142616e8c32ad6a23d0ba34e1a8c44c97238fe6d5e8dc36",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.459,
+        0.109,
+        0.573,
+        0.13
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "394da0562fb2fc5db4b1d7b689484a886c9d428942483d8f5a826785428cc20a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV"
+      ],
+      "bbox": [
+        0.234,
+        0.139,
+        0.807,
+        0.258
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+      "offset_start": 8,
+      "offset_end": 179,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c58fe0a8a1a6763f1bb6e5bb0e0e13a6604b08300a094c16b7137b0ae6566381",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.268,
+        0.268,
+        0.772,
+        0.284
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 180,
+      "offset_end": 222,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ba1a069a2d30d41139b3292e3578dee64d9ac3fc035e49b2f289c2207fe4087c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.146,
+        0.305,
+        0.248,
+        0.321
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 223,
+      "offset_end": 232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc18954ebbd1d3d68af939a7132e05932d5f8c33bc8e10967aa018da0fcdf5d9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.335,
+        0.305,
+        0.89,
+        0.404
+      ],
+      "raw_text": ": a. bahwa untuk melaksanakan ketentuan Pasal 12 ayat (1) Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional, Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) telah melakukan akreditasi terhadap program studi pada Program Diploma-IV yang diusulkan dan telah ditetapkan hasilnya;",
+      "normalized_text": ": a. bahwa untuk melaksanakan ketentuan Pasal 12 ayat (1) Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional, Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) telah melakukan akreditasi terhadap program studi pada Program Diploma-IV yang diusulkan dan telah ditetapkan hasilnya;",
+      "offset_start": 233,
+      "offset_end": 580,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "97559f57e14feb72d9110eb8b4bcaa1e57065d6c291ce42d713fede2a4a98c0d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.355,
+        0.41,
+        0.889,
+        0.467
+      ],
+      "raw_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu ditetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Nilai dan Peringkat Akreditasi program studi pada Program Diploma-IV.",
+      "normalized_text": "b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu ditetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Nilai dan Peringkat Akreditasi program studi pada Program Diploma-IV.",
+      "offset_start": 581,
+      "offset_end": 797,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4dfeaa8fc938145ff3909cc7d73153770d319237a0dafd49c0828336fd68f03b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.145,
+        0.474,
+        0.236,
+        0.49
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 798,
+      "offset_end": 807,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a1e2697a085be0365638c07cc77b8fafe5a18f488a06b576a81535ebfee30ab",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.336,
+        0.473,
+        0.889,
+        0.531
+      ],
+      "raw_text": ": 1. Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "normalized_text": ": 1. Undang-undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "offset_start": 808,
+      "offset_end": 995,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dfdedf100a870e58f62ff9443984421afa2fb12cc2d5d1cde635aa2caffa8d2c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.356,
+        0.536,
+        0.889,
+        0.595
+      ],
+      "raw_text": "2. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "2. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 996,
+      "offset_end": 1173,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ab0959e1928541ec660a050aa191829aaf52646227c3063cf94dbe73a285bc4a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.357,
+        0.601,
+        0.889,
+        0.659
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "offset_start": 1174,
+      "offset_end": 1367,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a6d37775df902bf7de0a4a185e5c2428976457c7aae54a2c6a5c364b0b7696ad",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.356,
+        0.665,
+        0.889,
+        0.737
+      ],
+      "raw_text": "4. Peraturan Presiden Republik Indonesia Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Republik Indonesia Nomor 91 Tahun 2011;",
+      "normalized_text": "4. Peraturan Presiden Republik Indonesia Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Republik Indonesia Nomor 91 Tahun 2011;",
+      "offset_start": 1368,
+      "offset_end": 1616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "049172ee9ef8f1d93c705ebc28ac0c190efe34181dcc9518edd424efe18ea334",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.515,
+        0.038,
+        0.533,
+        0.049
+      ],
+      "raw_text": "2",
+      "normalized_text": "2",
+      "offset_start": 1617,
+      "offset_end": 1618,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e383d866e849039cad452d2ecd662b8ad8407d47212ff0926878addef198f1d6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.144,
+        0.711,
+        0.274,
+        0.728
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 1619,
+      "offset_end": 1632,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "285a64bc002da9823542227d824366086c19b090526d168a31a1c2df5260a34b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.359,
+        0.065,
+        0.896,
+        0.193
+      ],
+      "raw_text": "5. Peraturan Presiden Republik Indonesia Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah diubah dengan Peraturan Presiden Nomor 92 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 24 Tahun 2010 Tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara;",
+      "normalized_text": "5. Peraturan Presiden Republik Indonesia Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah diubah dengan Peraturan Presiden Nomor 92 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 24 Tahun 2010 Tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara Serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara;",
+      "offset_start": 1633,
+      "offset_end": 2089,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc955c39fbd4004f5225a83a120dbacd0513fb0a439dd48f96b7a765fea771e6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.358,
+        0.199,
+        0.895,
+        0.257
+      ],
+      "raw_text": "6. Keputusan Presiden Republik Indonesia Nomor 84/P Tahun 2009 mengenai Pembentukan Kabinet Indonesia Bersatu II sebagaimana telah beberapa kali diubah, terakhir dengan Keputusan Presiden Nomor 61/P Tahun 2012;",
+      "normalized_text": "6. Keputusan Presiden Republik Indonesia Nomor 84/P Tahun 2009 mengenai Pembentukan Kabinet Indonesia Bersatu II sebagaimana telah beberapa kali diubah, terakhir dengan Keputusan Presiden Nomor 61/P Tahun 2012;",
+      "offset_start": 2090,
+      "offset_end": 2300,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b70f76d17c86438068a46ab3a217f1159f82a9af97b1453af419b9b326866f0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.359,
+        0.263,
+        0.894,
+        0.307
+      ],
+      "raw_text": "7. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional;",
+      "normalized_text": "7. Peraturan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 59 Tahun 2012 tentang Badan Akreditasi Nasional;",
+      "offset_start": 2301,
+      "offset_end": 2421,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b04822179b82126525e9b3decd268ad3bbf8ec4b8c812e92e0810cf3a3af0ce9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.358,
+        0.313,
+        0.894,
+        0.494
+      ],
+      "raw_text": "8. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017, sebagaimana telah diubah dengan Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 193/P/2012 tentang Perubahan Atas Keputusan Menteri Pendidikan dan Kebudayaan Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "normalized_text": "8. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017, sebagaimana telah diubah dengan Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 193/P/2012 tentang Perubahan Atas Keputusan Menteri Pendidikan dan Kebudayaan Nomor 174/P/2012 tentang Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "offset_start": 2422,
+      "offset_end": 3064,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c2f13535b096ec1e2372a7728a087055c5e36537f7f8eed894863fd541a61f3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.357,
+        0.5,
+        0.893,
+        0.585
+      ],
+      "raw_text": "9. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 207/P/2012 tentang Ketua dan Sekretaris Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "normalized_text": "9. Keputusan Menteri Pendidikan dan Kebudayaan Republik Indonesia Nomor 207/P/2012 tentang Ketua dan Sekretaris Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal Periode Tahun 2012 – 2017;",
+      "offset_start": 3065,
+      "offset_end": 3342,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b300c3fcc37c932ef378fe90a7f19417db6713db78c67ccabb3ac69fbf4eeca4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.358,
+        0.591,
+        0.892,
+        0.636
+      ],
+      "raw_text": "10. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/IV/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "normalized_text": "10. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/IV/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "offset_start": 3343,
+      "offset_end": 3484,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d3130895d563ccbaf5418cfc120cb9b379f93f1404a205c2f294d4b90c798cf",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.358,
+        0.642,
+        0.892,
+        0.701
+      ],
+      "raw_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/IV/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "normalized_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/IV/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "offset_start": 3485,
+      "offset_end": 3692,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b4cb6a43a8869eabfff4e1c4d1363261e1ae6123283b63d6a38fb79c5ca4d9e3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.395,
+        0.71,
+        0.891,
+        0.742
+      ],
+      "raw_text": "Hasil keputusan rapat pleno Badan Akreditasi Nasional Perguruan Tinggi tanggal 4 Januari 2013",
+      "normalized_text": "Hasil keputusan rapat pleno Badan Akreditasi Nasional Perguruan Tinggi tanggal 4 Januari 2013",
+      "offset_start": 3693,
+      "offset_end": 3786,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "639061e9ba41eab079689f89fe5981e9f3ab5d6a1a7282847c77005cd6fe67d2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.516,
+        0.035,
+        0.534,
+        0.046
+      ],
+      "raw_text": "-3",
+      "normalized_text": "-3",
+      "offset_start": 3787,
+      "offset_end": 3789,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b98a47d4ba5d76dc0aec00632fdf1b25dd46beafe9cb7e918b8e0dbc53e98cc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.576,
+        0.061,
+        0.725,
+        0.077
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 3790,
+      "offset_end": 3800,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9e8e0f22ea3fd8067a8151a56ae626f8fdceb1587ac016537b36a36c23c429b2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.146,
+        0.089,
+        0.896,
+        0.148
+      ],
+      "raw_text": "Menetapkan : KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+      "normalized_text": "Menetapkan : KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+      "offset_start": 3801,
+      "offset_end": 3943,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0df919d2ba7d0e5f8b5e24dded0838457983285773b7a2d6319514b4e61ec165",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.145,
+        0.158,
+        0.896,
+        0.204
+      ],
+      "raw_text": "PERTAMA : Menetapkan nilai dan peringkat akreditasi program studi pada Program Diploma-IV yang terakreditasi sebagaimana tercantum pada lampiran keputusan ini.",
+      "normalized_text": "PERTAMA : Menetapkan nilai dan peringkat akreditasi program studi pada Program Diploma-IV yang terakreditasi sebagaimana tercantum pada lampiran keputusan ini.",
+      "offset_start": 3944,
+      "offset_end": 4103,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8fb781438cbaf0ee0b3af2f7b9c75256422b85a6a08130149b31ccdc6b14e1b6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.145,
+        0.213,
+        0.894,
+        0.245
+      ],
+      "raw_text": "KEDUA : Nilai dan peringkat akreditasi sebagaimana yang disebutkan pada diktum pertama berlaku selama 5 (lima) tahun.",
+      "normalized_text": "KEDUA : Nilai dan peringkat akreditasi sebagaimana yang disebutkan pada diktum pertama berlaku selama 5 (lima) tahun.",
+      "offset_start": 4104,
+      "offset_end": 4221,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "07881eac381cdef5c9d58ce50502241cdaa3af0053a9839253c40b9329b46339",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.145,
+        0.254,
+        0.895,
+        0.314
+      ],
+      "raw_text": "KETIGA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, perundang-undangan yang berlaku.",
+      "normalized_text": "KETIGA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, perundang-undangan yang berlaku.",
+      "offset_start": 4222,
+      "offset_end": 4423,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f8e76e7f3af4120990bc364fa2c37e749a0241e7361ef83448edeb1ba9a2c62",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.144,
+        0.323,
+        0.83,
+        0.341
+      ],
+      "raw_text": "KEEMPAT : Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "KEEMPAT : Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 4424,
+      "offset_end": 4486,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c0f5ad4d020b7fc7a5ffb925195ac6bbefc674b41fc3f5304240afda53bad87",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.398,
+        0.365,
+        0.627,
+        0.396
+      ],
+      "raw_text": "Ditetapkan di Jakarta pada tanggal 4 Januari 2013",
+      "normalized_text": "Ditetapkan di Jakarta pada tanggal 4 Januari 2013",
+      "offset_start": 4487,
+      "offset_end": 4536,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "41a8b1f1469b01b9ab38617bbc04bcb0d3ed2de19a286ce2277bafe54e10c2e1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.398,
+        0.405,
+        0.777,
+        0.434
+      ],
+      "raw_text": "KETUA BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "normalized_text": "KETUA BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "offset_start": 4537,
+      "offset_end": 4586,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "726b8007dc6c1291e661e1db6e59483057b1489b3a00b21ef64b0f7f7c048872",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.276,
+        0.42,
+        0.604,
+        0.497
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4587,
+      "offset_end": 4587,
+      "table": null,
+      "asset_refs": [
+        "76adcf5a3320ca0373ac1292f231cf0712d0d46ccfa615a198782cbba4b08189"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56138e988892af0a399d51303490fc576c1a078020b4d0ab246929a4580e1c49",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.161,
+        0.623,
+        0.438,
+        0.64
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth;",
+      "normalized_text": "Salinan disampaikan kepada Yth;",
+      "offset_start": 4588,
+      "offset_end": 4619,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f7092deedf3de0721ebed4ff2cf464af85421f1ee32aad1f2764c51a6857242b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.161,
+        0.645,
+        0.498,
+        0.662
+      ],
+      "raw_text": "1. Menteri Pendidikan dan Kebudayaan",
+      "normalized_text": "1. Menteri Pendidikan dan Kebudayaan",
+      "offset_start": 4620,
+      "offset_end": 4656,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "74898ed2fe3476124f1a2f14fc8bae9f66abc44dd529d6be5ba4eff52ef9707b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.16,
+        0.665,
+        0.73,
+        0.682
+      ],
+      "raw_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "normalized_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "offset_start": 4657,
+      "offset_end": 4721,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0593f6025edc99d6b54736eec254015782f676caa8494e2f6234bef7bca31605",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.161,
+        0.685,
+        0.491,
+        0.702
+      ],
+      "raw_text": "3. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "3. Kepala Badan Kepegawaian Negara",
+      "offset_start": 4722,
+      "offset_end": 4756,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9a53b52ade9fa3b115b5087d869b7082aa36f71f77a630b544c1d1a6515f88d5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.159,
+        0.704,
+        0.829,
+        0.721
+      ],
+      "raw_text": "4. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan dan Kebudayaan",
+      "normalized_text": "4. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan dan Kebudayaan",
+      "offset_start": 4757,
+      "offset_end": 4833,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cfe06800003e5b9742d18a14f6992f2793955a695e500c94ab7bd0fc6f288398",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.159,
+        0.724,
+        0.638,
+        0.741
+      ],
+      "raw_text": "5. Para Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "normalized_text": "5. Para Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "offset_start": 4834,
+      "offset_end": 4888,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc01098a59074fb9056076bc5752579236315430753ffcd25e310b03733c3c15",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.159,
+        0.743,
+        0.679,
+        0.761
+      ],
+      "raw_text": "6. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "normalized_text": "6. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "offset_start": 4889,
+      "offset_end": 4948,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d62750274071cae4e323b7de968b3088572af90c402bc11d1fab44c1df31ece",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.078,
+        0.024,
+        0.793,
+        0.08
+      ],
+      "raw_text": "LAMPIRAN\nKEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI\nTENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA - IV\nNOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013\nTANGGAL : 4 JANUARI 2013",
+      "normalized_text": "LAMPIRAN KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA - IV NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TANGGAL : 4 JANUARI 2013",
+      "offset_start": 4949,
+      "offset_end": 5156,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99d08cdd3850e80b6b9592ababf404ecee352b112ae7b3d655b5a56149b66cc0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.074,
+        0.127,
+        0.957,
+        0.497
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>01</td><td>Sekolah Tinggi Ilmu Kesehatan Helvetia, Medan</td><td>Bidan Pendidik</td><td>332</td><td>B</td></tr><tr><td>2</td><td>03</td><td>Sekolah Tinggi Media Komunikasi Trisakti, Jakarta</td><td>Teknologi Grafika</td><td>244</td><td>C</td></tr><tr><td>3</td><td>06</td><td>Politeknik Kesehatan Semarang, Semarang</td><td>Keperawatan Gigi Komunitas</td><td>293</td><td>C</td></tr><tr><td>4</td><td>07</td><td>Sekolah Tinggi Manajemen Informatika dan Teknik Komputer Surabaya, Surabaya</td><td>Komputer Multimedia</td><td>279</td><td>C</td></tr><tr><td>5</td><td>07</td><td>Politeknik Negeri Malang, Malang</td><td>Sistem Kelistrikan</td><td>338</td><td>B</td></tr><tr><td>6</td><td>07</td><td>Politeknik Negeri Malang, Malang</td><td>Akuntansi Manajemen</td><td>366</td><td>A</td></tr><tr><td>7</td><td>07</td><td>Politeknik Negeri Jember, Jember</td><td>Manajemen Bisnis Unggas</td><td>266</td><td>C</td></tr><tr><td>8</td><td>07</td><td>Politeknik Negeri Jember, Jember</td><td>Manajemen Agroindustri</td><td>309</td><td>B</td></tr><tr><td>9</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Komputer</td><td>335</td><td>B</td></tr><tr><td>10</td><td>10</td><td>Sekolah Tinggi Pariwisata Riau, Pekanbaru</td><td>Manajemen Perhotelan</td><td>305</td><td>B</td></tr><tr><td>11</td><td>11</td><td>Sekolah Tinggi Ilmu Kesehatan Sari Mulia, Banjarmasin</td><td>Bidan Pendidik</td><td>315</td><td>B</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Nilai Peringkat 1 01 Sekolah Tinggi Ilmu Kesehatan Helvetia, Medan Bidan Pendidik 332 B 2 03 Sekolah Tinggi Media Komunikasi Trisakti, Jakarta Teknologi Grafika 244 C 3 06 Politeknik Kesehatan Semarang, Semarang Keperawatan Gigi Komunitas 293 C 4 07 Sekolah Tinggi Manajemen Informatika dan Teknik Komputer Surabaya, Surabaya Komputer Multimedia 279 C 5 07 Politeknik Negeri Malang, Malang Sistem Kelistrikan 338 B 6 07 Politeknik Negeri Malang, Malang Akuntansi Manajemen 366 A 7 07 Politeknik Negeri Jember, Jember Manajemen Bisnis Unggas 266 C 8 07 Politeknik Negeri Jember, Jember Manajemen Agroindustri 309 B 9 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Komputer 335 B 10 10 Sekolah Tinggi Pariwisata Riau, Pekanbaru Manajemen Perhotelan 305 B 11 11 Sekolah Tinggi Ilmu Kesehatan Sari Mulia, Banjarmasin Bidan Pendidik 315 B",
+      "offset_start": 5157,
+      "offset_end": 6056,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Helvetia, Medan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bidan Pendidik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "332",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Media Komunikasi Trisakti, Jakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Grafika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "244",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Kesehatan Semarang, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan Gigi Komunitas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "293",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Manajemen Informatika dan Teknik Komputer Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komputer Multimedia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "279",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Malang, Malang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sistem Kelistrikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "338",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Malang, Malang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akuntansi Manajemen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "366",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Jember, Jember",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Bisnis Unggas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "266",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Jember, Jember",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Agroindustri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "309",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "335",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Pariwisata Riau, Pekanbaru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Perhotelan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "305",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Sari Mulia, Banjarmasin",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bidan Pendidik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "315",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>01</td><td>Sekolah Tinggi Ilmu Kesehatan Helvetia, Medan</td><td>Bidan Pendidik</td><td>332</td><td>B</td></tr><tr><td>2</td><td>03</td><td>Sekolah Tinggi Media Komunikasi Trisakti, Jakarta</td><td>Teknologi Grafika</td><td>244</td><td>C</td></tr><tr><td>3</td><td>06</td><td>Politeknik Kesehatan Semarang, Semarang</td><td>Keperawatan Gigi Komunitas</td><td>293</td><td>C</td></tr><tr><td>4</td><td>07</td><td>Sekolah Tinggi Manajemen Informatika dan Teknik Komputer Surabaya, Surabaya</td><td>Komputer Multimedia</td><td>279</td><td>C</td></tr><tr><td>5</td><td>07</td><td>Politeknik Negeri Malang, Malang</td><td>Sistem Kelistrikan</td><td>338</td><td>B</td></tr><tr><td>6</td><td>07</td><td>Politeknik Negeri Malang, Malang</td><td>Akuntansi Manajemen</td><td>366</td><td>A</td></tr><tr><td>7</td><td>07</td><td>Politeknik Negeri Jember, Jember</td><td>Manajemen Bisnis Unggas</td><td>266</td><td>C</td></tr><tr><td>8</td><td>07</td><td>Politeknik Negeri Jember, Jember</td><td>Manajemen Agroindustri</td><td>309</td><td>B</td></tr><tr><td>9</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Komputer</td><td>335</td><td>B</td></tr><tr><td>10</td><td>10</td><td>Sekolah Tinggi Pariwisata Riau, Pekanbaru</td><td>Manajemen Perhotelan</td><td>305</td><td>B</td></tr><tr><td>11</td><td>11</td><td>Sekolah Tinggi Ilmu Kesehatan Sari Mulia, Banjarmasin</td><td>Bidan Pendidik</td><td>315</td><td>B</td></tr></table>"
+      },
+      "asset_refs": [
+        "8239819b27b16503183ee5b321e1cb1a23681d8857338594aba51c3c5c50b34a"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f3b977af39acf3993cc53b4bd4b7ab6d7aace6d5d76b68304d574845ce40d77",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.432,
+        0.509,
+        0.878,
+        0.584
+      ],
+      "raw_text": "KETUA BADAN AKREDITASI NASIONAL PERGURUAN TINGGI.\nPERGURUAN TINGGI\nMANSYUR RAMLY",
+      "normalized_text": "KETUA BADAN AKREDITASI NASIONAL PERGURUAN TINGGI. PERGURUAN TINGGI MANSYUR RAMLY",
+      "offset_start": 6057,
+      "offset_end": 6137,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "006eefacbbc6f95a6cfcc5dc47102cd87fd033364cacbaaeb6b2d9229fd54ff7",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.115,
+        0.791,
+        0.547,
+        0.814
+      ],
+      "raw_text": "Catatan:\nA (Sangat Baik) : 361 - 400; B (Baik) : 301 - 360; C (Cukup) : 200 - 300.",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361 - 400; B (Baik) : 301 - 360; C (Cukup) : 200 - 300.",
+      "offset_start": 6138,
+      "offset_end": 6220,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c9e719dbd33144333c98c06dd824df0a3030490181fbdd0b2a90f40e7cb9e79",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.87,
+        0.801,
+        0.919,
+        0.812
+      ],
+      "raw_text": "1 dari 1",
+      "normalized_text": "1 dari 1",
+      "offset_start": 6221,
+      "offset_end": 6229,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "926b60d5af6c94c0c1b0a285628c2906d8655e90becb12a5d8cdc37407860bc3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.173,
+        0.059,
+        0.245,
+        0.347
+      ],
+      "raw_text": "The source image contains no discernible text or symbols. According to the correction guidelines, since there is no valid OCR output, the correct OCR result is an empty string. Therefore, the corrected OCR result is an empty string.",
+      "normalized_text": "The source image contains no discernible text or symbols. According to the correction guidelines, since there is no valid OCR output, the correct OCR result is an empty string. Therefore, the corrected OCR result is an empty string.",
+      "offset_start": 6230,
+      "offset_end": 6462,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb70af5eee4b4f95d54b8ce362df36eed3be32c4b7e532e268dc25f58dd1d5b1",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.341,
+        0.058,
+        0.422,
+        0.735
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 6463,
+      "offset_end": 6505,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f3a2c29d0faae4f33dcddf90bf97b348468e5b3ec8c7aa3b6c748548b8948ec",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "in 01-21"
+      ],
+      "bbox": [
+        0.258,
+        0.359,
+        0.285,
+        0.427
+      ],
+      "raw_text": "in 01-21",
+      "normalized_text": "in 01-21",
+      "offset_start": 6506,
+      "offset_end": 6514,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4d750e1a7e3fb6d314d66e0a7c6117d47ec64149c7067fa3d6d707556f9dbf2a",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "in 01-21"
+      ],
+      "bbox": [
+        0.132,
+        0.449,
+        0.244,
+        0.735
+      ],
+      "raw_text": "SIDI 000753",
+      "normalized_text": "SIDI 000753",
+      "offset_start": 6515,
+      "offset_end": 6526,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d0fb7aec3d50ff03914fdfcf2e4dade43dd522ce7beee90b0997686f92e54d4",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 002/SK/BAN-PT/Ak-IX/Dpl-IV/I/2013 TENTANG NILAI DAN PERINGKAT AKREDITASI PROGRAM STUDI PADA PROGRAM DIPLOMA-IV",
+        "in 01-21"
+      ],
+      "bbox": [
+        0.422,
+        0.06,
+        0.472,
+        0.73
+      ],
+      "raw_text": "Berdasarkan Keputusan BANPT No 002/SK/BANPT/AK-TX/Dpl-IV/1/2013 menyatakan bahwa Program Studi Diploma Empat Teknik Komputer, Politeknik Elektronika Negeri Surabaya, Surabaya terakreditasi dengan peringkat",
+      "normalized_text": "Berdasarkan Keputusan BANPT No 002/SK/BANPT/AK-TX/Dpl-IV/1/2013 menyatakan bahwa Program Studi Diploma Empat Teknik Komputer, Politeknik Elektronika Negeri Surabaya, Surabaya terakreditasi dengan peringkat",
+      "offset_start": 6527,
+      "offset_end": 6732,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

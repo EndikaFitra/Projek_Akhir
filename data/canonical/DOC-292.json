@@ -1,0 +1,2784 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-292",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/kalender-akademik-tahun-2022-2023.zip",
+  "source_sha256": "db52e2ed72ce6af4291c1a042f08328e3e035239be6aee2accbef1fe81fd2483",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "e301e70513973eaa8ba8810cc574fbfeddc7dcf7e8c66afc28f41541e3f4a634",
+      "member": "images/page_0_image_24.jpg",
+      "size": 56084,
+      "sha256": "cfd554f3f08314d2b532e01a881a82e358f5067dea366dd2a9248574e4c4ed21"
+    },
+    {
+      "id": "9df8abf7da2908f94db3a4e4c5aae758fa29696cdb467eda2993ff9376d02e9e",
+      "member": "images/page_1_image_3.jpg",
+      "size": 25989,
+      "sha256": "b2e54bd8f5a2f84b5ec74530ca9c6a3120fa71e5171de3bb1cae1ccca1692042"
+    },
+    {
+      "id": "60ac16f37bc947228fd4f1e36deaa43cf525ac9f960916a6819492ce9ebdf768",
+      "member": "images/page_1_table_2.jpg",
+      "size": 1150396,
+      "sha256": "0275ec365363e9c9af8f1114e44f5897ee1c6334512dd54c8371d262851a7a36"
+    },
+    {
+      "id": "2d3973ca724e18a0bd12c7429fb19139d64b8c46d57de9a625fe893f740af8d4",
+      "member": "images/page_2_image_2.jpg",
+      "size": 25984,
+      "sha256": "9c4a653c8e80c91dc6b3d28ebb2791d4b28f1d146105e8502c63eaf3054903f1"
+    },
+    {
+      "id": "fdedbb26f93e76aa11a3b5326d498da01d7e2f6152ff97f3e28e4938e2fad137",
+      "member": "images/page_2_table_1.jpg",
+      "size": 1224142,
+      "sha256": "b0f92f95295cbf663eddcc4d6310743e7f3712d4044bedc2e20ae84d2c9bbb00"
+    },
+    {
+      "id": "7618abb5b2fbb11b37c1ede3f161876f6f746aa0f9a7f678bb15084505e1a644",
+      "member": "images/page_3_image_2.jpg",
+      "size": 58401,
+      "sha256": "12b652c3d91eb5db4b41b0b60ac6582d2780850a7e3f9d4cbdfd41ae344e389d"
+    },
+    {
+      "id": "b5a65d80be8ecba9c5d2643fad5cac08d0df2c804a4c0dd3979a89f471ecc6d0",
+      "member": "images/page_3_table_1.jpg",
+      "size": 407998,
+      "sha256": "6e85e25f3afa2a0ec2a9b430f3452eae6d2da0425521eb0f771354d563e7f94b"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "daab61b10dbd6305bcff45222da61ae34009558ca18c73ab411e545194da379f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.076,
+        0.025,
+        0.221,
+        0.114
+      ],
+      "raw_text": "PENS",
+      "normalized_text": "PENS",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "03447a9a1c8c86cbfbdae72e1ea6df0a9af966a09ad054087ef1e1d9d2a20b38",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.309,
+        0.021,
+        0.866,
+        0.119
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "00cb0d354edd8b31ef704140098f86bfed2d76e948a64d56146381cee8c4a091",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022"
+      ],
+      "bbox": [
+        0.166,
+        0.134,
+        0.831,
+        0.161
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+      "normalized_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+      "offset_start": 253,
+      "offset_end": 336,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "12e3196b0b592488eb97b660207d75d90136625f80dc376d92495501523c9860",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022"
+      ],
+      "bbox": [
+        0.451,
+        0.165,
+        0.545,
+        0.179
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 337,
+      "offset_end": 344,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7fd16ea170bb7b18caa4ea91a69310162fccc15d32ac03848f3f59b2347ae105",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.277,
+        0.184,
+        0.719,
+        0.224
+      ],
+      "raw_text": "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023",
+      "normalized_text": "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023",
+      "offset_start": 345,
+      "offset_end": 426,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a0cc561992d6d6250861cc8561a00eab41f029a969d0b2e58bdc34696ffb11b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.226,
+        0.239,
+        0.771,
+        0.253
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 427,
+      "offset_end": 474,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4cfeafb070cfa8d674b2d96770d90f8ed9957739484a77bd8bf69073d4203f11",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.103,
+        0.264,
+        0.214,
+        0.278
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 475,
+      "offset_end": 484,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d4faf3733b8e576501b9f1e87115057eb08b862ea9c41458de14ae9449b1b1bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.221,
+        0.264,
+        0.896,
+        0.316
+      ],
+      "raw_text": ": a. Bahwa jadwal penyelenggaraan kegiatan akademik selama jangka waktu setahun atau 2 semester yaitu semester gasal dan semester genap, disusun dalam bentuk kalender akademik yang bertujuan untuk mendorong efisiensi dan efektivitas proses pembelajaran;",
+      "normalized_text": ": a. Bahwa jadwal penyelenggaraan kegiatan akademik selama jangka waktu setahun atau 2 semester yaitu semester gasal dan semester genap, disusun dalam bentuk kalender akademik yang bertujuan untuk mendorong efisiensi dan efektivitas proses pembelajaran;",
+      "offset_start": 485,
+      "offset_end": 738,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fd305d8a9f927630e35a93070a36fcb72f888aacede388f487e1c3a8530a1347",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.229,
+        0.315,
+        0.895,
+        0.354
+      ],
+      "raw_text": "b. Bahwa Kalender Akademik disusun untuk menunjang Pelaksanaan Belajar Mengajar di lingkungan Politeknik Elektronika Negeri Surabaya Tahun Akademik 2022/2023;",
+      "normalized_text": "b. Bahwa Kalender Akademik disusun untuk menunjang Pelaksanaan Belajar Mengajar di lingkungan Politeknik Elektronika Negeri Surabaya Tahun Akademik 2022/2023;",
+      "offset_start": 739,
+      "offset_end": 897,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc2b6fe512527b8fa9f9b4631cab751ee5becf765fc21c4ab4dbae4acc13f91d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.229,
+        0.354,
+        0.896,
+        0.393
+      ],
+      "raw_text": "c. Bahwa sesuai huruf a dan huruf b, tersebut diatas perlu diterbitkan Keputusan Direktur PENS tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2022/2023;",
+      "normalized_text": "c. Bahwa sesuai huruf a dan huruf b, tersebut diatas perlu diterbitkan Keputusan Direktur PENS tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2022/2023;",
+      "offset_start": 898,
+      "offset_end": 1083,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2e831c52b427e1aa7397bd57f16a92b622230b5ced9b4754ac90de51ba970a80",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.104,
+        0.405,
+        0.202,
+        0.419
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1084,
+      "offset_end": 1093,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c5dbcc9eb0deee2d95c676e24ca37b84729ca908f619171177666e2a49d5568",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.222,
+        0.404,
+        0.895,
+        0.43
+      ],
+      "raw_text": ": 1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "normalized_text": ": 1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "offset_start": 1094,
+      "offset_end": 1168,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d94f471ebe051cd304b52f7c753e72eb8e5e807e52627911c43616a5450dc047",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.43,
+        0.854,
+        0.443
+      ],
+      "raw_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 1169,
+      "offset_end": 1232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64046d65bab3835e7ef68dc6a94d99830905ba9ecc686a399607e9fcd03414c1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.443,
+        0.896,
+        0.469
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "offset_start": 1233,
+      "offset_end": 1352,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "445b57635036f592d85aa323a45bb944a1ce7113b5b6d367be5c5a170db048a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.468,
+        0.896,
+        0.506
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 05 Tahun 2014 tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "4. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 05 Tahun 2014 tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1353,
+      "offset_end": 1493,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "852da191accdaf03cf4514154b2e807cb3fbe20bc3c492474877bc90985bd394",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.23,
+        0.506,
+        0.896,
+        0.532
+      ],
+      "raw_text": "6. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 03 Tahun 2020 tentang Standart Nasional Pendidikan Tinggi;",
+      "normalized_text": "6. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 03 Tahun 2020 tentang Standart Nasional Pendidikan Tinggi;",
+      "offset_start": 1494,
+      "offset_end": 1605,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1ff64cc5b410a9b3f409ad303d729a135c96b1054f20c8f19362ee25199207ed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.231,
+        0.532,
+        0.897,
+        0.57
+      ],
+      "raw_text": "7. Keputusan Menteri Pendidikan, Kebudayaan, Riset, Dan Teknologi Nomor 32054 Tahun 2021 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "7. Keputusan Menteri Pendidikan, Kebudayaan, Riset, Dan Teknologi Nomor 32054 Tahun 2021 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1606,
+      "offset_end": 1764,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efdd6b58afc0104ab4df632128d03ff56a81774fb0789d39047365a375169a72",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.424,
+        0.582,
+        0.578,
+        0.595
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 1765,
+      "offset_end": 1777,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25ba0bfb5a1ae3d9d8663ee2ef732cfa53e3b5d408910116d32e45661e62885f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.106,
+        0.608,
+        0.219,
+        0.621
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1778,
+      "offset_end": 1788,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "302f31b22cb24edfcb0db470e52bc1611446ea5166a7d1780af4f6bf084d23e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.182,
+        0.607,
+        0.899,
+        0.646
+      ],
+      "raw_text": "kan : KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023",
+      "normalized_text": "kan : KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023",
+      "offset_start": 1789,
+      "offset_end": 1942,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ccf0aa9d145040d3774a51649ed934becd1f9b2f2313536f83bdcfcf8e26dc5b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KESATU"
+      ],
+      "bbox": [
+        0.106,
+        0.649,
+        0.186,
+        0.662
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 1943,
+      "offset_end": 1949,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "314b3290a0da08342fa2f3d48456cc4aa1607c8974b2f24ae2e78e8cab7c8f6b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KESATU"
+      ],
+      "bbox": [
+        0.221,
+        0.648,
+        0.898,
+        0.689
+      ],
+      "raw_text": ": Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2022/2023 di lingkungan Politeknik Elektronika Negeri Surabaya, sebagaimana dalam lampiran keputusan ini.",
+      "normalized_text": ": Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2022/2023 di lingkungan Politeknik Elektronika Negeri Surabaya, sebagaimana dalam lampiran keputusan ini.",
+      "offset_start": 1950,
+      "offset_end": 2129,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28024de7ac8dfa6f893e122f5c04f8f5a60d9f25c4dcb95d71d93b01cdffca8c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.106,
+        0.69,
+        0.179,
+        0.703
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2130,
+      "offset_end": 2135,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a84968dc6569a9a6edf55e32005ffc7ed884440dbe2beaee3282f5b2ffd6fe13",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.222,
+        0.69,
+        0.898,
+        0.729
+      ],
+      "raw_text": ": Keputusan ini berlaku mulai tanggal ditetapkan dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "normalized_text": ": Keputusan ini berlaku mulai tanggal ditetapkan dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "offset_start": 2136,
+      "offset_end": 2292,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "26f387d5d0201da564768f0c8beeca7cfeb6801ea07fd1f099b6accd023279b0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.302,
+        0.736,
+        0.483,
+        0.853
+      ],
+      "raw_text": "KOLABA\n4\nALIRIDH\nNIP",
+      "normalized_text": "KOLABA 4 ALIRIDH NIP",
+      "offset_start": 2293,
+      "offset_end": 2313,
+      "table": null,
+      "asset_refs": [
+        "e301e70513973eaa8ba8810cc574fbfeddc7dcf7e8c66afc28f41541e3f4a634"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59c2d44ebff3ca4f48913779ed016c5c9c4e88c1ba42478adcc158852256b24b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.452,
+        0.749,
+        0.566,
+        0.762
+      ],
+      "raw_text": "di Surabaya",
+      "normalized_text": "di Surabaya",
+      "offset_start": 2314,
+      "offset_end": 2325,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "926d9c8d5321b14c96f00ae8160e4c64f166f44abb386b86b0dbcd3d5d490ac2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.473,
+        0.761,
+        0.589,
+        0.774
+      ],
+      "raw_text": "30 Mei 2022",
+      "normalized_text": "30 Mei 2022",
+      "offset_start": 2326,
+      "offset_end": 2337,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5f116d9a9f5fe6fd91f93950a6899c4f53eaaf4f812f2b63aea845749bfcfc5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.459,
+        0.774,
+        0.898,
+        0.788
+      ],
+      "raw_text": "POLTEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "POLTEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 2338,
+      "offset_end": 2376,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6befe1ea1be904b64274e690df5ea64a24dd56a95339f4d7a7601fd25cb9ceec",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.045,
+        0.885,
+        0.239,
+        0.901
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 2377,
+      "offset_end": 2397,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02bf40ecc848839f115c0099a025b6eafa741a8320dcae5bea7ac480823ed668",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.408,
+        0.039,
+        0.847,
+        0.106
+      ],
+      "raw_text": "LAMPIRAN 1 : KEPUTUSAN DIREKTUR PENS\nNOMOR : 0306/PL14/AK/2022\nTANGGAL : 30 MEI 2022\nTENTANG : KALENDER AKADEMIK PENS\nTAHUN AKADEMIK 2022/2023",
+      "normalized_text": "LAMPIRAN 1 : KEPUTUSAN DIREKTUR PENS NOMOR : 0306/PL14/AK/2022 TANGGAL : 30 MEI 2022 TENTANG : KALENDER AKADEMIK PENS TAHUN AKADEMIK 2022/2023",
+      "offset_start": 2398,
+      "offset_end": 2540,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b461971794aa440f773d04ca4376abb9629937ba1af95b3614ad69d6afa180f3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.279,
+        0.131,
+        0.71,
+        0.17
+      ],
+      "raw_text": "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023",
+      "normalized_text": "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023",
+      "offset_start": 2541,
+      "offset_end": 2622,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "972203980ce54cb38106dde3c242e4a5ad523fbe332568f62c54756ee621cb06",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.049,
+        0.181,
+        0.944,
+        0.862
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">SEMESTER GENAP 2021/2022</td></tr><tr><td rowspan=\"11\"></td><td colspan=\"2\">AGUSTUS 2022</td></tr><tr><td>18 Juli s.d. 05 Agustus 2022</td><td>Pembayaran UKT dan daftar ulang online semester gasal tahun akademik 2022/2023</td></tr><tr><td>01 Agustus 2022</td><td>Rabid. 1      : Yudisium</td></tr><tr><td>08 Agustus 2022</td><td>Rapat Senat     : Rencana Yudisium</td></tr><tr><td>08 s.d. 19 Agustus 2022</td><td>Perwalian dan Pengisian FRS</td></tr><tr><td>03 s.d. 05 Agustus 2022</td><td>Rencana PKKMB Tahun Akademik 2022/2023 (D3)</td></tr><tr><td>10 s.d. 12 Agustus 2022</td><td>Rencana PKKMB Tahun Akademik 2022/2023 (D4 &amp; S2)</td></tr><tr><td>17 Agustus 2022</td><td>Libur Akademik (Hari Kemerdekaan RI)</td></tr><tr><td>19 Agustus 2022</td><td>Rencana Penerimaan Mahasiswa Baru Tahun Akademik 2022/2023</td></tr><tr><td>22 Agustus 2022</td><td>Awal Kuliah Semester Gasal Tahun 2022/2023</td></tr><tr><td>22 Agust s.d. 02 Sept 2022</td><td>Pekan 1 s.d. 2</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2022/2023</td></tr><tr><td rowspan=\"4\">1</td><td colspan=\"2\">SEPTEMBER 2022</td></tr><tr><td>05 s.d. 30 September 2022</td><td>Pekan 3 s.d. 6</td></tr><tr><td>16 September 2022</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td>26 s.d. 30 September 2022</td><td>Sidang Kerja Praktek D3 (KP 3 bulan)</td></tr><tr><td rowspan=\"6\">2</td><td colspan=\"2\">OKTOBER 2022</td></tr><tr><td>01 Oktober 2022</td><td>Rencana Wisuda PENS 19</td></tr><tr><td>03 s.d. 28 Oktober 2022</td><td>Pekan 7 s.d. 10</td></tr><tr><td>03 s.d. 07 Oktober 2022</td><td>Pekan 7      : Ujian Tengah Semester (UTS)</td></tr><tr><td>03 s.d. 28 Oktober 2022</td><td>Pekan 1 s.d. 8      : Semester Pendek KP 3 Bulan</td></tr><tr><td>24 s.d. 28 Oktober 2022</td><td>Pekan 7      : UTS Semester Pendek</td></tr><tr><td rowspan=\"5\">3</td><td colspan=\"2\">NOVEMBER 2022</td></tr><tr><td>31 Okto s.d. 18 November 2022</td><td>Pekan 11 s.d. 13</td></tr><tr><td>31 Okto s.d. 18 November 2022</td><td>Pekan 9 s.d. 13      : Semester Pendek KP 3 Bulan</td></tr><tr><td>21 s.d. 25 November 2022</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>28 Nov s.d. 09 Desember 2022</td><td>Pekan Evaluasi Mata Kuliah</td></tr><tr><td rowspan=\"12\">4</td><td colspan=\"2\">DESEMBER 2022</td></tr><tr><td>05 s.d. 09 Desember 2022</td><td>Pengumuman Hasil Evaluasi Pembelajaran Smt. Gasal</td></tr><tr><td>09 Desember 2022</td><td>Nilai ditutup jam 23.59 wib</td></tr><tr><td>12 s.d. 16 Desember 2022</td><td>Pembayaran Biaya Semester Antara</td></tr><tr><td>15 s.d. 20 Desember 2022</td><td>Perwalian dan Pengisian FRS</td></tr><tr><td>12 s.d. 15 Desember 2022</td><td>Ujian SPPA (D3); PA 1 (Sarjana Terapan)</td></tr><tr><td>19 s.d. 21 Desember 2022</td><td>Ujian Tesis; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>22 Desember 2022</td><td>Final Project Competition (FPC) &amp; Software Expo</td></tr><tr><td>23 Desember 2022</td><td>Rabid. 1      : Kenaikan Kelas</td></tr><tr><td>25 Desember 2022</td><td>Libur Akademik (Hari Raya Natal)</td></tr><tr><td>26 s.d. 30 Desember 2022</td><td>Pekan 1      : Semester Antara (Pertemuan 1 - 2)</td></tr><tr><td>28 Desember 2022</td><td>Rapat Senat     : Kenaikan Kelas</td></tr><tr><td rowspan=\"9\">5</td><td colspan=\"2\">JANUARI 2023</td></tr><tr><td>02 s.d. 27 Januari 2023</td><td>Pekan 2 s.d. 5      : Semester Antara (Pertemuan 3-10)</td></tr><tr><td>09 Januari 2023</td><td>Pembagian Raport Semester Gasal Tahun 2022/2023</td></tr><tr><td>09 Januari s.d. 24 Maret 2023</td><td>Kerja Praktek 3 bulan</td></tr><tr><td>09 Jan s.d. 03 Februari 2023</td><td>Pembayaran UKT dan daftar ulang online semester genap</td></tr><tr><td>14 Januari 2023</td><td>Pembagian Raport Semester Gasal Tahun 2022/2023 (Kelas 1)</td></tr><tr><td>16 s.d. 20 Januari 2023</td><td>Pekan 4      : UTS Semester Antara (Pertemuan 7)</td></tr><tr><td>16 Januari 2023</td><td>Rabid. 1      : Yudisium</td></tr><tr><td>19 Januari 2023</td><td>Rapat Senat     : Yudisium</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN SEMESTER GENAP 2021/2022  AGUSTUS 2022 18 Juli s.d. 05 Agustus 2022 Pembayaran UKT dan daftar ulang online semester gasal tahun akademik 2022/2023 01 Agustus 2022 Rabid. 1      : Yudisium 08 Agustus 2022 Rapat Senat     : Rencana Yudisium 08 s.d. 19 Agustus 2022 Perwalian dan Pengisian FRS 03 s.d. 05 Agustus 2022 Rencana PKKMB Tahun Akademik 2022/2023 (D3) 10 s.d. 12 Agustus 2022 Rencana PKKMB Tahun Akademik 2022/2023 (D4 & S2) 17 Agustus 2022 Libur Akademik (Hari Kemerdekaan RI) 19 Agustus 2022 Rencana Penerimaan Mahasiswa Baru Tahun Akademik 2022/2023 22 Agustus 2022 Awal Kuliah Semester Gasal Tahun 2022/2023 22 Agust s.d. 02 Sept 2022 Pekan 1 s.d. 2 SEMESTER GASAL 2022/2023 1 SEPTEMBER 2022 05 s.d. 30 September 2022 Pekan 3 s.d. 6 16 September 2022 Batas Akhir Pembatalan Mata Kuliah 26 s.d. 30 September 2022 Sidang Kerja Praktek D3 (KP 3 bulan) 2 OKTOBER 2022 01 Oktober 2022 Rencana Wisuda PENS 19 03 s.d. 28 Oktober 2022 Pekan 7 s.d. 10 03 s.d. 07 Oktober 2022 Pekan 7      : Ujian Tengah Semester (UTS) 03 s.d. 28 Oktober 2022 Pekan 1 s.d. 8      : Semester Pendek KP 3 Bulan 24 s.d. 28 Oktober 2022 Pekan 7      : UTS Semester Pendek 3 NOVEMBER 2022 31 Okto s.d. 18 November 2022 Pekan 11 s.d. 13 31 Okto s.d. 18 November 2022 Pekan 9 s.d. 13      : Semester Pendek KP 3 Bulan 21 s.d. 25 November 2022 Ujian Akhir Semester (UAS) 28 Nov s.d. 09 Desember 2022 Pekan Evaluasi Mata Kuliah 4 DESEMBER 2022 05 s.d. 09 Desember 2022 Pengumuman Hasil Evaluasi Pembelajaran Smt. Gasal 09 Desember 2022 Nilai ditutup jam 23.59 wib 12 s.d. 16 Desember 2022 Pembayaran Biaya Semester Antara 15 s.d. 20 Desember 2022 Perwalian dan Pengisian FRS 12 s.d. 15 Desember 2022 Ujian SPPA (D3); PA 1 (Sarjana Terapan) 19 s.d. 21 Desember 2022 Ujian Tesis; Progress (S2); Tesis Akhir (S2) 22 Desember 2022 Final Project Competition (FPC) & Software Expo 23 Desember 2022 Rabid. 1      : Kenaikan Kelas 25 Desember 2022 Libur Akademik (Hari Raya Natal) 26 s.d. 30 Desember 2022 Pekan 1      : Semester Antara (Pertemuan 1 - 2) 28 Desember 2022 Rapat Senat     : Kenaikan Kelas 5 JANUARI 2023 02 s.d. 27 Januari 2023 Pekan 2 s.d. 5      : Semester Antara (Pertemuan 3-10) 09 Januari 2023 Pembagian Raport Semester Gasal Tahun 2022/2023 09 Januari s.d. 24 Maret 2023 Kerja Praktek 3 bulan 09 Jan s.d. 03 Februari 2023 Pembayaran UKT dan daftar ulang online semester genap 14 Januari 2023 Pembagian Raport Semester Gasal Tahun 2022/2023 (Kelas 1) 16 s.d. 20 Januari 2023 Pekan 4      : UTS Semester Antara (Pertemuan 7) 16 Januari 2023 Rabid. 1      : Yudisium 19 Januari 2023 Rapat Senat     : Yudisium",
+      "offset_start": 2623,
+      "offset_end": 5254,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GENAP 2021/2022",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 11,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2022",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Juli s.d. 05 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online semester gasal tahun akademik 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1      : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat     : Rencana Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d. 19 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 05 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana PKKMB Tahun Akademik 2022/2023 (D3)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 s.d. 12 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana PKKMB Tahun Akademik 2022/2023 (D4 & S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Kemerdekaan RI)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Penerimaan Mahasiswa Baru Tahun Akademik 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Agustus 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Gasal Tahun 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Agust s.d. 02 Sept 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 s.d. 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2022/2023",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SEPTEMBER 2022",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d. 30 September 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 3 s.d. 6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 September 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Pembatalan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 s.d. 30 September 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sidang Kerja Praktek D3 (KP 3 bulan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "OKTOBER 2022",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 Oktober 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda PENS 19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 Oktober 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 s.d. 10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 07 Oktober 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7      : Ujian Tengah Semester (UTS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 Oktober 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 s.d. 8      : Semester Pendek KP 3 Bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 s.d. 28 Oktober 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7      : UTS Semester Pendek",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NOVEMBER 2022",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Okto s.d. 18 November 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 11 s.d. 13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Okto s.d. 18 November 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 9 s.d. 13      : Semester Pendek KP 3 Bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 s.d. 25 November 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Nov s.d. 09 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan Evaluasi Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 12,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DESEMBER 2022",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d. 09 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Hasil Evaluasi Pembelajaran Smt. Gasal",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup jam 23.59 wib",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 s.d. 16 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran Biaya Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 s.d. 20 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 s.d. 15 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian SPPA (D3); PA 1 (Sarjana Terapan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 s.d. 21 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis; Progress (S2); Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Final Project Competition (FPC) & Software Expo",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1      : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Raya Natal)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 s.d. 30 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1      : Semester Antara (Pertemuan 1 - 2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Desember 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat     : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JANUARI 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d. 27 Januari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 2 s.d. 5      : Semester Antara (Pertemuan 3-10)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Januari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembagian Raport Semester Gasal Tahun 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Januari s.d. 24 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 3 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Jan s.d. 03 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online semester genap",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Januari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembagian Raport Semester Gasal Tahun 2022/2023 (Kelas 1)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 s.d. 20 Januari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 4      : UTS Semester Antara (Pertemuan 7)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 Januari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1      : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 Januari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat     : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">SEMESTER GENAP 2021/2022</td></tr><tr><td rowspan=\"11\"></td><td colspan=\"2\">AGUSTUS 2022</td></tr><tr><td>18 Juli s.d. 05 Agustus 2022</td><td>Pembayaran UKT dan daftar ulang online semester gasal tahun akademik 2022/2023</td></tr><tr><td>01 Agustus 2022</td><td>Rabid. 1      : Yudisium</td></tr><tr><td>08 Agustus 2022</td><td>Rapat Senat     : Rencana Yudisium</td></tr><tr><td>08 s.d. 19 Agustus 2022</td><td>Perwalian dan Pengisian FRS</td></tr><tr><td>03 s.d. 05 Agustus 2022</td><td>Rencana PKKMB Tahun Akademik 2022/2023 (D3)</td></tr><tr><td>10 s.d. 12 Agustus 2022</td><td>Rencana PKKMB Tahun Akademik 2022/2023 (D4 &amp; S2)</td></tr><tr><td>17 Agustus 2022</td><td>Libur Akademik (Hari Kemerdekaan RI)</td></tr><tr><td>19 Agustus 2022</td><td>Rencana Penerimaan Mahasiswa Baru Tahun Akademik 2022/2023</td></tr><tr><td>22 Agustus 2022</td><td>Awal Kuliah Semester Gasal Tahun 2022/2023</td></tr><tr><td>22 Agust s.d. 02 Sept 2022</td><td>Pekan 1 s.d. 2</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2022/2023</td></tr><tr><td rowspan=\"4\">1</td><td colspan=\"2\">SEPTEMBER 2022</td></tr><tr><td>05 s.d. 30 September 2022</td><td>Pekan 3 s.d. 6</td></tr><tr><td>16 September 2022</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td>26 s.d. 30 September 2022</td><td>Sidang Kerja Praktek D3 (KP 3 bulan)</td></tr><tr><td rowspan=\"6\">2</td><td colspan=\"2\">OKTOBER 2022</td></tr><tr><td>01 Oktober 2022</td><td>Rencana Wisuda PENS 19</td></tr><tr><td>03 s.d. 28 Oktober 2022</td><td>Pekan 7 s.d. 10</td></tr><tr><td>03 s.d. 07 Oktober 2022</td><td>Pekan 7      : Ujian Tengah Semester (UTS)</td></tr><tr><td>03 s.d. 28 Oktober 2022</td><td>Pekan 1 s.d. 8      : Semester Pendek KP 3 Bulan</td></tr><tr><td>24 s.d. 28 Oktober 2022</td><td>Pekan 7      : UTS Semester Pendek</td></tr><tr><td rowspan=\"5\">3</td><td colspan=\"2\">NOVEMBER 2022</td></tr><tr><td>31 Okto s.d. 18 November 2022</td><td>Pekan 11 s.d. 13</td></tr><tr><td>31 Okto s.d. 18 November 2022</td><td>Pekan 9 s.d. 13      : Semester Pendek KP 3 Bulan</td></tr><tr><td>21 s.d. 25 November 2022</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>28 Nov s.d. 09 Desember 2022</td><td>Pekan Evaluasi Mata Kuliah</td></tr><tr><td rowspan=\"12\">4</td><td colspan=\"2\">DESEMBER 2022</td></tr><tr><td>05 s.d. 09 Desember 2022</td><td>Pengumuman Hasil Evaluasi Pembelajaran Smt. Gasal</td></tr><tr><td>09 Desember 2022</td><td>Nilai ditutup jam 23.59 wib</td></tr><tr><td>12 s.d. 16 Desember 2022</td><td>Pembayaran Biaya Semester Antara</td></tr><tr><td>15 s.d. 20 Desember 2022</td><td>Perwalian dan Pengisian FRS</td></tr><tr><td>12 s.d. 15 Desember 2022</td><td>Ujian SPPA (D3); PA 1 (Sarjana Terapan)</td></tr><tr><td>19 s.d. 21 Desember 2022</td><td>Ujian Tesis; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>22 Desember 2022</td><td>Final Project Competition (FPC) &amp; Software Expo</td></tr><tr><td>23 Desember 2022</td><td>Rabid. 1      : Kenaikan Kelas</td></tr><tr><td>25 Desember 2022</td><td>Libur Akademik (Hari Raya Natal)</td></tr><tr><td>26 s.d. 30 Desember 2022</td><td>Pekan 1      : Semester Antara (Pertemuan 1 - 2)</td></tr><tr><td>28 Desember 2022</td><td>Rapat Senat     : Kenaikan Kelas</td></tr><tr><td rowspan=\"9\">5</td><td colspan=\"2\">JANUARI 2023</td></tr><tr><td>02 s.d. 27 Januari 2023</td><td>Pekan 2 s.d. 5      : Semester Antara (Pertemuan 3-10)</td></tr><tr><td>09 Januari 2023</td><td>Pembagian Raport Semester Gasal Tahun 2022/2023</td></tr><tr><td>09 Januari s.d. 24 Maret 2023</td><td>Kerja Praktek 3 bulan</td></tr><tr><td>09 Jan s.d. 03 Februari 2023</td><td>Pembayaran UKT dan daftar ulang online semester genap</td></tr><tr><td>14 Januari 2023</td><td>Pembagian Raport Semester Gasal Tahun 2022/2023 (Kelas 1)</td></tr><tr><td>16 s.d. 20 Januari 2023</td><td>Pekan 4      : UTS Semester Antara (Pertemuan 7)</td></tr><tr><td>16 Januari 2023</td><td>Rabid. 1      : Yudisium</td></tr><tr><td>19 Januari 2023</td><td>Rapat Senat     : Yudisium</td></tr></table>"
+      },
+      "asset_refs": [
+        "60ac16f37bc947228fd4f1e36deaa43cf525ac9f960916a6819492ce9ebdf768"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1eb3802fa9f1fc56da988abb91a254fae51bc235545d9ba610772841d58d8f98",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.836,
+        0.835,
+        0.967,
+        0.913
+      ],
+      "raw_text": "POLTEKNKELEKTRNNZANEGERIURABAYA\n5\nO\nns",
+      "normalized_text": "POLTEKNKELEKTRNNZANEGERIURABAYA 5 O ns",
+      "offset_start": 5255,
+      "offset_end": 5293,
+      "table": null,
+      "asset_refs": [
+        "9df8abf7da2908f94db3a4e4c5aae758fa29696cdb467eda2993ff9376d02e9e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "559a218dbc1ad6fd107fc877989f5052d7c2ed147fedfd5d91c28fc76af57f88",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.408,
+        0.04,
+        0.849,
+        0.108
+      ],
+      "raw_text": "LAMPIRAN 2 : KEPUTUSAN DIREKTUR PENS\nNOMOR : 0306/PL14/AK/2022\nTANGGAL : 30 MEI 2022\nTENTANG : KALENDER AKADEMIK PENS\nTAHUN AKADEMIK 2022/2023",
+      "normalized_text": "LAMPIRAN 2 : KEPUTUSAN DIREKTUR PENS NOMOR : 0306/PL14/AK/2022 TANGGAL : 30 MEI 2022 TENTANG : KALENDER AKADEMIK PENS TAHUN AKADEMIK 2022/2023",
+      "offset_start": 5294,
+      "offset_end": 5436,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "40c83853622e2c9884edc1797cd422ba060e142579a71be964d70178906e970b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.047,
+        0.131,
+        0.944,
+        0.853
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">SEMESTER GENAP 2022/2022</td></tr><tr><td rowspan=\"13\">6</td><td colspan=\"2\">FEBRUARI 2023</td></tr><tr><td>30 Jan s.d 10 Februari 2023</td><td>Pekan 11 s.d 13 : Semester Antara</td></tr><tr><td>30 Jan s.d 03 Februari 2023</td><td>Ujian Proyek Akhir/Thesis Semester Antara</td></tr><tr><td>06 s.d 10 Februari 2023</td><td>Pekan 7 : UAS Semester Antara</td></tr><tr><td>06 s.d 10 Februari 2023</td><td>Perwalian dan Pengisian FRS Semester Genap</td></tr><tr><td>13 s.d 17 Februari 2023</td><td>Evaluasi Mata Kuliah dan Pengumuman hasil evaluasi</td></tr><tr><td>16 Februari 2023</td><td>Rapat Senat : Yudisium Semester Antara</td></tr><tr><td>18 Februari 2023</td><td>Libur Akademik (Isra Mi&#x27;raj Nabi Muhammad SAW)</td></tr><tr><td>20 Februari 2023</td><td>Rabid. 1 : Pembelajaran Semester Antara</td></tr><tr><td>20 Februari 2023</td><td>Awal Kuliah Semester Genap 2022/2023</td></tr><tr><td>22 Februari 2023</td><td>Rapat Senat : Hasil Pembelajaran Semester Antara</td></tr><tr><td>20 Februari s.d 03 Maret 2023</td><td>Pekan 1 s.d. 2</td></tr><tr><td>20 Februari s.d 28 Juli 2023</td><td>Kerja Praktek (KP) 6 Bulan</td></tr><tr><td rowspan=\"6\">7</td><td colspan=\"2\">MARET 2023</td></tr><tr><td>06 s.d 31 Maret 2023</td><td>Pekan 3 s.d. 6</td></tr><tr><td>17 Maret 2023</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td>18 Maret 2023</td><td>Rencana Wisuda PENS ke 20</td></tr><tr><td>22 Maret 2023</td><td>Libur Akademik (Hari Raya Nyepi)</td></tr><tr><td>27 s.d. 31 Maret 2023</td><td>Seminar Kerja Praktek (KP 3 bulan)</td></tr><tr><td rowspan=\"6\">8</td><td colspan=\"2\">APRIL 2023</td></tr><tr><td>03 s.d. 28 April 2023</td><td>Pekan 7 s.d 10</td></tr><tr><td>07 April 2023</td><td>Libur Akademik (Wafat Isa Al Masih)</td></tr><tr><td>03 s.d. 06 April 2023</td><td>UTS Semester Genap Tahun Akademik 2022/2023</td></tr><tr><td>03 s.d. 28 April 2023</td><td>Pekan 1 s.d 8 : Semester Pendek (KP 3 Bln)</td></tr><tr><td>24 s.d. 28 April 2023</td><td>UTS Semester Pendek (KP 3 bulan)</td></tr><tr><td rowspan=\"8\">9</td><td colspan=\"2\">MEI 2023</td></tr><tr><td>01 Mei 2023</td><td>Libur Akademik (Hari Buruh)</td></tr><tr><td>02 s.d. 19 Mei 2023</td><td>Pekan 11 s.d 13</td></tr><tr><td>02 s.d. 19 Mei 2023</td><td>Pekan 9 s.d 13 : Semester Pendek (KP 3 Bln)</td></tr><tr><td>06 Mei 2023</td><td>Libur Akademik (Hari Raya Waisak)</td></tr><tr><td>18 Mei 2023</td><td>Libur Akademik (Kenaikan Isa Almasih)</td></tr><tr><td>22 s.d. 26 Mei 2023</td><td>UAS Semester Genap Tahun Akademik 2022/2023</td></tr><tr><td>29 Mei s.d. 09 Juni 2023</td><td>Evaluasi Mata Kuliah</td></tr><tr><td rowspan=\"12\">10</td><td colspan=\"2\">JUNI 2023</td></tr><tr><td>01 Juni 2023</td><td>Libur Akademik (Hari Lahir Pancasila)</td></tr><tr><td>05 s.d. 09 Juni 2023</td><td>Pengumuman Hasil Evaluasi Pembelajaran</td></tr><tr><td>10 Juni 2023</td><td>Nilai ditutup pukul 23.59</td></tr><tr><td>12 s.d. 16 Juni 2023</td><td>Pembayaran Biaya Semester Antara</td></tr><tr><td>12 s.d. 16 Juni 2023</td><td>Ujian SPPA (D3); PA 1 (Sarjana Terapan)</td></tr><tr><td>19 s.d. 21 Juni 2023</td><td>Ujian Tesis; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>22 Juni 2023</td><td>Final Project Competition (FPC)</td></tr><tr><td>23 Juni 2023</td><td>Rabid. 1 : Kenaikan Kelas</td></tr><tr><td>26 s.d 30 Juni</td><td>Pekan 1 dan 2 : Semester Antara</td></tr><tr><td>28 Juni 2023</td><td>Rapat Senat : Kenaikan Kelas</td></tr><tr><td>29 Juni 2023</td><td>Libur Akademik (Hari Raya Idhul Adha)</td></tr><tr><td rowspan=\"8\">11</td><td colspan=\"2\">JULI 2023</td></tr><tr><td>03 s.d. 28 Juli 2023</td><td>Pekan 3 s.d. 10 : Semester Antara</td></tr><tr><td>17 s.d. 21 Juli 2023</td><td>Pekan 7 : UTS Semester Antara</td></tr><tr><td>05 Juli 2023</td><td>Pembagian Raport Semester Genap Tahun 2022/2023</td></tr><tr><td>10 Juli s.d 04 Agustus 2023</td><td>Pembayaran UKT dan daftar ulang online</td></tr><tr><td>17 Juli</td><td>Rabid. 1 : Yudisium</td></tr><tr><td>19 Juli 2023</td><td>Libur Akademik (Tahun Baru Hijriyah)</td></tr><tr><td>03 Juli s.d. 22 September 2023</td><td>Kerja Praktek (3 Bulan)</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN SEMESTER GENAP 2022/2022 6 FEBRUARI 2023 30 Jan s.d 10 Februari 2023 Pekan 11 s.d 13 : Semester Antara 30 Jan s.d 03 Februari 2023 Ujian Proyek Akhir/Thesis Semester Antara 06 s.d 10 Februari 2023 Pekan 7 : UAS Semester Antara 06 s.d 10 Februari 2023 Perwalian dan Pengisian FRS Semester Genap 13 s.d 17 Februari 2023 Evaluasi Mata Kuliah dan Pengumuman hasil evaluasi 16 Februari 2023 Rapat Senat : Yudisium Semester Antara 18 Februari 2023 Libur Akademik (Isra Mi'raj Nabi Muhammad SAW) 20 Februari 2023 Rabid. 1 : Pembelajaran Semester Antara 20 Februari 2023 Awal Kuliah Semester Genap 2022/2023 22 Februari 2023 Rapat Senat : Hasil Pembelajaran Semester Antara 20 Februari s.d 03 Maret 2023 Pekan 1 s.d. 2 20 Februari s.d 28 Juli 2023 Kerja Praktek (KP) 6 Bulan 7 MARET 2023 06 s.d 31 Maret 2023 Pekan 3 s.d. 6 17 Maret 2023 Batas Akhir Pembatalan Mata Kuliah 18 Maret 2023 Rencana Wisuda PENS ke 20 22 Maret 2023 Libur Akademik (Hari Raya Nyepi) 27 s.d. 31 Maret 2023 Seminar Kerja Praktek (KP 3 bulan) 8 APRIL 2023 03 s.d. 28 April 2023 Pekan 7 s.d 10 07 April 2023 Libur Akademik (Wafat Isa Al Masih) 03 s.d. 06 April 2023 UTS Semester Genap Tahun Akademik 2022/2023 03 s.d. 28 April 2023 Pekan 1 s.d 8 : Semester Pendek (KP 3 Bln) 24 s.d. 28 April 2023 UTS Semester Pendek (KP 3 bulan) 9 MEI 2023 01 Mei 2023 Libur Akademik (Hari Buruh) 02 s.d. 19 Mei 2023 Pekan 11 s.d 13 02 s.d. 19 Mei 2023 Pekan 9 s.d 13 : Semester Pendek (KP 3 Bln) 06 Mei 2023 Libur Akademik (Hari Raya Waisak) 18 Mei 2023 Libur Akademik (Kenaikan Isa Almasih) 22 s.d. 26 Mei 2023 UAS Semester Genap Tahun Akademik 2022/2023 29 Mei s.d. 09 Juni 2023 Evaluasi Mata Kuliah 10 JUNI 2023 01 Juni 2023 Libur Akademik (Hari Lahir Pancasila) 05 s.d. 09 Juni 2023 Pengumuman Hasil Evaluasi Pembelajaran 10 Juni 2023 Nilai ditutup pukul 23.59 12 s.d. 16 Juni 2023 Pembayaran Biaya Semester Antara 12 s.d. 16 Juni 2023 Ujian SPPA (D3); PA 1 (Sarjana Terapan) 19 s.d. 21 Juni 2023 Ujian Tesis; Progress (S2); Tesis Akhir (S2) 22 Juni 2023 Final Project Competition (FPC) 23 Juni 2023 Rabid. 1 : Kenaikan Kelas 26 s.d 30 Juni Pekan 1 dan 2 : Semester Antara 28 Juni 2023 Rapat Senat : Kenaikan Kelas 29 Juni 2023 Libur Akademik (Hari Raya Idhul Adha) 11 JULI 2023 03 s.d. 28 Juli 2023 Pekan 3 s.d. 10 : Semester Antara 17 s.d. 21 Juli 2023 Pekan 7 : UTS Semester Antara 05 Juli 2023 Pembagian Raport Semester Genap Tahun 2022/2023 10 Juli s.d 04 Agustus 2023 Pembayaran UKT dan daftar ulang online 17 Juli Rabid. 1 : Yudisium 19 Juli 2023 Libur Akademik (Tahun Baru Hijriyah) 03 Juli s.d. 22 September 2023 Kerja Praktek (3 Bulan)",
+      "offset_start": 5437,
+      "offset_end": 8071,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GENAP 2022/2022",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 13,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FEBRUARI 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Jan s.d 10 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 11 s.d 13 : Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Jan s.d 03 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Proyek Akhir/Thesis Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d 10 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 : UAS Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d 10 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Genap",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13 s.d 17 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Evaluasi Mata Kuliah dan Pengumuman hasil evaluasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Yudisium Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Isra Mi'raj Nabi Muhammad SAW)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Pembelajaran Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Genap 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Februari 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Hasil Pembelajaran Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Februari s.d 03 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 s.d. 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Februari s.d 28 Juli 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek (KP) 6 Bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MARET 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d 31 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 3 s.d. 6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Pembatalan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda PENS ke 20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Raya Nyepi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 s.d. 31 Maret 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek (KP 3 bulan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "APRIL 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 April 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 s.d 10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 April 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Wafat Isa Al Masih)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 06 April 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTS Semester Genap Tahun Akademik 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 April 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 s.d 8 : Semester Pendek (KP 3 Bln)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 s.d. 28 April 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTS Semester Pendek (KP 3 bulan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MEI 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 Mei 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Buruh)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d. 19 Mei 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 11 s.d 13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d. 19 Mei 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 9 s.d 13 : Semester Pendek (KP 3 Bln)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 Mei 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Raya Waisak)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Mei 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Kenaikan Isa Almasih)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 s.d. 26 Mei 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UAS Semester Genap Tahun Akademik 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 Mei s.d. 09 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Evaluasi Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 12,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JUNI 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Lahir Pancasila)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d. 09 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Hasil Evaluasi Pembelajaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 s.d. 16 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran Biaya Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 s.d. 16 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian SPPA (D3); PA 1 (Sarjana Terapan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 s.d. 21 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis; Progress (S2); Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Final Project Competition (FPC)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 s.d 30 Juni",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 dan 2 : Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 Juni 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Hari Raya Idhul Adha)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JULI 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 Juli 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 3 s.d. 10 : Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 s.d. 21 Juli 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 : UTS Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 Juli 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembagian Raport Semester Genap Tahun 2022/2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 Juli s.d 04 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 Juli",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 Juli 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Tahun Baru Hijriyah)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 Juli s.d. 22 September 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek (3 Bulan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">SEMESTER GENAP 2022/2022</td></tr><tr><td rowspan=\"13\">6</td><td colspan=\"2\">FEBRUARI 2023</td></tr><tr><td>30 Jan s.d 10 Februari 2023</td><td>Pekan 11 s.d 13 : Semester Antara</td></tr><tr><td>30 Jan s.d 03 Februari 2023</td><td>Ujian Proyek Akhir/Thesis Semester Antara</td></tr><tr><td>06 s.d 10 Februari 2023</td><td>Pekan 7 : UAS Semester Antara</td></tr><tr><td>06 s.d 10 Februari 2023</td><td>Perwalian dan Pengisian FRS Semester Genap</td></tr><tr><td>13 s.d 17 Februari 2023</td><td>Evaluasi Mata Kuliah dan Pengumuman hasil evaluasi</td></tr><tr><td>16 Februari 2023</td><td>Rapat Senat : Yudisium Semester Antara</td></tr><tr><td>18 Februari 2023</td><td>Libur Akademik (Isra Mi&#x27;raj Nabi Muhammad SAW)</td></tr><tr><td>20 Februari 2023</td><td>Rabid. 1 : Pembelajaran Semester Antara</td></tr><tr><td>20 Februari 2023</td><td>Awal Kuliah Semester Genap 2022/2023</td></tr><tr><td>22 Februari 2023</td><td>Rapat Senat : Hasil Pembelajaran Semester Antara</td></tr><tr><td>20 Februari s.d 03 Maret 2023</td><td>Pekan 1 s.d. 2</td></tr><tr><td>20 Februari s.d 28 Juli 2023</td><td>Kerja Praktek (KP) 6 Bulan</td></tr><tr><td rowspan=\"6\">7</td><td colspan=\"2\">MARET 2023</td></tr><tr><td>06 s.d 31 Maret 2023</td><td>Pekan 3 s.d. 6</td></tr><tr><td>17 Maret 2023</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td>18 Maret 2023</td><td>Rencana Wisuda PENS ke 20</td></tr><tr><td>22 Maret 2023</td><td>Libur Akademik (Hari Raya Nyepi)</td></tr><tr><td>27 s.d. 31 Maret 2023</td><td>Seminar Kerja Praktek (KP 3 bulan)</td></tr><tr><td rowspan=\"6\">8</td><td colspan=\"2\">APRIL 2023</td></tr><tr><td>03 s.d. 28 April 2023</td><td>Pekan 7 s.d 10</td></tr><tr><td>07 April 2023</td><td>Libur Akademik (Wafat Isa Al Masih)</td></tr><tr><td>03 s.d. 06 April 2023</td><td>UTS Semester Genap Tahun Akademik 2022/2023</td></tr><tr><td>03 s.d. 28 April 2023</td><td>Pekan 1 s.d 8 : Semester Pendek (KP 3 Bln)</td></tr><tr><td>24 s.d. 28 April 2023</td><td>UTS Semester Pendek (KP 3 bulan)</td></tr><tr><td rowspan=\"8\">9</td><td colspan=\"2\">MEI 2023</td></tr><tr><td>01 Mei 2023</td><td>Libur Akademik (Hari Buruh)</td></tr><tr><td>02 s.d. 19 Mei 2023</td><td>Pekan 11 s.d 13</td></tr><tr><td>02 s.d. 19 Mei 2023</td><td>Pekan 9 s.d 13 : Semester Pendek (KP 3 Bln)</td></tr><tr><td>06 Mei 2023</td><td>Libur Akademik (Hari Raya Waisak)</td></tr><tr><td>18 Mei 2023</td><td>Libur Akademik (Kenaikan Isa Almasih)</td></tr><tr><td>22 s.d. 26 Mei 2023</td><td>UAS Semester Genap Tahun Akademik 2022/2023</td></tr><tr><td>29 Mei s.d. 09 Juni 2023</td><td>Evaluasi Mata Kuliah</td></tr><tr><td rowspan=\"12\">10</td><td colspan=\"2\">JUNI 2023</td></tr><tr><td>01 Juni 2023</td><td>Libur Akademik (Hari Lahir Pancasila)</td></tr><tr><td>05 s.d. 09 Juni 2023</td><td>Pengumuman Hasil Evaluasi Pembelajaran</td></tr><tr><td>10 Juni 2023</td><td>Nilai ditutup pukul 23.59</td></tr><tr><td>12 s.d. 16 Juni 2023</td><td>Pembayaran Biaya Semester Antara</td></tr><tr><td>12 s.d. 16 Juni 2023</td><td>Ujian SPPA (D3); PA 1 (Sarjana Terapan)</td></tr><tr><td>19 s.d. 21 Juni 2023</td><td>Ujian Tesis; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>22 Juni 2023</td><td>Final Project Competition (FPC)</td></tr><tr><td>23 Juni 2023</td><td>Rabid. 1 : Kenaikan Kelas</td></tr><tr><td>26 s.d 30 Juni</td><td>Pekan 1 dan 2 : Semester Antara</td></tr><tr><td>28 Juni 2023</td><td>Rapat Senat : Kenaikan Kelas</td></tr><tr><td>29 Juni 2023</td><td>Libur Akademik (Hari Raya Idhul Adha)</td></tr><tr><td rowspan=\"8\">11</td><td colspan=\"2\">JULI 2023</td></tr><tr><td>03 s.d. 28 Juli 2023</td><td>Pekan 3 s.d. 10 : Semester Antara</td></tr><tr><td>17 s.d. 21 Juli 2023</td><td>Pekan 7 : UTS Semester Antara</td></tr><tr><td>05 Juli 2023</td><td>Pembagian Raport Semester Genap Tahun 2022/2023</td></tr><tr><td>10 Juli s.d 04 Agustus 2023</td><td>Pembayaran UKT dan daftar ulang online</td></tr><tr><td>17 Juli</td><td>Rabid. 1 : Yudisium</td></tr><tr><td>19 Juli 2023</td><td>Libur Akademik (Tahun Baru Hijriyah)</td></tr><tr><td>03 Juli s.d. 22 September 2023</td><td>Kerja Praktek (3 Bulan)</td></tr></table>"
+      },
+      "asset_refs": [
+        "fdedbb26f93e76aa11a3b5326d498da01d7e2f6152ff97f3e28e4938e2fad137"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c871421cf2abc99cc82791c9576af8b4ccab642c49a38b414761a2e9cf6274f0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.833,
+        0.821,
+        0.964,
+        0.9
+      ],
+      "raw_text": "POLTEKNKELERRONIKANGERISURABAYA\nO\nens\nX",
+      "normalized_text": "POLTEKNKELERRONIKANGERISURABAYA O ens X",
+      "offset_start": 8072,
+      "offset_end": 8111,
+      "table": null,
+      "asset_refs": [
+        "2d3973ca724e18a0bd12c7429fb19139d64b8c46d57de9a625fe893f740af8d4"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b189d8fb82ce4f49babcc9f23b9761b1c37f5f78af3c7f7eb5bce8339018e6b2",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.409,
+        0.037,
+        0.849,
+        0.103
+      ],
+      "raw_text": "LAMPIRAN 3 : KEPUTUSAN DIREKTUR PENS\nNOMOR : 0306/PL14/AK/2022\nTANGGAL : 30 MEI 2022\nTENTANG : KALENDER AKADEMIK PENS\nTAHUN AKADEMIK 2022/2023",
+      "normalized_text": "LAMPIRAN 3 : KEPUTUSAN DIREKTUR PENS NOMOR : 0306/PL14/AK/2022 TANGGAL : 30 MEI 2022 TENTANG : KALENDER AKADEMIK PENS TAHUN AKADEMIK 2022/2023",
+      "offset_start": 8112,
+      "offset_end": 8254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "868719edc726281c6f7af646f54057fe9e53501cbc3a8a58c81af0fa521c7855",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.046,
+        0.127,
+        0.941,
+        0.369
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"12\">12</td><td colspan=\"2\">AGUSTUS 2023</td></tr><tr><td>31 Juli s.d. 11 Agustus 2023</td><td>Pekan 11 s.d 13 : Semester Antara</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Seminar Kerja Praktek (6 bulan)</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Pekan 14 : UAS Semester Antara</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Pengisian FRS online</td></tr><tr><td>14 Agustus 2023</td><td>Rapat Senat : Yudisium</td></tr><tr><td>14 s.d. 18 Agustus 2023</td><td>Nilai di umumkan (dilihatkan ke publik) termasuk UP</td></tr><tr><td>19 Agustus 2023</td><td>Nilai ditutup pukul 23.59</td></tr><tr><td>21 Agustus 2023</td><td>Rabid. 1 : Kenaikan Kelas</td></tr><tr><td>21 Agustus 2023</td><td>Awal Kuliah Semester Gasal 2023/2024</td></tr><tr><td>21 Agustus s.d. 01 Sept 2023</td><td>Pekan 1 s.d. 2</td></tr><tr><td>24 Agustus 2023</td><td>Rapat Senat : Kenaikan Kelas</td></tr><tr><td rowspan=\"5\">13</td><td colspan=\"2\">SEPTEMBER 2023</td></tr><tr><td>15 September 2023</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td>25 s.d. 29 September 2023</td><td>Ujian Seminar Kerja Praktek (3 Bulan)</td></tr><tr><td>27 September 2023</td><td>Libur Akademik (Maulid Nabi Muhammad SAW)</td></tr><tr><td>30 September 2023</td><td>Rencana Wisuda PENS Ke 21</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN 12 AGUSTUS 2023 31 Juli s.d. 11 Agustus 2023 Pekan 11 s.d 13 : Semester Antara 07 s.d. 11 Agustus 2023 Seminar Kerja Praktek (6 bulan) 07 s.d. 11 Agustus 2023 Pekan 14 : UAS Semester Antara 07 s.d. 11 Agustus 2023 Pengisian FRS online 14 Agustus 2023 Rapat Senat : Yudisium 14 s.d. 18 Agustus 2023 Nilai di umumkan (dilihatkan ke publik) termasuk UP 19 Agustus 2023 Nilai ditutup pukul 23.59 21 Agustus 2023 Rabid. 1 : Kenaikan Kelas 21 Agustus 2023 Awal Kuliah Semester Gasal 2023/2024 21 Agustus s.d. 01 Sept 2023 Pekan 1 s.d. 2 24 Agustus 2023 Rapat Senat : Kenaikan Kelas 13 SEPTEMBER 2023 15 September 2023 Batas Akhir Pembatalan Mata Kuliah 25 s.d. 29 September 2023 Ujian Seminar Kerja Praktek (3 Bulan) 27 September 2023 Libur Akademik (Maulid Nabi Muhammad SAW) 30 September 2023 Rencana Wisuda PENS Ke 21",
+      "offset_start": 8255,
+      "offset_end": 9104,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12",
+              "rowspan": 12,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Juli s.d. 11 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 11 s.d 13 : Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 s.d. 11 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek (6 bulan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 s.d. 11 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 14 : UAS Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 s.d. 11 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengisian FRS online",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 s.d. 18 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai di umumkan (dilihatkan ke publik) termasuk UP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Gasal 2023/2024",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Agustus s.d. 01 Sept 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 s.d. 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Agustus 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SEPTEMBER 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 September 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Pembatalan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 s.d. 29 September 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Seminar Kerja Praktek (3 Bulan)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 September 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik (Maulid Nabi Muhammad SAW)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 September 2023",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda PENS Ke 21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"12\">12</td><td colspan=\"2\">AGUSTUS 2023</td></tr><tr><td>31 Juli s.d. 11 Agustus 2023</td><td>Pekan 11 s.d 13 : Semester Antara</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Seminar Kerja Praktek (6 bulan)</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Pekan 14 : UAS Semester Antara</td></tr><tr><td>07 s.d. 11 Agustus 2023</td><td>Pengisian FRS online</td></tr><tr><td>14 Agustus 2023</td><td>Rapat Senat : Yudisium</td></tr><tr><td>14 s.d. 18 Agustus 2023</td><td>Nilai di umumkan (dilihatkan ke publik) termasuk UP</td></tr><tr><td>19 Agustus 2023</td><td>Nilai ditutup pukul 23.59</td></tr><tr><td>21 Agustus 2023</td><td>Rabid. 1 : Kenaikan Kelas</td></tr><tr><td>21 Agustus 2023</td><td>Awal Kuliah Semester Gasal 2023/2024</td></tr><tr><td>21 Agustus s.d. 01 Sept 2023</td><td>Pekan 1 s.d. 2</td></tr><tr><td>24 Agustus 2023</td><td>Rapat Senat : Kenaikan Kelas</td></tr><tr><td rowspan=\"5\">13</td><td colspan=\"2\">SEPTEMBER 2023</td></tr><tr><td>15 September 2023</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td>25 s.d. 29 September 2023</td><td>Ujian Seminar Kerja Praktek (3 Bulan)</td></tr><tr><td>27 September 2023</td><td>Libur Akademik (Maulid Nabi Muhammad SAW)</td></tr><tr><td>30 September 2023</td><td>Rencana Wisuda PENS Ke 21</td></tr></table>"
+      },
+      "asset_refs": [
+        "b5a65d80be8ecba9c5d2643fad5cac08d0df2c804a4c0dd3979a89f471ecc6d0"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3293326e38a599aea2e151b724819ba8043eac60ca305142378b1d8880e27d8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.359,
+        0.399,
+        0.557,
+        0.524
+      ],
+      "raw_text": "O\n1\nHO\nPG\nA\n3081",
+      "normalized_text": "O 1 HO PG A 3081",
+      "offset_start": 9105,
+      "offset_end": 9121,
+      "table": null,
+      "asset_refs": [
+        "7618abb5b2fbb11b37c1ede3f161876f6f746aa0f9a7f678bb15084505e1a644"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2c163b211cf148b8b3daaad1199cd2ca6dfad5c87580d4252f152a91a2cbbe4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.375,
+        0.497,
+        0.729,
+        0.524
+      ],
+      "raw_text": "ALIRIDHO BARAKBAH, S.Kom., Ph.D.\nNIP. 197308162001121001",
+      "normalized_text": "ALIRIDHO BARAKBAH, S.Kom., Ph.D. NIP. 197308162001121001",
+      "offset_start": 9122,
+      "offset_end": 9178,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "281e7291218b64fc194ecee1f30d99d68b2a82961e46c3d30b3de188b9c346c6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0306/PL14/AK/2022",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2022/2023"
+      ],
+      "bbox": [
+        0.504,
+        0.433,
+        0.923,
+        0.446
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 9179,
+      "offset_end": 9218,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

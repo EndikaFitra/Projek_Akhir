@@ -1,0 +1,4456 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-330",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/rkt-pens-ta-2023.zip",
+  "source_sha256": "237bcb99c43efd2905c60921ecd748cb1c2fc622cbe034571fe8d0bcddbd5ea2",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "9d4eaa36c116df115a415c34e6e1a61e61d7e91b6317707c23b7fd0556a75f50",
+      "member": "images/page_0_table_1.jpg",
+      "size": 894540,
+      "sha256": "2b5148ebb49fbddf44eb64c3d12f0ca79adc6ef16cd349392dac6e963d5ffcd5"
+    },
+    {
+      "id": "951acc5b4067e9d43b02b0e38d24bad989cd0d0617a01f4b8c97f233b3cf6e59",
+      "member": "images/page_1_table_0.jpg",
+      "size": 903552,
+      "sha256": "0ddd29c4aafbc083055ac333d817910339ec266685b5d7cef1ab41fbae650346"
+    },
+    {
+      "id": "3ea6c9d29e5c7ede1a5b195f043edae81db9cf2614016cc795645f6f3559f949",
+      "member": "images/page_2_table_0.jpg",
+      "size": 1015194,
+      "sha256": "880dc9b6d0893aaa52a42b5cb9cc094ff153c11603624b8ef84348d288e43f28"
+    },
+    {
+      "id": "050c914b00fb3b4c7addcfb6571bfc7a59a53b97131df82e9eb96d6b5e63cf92",
+      "member": "images/page_3_image_1.jpg",
+      "size": 21577,
+      "sha256": "7c6cfcf17b1070fcf1791f5f85af45d47a5bef89561323e4bbe03dbb6588fb42"
+    },
+    {
+      "id": "3ca123abe25e499fca4877446c0055a40b199c45548dd42ab077e66f4fa68073",
+      "member": "images/page_3_table_0.jpg",
+      "size": 224061,
+      "sha256": "3999abb07ed14104d34b77c4c48c24bdd83b11dc9f7e33c3fd1cca62b8ab1b2f"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "955365f637e182d12f9ac883b017dcdaf18d1d8872911ba4de038ae5aef7330b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.058,
+        0.136,
+        0.921,
+        0.883
+      ],
+      "raw_text": "<table><tbody><tr><td rowspan=\"2\">No</td><td rowspan=\"2\">Nomenklatur</td><td rowspan=\"2\">Kode</td><td rowspan=\"2\">Nama Satker / Unit / Program / Kegiatan / KRO / Rincian Output / Komponen / Sumber Dana</td><td rowspan=\"2\">Satuan</td><td colspan=\"2\">T.A 2023</td><td colspan=\"2\">T.A 2024</td><td colspan=\"2\">T.A 2025</td><td colspan=\"2\">T.A 2026</td></tr><tr><td>Volume</td><td>Alokasi</td><td>Volume</td><td>Alokasi</td><td>Volume</td><td>Alokasi</td><td>Volume</td><td>Alokasi</td></tr><tr><td>1</td><td>Satker</td><td>677604</td><td>POLITEKNIK ELEKTRONIKA NEGERI SURABAYA</td><td></td><td></td><td>191.709.663</td><td></td><td>103.214.000</td><td></td><td>108.438.000</td><td></td><td>113.559.000</td></tr><tr><td>2</td><td>Unit</td><td>18</td><td>DIREKTORAT JENDERAL PENDIDIKAN VOKASI</td><td></td><td></td><td>191.709.663</td><td></td><td>103.214.000</td><td></td><td>108.438.000</td><td></td><td>113.559.000</td></tr><tr><td>3</td><td>Program</td><td>18.DL</td><td>Program Pendidikan dan Pelatihan Vokasi</td><td></td><td></td><td>142.009.663</td><td></td><td>49.514.000</td><td></td><td>52.238.000</td><td></td><td>54.859.000</td></tr><tr><td>4</td><td>Kegiatan</td><td>4466</td><td>Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td></td><td></td><td>13.091.000</td><td></td><td>13.795.000</td><td></td><td>14.551.000</td><td></td><td>15.362.000</td></tr><tr><td>5</td><td>Sasaran</td><td>4466.03</td><td>Meningkatnya Kualitas Kurikulum dan Pembelajaran</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td>Indikator</td><td>4466.03.01</td><td>Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.</td><td>%</td><td>70</td><td></td><td>70</td><td></td><td>70</td><td></td><td>70</td><td></td></tr><tr><td>7</td><td>Indikator</td><td>4466.03.02</td><td>Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi</td><td>%</td><td>42</td><td></td><td>43</td><td></td><td>44</td><td></td><td>45</td><td></td></tr><tr><td>8</td><td>Indikator</td><td>4466.03.03</td><td>Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>%</td><td>2,5</td><td></td><td>9</td><td></td><td>9</td><td></td><td>9</td><td></td></tr><tr><td>9</td><td>KRO</td><td>4466.BEI</td><td>Bantuan Lembaga</td><td>Lembaga</td><td>6</td><td>13.091.000</td><td>6</td><td>13.795.000</td><td>6</td><td>14.551.000</td><td>6</td><td>15.362.000</td></tr><tr><td>10</td><td>RO</td><td>4466.BEI.001</td><td>Dukungan Operasional PTN (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>4.356.000</td><td>1</td><td>4.573.000</td><td>1</td><td>4.801.000</td><td>1</td><td>5.041.000</td></tr><tr><td>11</td><td>Komponen</td><td>4466.BEI.001-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>4.356.000</td><td></td><td>4.573.000</td><td></td><td>4.801.000</td><td></td><td>5.041.000</td></tr><tr><td>12</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>4.356.000</td><td></td><td>4.573.000</td><td></td><td>4.801.000</td><td></td><td>5.041.000</td></tr><tr><td>13</td><td>RO</td><td>4466.BEI.002</td><td>Layanan Pembelajaran (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>3.238.000</td><td>1</td><td>3.561.000</td><td>1</td><td>3.917.000</td><td>1</td><td>4.308.000</td></tr><tr><td>14</td><td>Komponen</td><td>4466.BEI.002-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>3.238.000</td><td></td><td>3.561.000</td><td></td><td>3.917.000</td><td></td><td>4.308.000</td></tr><tr><td>15</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>3.238.000</td><td></td><td>3.561.000</td><td></td><td>3.917.000</td><td></td><td>4.308.000</td></tr><tr><td>16</td><td>RO</td><td>4466.BEI.003</td><td>Buku Pustaka (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>200.000</td><td>1</td><td>200.000</td><td>1</td><td>200.000</td><td>1</td><td>200.000</td></tr><tr><td>17</td><td>Komponen</td><td>4466.BEI.003-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td></tr><tr><td>18</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td></tr><tr><td>19</td><td>RO</td><td>4466.BEI.004</td><td>Laporan Kegiatan Mahasiswa (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>2.717.000</td><td>1</td><td>2.852.000</td><td>1</td><td>2.994.000</td><td>1</td><td>3.143.000</td></tr><tr><td>20</td><td>Komponen</td><td>4466.BEI.004-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>2.717.000</td><td></td><td>2.852.000</td><td></td><td>2.994.000</td><td></td><td>3.143.000</td></tr><tr><td>21</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>2.717.000</td><td></td><td>2.852.000</td><td></td><td>2.994.000</td><td></td><td>3.143.000</td></tr><tr><td>22</td><td>RO</td><td>4466.BEI.005</td><td>Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>580.000</td><td>1</td><td>609.000</td><td>1</td><td>639.000</td><td>1</td><td>670.000</td></tr><tr><td>23</td><td>Komponen</td><td>4466.BEI.005-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>580.000</td><td></td><td>609.000</td><td></td><td>639.000</td><td></td><td>670.000</td></tr><tr><td>24</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>580.000</td><td></td><td>609.000</td><td></td><td>639.000</td><td></td><td>670.000</td></tr><tr><td>25</td><td>RO</td><td>4466.BEI.006</td><td>Sarana dan Prasarana Pembelajaran (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>2.000.000</td><td>1</td><td>2.000.000</td><td>1</td><td>2.000.000</td><td>1</td><td>2.000.000</td></tr><tr><td>26</td><td>Komponen</td><td>4466.BEI.006-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td></tr><tr><td>27</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td></tr><tr><td>28</td><td>Kegiatan</td><td>4467</td><td>Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td></td><td></td><td>128.918.663</td><td></td><td>35.719.000</td><td></td><td>37.687.000</td><td></td><td>39.497.000</td></tr><tr><td>29</td><td>Sasaran</td><td>4467.01</td><td>Meningkatnya kualitas lulusan pendidkan tinggi</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>30</td><td>Indikator</td><td>4467.01.01</td><td>Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.</td><td>%</td><td>55</td><td></td><td>55</td><td></td><td>60</td><td></td><td>60</td><td></td></tr><tr><td>31</td><td>Indikator</td><td>4467.01.02</td><td>Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>%</td><td>15</td><td></td><td>20</td><td></td><td>25</td><td></td><td>30</td><td></td></tr><tr><td>32</td><td>Sasaran</td><td>4467.02</td><td>Meningkatnya Kualitas Dosen Pendidikan Tinggi</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>",
+      "normalized_text": "No Nomenklatur Kode Nama Satker / Unit / Program / Kegiatan / KRO / Rincian Output / Komponen / Sumber Dana Satuan T.A 2023 T.A 2024 T.A 2025 T.A 2026 Volume Alokasi Volume Alokasi Volume Alokasi Volume Alokasi 1 Satker 677604 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA   191.709.663  103.214.000  108.438.000  113.559.000 2 Unit 18 DIREKTORAT JENDERAL PENDIDIKAN VOKASI   191.709.663  103.214.000  108.438.000  113.559.000 3 Program 18.DL Program Pendidikan dan Pelatihan Vokasi   142.009.663  49.514.000  52.238.000  54.859.000 4 Kegiatan 4466 Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi   13.091.000  13.795.000  14.551.000  15.362.000 5 Sasaran 4466.03 Meningkatnya Kualitas Kurikulum dan Pembelajaran          6 Indikator 4466.03.01 Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra. % 70  70  70  70  7 Indikator 4466.03.02 Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi % 42  43  44  45  8 Indikator 4466.03.03 Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah. % 2,5  9  9  9  9 KRO 4466.BEI Bantuan Lembaga Lembaga 6 13.091.000 6 13.795.000 6 14.551.000 6 15.362.000 10 RO 4466.BEI.001 Dukungan Operasional PTN (BOPTN Vokasi) Lembaga 1 4.356.000 1 4.573.000 1 4.801.000 1 5.041.000 11 Komponen 4466.BEI.001-004 Dukungan Operasional Penyelenggaraan Pendidikan   4.356.000  4.573.000  4.801.000  5.041.000 12 Sumber Dana A RUPIAH MURNI   4.356.000  4.573.000  4.801.000  5.041.000 13 RO 4466.BEI.002 Layanan Pembelajaran (BOPTN Vokasi) Lembaga 1 3.238.000 1 3.561.000 1 3.917.000 1 4.308.000 14 Komponen 4466.BEI.002-004 Dukungan Operasional Penyelenggaraan Pendidikan   3.238.000  3.561.000  3.917.000  4.308.000 15 Sumber Dana A RUPIAH MURNI   3.238.000  3.561.000  3.917.000  4.308.000 16 RO 4466.BEI.003 Buku Pustaka (BOPTN Vokasi) Lembaga 1 200.000 1 200.000 1 200.000 1 200.000 17 Komponen 4466.BEI.003-004 Dukungan Operasional Penyelenggaraan Pendidikan   200.000  200.000  200.000  200.000 18 Sumber Dana A RUPIAH MURNI   200.000  200.000  200.000  200.000 19 RO 4466.BEI.004 Laporan Kegiatan Mahasiswa (BOPTN Vokasi) Lembaga 1 2.717.000 1 2.852.000 1 2.994.000 1 3.143.000 20 Komponen 4466.BEI.004-004 Dukungan Operasional Penyelenggaraan Pendidikan   2.717.000  2.852.000  2.994.000  3.143.000 21 Sumber Dana A RUPIAH MURNI   2.717.000  2.852.000  2.994.000  3.143.000 22 RO 4466.BEI.005 Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi) Lembaga 1 580.000 1 609.000 1 639.000 1 670.000 23 Komponen 4466.BEI.005-004 Dukungan Operasional Penyelenggaraan Pendidikan   580.000  609.000  639.000  670.000 24 Sumber Dana A RUPIAH MURNI   580.000  609.000  639.000  670.000 25 RO 4466.BEI.006 Sarana dan Prasarana Pembelajaran (BOPTN Vokasi) Lembaga 1 2.000.000 1 2.000.000 1 2.000.000 1 2.000.000 26 Komponen 4466.BEI.006-004 Dukungan Operasional Penyelenggaraan Pendidikan   2.000.000  2.000.000  2.000.000  2.000.000 27 Sumber Dana A RUPIAH MURNI   2.000.000  2.000.000  2.000.000  2.000.000 28 Kegiatan 4467 Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi   128.918.663  35.719.000  37.687.000  39.497.000 29 Sasaran 4467.01 Meningkatnya kualitas lulusan pendidkan tinggi          30 Indikator 4467.01.01 Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta. % 55  55  60  60  31 Indikator 4467.01.02 Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional. % 15  20  25  30  32 Sasaran 4467.02 Meningkatnya Kualitas Dosen Pendidikan Tinggi         ",
+      "offset_start": 0,
+      "offset_end": 3835,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nomenklatur",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kode",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama Satker / Unit / Program / Kegiatan / KRO / Rincian Output / Komponen / Sumber Dana",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Satuan",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "T.A 2023",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "T.A 2024",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "T.A 2025",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "T.A 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Volume",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Alokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Volume",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Alokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Volume",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Alokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Volume",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Alokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Satker",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "677604",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "191.709.663",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "103.214.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "108.438.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "113.559.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Unit",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DIREKTORAT JENDERAL PENDIDIKAN VOKASI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "191.709.663",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "103.214.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "108.438.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "113.559.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18.DL",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Pendidikan dan Pelatihan Vokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "142.009.663",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "49.514.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "52.238.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "54.859.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.091.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.795.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "14.551.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15.362.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sasaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya Kualitas Kurikulum dan Pembelajaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.03.01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "70",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "70",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "70",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "70",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.03.02",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "42",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "43",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "44",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.03.03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2,5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KRO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bantuan Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.091.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13.795.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "14.551.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15.362.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.001",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional PTN (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.356.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.573.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.801.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5.041.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.001-004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.356.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.573.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.801.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5.041.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sumber Dana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUPIAH MURNI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.356.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.573.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.801.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5.041.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.002",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Layanan Pembelajaran (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.238.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.561.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.917.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.308.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.002-004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.238.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.561.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.917.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.308.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sumber Dana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUPIAH MURNI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.238.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.561.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.917.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4.308.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.003",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Buku Pustaka (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.003-004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sumber Dana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUPIAH MURNI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "200.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Laporan Kegiatan Mahasiswa (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.717.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.852.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.994.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.143.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.004-004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.717.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.852.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.994.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.143.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sumber Dana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUPIAH MURNI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.717.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.852.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.994.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.143.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.005",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "580.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "609.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "639.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "670.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.005-004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "580.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "609.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "639.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "670.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sumber Dana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUPIAH MURNI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "580.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "609.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "639.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "670.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.006",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarana dan Prasarana Pembelajaran (BOPTN Vokasi)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Komponen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466.BEI.006-004",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Operasional Penyelenggaraan Pendidikan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sumber Dana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "RUPIAH MURNI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4467",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "128.918.663",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "35.719.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "37.687.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "39.497.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sasaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4467.01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya kualitas lulusan pendidkan tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4467.01.01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4467.01.02",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "25",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "32",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sasaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4467.02",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya Kualitas Dosen Pendidikan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td rowspan=\"2\">No</td><td rowspan=\"2\">Nomenklatur</td><td rowspan=\"2\">Kode</td><td rowspan=\"2\">Nama Satker / Unit / Program / Kegiatan / KRO / Rincian Output / Komponen / Sumber Dana</td><td rowspan=\"2\">Satuan</td><td colspan=\"2\">T.A 2023</td><td colspan=\"2\">T.A 2024</td><td colspan=\"2\">T.A 2025</td><td colspan=\"2\">T.A 2026</td></tr><tr><td>Volume</td><td>Alokasi</td><td>Volume</td><td>Alokasi</td><td>Volume</td><td>Alokasi</td><td>Volume</td><td>Alokasi</td></tr><tr><td>1</td><td>Satker</td><td>677604</td><td>POLITEKNIK ELEKTRONIKA NEGERI SURABAYA</td><td></td><td></td><td>191.709.663</td><td></td><td>103.214.000</td><td></td><td>108.438.000</td><td></td><td>113.559.000</td></tr><tr><td>2</td><td>Unit</td><td>18</td><td>DIREKTORAT JENDERAL PENDIDIKAN VOKASI</td><td></td><td></td><td>191.709.663</td><td></td><td>103.214.000</td><td></td><td>108.438.000</td><td></td><td>113.559.000</td></tr><tr><td>3</td><td>Program</td><td>18.DL</td><td>Program Pendidikan dan Pelatihan Vokasi</td><td></td><td></td><td>142.009.663</td><td></td><td>49.514.000</td><td></td><td>52.238.000</td><td></td><td>54.859.000</td></tr><tr><td>4</td><td>Kegiatan</td><td>4466</td><td>Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td></td><td></td><td>13.091.000</td><td></td><td>13.795.000</td><td></td><td>14.551.000</td><td></td><td>15.362.000</td></tr><tr><td>5</td><td>Sasaran</td><td>4466.03</td><td>Meningkatnya Kualitas Kurikulum dan Pembelajaran</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>6</td><td>Indikator</td><td>4466.03.01</td><td>Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.</td><td>%</td><td>70</td><td></td><td>70</td><td></td><td>70</td><td></td><td>70</td><td></td></tr><tr><td>7</td><td>Indikator</td><td>4466.03.02</td><td>Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi</td><td>%</td><td>42</td><td></td><td>43</td><td></td><td>44</td><td></td><td>45</td><td></td></tr><tr><td>8</td><td>Indikator</td><td>4466.03.03</td><td>Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>%</td><td>2,5</td><td></td><td>9</td><td></td><td>9</td><td></td><td>9</td><td></td></tr><tr><td>9</td><td>KRO</td><td>4466.BEI</td><td>Bantuan Lembaga</td><td>Lembaga</td><td>6</td><td>13.091.000</td><td>6</td><td>13.795.000</td><td>6</td><td>14.551.000</td><td>6</td><td>15.362.000</td></tr><tr><td>10</td><td>RO</td><td>4466.BEI.001</td><td>Dukungan Operasional PTN (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>4.356.000</td><td>1</td><td>4.573.000</td><td>1</td><td>4.801.000</td><td>1</td><td>5.041.000</td></tr><tr><td>11</td><td>Komponen</td><td>4466.BEI.001-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>4.356.000</td><td></td><td>4.573.000</td><td></td><td>4.801.000</td><td></td><td>5.041.000</td></tr><tr><td>12</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>4.356.000</td><td></td><td>4.573.000</td><td></td><td>4.801.000</td><td></td><td>5.041.000</td></tr><tr><td>13</td><td>RO</td><td>4466.BEI.002</td><td>Layanan Pembelajaran (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>3.238.000</td><td>1</td><td>3.561.000</td><td>1</td><td>3.917.000</td><td>1</td><td>4.308.000</td></tr><tr><td>14</td><td>Komponen</td><td>4466.BEI.002-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>3.238.000</td><td></td><td>3.561.000</td><td></td><td>3.917.000</td><td></td><td>4.308.000</td></tr><tr><td>15</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>3.238.000</td><td></td><td>3.561.000</td><td></td><td>3.917.000</td><td></td><td>4.308.000</td></tr><tr><td>16</td><td>RO</td><td>4466.BEI.003</td><td>Buku Pustaka (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>200.000</td><td>1</td><td>200.000</td><td>1</td><td>200.000</td><td>1</td><td>200.000</td></tr><tr><td>17</td><td>Komponen</td><td>4466.BEI.003-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td></tr><tr><td>18</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td><td></td><td>200.000</td></tr><tr><td>19</td><td>RO</td><td>4466.BEI.004</td><td>Laporan Kegiatan Mahasiswa (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>2.717.000</td><td>1</td><td>2.852.000</td><td>1</td><td>2.994.000</td><td>1</td><td>3.143.000</td></tr><tr><td>20</td><td>Komponen</td><td>4466.BEI.004-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>2.717.000</td><td></td><td>2.852.000</td><td></td><td>2.994.000</td><td></td><td>3.143.000</td></tr><tr><td>21</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>2.717.000</td><td></td><td>2.852.000</td><td></td><td>2.994.000</td><td></td><td>3.143.000</td></tr><tr><td>22</td><td>RO</td><td>4466.BEI.005</td><td>Layanan Pengembangan Sistem Tata Kelola, Kelembagaan, dan SDM (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>580.000</td><td>1</td><td>609.000</td><td>1</td><td>639.000</td><td>1</td><td>670.000</td></tr><tr><td>23</td><td>Komponen</td><td>4466.BEI.005-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>580.000</td><td></td><td>609.000</td><td></td><td>639.000</td><td></td><td>670.000</td></tr><tr><td>24</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>580.000</td><td></td><td>609.000</td><td></td><td>639.000</td><td></td><td>670.000</td></tr><tr><td>25</td><td>RO</td><td>4466.BEI.006</td><td>Sarana dan Prasarana Pembelajaran (BOPTN Vokasi)</td><td>Lembaga</td><td>1</td><td>2.000.000</td><td>1</td><td>2.000.000</td><td>1</td><td>2.000.000</td><td>1</td><td>2.000.000</td></tr><tr><td>26</td><td>Komponen</td><td>4466.BEI.006-004</td><td>Dukungan Operasional Penyelenggaraan Pendidikan</td><td></td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td></tr><tr><td>27</td><td>Sumber Dana</td><td>A</td><td>RUPIAH MURNI</td><td></td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td><td></td><td>2.000.000</td></tr><tr><td>28</td><td>Kegiatan</td><td>4467</td><td>Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td></td><td></td><td>128.918.663</td><td></td><td>35.719.000</td><td></td><td>37.687.000</td><td></td><td>39.497.000</td></tr><tr><td>29</td><td>Sasaran</td><td>4467.01</td><td>Meningkatnya kualitas lulusan pendidkan tinggi</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>30</td><td>Indikator</td><td>4467.01.01</td><td>Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.</td><td>%</td><td>55</td><td></td><td>55</td><td></td><td>60</td><td></td><td>60</td><td></td></tr><tr><td>31</td><td>Indikator</td><td>4467.01.02</td><td>Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>%</td><td>15</td><td></td><td>20</td><td></td><td>25</td><td></td><td>30</td><td></td></tr><tr><td>32</td><td>Sasaran</td><td>4467.02</td><td>Meningkatnya Kualitas Dosen Pendidikan Tinggi</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "9d4eaa36c116df115a415c34e6e1a61e61d7e91b6317707c23b7fd0556a75f50"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4446cf4ecd8757e38faf7d4fdb3c17616dc4746cd86a14a986873411bbc8ac8a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.057,
+        0.089,
+        0.921,
+        0.899
+      ],
+      "raw_text": "| 33 | Indikator | 4467.02.01 | Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) | % | 40 |  | 40 |  | 40 |  | 40 |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 34 | Indikator | 4467.02.02 | Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja. | % | 70 |  | 80 |  | 85 |  | 90 |  |\n| 35 | Indikator | 4467.02.03 | Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen. | hasil penelitian per jumlah dosen | 1 |  | 1 |  | 1 |  | 1 |  |\n| 36 | KRO | 4467.BEI | Bantuan Lembaga | Lembaga | 3 | 7.246.000 | 3 | 7.602.000 | 3 | 7.862.000 | 3 | 8.140.000 |\n| 37 | RO | 4467.BEI.002 | Penelitian (PNBP/BLU Vokasi) | Lembaga | 1 | 2.535.000 | 1 | 2.656.000 | 1 | 2.785.000 | 1 | 2.920.000 |\n| 38 | Komponen | 4467.BEI.002-051 | Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp |  |  | 39.000 |  | 40.000 |  | 42.000 |  | 44.000 |\n| 39 | Sumber Dana | D | PNBP |  |  | 39.000 |  | 40.000 |  | 42.000 |  | 44.000 |\n| 40 | Komponen | 4467.BEI.002-053 | Seleksi dan Penilaian Proposal Penelitian - pnbp |  |  | 10.000 |  | 10.000 |  | 10.000 |  | 10.000 |\n| 41 | Sumber Dana | D | PNBP |  |  | 10.000 |  | 10.000 |  | 10.000 |  | 10.000 |\n| 42 | Komponen | 4467.BEI.002-055 | Pelaksanaan Penelitian - pnbp |  |  | 1.312.000 |  | 1.377.000 |  | 1.445.000 |  | 1.517.000 |\n| 43 | Sumber Dana | D | PNBP |  |  | 1.312.000 |  | 1.377.000 |  | 1.445.000 |  | 1.517.000 |\n| 44 | Komponen | 4467.BEI.002-057 | Seminar dan Publikasi Penelitian - pnbp |  |  | 699.000 |  | 733.000 |  | 769.000 |  | 807.000 |\n| 45 | Sumber Dana | D | PNBP |  |  | 699.000 |  | 733.000 |  | 769.000 |  | 807.000 |\n| 46 | Komponen | 4467.BEI.002-059 | Monitoring dan Evaluasi Kegiatan Penelitian - pnbp |  |  | 52.000 |  | 54.000 |  | 56.000 |  | 58.000 |\n| 47 | Sumber Dana | D | PNBP |  |  | 52.000 |  | 54.000 |  | 56.000 |  | 58.000 |\n| 48 | Komponen | 4467.BEI.002-061 | Penerbitan Jurnal - pnbp |  |  | 252.000 |  | 264.000 |  | 277.000 |  | 290.000 |\n| 49 | Sumber Dana | D | PNBP |  |  | 252.000 |  | 264.000 |  | 277.000 |  | 290.000 |\n| 50 | Komponen | 4467.BEI.002-063 | Kemitraan dan Kerjasama Penelitian-pnbp |  |  | 15.000 |  | 15.000 |  | 15.000 |  | 15.000 |\n| 51 | Sumber Dana | D | PNBP |  |  | 15.000 |  | 15.000 |  | 15.000 |  | 15.000 |\n| 52 | Komponen | 4467.BEI.002-064 | Hak Kekayaan Intelektual (HKI) - pnbp |  |  | 156.000 |  | 163.000 |  | 171.000 |  | 179.000 |\n| 53 | Sumber Dana | D | PNBP |  |  | 156.000 |  | 163.000 |  | 171.000 |  | 179.000 |\n| 54 | RO | 4467.BEI.003 | Pengabdian Masyarakat (PNBP/BLU Vokasi) | Lembaga | 1 | 611.000 | 1 | 641.000 | 1 | 672.000 | 1 | 705.000 |\n| 55 | Komponen | 4467.BEI.003-052 | Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat - pnbp |  |  | 3.000 |  | 3.000 |  | 3.000 |  | 3.000 |\n| 56 | Sumber Dana | D | PNBP |  |  | 3.000 |  | 3.000 |  | 3.000 |  | 3.000 |\n| 57 | Komponen | 4467.BEI.003-053 | Pelaksanaan Pengabdian kepada Masyarakat - pnbp |  |  | 588.000 |  | 617.000 |  | 647.000 |  | 679.000 |\n| 58 | Sumber Dana | D | PNBP |  |  | 588.000 |  | 617.000 |  | 647.000 |  | 679.000 |\n| 59 | Komponen | 4467.BEI.003-056 | Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat - pnbp |  |  | 20.000 |  | 21.000 |  | 22.000 |  | 23.000 |\n| 60 | Sumber Dana | D | PNBP |  |  | 20.000 |  | 21.000 |  | 22.000 |  | 23.000 |\n| 61 | RO | 4467.BEI.004 | Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi) | Lembaga | 1 | 4.100.000 | 1 | 4.305.000 | 1 | 4.405.000 | 1 | 4.515.000 |\n| 62 | Komponen | 4467.BEI.004-051 | Penyelenggaraan Operasional Perkantoran - pnbp |  |  | 2.000.000 |  | 2.100.000 |  | 2.205.000 |  | 2.315.000 |\n| 63 | Sumber Dana | D | PNBP |  |  | 2.000.000 |  | 2.100.000 |  | 2.205.000 |  | 2.315.000 |\n| 64 | Komponen | 4467.BEI.004-053 | Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp |  |  | 1.000.000 |  | 1.000.000 |  | 1.000.000 |  | 1.000.000 |\n| 65 | Sumber Dana | D | PNBP |  |  | 1.000.000 |  | 1.000.000 |  | 1.000.000 |  | 1.000.000 |\n| 66 | Komponen | 4467.BEI.004-057 | Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp |  |  | 750.000 |  | 800.000 |  | 800.000 |  | 800.000 |\n| 67 | Sumber Dana | D | PNBP |  |  | 750.000 |  | 800.000 |  | 800.000 |  | 800.000 |\n| 68 | Komponen | 4467.BEI.004-059 | Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp |  |  | 300.000 |  | 330.000 |  | 350.000 |  | 350.000 |\n| 69 | Sumber Dana | D | PNBP |  |  | 300.000 |  | 330.000 |  | 350.000 |  | 350.000 |",
+      "normalized_text": "| 33 | Indikator | 4467.02.01 | Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) | % | 40 | | 40 | | 40 | | 40 | | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 34 | Indikator | 4467.02.02 | Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja. | % | 70 | | 80 | | 85 | | 90 | | | 35 | Indikator | 4467.02.03 | Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen. | hasil penelitian per jumlah dosen | 1 | | 1 | | 1 | | 1 | | | 36 | KRO | 4467.BEI | Bantuan Lembaga | Lembaga | 3 | 7.246.000 | 3 | 7.602.000 | 3 | 7.862.000 | 3 | 8.140.000 | | 37 | RO | 4467.BEI.002 | Penelitian (PNBP/BLU Vokasi) | Lembaga | 1 | 2.535.000 | 1 | 2.656.000 | 1 | 2.785.000 | 1 | 2.920.000 | | 38 | Komponen | 4467.BEI.002-051 | Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp | | | 39.000 | | 40.000 | | 42.000 | | 44.000 | | 39 | Sumber Dana | D | PNBP | | | 39.000 | | 40.000 | | 42.000 | | 44.000 | | 40 | Komponen | 4467.BEI.002-053 | Seleksi dan Penilaian Proposal Penelitian - pnbp | | | 10.000 | | 10.000 | | 10.000 | | 10.000 | | 41 | Sumber Dana | D | PNBP | | | 10.000 | | 10.000 | | 10.000 | | 10.000 | | 42 | Komponen | 4467.BEI.002-055 | Pelaksanaan Penelitian - pnbp | | | 1.312.000 | | 1.377.000 | | 1.445.000 | | 1.517.000 | | 43 | Sumber Dana | D | PNBP | | | 1.312.000 | | 1.377.000 | | 1.445.000 | | 1.517.000 | | 44 | Komponen | 4467.BEI.002-057 | Seminar dan Publikasi Penelitian - pnbp | | | 699.000 | | 733.000 | | 769.000 | | 807.000 | | 45 | Sumber Dana | D | PNBP | | | 699.000 | | 733.000 | | 769.000 | | 807.000 | | 46 | Komponen | 4467.BEI.002-059 | Monitoring dan Evaluasi Kegiatan Penelitian - pnbp | | | 52.000 | | 54.000 | | 56.000 | | 58.000 | | 47 | Sumber Dana | D | PNBP | | | 52.000 | | 54.000 | | 56.000 | | 58.000 | | 48 | Komponen | 4467.BEI.002-061 | Penerbitan Jurnal - pnbp | | | 252.000 | | 264.000 | | 277.000 | | 290.000 | | 49 | Sumber Dana | D | PNBP | | | 252.000 | | 264.000 | | 277.000 | | 290.000 | | 50 | Komponen | 4467.BEI.002-063 | Kemitraan dan Kerjasama Penelitian-pnbp | | | 15.000 | | 15.000 | | 15.000 | | 15.000 | | 51 | Sumber Dana | D | PNBP | | | 15.000 | | 15.000 | | 15.000 | | 15.000 | | 52 | Komponen | 4467.BEI.002-064 | Hak Kekayaan Intelektual (HKI) - pnbp | | | 156.000 | | 163.000 | | 171.000 | | 179.000 | | 53 | Sumber Dana | D | PNBP | | | 156.000 | | 163.000 | | 171.000 | | 179.000 | | 54 | RO | 4467.BEI.003 | Pengabdian Masyarakat (PNBP/BLU Vokasi) | Lembaga | 1 | 611.000 | 1 | 641.000 | 1 | 672.000 | 1 | 705.000 | | 55 | Komponen | 4467.BEI.003-052 | Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat - pnbp | | | 3.000 | | 3.000 | | 3.000 | | 3.000 | | 56 | Sumber Dana | D | PNBP | | | 3.000 | | 3.000 | | 3.000 | | 3.000 | | 57 | Komponen | 4467.BEI.003-053 | Pelaksanaan Pengabdian kepada Masyarakat - pnbp | | | 588.000 | | 617.000 | | 647.000 | | 679.000 | | 58 | Sumber Dana | D | PNBP | | | 588.000 | | 617.000 | | 647.000 | | 679.000 | | 59 | Komponen | 4467.BEI.003-056 | Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat - pnbp | | | 20.000 | | 21.000 | | 22.000 | | 23.000 | | 60 | Sumber Dana | D | PNBP | | | 20.000 | | 21.000 | | 22.000 | | 23.000 | | 61 | RO | 4467.BEI.004 | Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi) | Lembaga | 1 | 4.100.000 | 1 | 4.305.000 | 1 | 4.405.000 | 1 | 4.515.000 | | 62 | Komponen | 4467.BEI.004-051 | Penyelenggaraan Operasional Perkantoran - pnbp | | | 2.000.000 | | 2.100.000 | | 2.205.000 | | 2.315.000 | | 63 | Sumber Dana | D | PNBP | | | 2.000.000 | | 2.100.000 | | 2.205.000 | | 2.315.000 | | 64 | Komponen | 4467.BEI.004-053 | Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp | | | 1.000.000 | | 1.000.000 | | 1.000.000 | | 1.000.000 | | 65 | Sumber Dana | D | PNBP | | | 1.000.000 | | 1.000.000 | | 1.000.000 | | 1.000.000 | | 66 | Komponen | 4467.BEI.004-057 | Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp | | | 750.000 | | 800.000 | | 800.000 | | 800.000 | | 67 | Sumber Dana | D | PNBP | | | 750.000 | | 800.000 | | 800.000 | | 800.000 | | 68 | Komponen | 4467.BEI.004-059 | Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp | | | 300.000 | | 330.000 | | 350.000 | | 350.000 | | 69 | Sumber Dana | D | PNBP | | | 300.000 | | 330.000 | | 350.000 | | 350.000 |",
+      "offset_start": 3836,
+      "offset_end": 8626,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "33",
+              "Indikator",
+              "4467.02.01",
+              "Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima)",
+              "%",
+              "40",
+              "",
+              "40",
+              "",
+              "40",
+              "",
+              "40",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "34",
+              "Indikator",
+              "4467.02.02",
+              "Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.",
+              "%",
+              "70",
+              "",
+              "80",
+              "",
+              "85",
+              "",
+              "90",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "35",
+              "Indikator",
+              "4467.02.03",
+              "Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.",
+              "hasil penelitian per jumlah dosen",
+              "1",
+              "",
+              "1",
+              "",
+              "1",
+              "",
+              "1",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "36",
+              "KRO",
+              "4467.BEI",
+              "Bantuan Lembaga",
+              "Lembaga",
+              "3",
+              "7.246.000",
+              "3",
+              "7.602.000",
+              "3",
+              "7.862.000",
+              "3",
+              "8.140.000"
+            ]
+          },
+          {
+            "cells": [
+              "37",
+              "RO",
+              "4467.BEI.002",
+              "Penelitian (PNBP/BLU Vokasi)",
+              "Lembaga",
+              "1",
+              "2.535.000",
+              "1",
+              "2.656.000",
+              "1",
+              "2.785.000",
+              "1",
+              "2.920.000"
+            ]
+          },
+          {
+            "cells": [
+              "38",
+              "Komponen",
+              "4467.BEI.002-051",
+              "Pelatihan/Sosialisasi Penyusunan Proposal Penelitian - pnbp",
+              "",
+              "",
+              "39.000",
+              "",
+              "40.000",
+              "",
+              "42.000",
+              "",
+              "44.000"
+            ]
+          },
+          {
+            "cells": [
+              "39",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "39.000",
+              "",
+              "40.000",
+              "",
+              "42.000",
+              "",
+              "44.000"
+            ]
+          },
+          {
+            "cells": [
+              "40",
+              "Komponen",
+              "4467.BEI.002-053",
+              "Seleksi dan Penilaian Proposal Penelitian - pnbp",
+              "",
+              "",
+              "10.000",
+              "",
+              "10.000",
+              "",
+              "10.000",
+              "",
+              "10.000"
+            ]
+          },
+          {
+            "cells": [
+              "41",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "10.000",
+              "",
+              "10.000",
+              "",
+              "10.000",
+              "",
+              "10.000"
+            ]
+          },
+          {
+            "cells": [
+              "42",
+              "Komponen",
+              "4467.BEI.002-055",
+              "Pelaksanaan Penelitian - pnbp",
+              "",
+              "",
+              "1.312.000",
+              "",
+              "1.377.000",
+              "",
+              "1.445.000",
+              "",
+              "1.517.000"
+            ]
+          },
+          {
+            "cells": [
+              "43",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "1.312.000",
+              "",
+              "1.377.000",
+              "",
+              "1.445.000",
+              "",
+              "1.517.000"
+            ]
+          },
+          {
+            "cells": [
+              "44",
+              "Komponen",
+              "4467.BEI.002-057",
+              "Seminar dan Publikasi Penelitian - pnbp",
+              "",
+              "",
+              "699.000",
+              "",
+              "733.000",
+              "",
+              "769.000",
+              "",
+              "807.000"
+            ]
+          },
+          {
+            "cells": [
+              "45",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "699.000",
+              "",
+              "733.000",
+              "",
+              "769.000",
+              "",
+              "807.000"
+            ]
+          },
+          {
+            "cells": [
+              "46",
+              "Komponen",
+              "4467.BEI.002-059",
+              "Monitoring dan Evaluasi Kegiatan Penelitian - pnbp",
+              "",
+              "",
+              "52.000",
+              "",
+              "54.000",
+              "",
+              "56.000",
+              "",
+              "58.000"
+            ]
+          },
+          {
+            "cells": [
+              "47",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "52.000",
+              "",
+              "54.000",
+              "",
+              "56.000",
+              "",
+              "58.000"
+            ]
+          },
+          {
+            "cells": [
+              "48",
+              "Komponen",
+              "4467.BEI.002-061",
+              "Penerbitan Jurnal - pnbp",
+              "",
+              "",
+              "252.000",
+              "",
+              "264.000",
+              "",
+              "277.000",
+              "",
+              "290.000"
+            ]
+          },
+          {
+            "cells": [
+              "49",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "252.000",
+              "",
+              "264.000",
+              "",
+              "277.000",
+              "",
+              "290.000"
+            ]
+          },
+          {
+            "cells": [
+              "50",
+              "Komponen",
+              "4467.BEI.002-063",
+              "Kemitraan dan Kerjasama Penelitian-pnbp",
+              "",
+              "",
+              "15.000",
+              "",
+              "15.000",
+              "",
+              "15.000",
+              "",
+              "15.000"
+            ]
+          },
+          {
+            "cells": [
+              "51",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "15.000",
+              "",
+              "15.000",
+              "",
+              "15.000",
+              "",
+              "15.000"
+            ]
+          },
+          {
+            "cells": [
+              "52",
+              "Komponen",
+              "4467.BEI.002-064",
+              "Hak Kekayaan Intelektual (HKI) - pnbp",
+              "",
+              "",
+              "156.000",
+              "",
+              "163.000",
+              "",
+              "171.000",
+              "",
+              "179.000"
+            ]
+          },
+          {
+            "cells": [
+              "53",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "156.000",
+              "",
+              "163.000",
+              "",
+              "171.000",
+              "",
+              "179.000"
+            ]
+          },
+          {
+            "cells": [
+              "54",
+              "RO",
+              "4467.BEI.003",
+              "Pengabdian Masyarakat (PNBP/BLU Vokasi)",
+              "Lembaga",
+              "1",
+              "611.000",
+              "1",
+              "641.000",
+              "1",
+              "672.000",
+              "1",
+              "705.000"
+            ]
+          },
+          {
+            "cells": [
+              "55",
+              "Komponen",
+              "4467.BEI.003-052",
+              "Seleksi dan Penilaian Proposal Pengabdian kepada Masyarakat - pnbp",
+              "",
+              "",
+              "3.000",
+              "",
+              "3.000",
+              "",
+              "3.000",
+              "",
+              "3.000"
+            ]
+          },
+          {
+            "cells": [
+              "56",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "3.000",
+              "",
+              "3.000",
+              "",
+              "3.000",
+              "",
+              "3.000"
+            ]
+          },
+          {
+            "cells": [
+              "57",
+              "Komponen",
+              "4467.BEI.003-053",
+              "Pelaksanaan Pengabdian kepada Masyarakat - pnbp",
+              "",
+              "",
+              "588.000",
+              "",
+              "617.000",
+              "",
+              "647.000",
+              "",
+              "679.000"
+            ]
+          },
+          {
+            "cells": [
+              "58",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "588.000",
+              "",
+              "617.000",
+              "",
+              "647.000",
+              "",
+              "679.000"
+            ]
+          },
+          {
+            "cells": [
+              "59",
+              "Komponen",
+              "4467.BEI.003-056",
+              "Monitoring dan Evaluasi Kegiatan Pengabdian kepada Masyarakat - pnbp",
+              "",
+              "",
+              "20.000",
+              "",
+              "21.000",
+              "",
+              "22.000",
+              "",
+              "23.000"
+            ]
+          },
+          {
+            "cells": [
+              "60",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "20.000",
+              "",
+              "21.000",
+              "",
+              "22.000",
+              "",
+              "23.000"
+            ]
+          },
+          {
+            "cells": [
+              "61",
+              "RO",
+              "4467.BEI.004",
+              "Dukungan Layanan Pembelajaran (PNBP/BLU Vokasi)",
+              "Lembaga",
+              "1",
+              "4.100.000",
+              "1",
+              "4.305.000",
+              "1",
+              "4.405.000",
+              "1",
+              "4.515.000"
+            ]
+          },
+          {
+            "cells": [
+              "62",
+              "Komponen",
+              "4467.BEI.004-051",
+              "Penyelenggaraan Operasional Perkantoran - pnbp",
+              "",
+              "",
+              "2.000.000",
+              "",
+              "2.100.000",
+              "",
+              "2.205.000",
+              "",
+              "2.315.000"
+            ]
+          },
+          {
+            "cells": [
+              "63",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "2.000.000",
+              "",
+              "2.100.000",
+              "",
+              "2.205.000",
+              "",
+              "2.315.000"
+            ]
+          },
+          {
+            "cells": [
+              "64",
+              "Komponen",
+              "4467.BEI.004-053",
+              "Pemeliharaan Sarana dan Prasarana Perkantoran - pnbp",
+              "",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000"
+            ]
+          },
+          {
+            "cells": [
+              "65",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000"
+            ]
+          },
+          {
+            "cells": [
+              "66",
+              "Komponen",
+              "4467.BEI.004-057",
+              "Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi - pnbp",
+              "",
+              "",
+              "750.000",
+              "",
+              "800.000",
+              "",
+              "800.000",
+              "",
+              "800.000"
+            ]
+          },
+          {
+            "cells": [
+              "67",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "750.000",
+              "",
+              "800.000",
+              "",
+              "800.000",
+              "",
+              "800.000"
+            ]
+          },
+          {
+            "cells": [
+              "68",
+              "Komponen",
+              "4467.BEI.004-059",
+              "Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Kependidikan - pnbp",
+              "",
+              "",
+              "300.000",
+              "",
+              "330.000",
+              "",
+              "350.000",
+              "",
+              "350.000"
+            ]
+          },
+          {
+            "cells": [
+              "69",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "300.000",
+              "",
+              "330.000",
+              "",
+              "350.000",
+              "",
+              "350.000"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "951acc5b4067e9d43b02b0e38d24bad989cd0d0617a01f4b8c97f233b3cf6e59"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d5b331800784cc96327eb5a45178c3b2f491cf48c211ab147a1fd775eea9e7ec",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.058,
+        0.09,
+        0.922,
+        0.899
+      ],
+      "raw_text": "| 70 | Komponen | 4467.BEI.004-061 | Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp |  |  | 50.000 |  | 75.000 |  | 50.000 |  | 50.000 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 71 | Sumber Dana | D | PNBP |  |  | 50.000 |  | 75.000 |  | 50.000 |  | 50.000 |\n| 72 | KRO | 4467.CAA | Sarana Bidang Pendidikan | Paket | 3 | 10.069.307 | 3 | 6.500.000 | 3 | 6.900.000 | 3 | 7.000.000 |\n| 73 | RO | 4467.CAA.001 | Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi) | Paket | 1 | 7.069.307 | 1 | 4.000.000 | 1 | 4.400.000 | 1 | 4.500.000 |\n| 74 | Komponen | 4467.CAA.001-051 | Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp |  |  | 7.069.307 |  | 4.000.000 |  | 4.400.000 |  | 4.500.000 |\n| 75 | Sumber Dana | D | PNBP |  |  | 7.069.307 |  | 4.000.000 |  | 4.400.000 |  | 4.500.000 |\n| 76 | RO | 4467.CAA.002 | Sarana Pendukung Perkantoran (PNBP/BLU Vokasi) | Paket | 2 | 3.000.000 | 2 | 2.500.000 | 2 | 2.500.000 | 2 | 2.500.000 |\n| 77 | Komponen | 4467.CAA.002-051 | Pengadaan Peralatan Pendukung Perkantoran - pnbp |  |  | 1.000.000 |  | 1.500.000 |  | 1.500.000 |  | 1.500.000 |\n| 78 | Sumber Dana | D | PNBP |  |  | 1.000.000 |  | 1.500.000 |  | 1.500.000 |  | 1.500.000 |\n| 79 | Komponen | 4467.CAA.002-053 | Pengadaan Meubelair Pendukung Perkantoran - pnbp |  |  | 2.000.000 |  | 1.000.000 |  | 1.000.000 |  | 1.000.000 |\n| 80 | Sumber Dana | D | PNBP |  |  | 2.000.000 |  | 1.000.000 |  | 1.000.000 |  | 1.000.000 |\n| 81 | KRO | 4467.DBA | Pendidikan Tinggi | Orang | 3.519 | 17.878.000 | 3.519 | 21.617.000 | 3.519 | 22.925.000 | 3.519 | 24.357.000 |\n| 82 | RO | 4467.DBA.001 | Layanan Pendidikan (PNBP/BLU) | Orang | 3.519 | 17.878.000 | 3.519 | 21.617.000 | 3.519 | 22.925.000 | 3.519 | 24.357.000 |\n| 83 | Komponen | 4467.DBA.001-051 | Penerimaan Mahasiswa Baru - pnbp |  |  | 1.245.000 |  | 1.307.000 |  | 1.372.000 |  | 1.440.000 |\n| 84 | Sumber Dana | D | PNBP |  |  | 1.245.000 |  | 1.307.000 |  | 1.372.000 |  | 1.440.000 |\n| 85 | Komponen | 4467.DBA.001-053 | Proses Belajar Mengajar - pnbp |  |  | 3.278.000 |  | 4.200.000 |  | 4.500.000 |  | 4.500.000 |\n| 86 | Sumber Dana | D | PNBP |  |  | 3.278.000 |  | 4.200.000 |  | 4.500.000 |  | 4.500.000 |\n| 87 | Komponen | 4467.DBA.001-055 | Wisuda dan Yudisium - pnbp |  |  | 530.000 |  | 556.000 |  | 667.000 |  | 733.000 |\n| 88 | Sumber Dana | D | PNBP |  |  | 530.000 |  | 556.000 |  | 667.000 |  | 733.000 |\n| 89 | Komponen | 4467.DBA.001-057 | Pemberian Beasiswa - pnbp |  |  | 50.000 |  | 52.000 |  | 54.000 |  | 56.000 |\n| 90 | Sumber Dana | D | PNBP |  |  | 50.000 |  | 52.000 |  | 54.000 |  | 56.000 |\n| 91 | Komponen | 4467.DBA.001-059 | Pembinaan Karir Mahasiswa - pnbp |  |  | 200.000 |  | 200.000 |  | 210.000 |  | 220.000 |\n| 92 | Sumber Dana | D | PNBP |  |  | 200.000 |  | 200.000 |  | 210.000 |  | 220.000 |\n| 93 | Komponen | 4467.DBA.001-060 | Pengadaaan Buku Pustaka dan Jurnal Pendukung Pendidikan - pnbp |  |  | 79.000 |  | 86.000 |  | 94.000 |  | 103.000 |\n| 94 | Sumber Dana | D | PNBP |  |  | 79.000 |  | 86.000 |  | 94.000 |  | 103.000 |\n| 95 | Komponen | 4467.DBA.001-066 | Kegiatan Kemahasiswaan - pnbp |  |  | 387.000 |  | 406.000 |  | 426.000 |  | 447.000 |\n| 96 | Sumber Dana | D | PNBP |  |  | 387.000 |  | 406.000 |  | 426.000 |  | 447.000 |\n| 97 | Komponen | 4467.DBA.001-070 | Kerjasama Berbasis Pendidikan - pnbp |  |  | 1.343.000 |  | 1.410.000 |  | 1.480.000 |  | 1.554.000 |\n| 98 | Sumber Dana | D | PNBP |  |  | 1.343.000 |  | 1.410.000 |  | 1.480.000 |  | 1.554.000 |\n| 99 | Komponen | 4467.DBA.001-072 | Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp |  |  | 3.200.000 |  | 4.000.000 |  | 4.200.000 |  | 4.410.000 |\n| 100 | Sumber Dana | D | PNBP |  |  | 3.200.000 |  | 4.000.000 |  | 4.200.000 |  | 4.410.000 |\n| 101 | Komponen | 4467.DBA.001-074 | Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp |  |  | 200.000 |  | 200.000 |  | 200.000 |  | 200.000 |\n| 102 | Sumber Dana | D | PNBP |  |  | 200.000 |  | 200.000 |  | 200.000 |  | 200.000 |\n| 103 | Komponen | 4467.DBA.001-076 | Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp |  |  | 7.366.000 |  | 9.200.000 |  | 9.722.000 |  | 10.694.000 |\n| 104 | Sumber Dana | D | PNBP |  |  | 7.366.000 |  | 9.200.000 |  | 9.722.000 |  | 10.694.000 |\n| 105 | KRO | 4467.RAA | Sarana Bidang Pendidikan | Paket | 2 | 16.181.035 | 0 | - | 0 | - | 0 | - |\n| 106 | RO | 4467.RAA.003 | Sarana Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN) | Paket | 2 | 16.181.035 | 0 | - | 0 | - | 0 | - |\n| 107 | Komponen | 4467.RAA.003-053 | Revitalisasi Sarana Vokasi SBSN |  |  | 16.181.035 |  | - |  | - |  | - |\n| 108 | Sumber Dana | T | SBSN |  |  | 16.181.035 |  | - |  | - |  | - |\n| 109 | KRO | 4467.RBJ | Prasarana Bidang Pendidikan Tinggi | unit | 1 | 77.544.321 | 0 | - | 0 | - | 0 | - |\n| 110 | RO | 4467.RBJ.003 | Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN) | unit | 1 | 77.544.321 | 0 | - | 0 | - | 0 | - |\n| 111 | Komponen | 4467.RBJ.003-053 | Revitalisasi Prasarana Vokasi SBSN |  |  | 77.544.321 |  | - |  | - |  | - |\n| 112 | Sumber Dana | T | SBSN |  |  | 77.544.321 |  | - |  | - |  | - |\n| 113 | Program | 18.WA | Program Dukungan Manajemen |  |  | 49.700.000 |  | 53.700.000 |  | 56.200.000 |  | 58.700.000 |\n| 114 | Kegiatan | 4261 | Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi |  |  | 49.700.000 |  | 53.700.000 |  | 56.200.000 |  | 58.700.000 |",
+      "normalized_text": "| 70 | Komponen | 4467.BEI.004-061 | Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp | | | 50.000 | | 75.000 | | 50.000 | | 50.000 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 71 | Sumber Dana | D | PNBP | | | 50.000 | | 75.000 | | 50.000 | | 50.000 | | 72 | KRO | 4467.CAA | Sarana Bidang Pendidikan | Paket | 3 | 10.069.307 | 3 | 6.500.000 | 3 | 6.900.000 | 3 | 7.000.000 | | 73 | RO | 4467.CAA.001 | Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi) | Paket | 1 | 7.069.307 | 1 | 4.000.000 | 1 | 4.400.000 | 1 | 4.500.000 | | 74 | Komponen | 4467.CAA.001-051 | Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp | | | 7.069.307 | | 4.000.000 | | 4.400.000 | | 4.500.000 | | 75 | Sumber Dana | D | PNBP | | | 7.069.307 | | 4.000.000 | | 4.400.000 | | 4.500.000 | | 76 | RO | 4467.CAA.002 | Sarana Pendukung Perkantoran (PNBP/BLU Vokasi) | Paket | 2 | 3.000.000 | 2 | 2.500.000 | 2 | 2.500.000 | 2 | 2.500.000 | | 77 | Komponen | 4467.CAA.002-051 | Pengadaan Peralatan Pendukung Perkantoran - pnbp | | | 1.000.000 | | 1.500.000 | | 1.500.000 | | 1.500.000 | | 78 | Sumber Dana | D | PNBP | | | 1.000.000 | | 1.500.000 | | 1.500.000 | | 1.500.000 | | 79 | Komponen | 4467.CAA.002-053 | Pengadaan Meubelair Pendukung Perkantoran - pnbp | | | 2.000.000 | | 1.000.000 | | 1.000.000 | | 1.000.000 | | 80 | Sumber Dana | D | PNBP | | | 2.000.000 | | 1.000.000 | | 1.000.000 | | 1.000.000 | | 81 | KRO | 4467.DBA | Pendidikan Tinggi | Orang | 3.519 | 17.878.000 | 3.519 | 21.617.000 | 3.519 | 22.925.000 | 3.519 | 24.357.000 | | 82 | RO | 4467.DBA.001 | Layanan Pendidikan (PNBP/BLU) | Orang | 3.519 | 17.878.000 | 3.519 | 21.617.000 | 3.519 | 22.925.000 | 3.519 | 24.357.000 | | 83 | Komponen | 4467.DBA.001-051 | Penerimaan Mahasiswa Baru - pnbp | | | 1.245.000 | | 1.307.000 | | 1.372.000 | | 1.440.000 | | 84 | Sumber Dana | D | PNBP | | | 1.245.000 | | 1.307.000 | | 1.372.000 | | 1.440.000 | | 85 | Komponen | 4467.DBA.001-053 | Proses Belajar Mengajar - pnbp | | | 3.278.000 | | 4.200.000 | | 4.500.000 | | 4.500.000 | | 86 | Sumber Dana | D | PNBP | | | 3.278.000 | | 4.200.000 | | 4.500.000 | | 4.500.000 | | 87 | Komponen | 4467.DBA.001-055 | Wisuda dan Yudisium - pnbp | | | 530.000 | | 556.000 | | 667.000 | | 733.000 | | 88 | Sumber Dana | D | PNBP | | | 530.000 | | 556.000 | | 667.000 | | 733.000 | | 89 | Komponen | 4467.DBA.001-057 | Pemberian Beasiswa - pnbp | | | 50.000 | | 52.000 | | 54.000 | | 56.000 | | 90 | Sumber Dana | D | PNBP | | | 50.000 | | 52.000 | | 54.000 | | 56.000 | | 91 | Komponen | 4467.DBA.001-059 | Pembinaan Karir Mahasiswa - pnbp | | | 200.000 | | 200.000 | | 210.000 | | 220.000 | | 92 | Sumber Dana | D | PNBP | | | 200.000 | | 200.000 | | 210.000 | | 220.000 | | 93 | Komponen | 4467.DBA.001-060 | Pengadaaan Buku Pustaka dan Jurnal Pendukung Pendidikan - pnbp | | | 79.000 | | 86.000 | | 94.000 | | 103.000 | | 94 | Sumber Dana | D | PNBP | | | 79.000 | | 86.000 | | 94.000 | | 103.000 | | 95 | Komponen | 4467.DBA.001-066 | Kegiatan Kemahasiswaan - pnbp | | | 387.000 | | 406.000 | | 426.000 | | 447.000 | | 96 | Sumber Dana | D | PNBP | | | 387.000 | | 406.000 | | 426.000 | | 447.000 | | 97 | Komponen | 4467.DBA.001-070 | Kerjasama Berbasis Pendidikan - pnbp | | | 1.343.000 | | 1.410.000 | | 1.480.000 | | 1.554.000 | | 98 | Sumber Dana | D | PNBP | | | 1.343.000 | | 1.410.000 | | 1.480.000 | | 1.554.000 | | 99 | Komponen | 4467.DBA.001-072 | Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp | | | 3.200.000 | | 4.000.000 | | 4.200.000 | | 4.410.000 | | 100 | Sumber Dana | D | PNBP | | | 3.200.000 | | 4.000.000 | | 4.200.000 | | 4.410.000 | | 101 | Komponen | 4467.DBA.001-074 | Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp | | | 200.000 | | 200.000 | | 200.000 | | 200.000 | | 102 | Sumber Dana | D | PNBP | | | 200.000 | | 200.000 | | 200.000 | | 200.000 | | 103 | Komponen | 4467.DBA.001-076 | Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp | | | 7.366.000 | | 9.200.000 | | 9.722.000 | | 10.694.000 | | 104 | Sumber Dana | D | PNBP | | | 7.366.000 | | 9.200.000 | | 9.722.000 | | 10.694.000 | | 105 | KRO | 4467.RAA | Sarana Bidang Pendidikan | Paket | 2 | 16.181.035 | 0 | - | 0 | - | 0 | - | | 106 | RO | 4467.RAA.003 | Sarana Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN) | Paket | 2 | 16.181.035 | 0 | - | 0 | - | 0 | - | | 107 | Komponen | 4467.RAA.003-053 | Revitalisasi Sarana Vokasi SBSN | | | 16.181.035 | | - | | - | | - | | 108 | Sumber Dana | T | SBSN | | | 16.181.035 | | - | | - | | - | | 109 | KRO | 4467.RBJ | Prasarana Bidang Pendidikan Tinggi | unit | 1 | 77.544.321 | 0 | - | 0 | - | 0 | - | | 110 | RO | 4467.RBJ.003 | Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN) | unit | 1 | 77.544.321 | 0 | - | 0 | - | 0 | - | | 111 | Komponen | 4467.RBJ.003-053 | Revitalisasi Prasarana Vokasi SBSN | | | 77.544.321 | | - | | - | | - | | 112 | Sumber Dana | T | SBSN | | | 77.544.321 | | - | | - | | - | | 113 | Program | 18.WA | Program Dukungan Manajemen | | | 49.700.000 | | 53.700.000 | | 56.200.000 | | 58.700.000 | | 114 | Kegiatan | 4261 | Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi | | | 49.700.000 | | 53.700.000 | | 56.200.000 | | 58.700.000 |",
+      "offset_start": 8627,
+      "offset_end": 13924,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "70",
+              "Komponen",
+              "4467.BEI.004-061",
+              "Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan - pnbp",
+              "",
+              "",
+              "50.000",
+              "",
+              "75.000",
+              "",
+              "50.000",
+              "",
+              "50.000"
+            ]
+          },
+          {
+            "cells": [
+              "71",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "50.000",
+              "",
+              "75.000",
+              "",
+              "50.000",
+              "",
+              "50.000"
+            ]
+          },
+          {
+            "cells": [
+              "72",
+              "KRO",
+              "4467.CAA",
+              "Sarana Bidang Pendidikan",
+              "Paket",
+              "3",
+              "10.069.307",
+              "3",
+              "6.500.000",
+              "3",
+              "6.900.000",
+              "3",
+              "7.000.000"
+            ]
+          },
+          {
+            "cells": [
+              "73",
+              "RO",
+              "4467.CAA.001",
+              "Sarana Pendukung Pembelajaran (PNBP/BLU Vokasi)",
+              "Paket",
+              "1",
+              "7.069.307",
+              "1",
+              "4.000.000",
+              "1",
+              "4.400.000",
+              "1",
+              "4.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "74",
+              "Komponen",
+              "4467.CAA.001-051",
+              "Pengadaan Alat Pendidikan Pendukung Pembelajaran - pnbp",
+              "",
+              "",
+              "7.069.307",
+              "",
+              "4.000.000",
+              "",
+              "4.400.000",
+              "",
+              "4.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "75",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "7.069.307",
+              "",
+              "4.000.000",
+              "",
+              "4.400.000",
+              "",
+              "4.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "76",
+              "RO",
+              "4467.CAA.002",
+              "Sarana Pendukung Perkantoran (PNBP/BLU Vokasi)",
+              "Paket",
+              "2",
+              "3.000.000",
+              "2",
+              "2.500.000",
+              "2",
+              "2.500.000",
+              "2",
+              "2.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "77",
+              "Komponen",
+              "4467.CAA.002-051",
+              "Pengadaan Peralatan Pendukung Perkantoran - pnbp",
+              "",
+              "",
+              "1.000.000",
+              "",
+              "1.500.000",
+              "",
+              "1.500.000",
+              "",
+              "1.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "78",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "1.000.000",
+              "",
+              "1.500.000",
+              "",
+              "1.500.000",
+              "",
+              "1.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "79",
+              "Komponen",
+              "4467.CAA.002-053",
+              "Pengadaan Meubelair Pendukung Perkantoran - pnbp",
+              "",
+              "",
+              "2.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000"
+            ]
+          },
+          {
+            "cells": [
+              "80",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "2.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000",
+              "",
+              "1.000.000"
+            ]
+          },
+          {
+            "cells": [
+              "81",
+              "KRO",
+              "4467.DBA",
+              "Pendidikan Tinggi",
+              "Orang",
+              "3.519",
+              "17.878.000",
+              "3.519",
+              "21.617.000",
+              "3.519",
+              "22.925.000",
+              "3.519",
+              "24.357.000"
+            ]
+          },
+          {
+            "cells": [
+              "82",
+              "RO",
+              "4467.DBA.001",
+              "Layanan Pendidikan (PNBP/BLU)",
+              "Orang",
+              "3.519",
+              "17.878.000",
+              "3.519",
+              "21.617.000",
+              "3.519",
+              "22.925.000",
+              "3.519",
+              "24.357.000"
+            ]
+          },
+          {
+            "cells": [
+              "83",
+              "Komponen",
+              "4467.DBA.001-051",
+              "Penerimaan Mahasiswa Baru - pnbp",
+              "",
+              "",
+              "1.245.000",
+              "",
+              "1.307.000",
+              "",
+              "1.372.000",
+              "",
+              "1.440.000"
+            ]
+          },
+          {
+            "cells": [
+              "84",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "1.245.000",
+              "",
+              "1.307.000",
+              "",
+              "1.372.000",
+              "",
+              "1.440.000"
+            ]
+          },
+          {
+            "cells": [
+              "85",
+              "Komponen",
+              "4467.DBA.001-053",
+              "Proses Belajar Mengajar - pnbp",
+              "",
+              "",
+              "3.278.000",
+              "",
+              "4.200.000",
+              "",
+              "4.500.000",
+              "",
+              "4.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "86",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "3.278.000",
+              "",
+              "4.200.000",
+              "",
+              "4.500.000",
+              "",
+              "4.500.000"
+            ]
+          },
+          {
+            "cells": [
+              "87",
+              "Komponen",
+              "4467.DBA.001-055",
+              "Wisuda dan Yudisium - pnbp",
+              "",
+              "",
+              "530.000",
+              "",
+              "556.000",
+              "",
+              "667.000",
+              "",
+              "733.000"
+            ]
+          },
+          {
+            "cells": [
+              "88",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "530.000",
+              "",
+              "556.000",
+              "",
+              "667.000",
+              "",
+              "733.000"
+            ]
+          },
+          {
+            "cells": [
+              "89",
+              "Komponen",
+              "4467.DBA.001-057",
+              "Pemberian Beasiswa - pnbp",
+              "",
+              "",
+              "50.000",
+              "",
+              "52.000",
+              "",
+              "54.000",
+              "",
+              "56.000"
+            ]
+          },
+          {
+            "cells": [
+              "90",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "50.000",
+              "",
+              "52.000",
+              "",
+              "54.000",
+              "",
+              "56.000"
+            ]
+          },
+          {
+            "cells": [
+              "91",
+              "Komponen",
+              "4467.DBA.001-059",
+              "Pembinaan Karir Mahasiswa - pnbp",
+              "",
+              "",
+              "200.000",
+              "",
+              "200.000",
+              "",
+              "210.000",
+              "",
+              "220.000"
+            ]
+          },
+          {
+            "cells": [
+              "92",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "200.000",
+              "",
+              "200.000",
+              "",
+              "210.000",
+              "",
+              "220.000"
+            ]
+          },
+          {
+            "cells": [
+              "93",
+              "Komponen",
+              "4467.DBA.001-060",
+              "Pengadaaan Buku Pustaka dan Jurnal Pendukung Pendidikan - pnbp",
+              "",
+              "",
+              "79.000",
+              "",
+              "86.000",
+              "",
+              "94.000",
+              "",
+              "103.000"
+            ]
+          },
+          {
+            "cells": [
+              "94",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "79.000",
+              "",
+              "86.000",
+              "",
+              "94.000",
+              "",
+              "103.000"
+            ]
+          },
+          {
+            "cells": [
+              "95",
+              "Komponen",
+              "4467.DBA.001-066",
+              "Kegiatan Kemahasiswaan - pnbp",
+              "",
+              "",
+              "387.000",
+              "",
+              "406.000",
+              "",
+              "426.000",
+              "",
+              "447.000"
+            ]
+          },
+          {
+            "cells": [
+              "96",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "387.000",
+              "",
+              "406.000",
+              "",
+              "426.000",
+              "",
+              "447.000"
+            ]
+          },
+          {
+            "cells": [
+              "97",
+              "Komponen",
+              "4467.DBA.001-070",
+              "Kerjasama Berbasis Pendidikan - pnbp",
+              "",
+              "",
+              "1.343.000",
+              "",
+              "1.410.000",
+              "",
+              "1.480.000",
+              "",
+              "1.554.000"
+            ]
+          },
+          {
+            "cells": [
+              "98",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "1.343.000",
+              "",
+              "1.410.000",
+              "",
+              "1.480.000",
+              "",
+              "1.554.000"
+            ]
+          },
+          {
+            "cells": [
+              "99",
+              "Komponen",
+              "4467.DBA.001-072",
+              "Pengembangan Kurikulum, Akreditasi, dan Mutu Akademik - pnbp",
+              "",
+              "",
+              "3.200.000",
+              "",
+              "4.000.000",
+              "",
+              "4.200.000",
+              "",
+              "4.410.000"
+            ]
+          },
+          {
+            "cells": [
+              "100",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "3.200.000",
+              "",
+              "4.000.000",
+              "",
+              "4.200.000",
+              "",
+              "4.410.000"
+            ]
+          },
+          {
+            "cells": [
+              "101",
+              "Komponen",
+              "4467.DBA.001-074",
+              "Seminar/Pelatihan/Workshop Pengembangan Mutu SDM Tenaga Pendidik - pnbp",
+              "",
+              "",
+              "200.000",
+              "",
+              "200.000",
+              "",
+              "200.000",
+              "",
+              "200.000"
+            ]
+          },
+          {
+            "cells": [
+              "102",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "200.000",
+              "",
+              "200.000",
+              "",
+              "200.000",
+              "",
+              "200.000"
+            ]
+          },
+          {
+            "cells": [
+              "103",
+              "Komponen",
+              "4467.DBA.001-076",
+              "Pembayaran Honorarium Tugas Tambahan dan Kelebihan Jam Mengajar - pnbp",
+              "",
+              "",
+              "7.366.000",
+              "",
+              "9.200.000",
+              "",
+              "9.722.000",
+              "",
+              "10.694.000"
+            ]
+          },
+          {
+            "cells": [
+              "104",
+              "Sumber Dana",
+              "D",
+              "PNBP",
+              "",
+              "",
+              "7.366.000",
+              "",
+              "9.200.000",
+              "",
+              "9.722.000",
+              "",
+              "10.694.000"
+            ]
+          },
+          {
+            "cells": [
+              "105",
+              "KRO",
+              "4467.RAA",
+              "Sarana Bidang Pendidikan",
+              "Paket",
+              "2",
+              "16.181.035",
+              "0",
+              "-",
+              "0",
+              "-",
+              "0",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "106",
+              "RO",
+              "4467.RAA.003",
+              "Sarana Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN)",
+              "Paket",
+              "2",
+              "16.181.035",
+              "0",
+              "-",
+              "0",
+              "-",
+              "0",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "107",
+              "Komponen",
+              "4467.RAA.003-053",
+              "Revitalisasi Sarana Vokasi SBSN",
+              "",
+              "",
+              "16.181.035",
+              "",
+              "-",
+              "",
+              "-",
+              "",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "108",
+              "Sumber Dana",
+              "T",
+              "SBSN",
+              "",
+              "",
+              "16.181.035",
+              "",
+              "-",
+              "",
+              "-",
+              "",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "109",
+              "KRO",
+              "4467.RBJ",
+              "Prasarana Bidang Pendidikan Tinggi",
+              "unit",
+              "1",
+              "77.544.321",
+              "0",
+              "-",
+              "0",
+              "-",
+              "0",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "110",
+              "RO",
+              "4467.RBJ.003",
+              "Gedung Perguruan Tinggi Vokasi yang Direvitalisasi (SBSN)",
+              "unit",
+              "1",
+              "77.544.321",
+              "0",
+              "-",
+              "0",
+              "-",
+              "0",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "111",
+              "Komponen",
+              "4467.RBJ.003-053",
+              "Revitalisasi Prasarana Vokasi SBSN",
+              "",
+              "",
+              "77.544.321",
+              "",
+              "-",
+              "",
+              "-",
+              "",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "112",
+              "Sumber Dana",
+              "T",
+              "SBSN",
+              "",
+              "",
+              "77.544.321",
+              "",
+              "-",
+              "",
+              "-",
+              "",
+              "-"
+            ]
+          },
+          {
+            "cells": [
+              "113",
+              "Program",
+              "18.WA",
+              "Program Dukungan Manajemen",
+              "",
+              "",
+              "49.700.000",
+              "",
+              "53.700.000",
+              "",
+              "56.200.000",
+              "",
+              "58.700.000"
+            ]
+          },
+          {
+            "cells": [
+              "114",
+              "Kegiatan",
+              "4261",
+              "Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi",
+              "",
+              "",
+              "49.700.000",
+              "",
+              "53.700.000",
+              "",
+              "56.200.000",
+              "",
+              "58.700.000"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "3ea6c9d29e5c7ede1a5b195f043edae81db9cf2614016cc795645f6f3559f949"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9116ceaeb1060084da51e92ce7ac05adf80aea419a1ac1bf887b491d95c541b1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.079,
+        0.126,
+        0.9,
+        0.29
+      ],
+      "raw_text": "| 115 | Sasaran | 4261.05 | Meningkatnya tata kelola Satuan Kerja di lingkungan Ditjen Pendidikan Tinggi |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 116 | Indikator | 4261.05.01 | Rata-rata Predikat SAKIP Satker | predikat | A |  | A |  | A |  | A |  |\n| 117 | Indikator | 4261.05.02 | Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker | nilai | 93.5 |  | 93.5 |  | 93.5 |  | 93.5 |  |\n| 118 | KRO | 4261.EBA | Layanan Dukungan Manajemen Internal | Layanan | 1 | 49.700.000 | 1 | 53.700.000 | 1 | 56.200.000 | 1 | 58.700.000 |\n| 119 | RO | 4261.EBA.994 | Layanan Perkantoran | Layanan | 1 | 49.700.000 | 1 | 53.700.000 | 1 | 56.200.000 | 1 | 58.700.000 |\n| 120 | Komponen | 4261.EBA.994-001 | Gaji dan Tunjangan |  |  | 33.700.000 |  | 35.700.000 |  | 37.700.000 |  | 39.700.000 |\n| 121 | Sumber Dana | A | RUPIAH MURNI |  |  | 33.700.000 |  | 35.700.000 |  | 37.700.000 |  | 39.700.000 |\n| 122 | Komponen | 4261.EBA.994-002 | Operasional dan Pemeliharaan Kantor |  |  | 16.000.000 |  | 18.000.000 |  | 18.500.000 |  | 19.000.000 |\n| 123 | Sumber Dana | A | RUPIAH MURNI |  |  | 16.000.000 |  | 18.000.000 |  | 18.500.000 |  | 19.000.000 |",
+      "normalized_text": "| 115 | Sasaran | 4261.05 | Meningkatnya tata kelola Satuan Kerja di lingkungan Ditjen Pendidikan Tinggi | | | | | | | | | | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 116 | Indikator | 4261.05.01 | Rata-rata Predikat SAKIP Satker | predikat | A | | A | | A | | A | | | 117 | Indikator | 4261.05.02 | Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker | nilai | 93.5 | | 93.5 | | 93.5 | | 93.5 | | | 118 | KRO | 4261.EBA | Layanan Dukungan Manajemen Internal | Layanan | 1 | 49.700.000 | 1 | 53.700.000 | 1 | 56.200.000 | 1 | 58.700.000 | | 119 | RO | 4261.EBA.994 | Layanan Perkantoran | Layanan | 1 | 49.700.000 | 1 | 53.700.000 | 1 | 56.200.000 | 1 | 58.700.000 | | 120 | Komponen | 4261.EBA.994-001 | Gaji dan Tunjangan | | | 33.700.000 | | 35.700.000 | | 37.700.000 | | 39.700.000 | | 121 | Sumber Dana | A | RUPIAH MURNI | | | 33.700.000 | | 35.700.000 | | 37.700.000 | | 39.700.000 | | 122 | Komponen | 4261.EBA.994-002 | Operasional dan Pemeliharaan Kantor | | | 16.000.000 | | 18.000.000 | | 18.500.000 | | 19.000.000 | | 123 | Sumber Dana | A | RUPIAH MURNI | | | 16.000.000 | | 18.000.000 | | 18.500.000 | | 19.000.000 |",
+      "offset_start": 13925,
+      "offset_end": 15109,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "115",
+              "Sasaran",
+              "4261.05",
+              "Meningkatnya tata kelola Satuan Kerja di lingkungan Ditjen Pendidikan Tinggi",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "116",
+              "Indikator",
+              "4261.05.01",
+              "Rata-rata Predikat SAKIP Satker",
+              "predikat",
+              "A",
+              "",
+              "A",
+              "",
+              "A",
+              "",
+              "A",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "117",
+              "Indikator",
+              "4261.05.02",
+              "Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker",
+              "nilai",
+              "93.5",
+              "",
+              "93.5",
+              "",
+              "93.5",
+              "",
+              "93.5",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "118",
+              "KRO",
+              "4261.EBA",
+              "Layanan Dukungan Manajemen Internal",
+              "Layanan",
+              "1",
+              "49.700.000",
+              "1",
+              "53.700.000",
+              "1",
+              "56.200.000",
+              "1",
+              "58.700.000"
+            ]
+          },
+          {
+            "cells": [
+              "119",
+              "RO",
+              "4261.EBA.994",
+              "Layanan Perkantoran",
+              "Layanan",
+              "1",
+              "49.700.000",
+              "1",
+              "53.700.000",
+              "1",
+              "56.200.000",
+              "1",
+              "58.700.000"
+            ]
+          },
+          {
+            "cells": [
+              "120",
+              "Komponen",
+              "4261.EBA.994-001",
+              "Gaji dan Tunjangan",
+              "",
+              "",
+              "33.700.000",
+              "",
+              "35.700.000",
+              "",
+              "37.700.000",
+              "",
+              "39.700.000"
+            ]
+          },
+          {
+            "cells": [
+              "121",
+              "Sumber Dana",
+              "A",
+              "RUPIAH MURNI",
+              "",
+              "",
+              "33.700.000",
+              "",
+              "35.700.000",
+              "",
+              "37.700.000",
+              "",
+              "39.700.000"
+            ]
+          },
+          {
+            "cells": [
+              "122",
+              "Komponen",
+              "4261.EBA.994-002",
+              "Operasional dan Pemeliharaan Kantor",
+              "",
+              "",
+              "16.000.000",
+              "",
+              "18.000.000",
+              "",
+              "18.500.000",
+              "",
+              "19.000.000"
+            ]
+          },
+          {
+            "cells": [
+              "123",
+              "Sumber Dana",
+              "A",
+              "RUPIAH MURNI",
+              "",
+              "",
+              "16.000.000",
+              "",
+              "18.000.000",
+              "",
+              "18.500.000",
+              "",
+              "19.000.000"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "3ca123abe25e499fca4877446c0055a40b199c45548dd42ab077e66f4fa68073"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5fd3e02c1346eabe73834a800978f054be84cab875d9d6a17b8a26899c327bb4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.629,
+        0.29,
+        0.746,
+        0.45
+      ],
+      "raw_text": "POUTEKNIK ELEKT\nNEGER\n1C",
+      "normalized_text": "POUTEKNIK ELEKT NEGER 1C",
+      "offset_start": 15110,
+      "offset_end": 15134,
+      "table": null,
+      "asset_refs": [
+        "050c914b00fb3b4c7addcfb6571bfc7a59a53b97131df82e9eb96d6b5e63cf92"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "089e95688fcbd689b7af9481fa3af675716fc71fdbf4f5ec23ad49a083fedc35",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.669,
+        0.392,
+        0.809,
+        0.413
+      ],
+      "raw_text": "Aliridho Barakbah",
+      "normalized_text": "Aliridho Barakbah",
+      "offset_start": 15135,
+      "offset_end": 15152,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "322d7360fe2ddf432fb290da6c86981fd418c53d59730eb4981a43ddf52c7450",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.738,
+        0.333,
+        0.805,
+        0.391
+      ],
+      "raw_text": "fu",
+      "normalized_text": "fu",
+      "offset_start": 15153,
+      "offset_end": 15155,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e81f603d553f52de41a96f25590853ad84b1506208c5d62981d43e699461e07c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.755,
+        0.32,
+        0.791,
+        0.333
+      ],
+      "raw_text": "Direktur",
+      "normalized_text": "Direktur",
+      "offset_start": 15156,
+      "offset_end": 15164,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

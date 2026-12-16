@@ -1,0 +1,1638 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-239",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/pendirian_izin_programstudi/pendirian-prodi-d4-teknik-mekatronika.zip",
+  "source_sha256": "6d1bc249a91f96a85c195b9450f923f371cc7d57a3311ed9f6492212d6f693c5",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "9ac6e711c85c49268d6e11be7b0aaf2dc1a0c795423647a9b3520de79f9af107",
+      "member": "images/page_0_image_15.jpg",
+      "size": 48664,
+      "sha256": "dd7a98bcb8a4c53f0909a7c79270f52736d8b561664bcc5def402554e5d993f7"
+    },
+    {
+      "id": "3a06abd6646f7f1e99ea6cde07f726826f40396c036072617aeb65203e908218",
+      "member": "images/page_1_image_15.jpg",
+      "size": 7768,
+      "sha256": "cd322f1f53c8523a480bac2d8604cd297665a979514473b59c95b3edf3b579c5"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "c035a9dd8ca6188a3bc0a2ba1c8e4d006352c988071e70baf20ca5b8be46e979",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.165,
+        0.017,
+        0.287,
+        0.097
+      ],
+      "raw_text": "DAYANI",
+      "normalized_text": "DAYANI",
+      "offset_start": 0,
+      "offset_end": 6,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc9aad5559f50c8fda6cf35ac03927b0f59db80d3403854e0cf11b0bb0ef503c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.325,
+        0.003,
+        0.866,
+        0.065
+      ],
+      "raw_text": "DEPARTEMEN PENDIDIKAN NASIONAL\nDIREKTORAT JENDERAL\nPENDIDIKAN TINGGI",
+      "normalized_text": "DEPARTEMEN PENDIDIKAN NASIONAL DIREKTORAT JENDERAL PENDIDIKAN TINGGI",
+      "offset_start": 7,
+      "offset_end": 75,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bdcfc3847b92b54e59e7ea5b3c43aea30926321ca126d72568cab2f83c402723",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.42,
+        0.064,
+        0.774,
+        0.094
+      ],
+      "raw_text": "Jln. Raya Jenderal Soedirman Pintu I, Senayan, Jakarta - 10270 Telp. 57946100 (HUNTING)",
+      "normalized_text": "Jln. Raya Jenderal Soedirman Pintu I, Senayan, Jakarta - 10270 Telp. 57946100 (HUNTING)",
+      "offset_start": 76,
+      "offset_end": 163,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9b468adbf30b2319f133e3eee54c0e7c0271f9165ae316863a56ebeee49b43e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "aside_text",
+      "heading_path": [],
+      "bbox": [
+        0.154,
+        0.126,
+        0.232,
+        0.171
+      ],
+      "raw_text": "Nomor Lampiran Perihal",
+      "normalized_text": "Nomor Lampiran Perihal",
+      "offset_start": 164,
+      "offset_end": 186,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aee3f28e8d6cb9dcf03f5e6133601b5bd95cc0eada80d143baa62957d64f7732",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.286,
+        0.127,
+        0.414,
+        0.144
+      ],
+      "raw_text": "2173/D2.2/2008",
+      "normalized_text": "2173/D2.2/2008",
+      "offset_start": 187,
+      "offset_end": 201,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d47c5a262cb364b5d18f5dd89ac506d8324079099e6ae5670a0d69ae135473fa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.737,
+        0.119,
+        0.869,
+        0.138
+      ],
+      "raw_text": "25 Agustus 2008",
+      "normalized_text": "25 Agustus 2008",
+      "offset_start": 202,
+      "offset_end": 217,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "07050c9eb4921eeb13f547fe3d46ce540c4685b105f5043560a9123211132863",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.272,
+        0.149,
+        0.834,
+        0.187
+      ],
+      "raw_text": "Pertimbangan untuk pembukaan program studi Teknik Mekatronika (DIV) pada Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Pertimbangan untuk pembukaan program studi Teknik Mekatronika (DIV) pada Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 218,
+      "offset_end": 329,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "84fc845159e8aafd834344167dee54b0f3cd0048b0abcd4f892ec70556b64fcf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.283,
+        0.196,
+        0.676,
+        0.242
+      ],
+      "raw_text": "Yth. Direktur Politeknik Elektronika Negeri Surabaya\nKampus ITS Sukolilo\nSurabaya-60111",
+      "normalized_text": "Yth. Direktur Politeknik Elektronika Negeri Surabaya Kampus ITS Sukolilo Surabaya-60111",
+      "offset_start": 330,
+      "offset_end": 417,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17cdf8bb3a80700e4f55bd7dc91973af66decb3c9ba0184c5cd74d0236d6145d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.284,
+        0.251,
+        0.872,
+        0.303
+      ],
+      "raw_text": "Sehubungan dengan surat Saudara No. 0392/N12/LL/2008 tanggal 9 Juli 2008 perihal sebagaimana tersebut pada pokok surat di atas, bersama ini dengan hormat kami sampaikan hal-hal sebagai berikut:",
+      "normalized_text": "Sehubungan dengan surat Saudara No. 0392/N12/LL/2008 tanggal 9 Juli 2008 perihal sebagaimana tersebut pada pokok surat di atas, bersama ini dengan hormat kami sampaikan hal-hal sebagai berikut:",
+      "offset_start": 418,
+      "offset_end": 611,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2cef70af8e41fea9310d657c700339d6e12729ee91ae334c4caa5399f53cbaf2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.286,
+        0.304,
+        0.872,
+        0.379
+      ],
+      "raw_text": "1. Bahwa berdasarkan Keputusan Menteri Pendidikan Nasional Nomor 234/U/2000 dan Keputusan Direktur Jenderal Pendidikan Tinggi Nomor 108/DIKTI/Kep/2001, maka proses pembukaan program studi/jurusan dan pendirian perguruan tinggi memerlukan pertimbangan dari Direktorat Jenderal Pendidikan Tinggi;",
+      "normalized_text": "1. Bahwa berdasarkan Keputusan Menteri Pendidikan Nasional Nomor 234/U/2000 dan Keputusan Direktur Jenderal Pendidikan Tinggi Nomor 108/DIKTI/Kep/2001, maka proses pembukaan program studi/jurusan dan pendirian perguruan tinggi memerlukan pertimbangan dari Direktorat Jenderal Pendidikan Tinggi;",
+      "offset_start": 612,
+      "offset_end": 906,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "72514e5674a61638a5653b1eddde6815b1bdc242fbc4d0a17ad635b8f63612af",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.286,
+        0.381,
+        0.871,
+        0.494
+      ],
+      "raw_text": "2. Bahwa usulan Saudara untuk pembukaan Program Studi Teknik Mekatronika jenjang program Diploma IV (DIV) pada Politeknik Elektronika Negeri Surabaya, berdasarkan evaluasi terhadap kajian yang diajukan pada prinsipnya dapat dipertimbangkan, dengan catatan perguruan tinggi wajib menyampaikan laporan semesteran penyelenggaraan pendidikan dari program studi yang ada (sudah berjalan), kepada Direktorat Jenderal Pendidikan Tinggi, sesuai Keputusan Direktur Jenderal Pendidikan Tinggi No. 034/DIKTI/Kep/2002.",
+      "normalized_text": "2. Bahwa usulan Saudara untuk pembukaan Program Studi Teknik Mekatronika jenjang program Diploma IV (DIV) pada Politeknik Elektronika Negeri Surabaya, berdasarkan evaluasi terhadap kajian yang diajukan pada prinsipnya dapat dipertimbangkan, dengan catatan perguruan tinggi wajib menyampaikan laporan semesteran penyelenggaraan pendidikan dari program studi yang ada (sudah berjalan), kepada Direktorat Jenderal Pendidikan Tinggi, sesuai Keputusan Direktur Jenderal Pendidikan Tinggi No. 034/DIKTI/Kep/2002.",
+      "offset_start": 907,
+      "offset_end": 1413,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ec3471a096197819845e3368ae04e20860127160432f5157cb0a33709888cfe",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.287,
+        0.497,
+        0.869,
+        0.555
+      ],
+      "raw_text": "3. Surat pertimbangan ini berlaku untuk waktu 3 (tiga) tahun sejak tanggal surat ini, dan tidak dipakai sebagai dasar untuk penerimaan mahasiswa. Penerimaan mahasiswa dapat dilakukan setelah pembukaan program studi dimaksud memperoleh ijin resmi dari Menteri Pendidikan Nasional.",
+      "normalized_text": "3. Surat pertimbangan ini berlaku untuk waktu 3 (tiga) tahun sejak tanggal surat ini, dan tidak dipakai sebagai dasar untuk penerimaan mahasiswa. Penerimaan mahasiswa dapat dilakukan setelah pembukaan program studi dimaksud memperoleh ijin resmi dari Menteri Pendidikan Nasional.",
+      "offset_start": 1414,
+      "offset_end": 1693,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28c03a751366a72b6f538e1e0abe29bc7edf27f43e04ddb1dd9d636ce5d48af4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.287,
+        0.556,
+        0.869,
+        0.588
+      ],
+      "raw_text": "Demikian untuk dilaksanakan, atas pethatian dan kerjasama yang baik, kami ucapkan terima kasih.",
+      "normalized_text": "Demikian untuk dilaksanakan, atas pethatian dan kerjasama yang baik, kami ucapkan terima kasih.",
+      "offset_start": 1694,
+      "offset_end": 1789,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aac4ad67ab3424f22912d5e65b0790c6371019536533c55264e2c0475716c210",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.639,
+        0.589,
+        0.797,
+        0.605
+      ],
+      "raw_text": "Direktur Akademik,",
+      "normalized_text": "Direktur Akademik,",
+      "offset_start": 1790,
+      "offset_end": 1808,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20278fb1439834c9a98f6c27aeae4c9f6ab93d66f38a89929e4ced6b7eae7802",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.486,
+        0.608,
+        0.793,
+        0.642
+      ],
+      "raw_text": "DIREKTORAT JENDENAN PENDIKAN TINGSI\nhey amn",
+      "normalized_text": "DIREKTORAT JENDENAN PENDIKAN TINGSI hey amn",
+      "offset_start": 1809,
+      "offset_end": 1852,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "624ddadeaca9c080d0dea881247e2b28f0788e7bcb973bd3234f0a351491113c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.485,
+        0.564,
+        0.668,
+        0.684
+      ],
+      "raw_text": "21\n201\nDIREKTORAT JENDERAL\nPENDIDIKAN TINGGI",
+      "normalized_text": "21 201 DIREKTORAT JENDERAL PENDIDIKAN TINGGI",
+      "offset_start": 1853,
+      "offset_end": 1897,
+      "table": null,
+      "asset_refs": [
+        "9ac6e711c85c49268d6e11be7b0aaf2dc1a0c795423647a9b3520de79f9af107"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e717e5f2b79e26867f595236e888b335c72056baa850c0a8e6b8570d2480bb35",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008"
+      ],
+      "bbox": [
+        0.485,
+        0.643,
+        0.846,
+        0.682
+      ],
+      "raw_text": "Tresna Dermawan Kunaefi NIP. 130 702 336",
+      "normalized_text": "Tresna Dermawan Kunaefi NIP. 130 702 336",
+      "offset_start": 1898,
+      "offset_end": 1938,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5f89393760d0277a8e2a1024e0be052b63b3cabaff08d776dc76d0aa04bc0ef",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "Tembusan:"
+      ],
+      "bbox": [
+        0.163,
+        0.673,
+        0.25,
+        0.688
+      ],
+      "raw_text": "Tembusan:",
+      "normalized_text": "Tembusan:",
+      "offset_start": 1939,
+      "offset_end": 1948,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc0e6d89a1a08e2856528ebcb055e3a1dd3e9ebfdddfed60cc9a0e20db2b13ed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "Tembusan:"
+      ],
+      "bbox": [
+        0.162,
+        0.685,
+        0.51,
+        0.727
+      ],
+      "raw_text": "1. Dirjen Pendidikan Tinggi (sebagai laporan);\n2. Kasubdit KPS Dit. Akademik Ditjen Dikti.\ntmbg/hal12/agust08/jm",
+      "normalized_text": "1. Dirjen Pendidikan Tinggi (sebagai laporan); 2. Kasubdit KPS Dit. Akademik Ditjen Dikti. tmbg/hal12/agust08/jm",
+      "offset_start": 1949,
+      "offset_end": 2061,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ad018ae31a2df72d17b67920875e4e6d4940a48742cbb3b48e981dac8d49cfae",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "Tembusan:"
+      ],
+      "bbox": [
+        0.694,
+        0.973,
+        0.949,
+        0.992
+      ],
+      "raw_text": "Scanned by CamScanner",
+      "normalized_text": "Scanned by CamScanner",
+      "offset_start": 2062,
+      "offset_end": 2083,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8dbef936d0cf1d731e594dd8b5a004b1242a38663e841c975da55272f78585a0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "Tembusan:"
+      ],
+      "bbox": [
+        0.109,
+        0.005,
+        0.258,
+        0.112
+      ],
+      "raw_text": "TUTHURI HANDAYANI",
+      "normalized_text": "TUTHURI HANDAYANI",
+      "offset_start": 2084,
+      "offset_end": 2101,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efc6100e695daca4eb6145be90ac57fb18d8806cbde7c202afdbd9e2ca86a424",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "Tembusan:"
+      ],
+      "bbox": [
+        0.301,
+        0.024,
+        0.857,
+        0.096
+      ],
+      "raw_text": "DEPARTEMEN PENDIDIKAN NASIONAL\nDIREKTORAT JENDERAL\nPENDIDIKAN TINGGI",
+      "normalized_text": "DEPARTEMEN PENDIDIKAN NASIONAL DIREKTORAT JENDERAL PENDIDIKAN TINGGI",
+      "offset_start": 2102,
+      "offset_end": 2170,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "569e6475f5819d8fdf9eb983b8fe8cda8489ec4bce1b910b83ac7231413e0560",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "Tembusan:"
+      ],
+      "bbox": [
+        0.382,
+        0.098,
+        0.782,
+        0.127
+      ],
+      "raw_text": "Jln. Raya Jenderal Soedirman Pintu I, Senayan, Jakarta - 10270 Telp. 57946100 (HUNTING)",
+      "normalized_text": "Jln. Raya Jenderal Soedirman Pintu I, Senayan, Jakarta - 10270 Telp. 57946100 (HUNTING)",
+      "offset_start": 2171,
+      "offset_end": 2258,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9bcaa96783065650a1c2d2dd45dc03b591507a27f0277aa1cdc50833b4272a2a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.219,
+        0.165,
+        0.367,
+        0.182
+      ],
+      "raw_text": "C. Memutuskan :",
+      "normalized_text": "C. Memutuskan :",
+      "offset_start": 2259,
+      "offset_end": 2274,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f18d4eaadce21c8a351b3874bbd314b537388c5da5f74b341ce1d14ed0cee5ff",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.247,
+        0.185,
+        0.354,
+        0.202
+      ],
+      "raw_text": "Menetapkan:",
+      "normalized_text": "Menetapkan:",
+      "offset_start": 2275,
+      "offset_end": 2286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "446fea17cf9d70ba11f052706c2aab0d72745eee3afbb60e1303762b07f8976e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.246,
+        0.203,
+        0.883,
+        0.25
+      ],
+      "raw_text": "Pertama : Memberikan ijin penyelenggaraan Program Studi Teknik Mekatronika jenjang program Diploma IV (DIV) pada Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "Pertama : Memberikan ijin penyelenggaraan Program Studi Teknik Mekatronika jenjang program Diploma IV (DIV) pada Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 2287,
+      "offset_end": 2439,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dfbe3dfb50dbfd2d006f43503a18a79e7af9c3d8ec52457dadc33fd718936d33",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.247,
+        0.25,
+        0.886,
+        0.296
+      ],
+      "raw_text": "Kedua : Ijin penyelenggaraan program studi diberikan untuk jangka waktu 2 (dua) tahun terhitung sejak tahun akademik pertama setelah ditetapkannya Keputusan ini;",
+      "normalized_text": "Kedua : Ijin penyelenggaraan program studi diberikan untuk jangka waktu 2 (dua) tahun terhitung sejak tahun akademik pertama setelah ditetapkannya Keputusan ini;",
+      "offset_start": 2440,
+      "offset_end": 2601,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c017765c4378ba06ea63f5a2d70aa6a68cde3402ae2bdf0fa0989dde20db591",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.249,
+        0.298,
+        0.883,
+        0.393
+      ],
+      "raw_text": "Ketiga : Pemrakarsa wajib menyampaikan laporan hasil penyelenggaraan program studi selambat-lambatnya 1 (satu) bulan terhitung sejak akhir semester kepada Direktorat Jenderal Pendidikan Tinggi, dan bagi Perguruan Tinggi Swasta melalui Kopertis dengan menggunakan perangkat media data penyimpanan elektronik (CD) untuk dievaluasi. Kelalaian untuk melaksanakan “Diktum” ini, dapat menyebabkan dicabutnya ijin penyelenggaraan;",
+      "normalized_text": "Ketiga : Pemrakarsa wajib menyampaikan laporan hasil penyelenggaraan program studi selambat-lambatnya 1 (satu) bulan terhitung sejak akhir semester kepada Direktorat Jenderal Pendidikan Tinggi, dan bagi Perguruan Tinggi Swasta melalui Kopertis dengan menggunakan perangkat media data penyimpanan elektronik (CD) untuk dievaluasi. Kelalaian untuk melaksanakan “Diktum” ini, dapat menyebabkan dicabutnya ijin penyelenggaraan;",
+      "offset_start": 2602,
+      "offset_end": 3025,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "027baedc94f8dddc1d469f6fe50056f6cbe8af1bf932ca8ed1342e2c0be0d3a7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.251,
+        0.395,
+        0.882,
+        0.475
+      ],
+      "raw_text": "Keempat : Pemrakarsa wajib menandatangani surat pernyataan yang menyatakan bahwa pemrakarsa bertanggung jawab untuk menyelenggarakan program studi sesuai dengan peraturan yang berlaku dan bertanggung jawab terhadap segala akibat sebagai konsekwensi dinyatakannya program studi tidak layak berdasarkan hasil evaluasi selama 2 (dua) tahun penyelenggaraan;",
+      "normalized_text": "Keempat : Pemrakarsa wajib menandatangani surat pernyataan yang menyatakan bahwa pemrakarsa bertanggung jawab untuk menyelenggarakan program studi sesuai dengan peraturan yang berlaku dan bertanggung jawab terhadap segala akibat sebagai konsekwensi dinyatakannya program studi tidak layak berdasarkan hasil evaluasi selama 2 (dua) tahun penyelenggaraan;",
+      "offset_start": 3026,
+      "offset_end": 3379,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62cf64399ce76bca30e82a541c659529f852ffed8894e03327f36804548e5e31",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.253,
+        0.478,
+        0.873,
+        0.505
+      ],
+      "raw_text": "Kelima : Ijin penyelenggaraan program studi ini tidak dapat dipakai sebagai dasar:\n1. Permohonan akreditasi BAN-PT;",
+      "normalized_text": "Kelima : Ijin penyelenggaraan program studi ini tidak dapat dipakai sebagai dasar: 1. Permohonan akreditasi BAN-PT;",
+      "offset_start": 3380,
+      "offset_end": 3495,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59eff523570d263b3ac63346024c16a52299584bead50293d917505b9bde5dcd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.357,
+        0.504,
+        0.882,
+        0.532
+      ],
+      "raw_text": "2. Untuk meminta fasilitas dan sumberdaya kepada Departemen Pendidikan Nasional;",
+      "normalized_text": "2. Untuk meminta fasilitas dan sumberdaya kepada Departemen Pendidikan Nasional;",
+      "offset_start": 3496,
+      "offset_end": 3576,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62ae78a55564db8aba8f8af9a0d72f6aec56218cc290c109d43eec85499d3636",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.252,
+        0.534,
+        0.882,
+        0.565
+      ],
+      "raw_text": "Keenam : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "Keenam : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 3577,
+      "offset_end": 3685,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "281c2b295109885a4dc3fd01cc84b5f20f5b08045ae627f497e88394f2252790",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.253,
+        0.567,
+        0.737,
+        0.584
+      ],
+      "raw_text": "Ketujuh : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "normalized_text": "Ketujuh : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "offset_start": 3686,
+      "offset_end": 3749,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2483675da775610233752ca1f842d607d4165453635f52fb0ea5446b62310c93",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.253,
+        0.587,
+        0.884,
+        0.616
+      ],
+      "raw_text": "Demikian untuk diketahui dan dilaksanakan, atas perhatian Saudara saya ucapkan terima kasih.",
+      "normalized_text": "Demikian untuk diketahui dan dilaksanakan, atas perhatian Saudara saya ucapkan terima kasih.",
+      "offset_start": 3750,
+      "offset_end": 3842,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62076e50192a50d24d8df98092bc93d5dc06defe9ebc586510585d4ade5f020b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.647,
+        0.626,
+        0.829,
+        0.643
+      ],
+      "raw_text": "DIREKTUR JENDERAL,",
+      "normalized_text": "DIREKTUR JENDERAL,",
+      "offset_start": 3843,
+      "offset_end": 3861,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "259ac2fad1e40259bbde34dc2c9e8f3721a15179a2ecdff7e7d156380277a591",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.589,
+        0.645,
+        0.76,
+        0.692
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3862,
+      "offset_end": 3862,
+      "table": null,
+      "asset_refs": [
+        "3a06abd6646f7f1e99ea6cde07f726826f40396c036072617aeb65203e908218"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d55bc20ba112bb18d26ff738031b607ed43fd4e07da9cfb4b8a8bff1ef753bb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.12,
+        0.705,
+        0.208,
+        0.72
+      ],
+      "raw_text": "Tembusan:",
+      "normalized_text": "Tembusan:",
+      "offset_start": 3863,
+      "offset_end": 3872,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc8a53e20a725aecd0c61009317de9c660648a005d3a54beb407b5769bdf8bf9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.635,
+        0.693,
+        0.771,
+        0.723
+      ],
+      "raw_text": "FASLI JALAL NIP. 131124234",
+      "normalized_text": "FASLI JALAL NIP. 131124234",
+      "offset_start": 3873,
+      "offset_end": 3899,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1842b444ac3864279a96e304225c712354545839897cb713a4957ae1be7063e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.119,
+        0.718,
+        0.485,
+        0.734
+      ],
+      "raw_text": "1. Menteri Pendidikan Nasional (sebagai laporan);",
+      "normalized_text": "1. Menteri Pendidikan Nasional (sebagai laporan);",
+      "offset_start": 3900,
+      "offset_end": 3949,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5809ebd0403a7f179b1a3cd0bfb3c75c7dc0a237ea8d5f5becabb26da14ef23a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.119,
+        0.732,
+        0.525,
+        0.747
+      ],
+      "raw_text": "2. Inspektur Jenderal Departemen Pendidikan Nasional;",
+      "normalized_text": "2. Inspektur Jenderal Departemen Pendidikan Nasional;",
+      "offset_start": 3950,
+      "offset_end": 4003,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fda8330233368180d606127fe74a6b7dddec3874feeb9308a37b1a1e3107471c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.117,
+        0.745,
+        0.624,
+        0.774
+      ],
+      "raw_text": "3. Sekretaris dan para Direktur di lingkungan Ditjen Pendidikan Tinggi; Jm:ljpeny1/agust08/hal.17-18",
+      "normalized_text": "3. Sekretaris dan para Direktur di lingkungan Ditjen Pendidikan Tinggi; Jm:ljpeny1/agust08/hal.17-18",
+      "offset_start": 4004,
+      "offset_end": 4104,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ace5f59a8f64cac7fc03ccffcde35479e17893066efb2dd51bd830f02f06fd36",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.694,
+        0.973,
+        0.948,
+        0.992
+      ],
+      "raw_text": "Scanned by CamScanner",
+      "normalized_text": "Scanned by CamScanner",
+      "offset_start": 4105,
+      "offset_end": 4126,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7c5050b6e08f743ce3a6f6c0b0cb3da56d59a0b2094cc6dbe09d4cdcd87bda4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.088,
+        0.007,
+        0.252,
+        0.105
+      ],
+      "raw_text": "TUTHURI HANDAYANI",
+      "normalized_text": "TUTHURI HANDAYANI",
+      "offset_start": 4127,
+      "offset_end": 4144,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2705ea72b8c14986e2a532b901581bf21d3ad15178a6250b60e2be7762507735",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.295,
+        0.017,
+        0.857,
+        0.09
+      ],
+      "raw_text": "DEPARTEMEN PENDIDIKAN NASIONAL\nDIREKTORAT JENDERAL\nPENDIDIKAN TINGGI",
+      "normalized_text": "DEPARTEMEN PENDIDIKAN NASIONAL DIREKTORAT JENDERAL PENDIDIKAN TINGGI",
+      "offset_start": 4145,
+      "offset_end": 4213,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2bad3c4c2ba7a219e591899abcd7b06feb5017eb0eadf1bbbb93a32ed9c5304a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "aside_text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.109,
+        0.15,
+        0.184,
+        0.194
+      ],
+      "raw_text": "Nomor Lampiran Perihal",
+      "normalized_text": "Nomor Lampiran Perihal",
+      "offset_start": 4214,
+      "offset_end": 4236,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2af09672c4ddc68f876fef18476c8be7cf65089ddbefc0101a0fbb6dc7a98fec",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "C. Memutuskan :"
+      ],
+      "bbox": [
+        0.377,
+        0.091,
+        0.781,
+        0.122
+      ],
+      "raw_text": "Jln. Raya Jenderal Soedirman Pintu I, Senayan, Jakarta - 10270 Telp. 57946100 (HUNTING)",
+      "normalized_text": "Jln. Raya Jenderal Soedirman Pintu I, Senayan, Jakarta - 10270 Telp. 57946100 (HUNTING)",
+      "offset_start": 4237,
+      "offset_end": 4324,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da8f8e70cd3ce29b13c35fe5b467258f19bde5ae06d710571f3e2e81f7ae26a2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "3511/D/T/2008"
+      ],
+      "bbox": [
+        0.241,
+        0.15,
+        0.356,
+        0.168
+      ],
+      "raw_text": "3511/D/T/2008",
+      "normalized_text": "3511/D/T/2008",
+      "offset_start": 4325,
+      "offset_end": 4338,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b0222e4f11043c8506f8e16ff2de1aa6965dc2f52a2d4d3518f2224a6b0f85f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "3511/D/T/2008"
+      ],
+      "bbox": [
+        0.751,
+        0.146,
+        0.881,
+        0.163
+      ],
+      "raw_text": "20 Oktober 2008",
+      "normalized_text": "20 Oktober 2008",
+      "offset_start": 4339,
+      "offset_end": 4354,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "69b40c23435551972aaec70babd7a377acd2af404cba125401060ad213cc7730",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "3511/D/T/2008"
+      ],
+      "bbox": [
+        0.24,
+        0.178,
+        0.719,
+        0.212
+      ],
+      "raw_text": "Ijin Penyelenggaraan Program Studi Teknik Mekatronika (DIV) pada Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Ijin Penyelenggaraan Program Studi Teknik Mekatronika (DIV) pada Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 4355,
+      "offset_end": 4458,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "886db09ac42a3ce5561eba8222137337a856e9a06f17e0627660a415bae195a2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "3511/D/T/2008"
+      ],
+      "bbox": [
+        0.242,
+        0.219,
+        0.65,
+        0.264
+      ],
+      "raw_text": "Yth. Direktur Politeknik Elektronika Negeri Surabaya\nKampus ITS Sukolilo\nSurabaya-60111",
+      "normalized_text": "Yth. Direktur Politeknik Elektronika Negeri Surabaya Kampus ITS Sukolilo Surabaya-60111",
+      "offset_start": 4459,
+      "offset_end": 4546,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3685fe743e7e55692289fc0d241f185b1c22a654e00507a8e29757ffbe7cd0d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "3511/D/T/2008"
+      ],
+      "bbox": [
+        0.243,
+        0.272,
+        0.881,
+        0.37
+      ],
+      "raw_text": "Bahwa berdasarkan Peraturan Menteri Pendidikan Nasional Nomor 15 Tahun 2005, Direktorat Jenderal Pendidikan Tinggi mempunyai tugas menyelenggarakan sebagian tugas Departemen di bidang pendidikan tinggi berdasarkan kebijakan yang ditetapkan oleh Menteri dan peraturan perundang-undangan yang berlaku.\nBahwa pemerintah melakukan evaluasi dan pengawasan atas penyelenggaraan pendidikan tinggi dalam rangka pembinaan dan perkembangan perguruan tinggi di Indonesia.",
+      "normalized_text": "Bahwa berdasarkan Peraturan Menteri Pendidikan Nasional Nomor 15 Tahun 2005, Direktorat Jenderal Pendidikan Tinggi mempunyai tugas menyelenggarakan sebagian tugas Departemen di bidang pendidikan tinggi berdasarkan kebijakan yang ditetapkan oleh Menteri dan peraturan perundang-undangan yang berlaku. Bahwa pemerintah melakukan evaluasi dan pengawasan atas penyelenggaraan pendidikan tinggi dalam rangka pembinaan dan perkembangan perguruan tinggi di Indonesia.",
+      "offset_start": 4547,
+      "offset_end": 5007,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ebabaf654120e34fea716b69eb7a617fc820df755cfd3fe5c9d5952add67f92",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.244,
+        0.378,
+        0.436,
+        0.395
+      ],
+      "raw_text": "A. Landasan Peraturan:",
+      "normalized_text": "A. Landasan Peraturan:",
+      "offset_start": 5008,
+      "offset_end": 5030,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "67c994bf0457afe67151c84dd0b95aeff49829bad5504d4eb51392f35b47d919",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.269,
+        0.398,
+        0.583,
+        0.416
+      ],
+      "raw_text": "1. Undang-undang Nomor 20 Tahun 2003;",
+      "normalized_text": "1. Undang-undang Nomor 20 Tahun 2003;",
+      "offset_start": 5031,
+      "offset_end": 5068,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "632547a04cbe7548704a2208de6f40696a07df88b168bc94855dfb173df3fba0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.268,
+        0.417,
+        0.74,
+        0.434
+      ],
+      "raw_text": "2. Peraturan Pemerintah Republik Indonesia No. 60 Tahun 1999;",
+      "normalized_text": "2. Peraturan Pemerintah Republik Indonesia No. 60 Tahun 1999;",
+      "offset_start": 5069,
+      "offset_end": 5130,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3255953a61b24b86686c457e28aa826a2aa98ae217cd87847260b793ff553de1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.269,
+        0.437,
+        0.587,
+        0.454
+      ],
+      "raw_text": "3. Keputusan Presiden Republik Indonesia:",
+      "normalized_text": "3. Keputusan Presiden Republik Indonesia:",
+      "offset_start": 5131,
+      "offset_end": 5172,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "70c9413c0864b2be9b6289e643261cb1811f624cad51cd2ec50b6770fb2ac4cf",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.295,
+        0.455,
+        0.502,
+        0.473
+      ],
+      "raw_text": "b. Nomor 102 Tahun 2001;",
+      "normalized_text": "b. Nomor 102 Tahun 2001;",
+      "offset_start": 5173,
+      "offset_end": 5197,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ea7af180ca39baa23692361bd995a2ab32bed8ec6c48d668682ceea1c2156506",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.295,
+        0.475,
+        0.518,
+        0.492
+      ],
+      "raw_text": "c. Nomor 187/M Tahun 2004;",
+      "normalized_text": "c. Nomor 187/M Tahun 2004;",
+      "offset_start": 5198,
+      "offset_end": 5224,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee3f37ff2573dd3b97d775f6161302e05804843431d96365fa97c705565d9497",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.296,
+        0.493,
+        0.518,
+        0.51
+      ],
+      "raw_text": "d. Nomor 104/M Tahun 2007.",
+      "normalized_text": "d. Nomor 104/M Tahun 2007.",
+      "offset_start": 5225,
+      "offset_end": 5251,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "780a1cc87c38d55e7b67685dc239d877f75796ab5518627fa9ce24336ac47dd2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.269,
+        0.513,
+        0.586,
+        0.53
+      ],
+      "raw_text": "4. Keputusan Menteri Pendidikan Nasional:",
+      "normalized_text": "4. Keputusan Menteri Pendidikan Nasional:",
+      "offset_start": 5252,
+      "offset_end": 5293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ff2befbf0abfdb0b68fcf35285c20a06383eb764be3987d56af1be28e8d0933",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.298,
+        0.531,
+        0.466,
+        0.549
+      ],
+      "raw_text": "a. Nomor 232/U/2000;",
+      "normalized_text": "a. Nomor 232/U/2000;",
+      "offset_start": 5294,
+      "offset_end": 5314,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "af3e21e3c1774ed37901a103fa60c75ea685162aebec0aa7060b11bb81d32b61",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.298,
+        0.55,
+        0.465,
+        0.568
+      ],
+      "raw_text": "b. Nomor 234/U/2000;",
+      "normalized_text": "b. Nomor 234/U/2000;",
+      "offset_start": 5315,
+      "offset_end": 5335,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d18195f1d9573812facb9d73ad74ff84f35757d9e98fad40290840253b41e538",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.298,
+        0.569,
+        0.466,
+        0.587
+      ],
+      "raw_text": "c. Nomor 045/U/2002;",
+      "normalized_text": "c. Nomor 045/U/2002;",
+      "offset_start": 5336,
+      "offset_end": 5356,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f8cf97b60f56839ea1c3e7ac7ac6ba72a4071c380152af7958e68b1dd5496290",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.269,
+        0.589,
+        0.745,
+        0.608
+      ],
+      "raw_text": "5. - Peraturan Menteri Pendidikan Nasional Nomor 15 Tahun 2005;",
+      "normalized_text": "5. - Peraturan Menteri Pendidikan Nasional Nomor 15 Tahun 2005;",
+      "offset_start": 5357,
+      "offset_end": 5420,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "afd287c8bb0560cb01ce08c3c759dfcf1502dba478fd760a0f22b178ec30f576",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.269,
+        0.608,
+        0.811,
+        0.629
+      ],
+      "raw_text": "6. Keputusan Direktur Jenderal Pendidikan Tinggi No. 108/DIKTI/Kep/2001.",
+      "normalized_text": "6. Keputusan Direktur Jenderal Pendidikan Tinggi No. 108/DIKTI/Kep/2001.",
+      "offset_start": 5421,
+      "offset_end": 5493,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edfc7c9defce4a201dbd3c9f2bb008bd7afdd64f8771a2b4216c61da78e98ad2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.246,
+        0.633,
+        0.396,
+        0.65
+      ],
+      "raw_text": "B. Memperhatikan:",
+      "normalized_text": "B. Memperhatikan:",
+      "offset_start": 5494,
+      "offset_end": 5511,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b796d3c00971b2b6355da9191d260844fb0c8fa253d4a226e28f165b1c700f14",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.267,
+        0.653,
+        0.877,
+        0.683
+      ],
+      "raw_text": "1. Surat pertimbangan dari Ditjen Pendidikan Tinggi No. 2173/D2.2/2008 tanggal 25 Agustus 2008;",
+      "normalized_text": "1. Surat pertimbangan dari Ditjen Pendidikan Tinggi No. 2173/D2.2/2008 tanggal 25 Agustus 2008;",
+      "offset_start": 5512,
+      "offset_end": 5607,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dfc3dba5c3cc105f60f42a9a18d9f30266dd88cec231886330d28c6e77dfbc88",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.267,
+        0.686,
+        0.877,
+        0.716
+      ],
+      "raw_text": "2. Hasil evaluasi akademik dan administratif yang dilakukan oleh Direktorat Jenderal Pendidikan Tinggi.",
+      "normalized_text": "2. Hasil evaluasi akademik dan administratif yang dilakukan oleh Direktorat Jenderal Pendidikan Tinggi.",
+      "offset_start": 5608,
+      "offset_end": 5711,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "257dcca928d4bdf213a50b8bfd8639387191257e60273b19320b9d5b74217ce7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "2173/D2.2/2008",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.694,
+        0.973,
+        0.949,
+        0.992
+      ],
+      "raw_text": "Scanned by CamScanner",
+      "normalized_text": "Scanned by CamScanner",
+      "offset_start": 5712,
+      "offset_end": 5733,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,465 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-112",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sertifikat-akreditasi-internasional-iabee_str-teknik-elektronika_31-maret-2024.zip",
+  "source_sha256": "7765c222aa4245a118c95bf529fa5de84149eed72d6185452079aadf58bc2644",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "6d41101d6f02909fb34a64b0c1349739c20a5296ec0dab0bf38cc43e261d849a",
+      "member": "images/page_0_image_13.jpg",
+      "size": 26812,
+      "sha256": "1efa8230663d5bd4fa6f73176292acacb3e30d39bb8d538e8298904a7101115f"
+    },
+    {
+      "id": "c12dd7ea288e412802bbdf88c2b1c94ba47a1b74c37011ed72e127c32708b216",
+      "member": "images/page_0_image_15.jpg",
+      "size": 6821,
+      "sha256": "e12ee12d88ecbd8b0c694b78ea25ed82e4493e0ab230aa60db216f8ff42590f1"
+    },
+    {
+      "id": "4652f6a3edba0dfd416c2cfbe78e5ae35b7f40854287892a7ba7317cda273d47",
+      "member": "images/page_0_image_17.jpg",
+      "size": 8711,
+      "sha256": "159eb7e91f3340e5a6d1e628c29f9fa0a1a132c4a5b22b4f5036b5a4d349e32c"
+    },
+    {
+      "id": "682e94abc75e9e64f285276ab18c597ea88797b4dd665997d896e4305ee047eb",
+      "member": "images/page_0_image_18.jpg",
+      "size": 11044,
+      "sha256": "05f9067a9a4946a44fe20991ac7eed8b8545ef70b31442c63e056dc7f2098958"
+    },
+    {
+      "id": "44bf9ee43e77b24a130d1c4a230d2e23254cfe4375af797473a22085bda8b2b5",
+      "member": "images/page_0_image_19.jpg",
+      "size": 36544,
+      "sha256": "52e77d7d76d1eb62d0f6163065c9ed66f3db1a647aae26f1757a142ab7ac5b79"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "89dae166b3de1740d126ccf5966c68d17e457240a822a321e49568573be3b62c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.076,
+        0.542,
+        0.198
+      ],
+      "raw_text": "IABEE",
+      "normalized_text": "IABEE",
+      "offset_start": 0,
+      "offset_end": 5,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3aefe14afce095246ac2569fb78644ba81900be05eddc73b577d9844cc999de6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.867,
+        0.042,
+        0.966,
+        0.066
+      ],
+      "raw_text": "NO : 000174.A",
+      "normalized_text": "NO : 000174.A",
+      "offset_start": 6,
+      "offset_end": 19,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ce3b8cd46ecd0161ba9fdb1178ff792a7f3149f24e7480848fea7c4fe87cc84e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.284,
+        0.237,
+        0.722,
+        0.287
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 20,
+      "offset_end": 41,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "48f5ca5baab3db37665b84cf1d6bcd46dc5f357fcb6ef63d1d73e6c1cace40fb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.444,
+        0.291,
+        0.561,
+        0.31
+      ],
+      "raw_text": "Accreditation Certificate",
+      "normalized_text": "Accreditation Certificate",
+      "offset_start": 42,
+      "offset_end": 67,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e56965c7586281714ea3d9b9a4e50a7e8a986b73764163b7e896d0c4f1654199",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.311,
+        0.322,
+        0.692,
+        0.369
+      ],
+      "raw_text": "menyatakan bahwa Program Studi Sarjana Terapan this is to certify that the Bachelor of Applied Engineering Program",
+      "normalized_text": "menyatakan bahwa Program Studi Sarjana Terapan this is to certify that the Bachelor of Applied Engineering Program",
+      "offset_start": 68,
+      "offset_end": 182,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3e6d702b4ea2eb98c4bebbfac43a4d57dcaef781073270461917b0449dd244ac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.391,
+        0.377,
+        0.61,
+        0.411
+      ],
+      "raw_text": "Teknik Elektronika",
+      "normalized_text": "Teknik Elektronika",
+      "offset_start": 183,
+      "offset_end": 201,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6934f09e74c953941d738dbfb129d35b69f02eafc64507718141b96842d36e1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.273,
+        0.415,
+        0.728,
+        0.452
+      ],
+      "raw_text": "Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 202,
+      "offset_end": 240,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1dbca096177b23e280bb788b094abf2426f4eec6da4d0f6fcf54338fdb63eba2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.328,
+        0.453,
+        0.675,
+        0.474
+      ],
+      "raw_text": "Electronic Engineering, Electronic Engineering Polytechnic Institute of Surabaya",
+      "normalized_text": "Electronic Engineering, Electronic Engineering Polytechnic Institute of Surabaya",
+      "offset_start": 241,
+      "offset_end": 321,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7645a0dc528b829560535d57f665cd41b04e813d33fb2344944154c6ce05c9ab",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.417,
+        0.48,
+        0.586,
+        0.524
+      ],
+      "raw_text": "telah mendapat status has obtained the status",
+      "normalized_text": "telah mendapat status has obtained the status",
+      "offset_start": 322,
+      "offset_end": 367,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "554de250b6536efee3478908d003f244c1ffaaffa9f765f7678d4ca24dbd8d4e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.409,
+        0.537,
+        0.592,
+        0.573
+      ],
+      "raw_text": "ACCREDITED",
+      "normalized_text": "ACCREDITED",
+      "offset_start": 368,
+      "offset_end": 378,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dda513084eb8fa23e3974c827668959dfc466ec60ec98a389bdd5b8cdc334513",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.448,
+        0.589,
+        0.554,
+        0.634
+      ],
+      "raw_text": "dalam disiplin in the discipline of",
+      "normalized_text": "dalam disiplin in the discipline of",
+      "offset_start": 379,
+      "offset_end": 414,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32f45fea03aa2d268a49afb4a4393095f8a6112da096abd21fa1f3cebb48d820",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.091,
+        0.637,
+        0.91,
+        0.719
+      ],
+      "raw_text": "Electrical, Electronics Engineering Technology and similarly named Engineering Technology Programs pada tahun 2024 in year 2024",
+      "normalized_text": "Electrical, Electronics Engineering Technology and similarly named Engineering Technology Programs pada tahun 2024 in year 2024",
+      "offset_start": 415,
+      "offset_end": 542,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "314d4b701126cfba3cbf6803180cd05c0e015a20bb690394bb1919c1ba7038e9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.616,
+        0.727,
+        0.846,
+        0.786
+      ],
+      "raw_text": "Jakarta, 31 Maret 2024\nChair of Executive Committee,",
+      "normalized_text": "Jakarta, 31 Maret 2024 Chair of Executive Committee,",
+      "offset_start": 543,
+      "offset_end": 595,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b3a7fedd3cb0dfc7f8bb3e6eb5f1d91d291a2a73878ccbcf7b19f28b4d849b9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.047,
+        0.82,
+        0.132,
+        0.941
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 596,
+      "offset_end": 596,
+      "table": null,
+      "asset_refs": [
+        "6d41101d6f02909fb34a64b0c1349739c20a5296ec0dab0bf38cc43e261d849a"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5390b90f34502b23044e7aff3322de5fe2bcbaf99c9a117e3b7ae2ab379c7738",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.157,
+        0.852,
+        0.21,
+        0.927
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 597,
+      "offset_end": 597,
+      "table": null,
+      "asset_refs": [
+        "c12dd7ea288e412802bbdf88c2b1c94ba47a1b74c37011ed72e127c32708b216"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "622b988a88e7be71264ef389fd88d92bc231ed30aa680c43d532905b5a708670",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.225,
+        0.865,
+        0.283,
+        0.924
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 598,
+      "offset_end": 598,
+      "table": null,
+      "asset_refs": [
+        "4652f6a3edba0dfd416c2cfbe78e5ae35b7f40854287892a7ba7317cda273d47"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c6b5cd41702ad9a6f98d6fc9e5efa254f4cdbc00b7a96da27498022e509ebee1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.315,
+        0.866,
+        0.408,
+        0.919
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 599,
+      "offset_end": 599,
+      "table": null,
+      "asset_refs": [
+        "682e94abc75e9e64f285276ab18c597ea88797b4dd665997d896e4305ee047eb"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "65e0f6e5503052f0224f8fec894adf4432739ea115f852c0e23ca97d05535e50",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.5,
+        0.813,
+        0.875,
+        0.898
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 600,
+      "offset_end": 600,
+      "table": null,
+      "asset_refs": [
+        "44bf9ee43e77b24a130d1c4a230d2e23254cfe4375af797473a22085bda8b2b5"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

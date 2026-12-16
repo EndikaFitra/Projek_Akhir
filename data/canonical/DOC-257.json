@@ -1,0 +1,410 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-257",
+  "source_path": "data/documents_extracted/output_08_surat_keterangan_pernyataan_permohonan/348-viii_surat-pernyataan_kelas-reguler_str-dan-strlj_elin_07-agustus-2024.zip",
+  "source_sha256": "46b6197a00ddd2753b7fca29e5c3db29c008132ec8a619624582b7f06e9449c2",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "38991fa018eb7e1fc3859a09f3763fdafa1a7c7afc03643289c81a6ff6448c21",
+      "member": "images/page_0_image_13.jpg",
+      "size": 60881,
+      "sha256": "7ee20273591f3640aee6fe41434f03e7b298f6d5cccda29d1182755ae5f97042"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "4ecc5ec16838ec63f518d8865851346bd22afc853812528be7ae91fc95ca8858",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.059,
+        0.025,
+        0.206,
+        0.139
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "caae4e989be6a1df267b7b22423e863f9426f6019a6fbcc423cfabbe7d4c66f2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.292,
+        0.019,
+        0.852,
+        0.145
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "34ca291f8a879d7c8da850ebb703f85299b5a0fa434e5099bb151c1d3b3fa6a3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.311,
+        0.206,
+        0.652,
+        0.244
+      ],
+      "raw_text": "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024",
+      "normalized_text": "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024",
+      "offset_start": 253,
+      "offset_end": 308,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d8b62dea9aeca47df738914bc58a142099b12b21e0c6aa3c6431d826038d79c9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.105,
+        0.285,
+        0.391,
+        0.306
+      ],
+      "raw_text": "Yang bertanda tangan dibawah ini :",
+      "normalized_text": "Yang bertanda tangan dibawah ini :",
+      "offset_start": 309,
+      "offset_end": 343,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2ebb9bb7e2e24dcb972883604924a11eb77dc4d3e964c679b8e27f9ff0b4dc6f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.104,
+        0.324,
+        0.521,
+        0.345
+      ],
+      "raw_text": "Nama : Dr-Ing. Arif Irwansyah, S.T., M.Eng.",
+      "normalized_text": "Nama : Dr-Ing. Arif Irwansyah, S.T., M.Eng.",
+      "offset_start": 344,
+      "offset_end": 387,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e82792e38eb14be54a9382723af97340ef8bfd4f514e164fed65a4a055b523b8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.105,
+        0.344,
+        0.411,
+        0.362
+      ],
+      "raw_text": "NIP : 197703182001121002",
+      "normalized_text": "NIP : 197703182001121002",
+      "offset_start": 388,
+      "offset_end": 412,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1266bebf79d59e88451db598f633a2c1fdb4d887f4be40295bfd28a6ca4626d2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.104,
+        0.364,
+        0.541,
+        0.405
+      ],
+      "raw_text": "Jabatan : Ketua Jurusan Teknik Elektro\nPoliteknik Elektronika Negeri Surabaya",
+      "normalized_text": "Jabatan : Ketua Jurusan Teknik Elektro Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 413,
+      "offset_end": 490,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "af78dba65142928dc406d580980a8da3e623cdbf7927bce926710039d8eb83dd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.104,
+        0.422,
+        0.357,
+        0.442
+      ],
+      "raw_text": "Dengan ini menyatakan bahwa :",
+      "normalized_text": "Dengan ini menyatakan bahwa :",
+      "offset_start": 491,
+      "offset_end": 520,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e31368b5bb8cb5282f1084d76a479599d124faaa2aab0ec43fd102c720b97a1d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.104,
+        0.461,
+        0.855,
+        0.542
+      ],
+      "raw_text": "1. Program Studi D4 Teknik Elektro Industri dan D4 LJ Teknik Elektro Industri adalah program studi kelas regular dan tidak menyelenggarakan program yg bertentangan dengan kebijakan Kementerian Pendidikan Kebudayaan, Riset, dan Teknologi (kelas jarak jauh, ijazah palsu, dan menyelengarakan program tanpa ijin, dll)",
+      "normalized_text": "1. Program Studi D4 Teknik Elektro Industri dan D4 LJ Teknik Elektro Industri adalah program studi kelas regular dan tidak menyelenggarakan program yg bertentangan dengan kebijakan Kementerian Pendidikan Kebudayaan, Riset, dan Teknologi (kelas jarak jauh, ijazah palsu, dan menyelengarakan program tanpa ijin, dll)",
+      "offset_start": 521,
+      "offset_end": 835,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63dc272771e319a0aab42d5d7dd41cfec1ea37a460d61cbb5714e6bafc552121",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.101,
+        0.558,
+        0.853,
+        0.598
+      ],
+      "raw_text": "2. Tidak sedang dikenakan sanksi oleh Kementerian Pendidikan Kebudayaan, Riset, dan Teknologi.",
+      "normalized_text": "2. Tidak sedang dikenakan sanksi oleh Kementerian Pendidikan Kebudayaan, Riset, dan Teknologi.",
+      "offset_start": 836,
+      "offset_end": 930,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d507b4063c0bf1deb952d7b61ca07b03f64c17d6690289ba2624e2f00a1e5dc9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.1,
+        0.617,
+        0.853,
+        0.659
+      ],
+      "raw_text": "Demikian surat pernyataan ini dibuat dengan sebenarnya tanpa ada unsur paksaan dari pihak manapun, dan surat pernyataan ini dapat digunakan sebagaiaman mestinya.",
+      "normalized_text": "Demikian surat pernyataan ini dibuat dengan sebenarnya tanpa ada unsur paksaan dari pihak manapun, dan surat pernyataan ini dapat digunakan sebagaiaman mestinya.",
+      "offset_start": 931,
+      "offset_end": 1092,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "367bea1117943d5c5fb23ba7dae1079b4fa8774fe24b02bc8bf1bf13da64c6d2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.445,
+        0.696,
+        0.662,
+        0.716
+      ],
+      "raw_text": "Sarabaya, 07 Agustus 2024",
+      "normalized_text": "Sarabaya, 07 Agustus 2024",
+      "offset_start": 1093,
+      "offset_end": 1118,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3e9c243290162b42fe36e50f1a461f70f2eccbb1fc3f7c2154e5963f7cb6f783",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.442,
+        0.717,
+        0.684,
+        0.736
+      ],
+      "raw_text": "Teknik Elektro,",
+      "normalized_text": "Teknik Elektro,",
+      "offset_start": 1119,
+      "offset_end": 1134,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1fe76418051313117b62d7ef0d78d1b6e130a71d898d30775f037b75cf3beed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.378,
+        0.695,
+        0.57,
+        0.852
+      ],
+      "raw_text": "paya,on\nEWBA\n1\nL",
+      "normalized_text": "paya,on EWBA 1 L",
+      "offset_start": 1135,
+      "offset_end": 1151,
+      "table": null,
+      "asset_refs": [
+        "38991fa018eb7e1fc3859a09f3763fdafa1a7c7afc03643289c81a6ff6448c21"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b7fc913365e3191bdddac57790ec4c19a3feec7d682b9052ec5e63868e1eb1b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.596,
+        0.791,
+        0.611,
+        0.808
+      ],
+      "raw_text": "乙",
+      "normalized_text": "乙",
+      "offset_start": 1152,
+      "offset_end": 1153,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "00fc35bcb0ea1e68649e4fb3921847785dd8a041e4311965fce6497449e61003",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.443,
+        0.813,
+        0.734,
+        0.834
+      ],
+      "raw_text": "Dr-Ing. Arif Irwansyah, S.T., M.Eng.",
+      "normalized_text": "Dr-Ing. Arif Irwansyah, S.T., M.Eng.",
+      "offset_start": 1154,
+      "offset_end": 1190,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "35b64084568f083270c578533759a784da060c7fc83225a24b82f9cacabd74df",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN Nomor : 348/PL14/KM.00.04.02/VIII/2024"
+      ],
+      "bbox": [
+        0.442,
+        0.833,
+        0.662,
+        0.851
+      ],
+      "raw_text": "NIP 197703182001121002",
+      "normalized_text": "NIP 197703182001121002",
+      "offset_start": 1191,
+      "offset_end": 1213,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

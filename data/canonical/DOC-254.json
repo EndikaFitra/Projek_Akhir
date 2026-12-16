@@ -1,0 +1,1321 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-254",
+  "source_path": "data/documents_extracted/output_07_surat_edaran/surat-edaran-tentang-penggunaan-laboratorium.zip",
+  "source_sha256": "d6423b339eea781eff48cc1a26b64495021e3f4108d5a12d9b5b5d4966f66089",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [],
+  "blocks": [
+    {
+      "id": "8b47a000e65f9918ed48f26a5c104a7e92a8784618d56e446e71d224f304707c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.093,
+        0.033,
+        0.241,
+        0.14
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe0be421ac251d0b0ef1a496a0eac1e682b0d43f9171791758a00410ba921350",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.299,
+        0.044,
+        0.883,
+        0.087
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 5,
+      "offset_end": 95,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ceedfd74f5e4f3455bef41c22240ce0fd8f19c942e3fb07743e92fabc2d17566",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.321,
+        0.088,
+        0.86,
+        0.144
+      ],
+      "raw_text": "Jalan Raya ITS, Sukolilo Surabaya 60111  \nTelepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114  \nLaman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "normalized_text": "Jalan Raya ITS, Sukolilo Surabaya 60111 Telepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114 Laman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "offset_start": 96,
+      "offset_end": 249,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "88ee003494d5b8eda0931c79f37953e96b046ffc0869a49c71b8fa7d73511572",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SURAT EDARAN NOMOR : 0019/PL14/RT/2018"
+      ],
+      "bbox": [
+        0.404,
+        0.178,
+        0.653,
+        0.211
+      ],
+      "raw_text": "SURAT EDARAN NOMOR : 0019/PL14/RT/2018",
+      "normalized_text": "SURAT EDARAN NOMOR : 0019/PL14/RT/2018",
+      "offset_start": 250,
+      "offset_end": 288,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec83864342e11196d478eb63be2092b62de953fe5d2d86decbb6f5ff95ed4624",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "TENTANG"
+      ],
+      "bbox": [
+        0.48,
+        0.223,
+        0.577,
+        0.242
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 289,
+      "offset_end": 296,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ad9329c1b5f1a51dbc6e21af63dc45df5eb8e0c2b08719c917b1f0e8dc8c59f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.228,
+        0.255,
+        0.827,
+        0.289
+      ],
+      "raw_text": "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 297,
+      "offset_end": 388,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8696c93fd81ccc2beb4e5f120e319d6360958bcfa0804ee7d85d81a8dd03cd96",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.168,
+        0.3,
+        0.657,
+        0.319
+      ],
+      "raw_text": "Yth. Sivitas Akademika Politeknik Elektonika Negeri Surabaya",
+      "normalized_text": "Yth. Sivitas Akademika Politeknik Elektonika Negeri Surabaya",
+      "offset_start": 389,
+      "offset_end": 449,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d74fc474c0fd9af5351ce4c9fc7dba12a260329e7635b2b0fa5e52ce4c4f4103",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.168,
+        0.331,
+        0.223,
+        0.346
+      ],
+      "raw_text": "Dasar:",
+      "normalized_text": "Dasar:",
+      "offset_start": 450,
+      "offset_end": 456,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9264e73012844cb94208e05d7715850a3836e0bd9fe1916c72c74f6f41d14c3e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.168,
+        0.347,
+        0.887,
+        0.41
+      ],
+      "raw_text": "1. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Republik Indonesia Nomor 90 Tahun 2016 tentang Pelimpahan Sebagian Wewenang dan Tanggung Jawab Pengelolaan Barang Milik Negara di Lingkungan Kementerian Riset, Teknologi, Dan Pendidikan Tinggi;",
+      "normalized_text": "1. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Republik Indonesia Nomor 90 Tahun 2016 tentang Pelimpahan Sebagian Wewenang dan Tanggung Jawab Pengelolaan Barang Milik Negara di Lingkungan Kementerian Riset, Teknologi, Dan Pendidikan Tinggi;",
+      "offset_start": 457,
+      "offset_end": 711,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b5a1752ef2409ef4702cc450cd3acec01a7507972e56d3fc33332e378b93262",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.166,
+        0.409,
+        0.886,
+        0.444
+      ],
+      "raw_text": "2. Peraturan Direktur Politeknik Elektronika Negeri Surabaya Nomor 01 Tahun 2018 Tentang Pengelolaan Sarana dan Prasarana Politeknik Elektronika Negeri Suarabaya.",
+      "normalized_text": "2. Peraturan Direktur Politeknik Elektronika Negeri Surabaya Nomor 01 Tahun 2018 Tentang Pengelolaan Sarana dan Prasarana Politeknik Elektronika Negeri Suarabaya.",
+      "offset_start": 712,
+      "offset_end": 874,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "202978c756a794f025442930e2c248d4d70fc7b87a2b9dc9606d4bbc145a08ef",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.165,
+        0.455,
+        0.886,
+        0.488
+      ],
+      "raw_text": "Sarana dan prasarana laboratorium/bengkel/studio meliputi ruangan, peralatan laboratorium, dan peralatan pendukung lainnya.",
+      "normalized_text": "Sarana dan prasarana laboratorium/bengkel/studio meliputi ruangan, peralatan laboratorium, dan peralatan pendukung lainnya.",
+      "offset_start": 875,
+      "offset_end": 998,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f51a0a448207eb9d6ceddb9c022ed7b0b002a12ff73541dc1735fcbbb7f7f57",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.165,
+        0.487,
+        0.886,
+        0.521
+      ],
+      "raw_text": "Seluruh sivitas akademika di lingkungan Politeknik Elektronika Negeri Surabaya wajib mematuhi penggunaan dengan ketentuan sebagai berikut:",
+      "normalized_text": "Seluruh sivitas akademika di lingkungan Politeknik Elektronika Negeri Surabaya wajib mematuhi penggunaan dengan ketentuan sebagai berikut:",
+      "offset_start": 999,
+      "offset_end": 1137,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f3473e38b87895b04a9bc119a649bdd4bb2d1042e7982b4b52a5803ad5340b6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.165,
+        0.532,
+        0.886,
+        0.564
+      ],
+      "raw_text": "(1) Ruang laboratorium /bengkel/studio hanya digunakan untuk kegiatan tridarma perguruan tinggi.",
+      "normalized_text": "(1) Ruang laboratorium /bengkel/studio hanya digunakan untuk kegiatan tridarma perguruan tinggi.",
+      "offset_start": 1138,
+      "offset_end": 1234,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a3ad5a8cf0b3781f86dfa2ead5ed43b963ca941a6c3f37557c3cb44292eda6d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.165,
+        0.564,
+        0.886,
+        0.595
+      ],
+      "raw_text": "(2) Dosen, tenaga kependidikan, dan mahasiswa tidak diperkenankan menggunakan sarana-prasarana untuk kepentingan pribadi.",
+      "normalized_text": "(2) Dosen, tenaga kependidikan, dan mahasiswa tidak diperkenankan menggunakan sarana-prasarana untuk kepentingan pribadi.",
+      "offset_start": 1235,
+      "offset_end": 1356,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a8709110424a0045f7c25bf61a1d2f2fb01ea19d9dd1571d3cea15d8cbb77e62",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Dasar:"
+      ],
+      "bbox": [
+        0.164,
+        0.594,
+        0.834,
+        0.613
+      ],
+      "raw_text": "(3) Dalam hal penggunaan sarana dan prasarana laboratorium/bengkel/studio tersebut:",
+      "normalized_text": "(3) Dalam hal penggunaan sarana dan prasarana laboratorium/bengkel/studio tersebut:",
+      "offset_start": 1357,
+      "offset_end": 1440,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d57c2d7e1b521aaa23de56e15088888a442db084bcc3c0c7e98c50220c19e333",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.197,
+        0.624,
+        0.395,
+        0.641
+      ],
+      "raw_text": "a. Kepala Laboratorium:",
+      "normalized_text": "a. Kepala Laboratorium:",
+      "offset_start": 1441,
+      "offset_end": 1464,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "21545b737fbba91a1ae1e87e3e28f93dd121417500e7d83738e984061b8c7b23",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.218,
+        0.656,
+        0.884,
+        0.703
+      ],
+      "raw_text": "Bertanggung jawab dan wajib melakukan penjaminan mutu, pengamanan, pemeliharaan, perawatan dan perbaikan sarana-prasarana yang dimiliki oleh laboratorium, yaitu:",
+      "normalized_text": "Bertanggung jawab dan wajib melakukan penjaminan mutu, pengamanan, pemeliharaan, perawatan dan perbaikan sarana-prasarana yang dimiliki oleh laboratorium, yaitu:",
+      "offset_start": 1465,
+      "offset_end": 1626,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ae0fbcb5581832dad2d92f61eb641d4dd9302dfa6822ea0a805388b8db5c5cb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.22,
+        0.703,
+        0.884,
+        0.749
+      ],
+      "raw_text": "1. melaksanakan penjaminan mutu kegiatan tri dharma perguruan tinggi termasuk pelaksanaan praktikum/workshop yang dilaksanakan di laboratorium/bengkel/studio;",
+      "normalized_text": "1. melaksanakan penjaminan mutu kegiatan tri dharma perguruan tinggi termasuk pelaksanaan praktikum/workshop yang dilaksanakan di laboratorium/bengkel/studio;",
+      "offset_start": 1627,
+      "offset_end": 1785,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "372a00b4bee96843857024a01da23dbe847ae29c7eaee89ba96f84588073fab3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.218,
+        0.748,
+        0.876,
+        0.766
+      ],
+      "raw_text": "2. melaksanakan pemeliharaan: menjaga kebersihan dan kerapian sarana-prasarana;",
+      "normalized_text": "2. melaksanakan pemeliharaan: menjaga kebersihan dan kerapian sarana-prasarana;",
+      "offset_start": 1786,
+      "offset_end": 1865,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2e166d7d4256d1ed73eb081ad2b6a1ad18b06e0f8bc6460a599de1ff242eb2d8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.218,
+        0.765,
+        0.883,
+        0.795
+      ],
+      "raw_text": "3. melaksanakan perawatan, perbaikan, dan kalibrasi peralatan laboratorium secara berkala;",
+      "normalized_text": "3. melaksanakan perawatan, perbaikan, dan kalibrasi peralatan laboratorium secara berkala;",
+      "offset_start": 1866,
+      "offset_end": 1956,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb99112c93d2682c0866239b1e6127dcbc0b78a25625769d7e7ea895a9a5f9aa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.217,
+        0.795,
+        0.883,
+        0.841
+      ],
+      "raw_text": "4. melaksanakan pengamanan: pengarsipan dokumen, inventarisasi yang valid, kepatuhan peminjaman sarana-prasarana, serta antisipasi terjadinya kerusakan; dan",
+      "normalized_text": "4. melaksanakan pengamanan: pengarsipan dokumen, inventarisasi yang valid, kepatuhan peminjaman sarana-prasarana, serta antisipasi terjadinya kerusakan; dan",
+      "offset_start": 1957,
+      "offset_end": 2113,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cfae959341cc3f2917d7bf5dd57c33385b92e09f13f59501001accc6b86ab916",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "a. Kepala Laboratorium:"
+      ],
+      "bbox": [
+        0.217,
+        0.841,
+        0.883,
+        0.874
+      ],
+      "raw_text": "5. membuat tata tertib penggunaan laboratorium dengan mengacu pada peraturan dan pedoman mutu yang berlaku di lingkungan PENS.",
+      "normalized_text": "5. membuat tata tertib penggunaan laboratorium dengan mengacu pada peraturan dan pedoman mutu yang berlaku di lingkungan PENS.",
+      "offset_start": 2114,
+      "offset_end": 2240,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "404f8cc484364b69084680a75134c6f33a799405a32351464a2af336eb43110c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.204,
+        0.06,
+        0.325,
+        0.077
+      ],
+      "raw_text": "b. Mahasiswa:",
+      "normalized_text": "b. Mahasiswa:",
+      "offset_start": 2241,
+      "offset_end": 2254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac419f2a9cf7eab100297135b6a9cdd850d5b1caa3a58a8cc91687678858e082",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.227,
+        0.092,
+        0.892,
+        0.124
+      ],
+      "raw_text": "1. Wajib ikut serta menjaga kebersihan, kerapian, dan keamanan laboratorium/bengkel/studio selama praktikum/workshop.",
+      "normalized_text": "1. Wajib ikut serta menjaga kebersihan, kerapian, dan keamanan laboratorium/bengkel/studio selama praktikum/workshop.",
+      "offset_start": 2255,
+      "offset_end": 2372,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c4bd369f5b6de65d0bac87ac72f1987661ee34a4f6c08c8c2341f585ded9c57",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.226,
+        0.124,
+        0.892,
+        0.155
+      ],
+      "raw_text": "2. Menjaga etika berpakaian, berbicara, dan tingkah laku selama di dalam /di luar ruangan laboratorium/bengkel/studio.",
+      "normalized_text": "2. Menjaga etika berpakaian, berbicara, dan tingkah laku selama di dalam /di luar ruangan laboratorium/bengkel/studio.",
+      "offset_start": 2373,
+      "offset_end": 2491,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7890bb1fcff20e8ed8ad91c94774e19e650cc16ce203860500836964260a317a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.226,
+        0.155,
+        0.727,
+        0.172
+      ],
+      "raw_text": "3. Menggunakan peralatan safety selama praktikum/workshop.",
+      "normalized_text": "3. Menggunakan peralatan safety selama praktikum/workshop.",
+      "offset_start": 2492,
+      "offset_end": 2550,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "35608d8292ed97b4be859bdb3c7df4aefa530111556ba72ecdadee44b9f63cbb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.226,
+        0.171,
+        0.721,
+        0.187
+      ],
+      "raw_text": "4. Menggunakan peralatan sesuai dengan petunjuk praktikum.",
+      "normalized_text": "4. Menggunakan peralatan sesuai dengan petunjuk praktikum.",
+      "offset_start": 2551,
+      "offset_end": 2609,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b79464a7ce7907d62d7c5aff0ff01d7706e4ab063fc262016d1e58bdd79e2d59",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.226,
+        0.187,
+        0.892,
+        0.218
+      ],
+      "raw_text": "5. Kerusakan peralatan yang disebabkan kesalahan penggunaan oleh mahasiswa yang bersangkutan menjadi tanggung jawab mahasiswa tersebut.",
+      "normalized_text": "5. Kerusakan peralatan yang disebabkan kesalahan penggunaan oleh mahasiswa yang bersangkutan menjadi tanggung jawab mahasiswa tersebut.",
+      "offset_start": 2610,
+      "offset_end": 2745,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "50a9d4a4ea485969bebdb1b836f2a9786d81da5b0c0e63e5f9d4beae84aa58ff",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.226,
+        0.217,
+        0.892,
+        0.249
+      ],
+      "raw_text": "6. Dilarang membawa/menggandakan kunci alasan apapun.\nlaboratorium/bengkel/studio dengan",
+      "normalized_text": "6. Dilarang membawa/menggandakan kunci alasan apapun. laboratorium/bengkel/studio dengan",
+      "offset_start": 2746,
+      "offset_end": 2834,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1afb074f97cf3a9909cfa68000864a9c9d1c401b45c0a061fea083aa134bdee5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "b. Mahasiswa:"
+      ],
+      "bbox": [
+        0.226,
+        0.248,
+        0.892,
+        0.282
+      ],
+      "raw_text": "7. Dilarang menggunakan sarana-prasarana, untuk kepentingan pribadi/kelompok maupun mengadakan kegiatan selain praktikum/workshop.",
+      "normalized_text": "7. Dilarang menggunakan sarana-prasarana, untuk kepentingan pribadi/kelompok maupun mengadakan kegiatan selain praktikum/workshop.",
+      "offset_start": 2835,
+      "offset_end": 2965,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dca9518afabf722c7b5ee5c23a2b713d1f621cab33a4a40ea9ea0f41c9d05b9f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.204,
+        0.294,
+        0.288,
+        0.31
+      ],
+      "raw_text": "c. Dosen:",
+      "normalized_text": "c. Dosen:",
+      "offset_start": 2966,
+      "offset_end": 2975,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e69fc4baa894f4b7efd4fd99812effb73f5888956b3667327d11125302955091",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.226,
+        0.324,
+        0.891,
+        0.357
+      ],
+      "raw_text": "1. Wajib ikut serta menjaga kebersihan, kerapian, dan keamanan laboratorium/bengkel/studio selama praktikum/workshop.",
+      "normalized_text": "1. Wajib ikut serta menjaga kebersihan, kerapian, dan keamanan laboratorium/bengkel/studio selama praktikum/workshop.",
+      "offset_start": 2976,
+      "offset_end": 3093,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "271e9258d01acdd671765761f2512bfd9c246aac1f5aea64ada6896caa87529d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.224,
+        0.356,
+        0.891,
+        0.388
+      ],
+      "raw_text": "2. Menjaga etika berpakaian, berbicara, dan tingkah laku selama di dalam /di luar ruangan laboratorium/bengkel/studio.",
+      "normalized_text": "2. Menjaga etika berpakaian, berbicara, dan tingkah laku selama di dalam /di luar ruangan laboratorium/bengkel/studio.",
+      "offset_start": 3094,
+      "offset_end": 3212,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d022dc272120e3b0847d55f3daa28cbd6585de65d6109be19d8b4d72281cd44b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.224,
+        0.388,
+        0.891,
+        0.419
+      ],
+      "raw_text": "3. Kerusakan peralatan yang disebabkan kesalahan penggunaan oleh dosen yang bersangkutan menjadi tanggung jawab dosen tersebut.",
+      "normalized_text": "3. Kerusakan peralatan yang disebabkan kesalahan penggunaan oleh dosen yang bersangkutan menjadi tanggung jawab dosen tersebut.",
+      "offset_start": 3213,
+      "offset_end": 3340,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f7e147f1d83b27d5c8b2efdeae0563a76eec24e1ad4077d353b70a82209f76e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.224,
+        0.418,
+        0.891,
+        0.45
+      ],
+      "raw_text": "4. Tidak memindahkan sarana-prasarana laboratorium/bengkel/ studio tanpa seizin Kepala Laboratorium/Kasubbag Umum.",
+      "normalized_text": "4. Tidak memindahkan sarana-prasarana laboratorium/bengkel/ studio tanpa seizin Kepala Laboratorium/Kasubbag Umum.",
+      "offset_start": 3341,
+      "offset_end": 3455,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8759b9806c9301b738b99de6f1933935f1a4437986b3d8c27d1ec6add32952f6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.224,
+        0.449,
+        0.891,
+        0.481
+      ],
+      "raw_text": "5. Peminjaman sarana-prasarana laboratorium/bengkel/ studio menggunakan prosedur operasional baku yang ditetapkan PENS.",
+      "normalized_text": "5. Peminjaman sarana-prasarana laboratorium/bengkel/ studio menggunakan prosedur operasional baku yang ditetapkan PENS.",
+      "offset_start": 3456,
+      "offset_end": 3575,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "868a102fe5d0c3eef9dd3274f2a35fefee07cfa2895b7e8861d5e9c6a2e0e1dc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.224,
+        0.48,
+        0.891,
+        0.512
+      ],
+      "raw_text": "6. Dilarang menggunakan sarana-prasarana kepentingan pribadi/kelompok. laboratorium/bengkel/ studio untuk",
+      "normalized_text": "6. Dilarang menggunakan sarana-prasarana kepentingan pribadi/kelompok. laboratorium/bengkel/ studio untuk",
+      "offset_start": 3576,
+      "offset_end": 3681,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6cc958e45f0305d19f2b7afe6e30a01ac3f6892cd8f0d9a24c877f660f4faa8d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "c. Dosen:"
+      ],
+      "bbox": [
+        0.224,
+        0.511,
+        0.891,
+        0.559
+      ],
+      "raw_text": "7. Penggunaan sarana-prasarana laboratorium/bengkel/ studio untuk kegiatan penelitian dan pengabdian kepada masyarakat harus seizin Kepala Laboratorium dan Kepala Departemen.",
+      "normalized_text": "7. Penggunaan sarana-prasarana laboratorium/bengkel/ studio untuk kegiatan penelitian dan pengabdian kepada masyarakat harus seizin Kepala Laboratorium dan Kepala Departemen.",
+      "offset_start": 3682,
+      "offset_end": 3856,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "13df91d2414a4b70c174fba07feabbe00341d0faf68e119cad4b4b239952c697",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.203,
+        0.572,
+        0.448,
+        0.589
+      ],
+      "raw_text": "d. PLP/Teknisi Laboratorium :",
+      "normalized_text": "d. PLP/Teknisi Laboratorium :",
+      "offset_start": 3857,
+      "offset_end": 3886,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "05b6a963b71606d5c81e042478d1bdb71dbe32f4bf7b59e1c744e6acc1bf02e9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.602,
+        0.89,
+        0.635
+      ],
+      "raw_text": "1. Wajib menjaga kebersihan, kerapian, dan keamanan laboratorium/bengkel/studio selama praktikum/workshop.",
+      "normalized_text": "1. Wajib menjaga kebersihan, kerapian, dan keamanan laboratorium/bengkel/studio selama praktikum/workshop.",
+      "offset_start": 3887,
+      "offset_end": 3993,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5f00a7dad847d43bc7b307b9653b0ccc970a658a3402bc87edcee8f9ba892ad0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.635,
+        0.891,
+        0.666
+      ],
+      "raw_text": "2. Menjaga etika berpakaian, berbicara, dan tingkah laku selama di dalam /di luar ruangan laboratorium/bengkel/studio.",
+      "normalized_text": "2. Menjaga etika berpakaian, berbicara, dan tingkah laku selama di dalam /di luar ruangan laboratorium/bengkel/studio.",
+      "offset_start": 3994,
+      "offset_end": 4112,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59b33952153b3b1c4c0bedf00d106ccc79723d8e2ed7b5eea4ffdab384b4add8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.666,
+        0.89,
+        0.697
+      ],
+      "raw_text": "3. Kerusakan peralatan yang disebabkan kesalahan penggunaan oleh PLP/teknisi laboratorium menjadi tanggung jawab PLP/teknisi laboratorium tersebut.",
+      "normalized_text": "3. Kerusakan peralatan yang disebabkan kesalahan penggunaan oleh PLP/teknisi laboratorium menjadi tanggung jawab PLP/teknisi laboratorium tersebut.",
+      "offset_start": 4113,
+      "offset_end": 4260,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f4d9b61e2032d4abcf51f46b9debb3bbd2ff642fd0888ed5f094b3163243690d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.697,
+        0.89,
+        0.727
+      ],
+      "raw_text": "4. Wajib melakukan perawatan secara berkala terhadap semua peralatan laboratorium/bengkel/studio.",
+      "normalized_text": "4. Wajib melakukan perawatan secara berkala terhadap semua peralatan laboratorium/bengkel/studio.",
+      "offset_start": 4261,
+      "offset_end": 4358,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fcf78d488d5d1dfcf02d76ef3ba422e5a239ffd1c164695449042894a89757c6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.727,
+        0.89,
+        0.759
+      ],
+      "raw_text": "5. Wajib melakukan perbaikan dan kalibrasi peralatan laboratorium secara berkala secara mandiri atau ke UPT Perawatan, Perbaikan, dan Kalibrasi PENS.",
+      "normalized_text": "5. Wajib melakukan perbaikan dan kalibrasi peralatan laboratorium secara berkala secara mandiri atau ke UPT Perawatan, Perbaikan, dan Kalibrasi PENS.",
+      "offset_start": 4359,
+      "offset_end": 4508,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d1799005772fd96362317424fd5f80ae5763d20bf3eef0f1da14177b1d989fe",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.223,
+        0.758,
+        0.889,
+        0.789
+      ],
+      "raw_text": "6. Tidak memindahkan sarana-prasarana laboratorium/bengkel/ studio tanpa seizin Kepala Laboratorium/Kasubbag Umum.",
+      "normalized_text": "6. Tidak memindahkan sarana-prasarana laboratorium/bengkel/ studio tanpa seizin Kepala Laboratorium/Kasubbag Umum.",
+      "offset_start": 4509,
+      "offset_end": 4623,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d733b1124f4e565211c76859f0b40f03a7f90b1d2e0ce4f9934f10ada0c5922",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.789,
+        0.889,
+        0.821
+      ],
+      "raw_text": "7. Peminjaman peralatan laboratorium menggunakan sesuai prosedur operasional baku yang ditetapkan PENS.",
+      "normalized_text": "7. Peminjaman peralatan laboratorium menggunakan sesuai prosedur operasional baku yang ditetapkan PENS.",
+      "offset_start": 4624,
+      "offset_end": 4727,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "af8fa45e92c047640a3a953c9c46cb0e0fecf3a88daf864c401f5c15e929724e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.224,
+        0.82,
+        0.89,
+        0.868
+      ],
+      "raw_text": "8. Dilarang menggunakan sarana-prasarana laboratorium/bengkel/studio untuk kepentingan pribadi/kelompok maupun mengadakan kegiatan selain praktikum/workshop.",
+      "normalized_text": "8. Dilarang menggunakan sarana-prasarana laboratorium/bengkel/studio untuk kepentingan pribadi/kelompok maupun mengadakan kegiatan selain praktikum/workshop.",
+      "offset_start": 4728,
+      "offset_end": 4885,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "248516acdd08abcf05894377801e62b318d25b282ef9a361144daf74a9584532",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.222,
+        0.045,
+        0.889,
+        0.096
+      ],
+      "raw_text": "9. Penggunaan ruangan, peralatan laboratorium, dan peralatan pendukung lainnya untuk kegiatan penelitian dan pengabdian kepada masyarakat harus seizin Kepala Laboratorium dan Kepala Departemen.",
+      "normalized_text": "9. Penggunaan ruangan, peralatan laboratorium, dan peralatan pendukung lainnya untuk kegiatan penelitian dan pengabdian kepada masyarakat harus seizin Kepala Laboratorium dan Kepala Departemen.",
+      "offset_start": 4886,
+      "offset_end": 5079,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c18be39dc9058c4eea5391825b6b043872ddfcbf2f40a59d01091bf6794af2c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.222,
+        0.107,
+        0.889,
+        0.143
+      ],
+      "raw_text": "Pelanggaran terhadap surat edaran ini akan dikenakan sanksi sesuai dengan prosedur yang ditetapkan.",
+      "normalized_text": "Pelanggaran terhadap surat edaran ini akan dikenakan sanksi sesuai dengan prosedur yang ditetapkan.",
+      "offset_start": 5080,
+      "offset_end": 5179,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6581e3e3dc15c480c742362cb19e4a7a8a68d5d86f69639cb957a1da833bbb5b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.223,
+        0.154,
+        0.887,
+        0.174
+      ],
+      "raw_text": "Demikian, agar surat edaran ini agar dilaksanakan dengan penuh rasa tanggung jawab.",
+      "normalized_text": "Demikian, agar surat edaran ini agar dilaksanakan dengan penuh rasa tanggung jawab.",
+      "offset_start": 5180,
+      "offset_end": 5263,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b389cca8bd624f27305ff3dbf63d577d9cb65c5a69de83e7725e4ba27504c413",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.665,
+        0.184,
+        0.796,
+        0.202
+      ],
+      "raw_text": "02 Januari 2019",
+      "normalized_text": "02 Januari 2019",
+      "offset_start": 5264,
+      "offset_end": 5279,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a63fcc118082fe52d4da3e9362fd957c65b2016d6db561a467f7ab81f21c8c3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.665,
+        0.201,
+        0.743,
+        0.218
+      ],
+      "raw_text": "Direktur,",
+      "normalized_text": "Direktur,",
+      "offset_start": 5280,
+      "offset_end": 5289,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c79c6521cbe6035ad18758a3d4e5ec249d199bfc2cfa441d719fa6cff878442e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.665,
+        0.246,
+        0.711,
+        0.265
+      ],
+      "raw_text": "TTD",
+      "normalized_text": "TTD",
+      "offset_start": 5290,
+      "offset_end": 5293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4130e757f6e8050e69de539e35d46ab06b16211f62b5412076b9181a797a770b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.664,
+        0.292,
+        0.772,
+        0.31
+      ],
+      "raw_text": "Zainal Arief",
+      "normalized_text": "Zainal Arief",
+      "offset_start": 5294,
+      "offset_end": 5306,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c38d2eee5a0dacc16590187c7f1f5dfc7e36d05381e758d62121e857fe727012",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENGGUNAAN LABORATORIUM/BENGKEL/STUDIO DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "d. PLP/Teknisi Laboratorium :"
+      ],
+      "bbox": [
+        0.664,
+        0.309,
+        0.884,
+        0.327
+      ],
+      "raw_text": "NIP. 196701281990031002",
+      "normalized_text": "NIP. 196701281990031002",
+      "offset_start": 5307,
+      "offset_end": 5330,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,5921 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-289",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/kalender-akademik-tahun-2018-2019.zip",
+  "source_sha256": "58a91bb9fce626305759136e7775cbd7dad1fe9bc917063576d1d69c02b3834c",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "057503d2847c816f021e67ab575a6f23442f6bdb6685aa1d23c5b313ad9d979e",
+      "member": "images/page_1_image_8.jpg",
+      "size": 52533,
+      "sha256": "783693bf86f94ebb78ee47dcfaf9d280a1ddacebe6b8dcef64370672ba843599"
+    },
+    {
+      "id": "f6cd7ed6b4882c3fc8991215212c51714eff29765d3d782eb1895959bdb32409",
+      "member": "images/page_1_table_7.jpg",
+      "size": 1123694,
+      "sha256": "c2b72fddbad4a1e961260ae4112162b4aaa65d5cf7d7003272b68425c9012fc8"
+    },
+    {
+      "id": "77dbea5d4739521ac91f435de22e1920d6b0516eef0bc69e0f1ec54a088d09a3",
+      "member": "images/page_2_image_7.jpg",
+      "size": 50334,
+      "sha256": "b149b1da42446cf5a2cbb325a2451c11e10b669bde810a35bb248ad6e05cae02"
+    },
+    {
+      "id": "ae23eec7f5c3157acd0626daf8b67065daf85c8aef9451fa363cfeea61029565",
+      "member": "images/page_2_table_6.jpg",
+      "size": 976355,
+      "sha256": "8b93c4291ec5fa6010c546a9b6b44383042683697af9d8f70477ad88e57bbe87"
+    },
+    {
+      "id": "940b868dddc5c80f1d850601c30ff15a82f0ea1b8698e9b41e8b0f79ddf49fde",
+      "member": "images/page_3_table_6.jpg",
+      "size": 980786,
+      "sha256": "eeaa17c30b648e7f02272c05bc5ca849d0807fdce00227511894ef78b56e9e9d"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "3e3d4b409888977d27d33420a26ef31514ea8692ccceb6d4c310d58e64b71ff7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.097,
+        0.035,
+        0.241,
+        0.129
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d10dd3deeed7933c7fff92797de9da87f297be137551aee5056d19168a0535c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.297,
+        0.042,
+        0.868,
+        0.126
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo Surabaya 60111\nTelepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114\nLaman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo Surabaya 60111 Telepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114 Laman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 249,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edbae613658c0e3a74b7753243f4d1f09a7c0a90909f2c25624ed1c0314bf2af",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.165,
+        0.141,
+        0.832,
+        0.211
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 250,
+      "offset_end": 430,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ba8b107a7da9773a8f8bb79568944a6dcfc6a14d28d1e6a0f746d005955e3be0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.223,
+        0.222,
+        0.772,
+        0.237
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 431,
+      "offset_end": 478,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f501ed89885a353af40ab85b4c6c2289022acbbf6d3275974674ce7e9892c9aa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.099,
+        0.251,
+        0.21,
+        0.266
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 479,
+      "offset_end": 488,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64e4d8938aea0a621911dce64cd5ae1e4a731e5e9b10235544ae541e22569b22",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.239,
+        0.25,
+        0.896,
+        0.304
+      ],
+      "raw_text": "a. Bahwa terdapat kekurangan data dalam kalender akademik tahun akademik 2018/2019, maka diperlukan revisi sebagai pedoman dan penuntun kegiatan akademik di Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "a. Bahwa terdapat kekurangan data dalam kalender akademik tahun akademik 2018/2019, maka diperlukan revisi sebagai pedoman dan penuntun kegiatan akademik di Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 489,
+      "offset_end": 685,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc337f27e326a538cfcbe536479619139b7645c8156ff19bcfca4609af447bcf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.259,
+        0.304,
+        0.895,
+        0.346
+      ],
+      "raw_text": "b. Bahwa sesuai huruf a tersebut diatas perlu diterbitkan Keputusan Direktur PENS tentang Revisi Kalender Akademik Tahun Akademik 2018/2019 di lingkungan Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "b. Bahwa sesuai huruf a tersebut diatas perlu diterbitkan Keputusan Direktur PENS tentang Revisi Kalender Akademik Tahun Akademik 2018/2019 di lingkungan Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 686,
+      "offset_end": 879,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "95a1d2cff7e52578f87a306b09b3343d6443c1d4d1f1435b39870380b430233f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.098,
+        0.359,
+        0.198,
+        0.374
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 880,
+      "offset_end": 889,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f91a1591bd36bb1dbb8b635fd203f36da694aa7e7bd7908660da9ecad480568",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.255,
+        0.357,
+        0.895,
+        0.385
+      ],
+      "raw_text": "1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "normalized_text": "1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "offset_start": 890,
+      "offset_end": 962,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "afc64df5e2c45b88df157ae9bbd2b6014936eea2a104065d2c08875bd90d5240",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.259,
+        0.384,
+        0.888,
+        0.399
+      ],
+      "raw_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 963,
+      "offset_end": 1026,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d826fec12eba9c0609664283548ddd18e98e8d8fddb6f50f846cab5ed1c123f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.261,
+        0.398,
+        0.895,
+        0.439
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "offset_start": 1027,
+      "offset_end": 1146,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0290371e280e44fb677c23552b0340804d066ec92ab7bed55c713c3a9864281",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.261,
+        0.438,
+        0.895,
+        0.48
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 05 Tahun 2014 tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "4. Peraturan Menteri Pendidikan Dan Kebudayaan Nomor 05 Tahun 2014 tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1147,
+      "offset_end": 1287,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bff685937040a91cf58dd4e3b6d241694bbbce41958a60d0547ad07e6f4bac5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.26,
+        0.479,
+        0.894,
+        0.507
+      ],
+      "raw_text": "5. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standart Nasional Pendidikan Tinggi;",
+      "normalized_text": "5. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standart Nasional Pendidikan Tinggi;",
+      "offset_start": 1288,
+      "offset_end": 1413,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "649ea0a92f1b14eac5e2bc64560e3085d4fb9a7e66eeafea2f3505951acfdf30",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.26,
+        0.506,
+        0.895,
+        0.547
+      ],
+      "raw_text": "6. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "6. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1414,
+      "offset_end": 1565,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6a06077f2594ef35ba8116951ef1a4bb450fb85ac2ff9ba9106f6b6ef8385ac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.26,
+        0.546,
+        0.895,
+        0.59
+      ],
+      "raw_text": "7. Keputusan Direktur Politeknik Elektronika Negeri Surabaya Nomor 3856.01 Tahun 2018 tentang Peraturan Akademik Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "7. Keputusan Direktur Politeknik Elektronika Negeri Surabaya Nomor 3856.01 Tahun 2018 tentang Peraturan Akademik Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1566,
+      "offset_end": 1718,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7e8b5d0d4f76f9402a5d0a21f5fa223383c5b36c860d7d9f8f2670f88994e03",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.419,
+        0.6,
+        0.572,
+        0.615
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 1719,
+      "offset_end": 1731,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2eca2834e1e016f3156e22d43042eb8e5d1f9373aa7e385a7af271b7e51c2575",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.098,
+        0.629,
+        0.212,
+        0.644
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1732,
+      "offset_end": 1742,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f3c1eccca86ab4baa3310c1b9ef3300de68717911821520daf2d824c68e34a19",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.237,
+        0.627,
+        0.894,
+        0.683
+      ],
+      "raw_text": ": KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": ": KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 1743,
+      "offset_end": 1899,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "68c199371a989a631f56913b4a6141f2b6b31429ba560f4067ff0e418806c17d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KESATU"
+      ],
+      "bbox": [
+        0.098,
+        0.696,
+        0.18,
+        0.711
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 1900,
+      "offset_end": 1906,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5a6789190061693adec21fb94a847f98f938580e43e4e5f75e672c4b076e55e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KESATU"
+      ],
+      "bbox": [
+        0.236,
+        0.694,
+        0.895,
+        0.752
+      ],
+      "raw_text": ": Menetapkan Revisi Kalender Akademik Tahun Akademik 2018/2019 di lingkungan Politeknik Elektronika Negeri Surabaya sebagai pedoman dan penuntun dalam kegiatan akademik sebagaimana tercantum dalam lampiran keputusan ini.",
+      "normalized_text": ": Menetapkan Revisi Kalender Akademik Tahun Akademik 2018/2019 di lingkungan Politeknik Elektronika Negeri Surabaya sebagai pedoman dan penuntun dalam kegiatan akademik sebagaimana tercantum dalam lampiran keputusan ini.",
+      "offset_start": 1907,
+      "offset_end": 2127,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5860c68a91c7103c67a6274bdd9867c0a19a2da936890509d6ac55a213161c54",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.097,
+        0.764,
+        0.171,
+        0.778
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2128,
+      "offset_end": 2133,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "46afa3aade9f187889368e5a80682e44acd60aead8594869c9ae460b902ec170",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.235,
+        0.763,
+        0.894,
+        0.806
+      ],
+      "raw_text": ": Keputusan ini berlaku mulai tanggal ditetapkan, dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "normalized_text": ": Keputusan ini berlaku mulai tanggal ditetapkan, dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "offset_start": 2134,
+      "offset_end": 2291,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "03c67a7e2defc34a9e823b01652720e4bae3ff0e60b81f11af470fc7dfb9ac5b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.378,
+        0.817,
+        0.595,
+        0.832
+      ],
+      "raw_text": "Ditetapkan di Surabaya",
+      "normalized_text": "Ditetapkan di Surabaya",
+      "offset_start": 2292,
+      "offset_end": 2314,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ad077a335c580b02a19a4861e3bbdc91ffb9c305d4061f1c4daccd555cda001",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.375,
+        0.83,
+        0.676,
+        0.844
+      ],
+      "raw_text": "Pada tanggal 03 September 2018",
+      "normalized_text": "Pada tanggal 03 September 2018",
+      "offset_start": 2315,
+      "offset_end": 2345,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e75d8e8e2f3cc98dd12ecb9f98d622718f3973f8a175745dff934806f83ea18",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.365,
+        0.842,
+        0.894,
+        0.858
+      ],
+      "raw_text": "RISE TEKNOJA 88\nLEKTRONIK KUTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "RISE TEKNOJA 88 LEKTRONIK KUTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 2346,
+      "offset_end": 2416,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c1bf47d124dd7074fb101baeea86c2eb7b1d31d320e14e03055a7e2dc99e151",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.374,
+        0.91,
+        0.627,
+        0.926
+      ],
+      "raw_text": "Dr. PAINAL ARIEF, ST., MT.",
+      "normalized_text": "Dr. PAINAL ARIEF, ST., MT.",
+      "offset_start": 2417,
+      "offset_end": 2443,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "11a3228281204038e95286482449b6a26c03d8dd6a845d1ec9275a16e854212a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.376,
+        0.924,
+        0.627,
+        0.941
+      ],
+      "raw_text": "NIP. 196701281990031002",
+      "normalized_text": "NIP. 196701281990031002",
+      "offset_start": 2444,
+      "offset_end": 2467,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "70a74f176d85cf042f851f311ca1a61da4e39228b1e846a2b0f3836a18813df1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.489,
+        0.047,
+        0.591,
+        0.058
+      ],
+      "raw_text": "LAMPIRAN 1",
+      "normalized_text": "LAMPIRAN 1",
+      "offset_start": 2468,
+      "offset_end": 2478,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "26e6dde3b9531e1d9a3c4cecbd14d276f002d6734ea4ed9b5c65d8b6dba8b5a0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.489,
+        0.058,
+        0.718,
+        0.07
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": "KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 2479,
+      "offset_end": 2502,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8784591ed3edc7211eb42d8c9224494c3a90957a27e485d8e032c82989bbce12",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.488,
+        0.069,
+        0.754,
+        0.082
+      ],
+      "raw_text": "NOMOR : 4534/PL14/KP/2018",
+      "normalized_text": "NOMOR : 4534/PL14/KP/2018",
+      "offset_start": 2503,
+      "offset_end": 2528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf65cc4a2c7ffcb28c4d972d17cc0bfa6474ae66d96aaf473fab461418cbb5ec",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.488,
+        0.08,
+        0.756,
+        0.092
+      ],
+      "raw_text": "TANGGAL : 03 SEPTEMBER 2018",
+      "normalized_text": "TANGGAL : 03 SEPTEMBER 2018",
+      "offset_start": 2529,
+      "offset_end": 2556,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "928363449b508e07fdffdc25d1d36caf4c29e54c591f7e4dced67468bc0863ed",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.488,
+        0.09,
+        0.824,
+        0.103
+      ],
+      "raw_text": "TENTANG : REVISI KALENDER AKADEMIK",
+      "normalized_text": "TENTANG : REVISI KALENDER AKADEMIK",
+      "offset_start": 2557,
+      "offset_end": 2591,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0a54c0dba149c92d4e5b58035c549351de4595292adf38d5a1affd0be6455fc5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.586,
+        0.102,
+        0.868,
+        0.115
+      ],
+      "raw_text": "TAHUN AKADEMIK 2018/2019 PENS",
+      "normalized_text": "TAHUN AKADEMIK 2018/2019 PENS",
+      "offset_start": 2592,
+      "offset_end": 2621,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9bbdc3e2a54f3575c050d363055494a14707d66d9548201e26da86fa99125d17",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.061,
+        0.169,
+        0.954,
+        0.888
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL BULAN/TANGGAL</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>KEGIATAN</td></tr><tr><td colspan=\"10\">SEMESTER GASAL 2018/2019</td></tr><tr><td></td><td colspan=\"9\">AGUSTUS 2018</td></tr><tr><td>1</td><td>27 s.d. 31 Agustus 2018</td><td></td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 1</td></tr><tr><td>2</td><td>27 s.d. 31 Agustus 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 1</td></tr><tr><td>3</td><td>01 s.d. 31 Agustus 2018</td><td>D3</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt )</td></tr><tr><td>4</td><td>2 s.d. 17 Agustus 2018</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa 1 bulan ( 23 juli s/d 17 Agustus Prodi Elka, TI dan MMB)</td></tr><tr><td>5</td><td>20 Agustus 2018</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Rabid 1 yudisium</td></tr><tr><td>6</td><td>21 Agustus 2018</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S3</td><td>PJJ</td><td>Senat Yudisium</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">SEPTEMBER 2018</td></tr><tr><td>1</td><td>01 s.d. 28 September 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 2 s.d. 5</td></tr><tr><td>2</td><td>01 s.d. 28 September 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 2 s.d. 5</td></tr><tr><td>3</td><td>01 s.d. 28 September 2018</td><td>D3</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt )</td></tr><tr><td>4</td><td>29 September 2018</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Wisuda PENS ke 11 dan ITS 118</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">OKTOBER 2018</td></tr><tr><td>1</td><td>01 s.d. 31 Oktober 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 6 s.d. 9</td></tr><tr><td>2</td><td>15 s.d. 19 Oktober 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Tengah Semester dilaksanakan oleh prodi masing2</td></tr><tr><td>3</td><td>01 s.d. 28 Oktober 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 6 s/d 9 GMF</td></tr><tr><td>4</td><td>29 s.d. 31 Oktober 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Ujian Tengah Semester dilaksanakan oleh prodi masing2</td></tr><tr><td>5</td><td>01 s.d. 19 Oktober 2018</td><td>D3</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa D3 - 3 bulan (23 juli s/d 19 okt)</td></tr><tr><td>6</td><td>22 s.d. 31 Oktober 2018</td><td>D3</td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum Semester Pendek KP 3 bln minggu 1 s/d 4</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">NOVEMBER 2018</td></tr><tr><td>1</td><td>01 s.d. 30 November 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 10 s/d 14</td></tr><tr><td>2</td><td>01 s.d. 30 November 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 10 s/d 14 dan GMF</td></tr><tr><td>3</td><td>01 s.d. 30 November 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan praktikum Semester Pendek KP 3 bln minggu 5 s.d. 12</td></tr><tr><td>4</td><td>2 s.d. 30 November 2018</td><td>D3</td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Praktikum Semester Pendek KP 3 bln minggu ke 5 s/12</td></tr><tr><td>5</td><td>12 s.d. 16 November 2018</td><td>D3</td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah minggu ke 7 dan UTS untuk semester pendek KP 3 bln</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">DESEMBER 2018</td></tr><tr><td>1</td><td>01 s.d. 28 Desember 2018</td><td></td><td></td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>kuliah praktikum minggu ke 15 &amp; 16</td></tr><tr><td>2</td><td>01 s.d. 28 Desember 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah teori dan praktikum minggu 15 s/d 18 GMF</td></tr><tr><td>3</td><td>10 s.d. 14 Desember 2018</td><td></td><td></td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Minggu Pengganti Teori</td></tr><tr><td>4</td><td>17 s.d. 21 Desember 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>5</td><td>26 s.d. 28 Desember 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Perbaikan dan Nilai Masuk di MIS</td></tr><tr><td>6</td><td>03 s.d. 28 Desember 2018</td><td>D3</td><td>D4</td><td></td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah praktikum Semester pendek KP 3 bln minggu 13 &amp; 16</td></tr></table>",
+      "normalized_text": "NO JADWAL BULAN/TANGGAL D3 D4 PLN GMF LJ S2 PJJ KEGIATAN SEMESTER GASAL 2018/2019  AGUSTUS 2018 1 27 s.d. 31 Agustus 2018  D4 PLN  LJ S2 PJJ Kuliah Teori dan Praktikum minggu ke 1 2 27 s.d. 31 Agustus 2018    GMF    Kuliah Teori dan Praktikum minggu ke 1 3 01 s.d. 31 Agustus 2018 D3       Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt ) 4 2 s.d. 17 Agustus 2018  D4      Kerja Praktek Mahasiswa 1 bulan ( 23 juli s/d 17 Agustus Prodi Elka, TI dan MMB) 5 20 Agustus 2018 D3 D4 PLN GMF LJ S2 PJJ Rabid 1 yudisium 6 21 Agustus 2018 D3 D4 PLN GMF LJ S3 PJJ Senat Yudisium    SEPTEMBER 2018 1 01 s.d. 28 September 2018 D3 D4 PLN  LJ S2 PJJ Kuliah Teori dan Praktikum minggu ke 2 s.d. 5 2 01 s.d. 28 September 2018    GMF    Kuliah Teori dan Praktikum minggu ke 2 s.d. 5 3 01 s.d. 28 September 2018 D3       Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt ) 4 29 September 2018 D3 D4 PLN GMF LJ S2 PJJ Wisuda PENS ke 11 dan ITS 118    OKTOBER 2018 1 01 s.d. 31 Oktober 2018 D3 D4 PLN  LJ S2 PJJ Kuliah Teori dan Praktikum minggu ke 6 s.d. 9 2 15 s.d. 19 Oktober 2018 D3 D4 PLN  LJ S2 PJJ Ujian Tengah Semester dilaksanakan oleh prodi masing2 3 01 s.d. 28 Oktober 2018    GMF    Kuliah Teori dan Praktikum minggu ke 6 s/d 9 GMF 4 29 s.d. 31 Oktober 2018    GMF    Ujian Tengah Semester dilaksanakan oleh prodi masing2 5 01 s.d. 19 Oktober 2018 D3       Kerja Praktek Mahasiswa D3 - 3 bulan (23 juli s/d 19 okt) 6 22 s.d. 31 Oktober 2018 D3 D4      Kuliah Teori dan Praktikum Semester Pendek KP 3 bln minggu 1 s/d 4    NOVEMBER 2018 1 01 s.d. 30 November 2018 D3 D4 PLN  LJ S2 PJJ Kuliah Teori dan Praktikum minggu ke 10 s/d 14 2 01 s.d. 30 November 2018    GMF    Kuliah Teori dan Praktikum minggu ke 10 s/d 14 dan GMF 3 01 s.d. 30 November 2018 D3 D4 PLN  LJ S2 PJJ Kuliah Teori dan praktikum Semester Pendek KP 3 bln minggu 5 s.d. 12 4 2 s.d. 30 November 2018 D3 D4      Kuliah Praktikum Semester Pendek KP 3 bln minggu ke 5 s/12 5 12 s.d. 16 November 2018 D3 D4      Kuliah minggu ke 7 dan UTS untuk semester pendek KP 3 bln    DESEMBER 2018 1 01 s.d. 28 Desember 2018   PLN  LJ S2 PJJ kuliah praktikum minggu ke 15 & 16 2 01 s.d. 28 Desember 2018    GMF    Kuliah teori dan praktikum minggu 15 s/d 18 GMF 3 10 s.d. 14 Desember 2018   PLN  LJ S2 PJJ Minggu Pengganti Teori 4 17 s.d. 21 Desember 2018 D3 D4 PLN  LJ S2 PJJ Ujian Akhir Semester (UAS) 5 26 s.d. 28 Desember 2018 D3 D4 PLN  LJ S2 PJJ Ujian Perbaikan dan Nilai Masuk di MIS 6 03 s.d. 28 Desember 2018 D3 D4   LJ S2 PJJ Kuliah praktikum Semester pendek KP 3 bln minggu 13 & 16",
+      "offset_start": 2622,
+      "offset_end": 5177,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL BULAN/TANGGAL",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2018/2019",
+              "rowspan": 1,
+              "colspan": 10,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2018",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27 s.d. 31 Agustus 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27 s.d. 31 Agustus 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 31 Agustus 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt )",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2 s.d. 17 Agustus 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek Mahasiswa 1 bulan ( 23 juli s/d 17 Agustus Prodi Elka, TI dan MMB)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "20 Agustus 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21 Agustus 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SEPTEMBER 2018",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 28 September 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 2 s.d. 5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 28 September 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 2 s.d. 5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 28 September 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt )",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "29 September 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wisuda PENS ke 11 dan ITS 118",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "OKTOBER 2018",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 31 Oktober 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 6 s.d. 9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15 s.d. 19 Oktober 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tengah Semester dilaksanakan oleh prodi masing2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 28 Oktober 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 6 s/d 9 GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "29 s.d. 31 Oktober 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tengah Semester dilaksanakan oleh prodi masing2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 19 Oktober 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek Mahasiswa D3 - 3 bulan (23 juli s/d 19 okt)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "22 s.d. 31 Oktober 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum Semester Pendek KP 3 bln minggu 1 s/d 4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NOVEMBER 2018",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 30 November 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 10 s/d 14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 30 November 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum minggu ke 10 s/d 14 dan GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 30 November 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan praktikum Semester Pendek KP 3 bln minggu 5 s.d. 12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2 s.d. 30 November 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Praktikum Semester Pendek KP 3 bln minggu ke 5 s/12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "12 s.d. 16 November 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah minggu ke 7 dan UTS untuk semester pendek KP 3 bln",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DESEMBER 2018",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 28 Desember 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "kuliah praktikum minggu ke 15 & 16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 28 Desember 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah teori dan praktikum minggu 15 s/d 18 GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10 s.d. 14 Desember 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Minggu Pengganti Teori",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "17 s.d. 21 Desember 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "26 s.d. 28 Desember 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Perbaikan dan Nilai Masuk di MIS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03 s.d. 28 Desember 2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah praktikum Semester pendek KP 3 bln minggu 13 & 16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL BULAN/TANGGAL</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>KEGIATAN</td></tr><tr><td colspan=\"10\">SEMESTER GASAL 2018/2019</td></tr><tr><td></td><td colspan=\"9\">AGUSTUS 2018</td></tr><tr><td>1</td><td>27 s.d. 31 Agustus 2018</td><td></td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 1</td></tr><tr><td>2</td><td>27 s.d. 31 Agustus 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 1</td></tr><tr><td>3</td><td>01 s.d. 31 Agustus 2018</td><td>D3</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt )</td></tr><tr><td>4</td><td>2 s.d. 17 Agustus 2018</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa 1 bulan ( 23 juli s/d 17 Agustus Prodi Elka, TI dan MMB)</td></tr><tr><td>5</td><td>20 Agustus 2018</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Rabid 1 yudisium</td></tr><tr><td>6</td><td>21 Agustus 2018</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S3</td><td>PJJ</td><td>Senat Yudisium</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">SEPTEMBER 2018</td></tr><tr><td>1</td><td>01 s.d. 28 September 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 2 s.d. 5</td></tr><tr><td>2</td><td>01 s.d. 28 September 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 2 s.d. 5</td></tr><tr><td>3</td><td>01 s.d. 28 September 2018</td><td>D3</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa D3 - 3 bulan ( 23 juli s/d 19 okt )</td></tr><tr><td>4</td><td>29 September 2018</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Wisuda PENS ke 11 dan ITS 118</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">OKTOBER 2018</td></tr><tr><td>1</td><td>01 s.d. 31 Oktober 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 6 s.d. 9</td></tr><tr><td>2</td><td>15 s.d. 19 Oktober 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Tengah Semester dilaksanakan oleh prodi masing2</td></tr><tr><td>3</td><td>01 s.d. 28 Oktober 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 6 s/d 9 GMF</td></tr><tr><td>4</td><td>29 s.d. 31 Oktober 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Ujian Tengah Semester dilaksanakan oleh prodi masing2</td></tr><tr><td>5</td><td>01 s.d. 19 Oktober 2018</td><td>D3</td><td></td><td></td><td></td><td></td><td></td><td></td><td>Kerja Praktek Mahasiswa D3 - 3 bulan (23 juli s/d 19 okt)</td></tr><tr><td>6</td><td>22 s.d. 31 Oktober 2018</td><td>D3</td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum Semester Pendek KP 3 bln minggu 1 s/d 4</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">NOVEMBER 2018</td></tr><tr><td>1</td><td>01 s.d. 30 November 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan Praktikum minggu ke 10 s/d 14</td></tr><tr><td>2</td><td>01 s.d. 30 November 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum minggu ke 10 s/d 14 dan GMF</td></tr><tr><td>3</td><td>01 s.d. 30 November 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah Teori dan praktikum Semester Pendek KP 3 bln minggu 5 s.d. 12</td></tr><tr><td>4</td><td>2 s.d. 30 November 2018</td><td>D3</td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Praktikum Semester Pendek KP 3 bln minggu ke 5 s/12</td></tr><tr><td>5</td><td>12 s.d. 16 November 2018</td><td>D3</td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah minggu ke 7 dan UTS untuk semester pendek KP 3 bln</td></tr><tr><td></td><td colspan=\"9\"></td></tr><tr><td></td><td colspan=\"9\">DESEMBER 2018</td></tr><tr><td>1</td><td>01 s.d. 28 Desember 2018</td><td></td><td></td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>kuliah praktikum minggu ke 15 &amp; 16</td></tr><tr><td>2</td><td>01 s.d. 28 Desember 2018</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah teori dan praktikum minggu 15 s/d 18 GMF</td></tr><tr><td>3</td><td>10 s.d. 14 Desember 2018</td><td></td><td></td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Minggu Pengganti Teori</td></tr><tr><td>4</td><td>17 s.d. 21 Desember 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>5</td><td>26 s.d. 28 Desember 2018</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Perbaikan dan Nilai Masuk di MIS</td></tr><tr><td>6</td><td>03 s.d. 28 Desember 2018</td><td>D3</td><td>D4</td><td></td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah praktikum Semester pendek KP 3 bln minggu 13 &amp; 16</td></tr></table>"
+      },
+      "asset_refs": [
+        "f6cd7ed6b4882c3fc8991215212c51714eff29765d3d782eb1895959bdb32409"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c2879f298a235e9ef3e6d11a30f977541e8d45c0744481023cffd9b1cd98eea",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 1"
+      ],
+      "bbox": [
+        0.478,
+        0.86,
+        0.667,
+        0.968
+      ],
+      "raw_text": "OLITEKNIKKTRONKANEERISURABAYA\n1\n福\nO\npens",
+      "normalized_text": "OLITEKNIKKTRONKANEERISURABAYA 1 福 O pens",
+      "offset_start": 5178,
+      "offset_end": 5218,
+      "table": null,
+      "asset_refs": [
+        "057503d2847c816f021e67ab575a6f23442f6bdb6685aa1d23c5b313ad9d979e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "383900216da612b2353dfa677bf7ccc030a3878753deae242519d7124c09a1ff",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.489,
+        0.046,
+        0.592,
+        0.056
+      ],
+      "raw_text": "LAMPIRAN 2",
+      "normalized_text": "LAMPIRAN 2",
+      "offset_start": 5219,
+      "offset_end": 5229,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3112d4a2abaad8dacf34dc2b99df38d57926637e60bb56a4dcb749e7219f57a4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.489,
+        0.056,
+        0.718,
+        0.069
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": "KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 5230,
+      "offset_end": 5253,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f5990d52741c76ffcd001a270c717197e979bf908bc7cdab01e4ff4a1189e94d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.489,
+        0.068,
+        0.754,
+        0.081
+      ],
+      "raw_text": "NOMOR : 4534/PL14/KP/2018",
+      "normalized_text": "NOMOR : 4534/PL14/KP/2018",
+      "offset_start": 5254,
+      "offset_end": 5279,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a59635a0d770656b95a5f682477f7d4f3e360c7b4ef2192dde429603dfcc1064",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.489,
+        0.079,
+        0.756,
+        0.091
+      ],
+      "raw_text": "TANGGAL : 03 SEPTEMBER 2018",
+      "normalized_text": "TANGGAL : 03 SEPTEMBER 2018",
+      "offset_start": 5280,
+      "offset_end": 5307,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32b98869d58734ce39e6b3ee43667b8a639fe89dcc246e4aef09cb45e46fca79",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.489,
+        0.089,
+        0.825,
+        0.102
+      ],
+      "raw_text": "TENTANG : REVISI KALENDER AKADEMIK",
+      "normalized_text": "TENTANG : REVISI KALENDER AKADEMIK",
+      "offset_start": 5308,
+      "offset_end": 5342,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c5912c2266376e29b9ad023f3026c21d3d09cd5300384002c34d11b33a64d1a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.587,
+        0.102,
+        0.868,
+        0.114
+      ],
+      "raw_text": "TAHUN AKADEMIK 2018/2019 PENS",
+      "normalized_text": "TAHUN AKADEMIK 2018/2019 PENS",
+      "offset_start": 5343,
+      "offset_end": 5372,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b2f307c4a4d97dd919eb28b0b86618e69707ea944d6c701bd64809454db4235",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.059,
+        0.135,
+        0.951,
+        0.792
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL BULAN/TANGGAL</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>KEGIATAN</td></tr><tr><td></td><td colspan=\"9\">JANUARI 2019</td></tr><tr><td>1</td><td>2 s.d. 4 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Perbaikan dan Nilai Masuk di MIS</td></tr><tr><td>2</td><td>2 s.d. 4 Januari 2019</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori &amp; Praktikum minggu ke 18</td></tr><tr><td>3</td><td>7 s.d. 10 Januari 2019</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Ujian Akhir Semester (UAS) GMF</td></tr><tr><td>4</td><td>7 s.d. 08 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td></td><td>PJJ</td><td>Seminar Kerja Praktek</td></tr><tr><td>5</td><td>9 s.d. 10 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Proyek Akhir dan Susulan Proyek Akhir</td></tr><tr><td>6</td><td>15 s.d. 17 Januari 2019</td><td></td><td></td><td></td><td></td><td></td><td>S2</td><td></td><td>Seminar Proposal , Progres Tesis 1 &amp; 2, Tesis Akhir S2</td></tr><tr><td>7</td><td>14 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Rabid 1 kenaikan kelas</td></tr><tr><td>8</td><td>14 s.d. 17 Januari 2019</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Ujian Amto GMF</td></tr><tr><td>9</td><td>18 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Senat Kenaikan Kelas</td></tr><tr><td>10</td><td>14 Januari 2019 s.d. 12 April 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td></td><td></td><td>Kerja Praktek Mahasiswa D4</td></tr><tr><td>11</td><td>22 s.d. 25 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td></td><td></td><td>Seminar Proposal Proyek Akhir D3 &amp; Proyek Akhir tahap 1 D4</td></tr><tr><td>12</td><td>21 Januari 13 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Pembayaran UKT, Ikoma dan Her Regestrasi On Line</td></tr><tr><td>13</td><td>28 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td></td><td>Rabid 1 Yudisium</td></tr><tr><td>14</td><td>31 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td></td><td>Senat Yudisium</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"10\">SEMESTER GENAP 2018/2019</td></tr><tr><td></td><td>FEBRUARI 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>09 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Pembagian hasil belajar semester gasal 2018/2019</td></tr><tr><td>2</td><td>18 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Awal kuliah semester genap 2018/2019</td></tr><tr><td>3</td><td>18 s.d. 28 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah semester genap 2018/2019 minggu ke 1 dan 2</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>MARET 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>02 Maret 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Prakiraan Wisuda PENS ke 12</td></tr><tr><td>2</td><td>04 s.d. 29 Maret 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah teori &amp; praktek semester genap 2018/2019 minggu ke 3 s.d. 6</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>APRIL 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>01 s.d. 31 April 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>kuliah teori &amp; Praktikum minggu ke 7 s.d. 11</td></tr><tr><td>2</td><td>08 s.d. 12 April 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Tengah Semester (UTS) dilaksanakan oleh prodi masing - masing</td></tr><tr><td>3</td><td>15 s.d. 14 Juni 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum semester pendek minggu ke 1 dan 2</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>MEI 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>02 s.d. 31 Mei 2019</td><td>D3</td><td></td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>kuliah teori dan praktikum minggu ke 11 s.d. 15 dan GMF</td></tr><tr><td>2</td><td>02 s.d. 31 Mei 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Teori semester pendek D4 minggu ke 7 s.d. 14</td></tr><tr><td>3</td><td>15 s.d. 14 Juni 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Praktikum semester pendek D4 minggu ke 7 s.d. 15</td></tr><tr><td>4</td><td>06 s.d. 10 Juni 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah minggu ke 7 dan UTS untuk semester pendek D4 dilaksanakan oleh prodi masing - masing</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "normalized_text": "NO JADWAL BULAN/TANGGAL D3 D4 PLN GMF LJ S2 PJJ KEGIATAN  JANUARI 2019 1 2 s.d. 4 Januari 2019 D3 D4 PLN  LJ S2 PJJ Ujian Perbaikan dan Nilai Masuk di MIS 2 2 s.d. 4 Januari 2019    GMF    Kuliah Teori & Praktikum minggu ke 18 3 7 s.d. 10 Januari 2019    GMF    Ujian Akhir Semester (UAS) GMF 4 7 s.d. 08 Januari 2019 D3 D4 PLN  LJ  PJJ Seminar Kerja Praktek 5 9 s.d. 10 Januari 2019 D3 D4 PLN  LJ S2 PJJ Ujian Proyek Akhir dan Susulan Proyek Akhir 6 15 s.d. 17 Januari 2019      S2  Seminar Proposal , Progres Tesis 1 & 2, Tesis Akhir S2 7 14 Januari 2019 D3 D4 PLN  LJ S2 PJJ Rabid 1 kenaikan kelas 8 14 s.d. 17 Januari 2019    GMF    Ujian Amto GMF 9 18 Januari 2019 D3 D4 PLN  LJ S2 PJJ Senat Kenaikan Kelas 10 14 Januari 2019 s.d. 12 April 2019 D3 D4 PLN  LJ   Kerja Praktek Mahasiswa D4 11 22 s.d. 25 Januari 2019 D3 D4 PLN  LJ   Seminar Proposal Proyek Akhir D3 & Proyek Akhir tahap 1 D4 12 21 Januari 13 Februari 2019 D3 D4 PLN  LJ S2 PJJ Pembayaran UKT, Ikoma dan Her Regestrasi On Line 13 28 Januari 2019 D3 D4 PLN  LJ S2  Rabid 1 Yudisium 14 31 Januari 2019 D3 D4 PLN  LJ S2  Senat Yudisium           SEMESTER GENAP 2018/2019  FEBRUARI 2019         1 09 Februari 2019 D3 D4 PLN  LJ S2 PJJ Pembagian hasil belajar semester gasal 2018/2019 2 18 Februari 2019 D3 D4 PLN GMF LJ S2 PJJ Awal kuliah semester genap 2018/2019 3 18 s.d. 28 Februari 2019 D3 D4 PLN GMF LJ S2 PJJ Kuliah semester genap 2018/2019 minggu ke 1 dan 2            MARET 2019         1 02 Maret 2019 D3 D4 PLN GMF LJ S2 PJJ Prakiraan Wisuda PENS ke 12 2 04 s.d. 29 Maret 2019 D3 D4 PLN GMF LJ S2 PJJ Kuliah teori & praktek semester genap 2018/2019 minggu ke 3 s.d. 6            APRIL 2019         1 01 s.d. 31 April 2019 D3 D4 PLN GMF LJ S2 PJJ kuliah teori & Praktikum minggu ke 7 s.d. 11 2 08 s.d. 12 April 2019 D3 D4 PLN GMF LJ S2 PJJ Ujian Tengah Semester (UTS) dilaksanakan oleh prodi masing - masing 3 15 s.d. 14 Juni 2019  D4      Kuliah Teori dan Praktikum semester pendek minggu ke 1 dan 2            MEI 2019         1 02 s.d. 31 Mei 2019 D3  PLN GMF LJ S2 PJJ kuliah teori dan praktikum minggu ke 11 s.d. 15 dan GMF 2 02 s.d. 31 Mei 2019  D4      Kuliah Teori semester pendek D4 minggu ke 7 s.d. 14 3 15 s.d. 14 Juni 2019  D4      Kuliah Praktikum semester pendek D4 minggu ke 7 s.d. 15 4 06 s.d. 10 Juni 2019  D4      Kuliah minggu ke 7 dan UTS untuk semester pendek D4 dilaksanakan oleh prodi masing - masing          ",
+      "offset_start": 5373,
+      "offset_end": 7780,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL BULAN/TANGGAL",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JANUARI 2019",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2 s.d. 4 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Perbaikan dan Nilai Masuk di MIS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2 s.d. 4 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori & Praktikum minggu ke 18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "7 s.d. 10 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Akhir Semester (UAS) GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "7 s.d. 08 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "9 s.d. 10 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Proyek Akhir dan Susulan Proyek Akhir",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15 s.d. 17 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Proposal , Progres Tesis 1 & 2, Tesis Akhir S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "14 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 kenaikan kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "14 s.d. 17 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Amto GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "14 Januari 2019 s.d. 12 April 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek Mahasiswa D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "22 s.d. 25 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Proposal Proyek Akhir D3 & Proyek Akhir tahap 1 D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21 Januari 13 Februari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT, Ikoma dan Her Regestrasi On Line",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "28 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "31 Januari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GENAP 2018/2019",
+              "rowspan": 1,
+              "colspan": 10,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FEBRUARI 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09 Februari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembagian hasil belajar semester gasal 2018/2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18 Februari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal kuliah semester genap 2018/2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18 s.d. 28 Februari 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah semester genap 2018/2019 minggu ke 1 dan 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MARET 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "02 Maret 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakiraan Wisuda PENS ke 12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04 s.d. 29 Maret 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah teori & praktek semester genap 2018/2019 minggu ke 3 s.d. 6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "APRIL 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01 s.d. 31 April 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "kuliah teori & Praktikum minggu ke 7 s.d. 11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "08 s.d. 12 April 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tengah Semester (UTS) dilaksanakan oleh prodi masing - masing",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15 s.d. 14 Juni 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori dan Praktikum semester pendek minggu ke 1 dan 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MEI 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "02 s.d. 31 Mei 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "kuliah teori dan praktikum minggu ke 11 s.d. 15 dan GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "02 s.d. 31 Mei 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Teori semester pendek D4 minggu ke 7 s.d. 14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15 s.d. 14 Juni 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah Praktikum semester pendek D4 minggu ke 7 s.d. 15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06 s.d. 10 Juni 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kuliah minggu ke 7 dan UTS untuk semester pendek D4 dilaksanakan oleh prodi masing - masing",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL BULAN/TANGGAL</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>KEGIATAN</td></tr><tr><td></td><td colspan=\"9\">JANUARI 2019</td></tr><tr><td>1</td><td>2 s.d. 4 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Perbaikan dan Nilai Masuk di MIS</td></tr><tr><td>2</td><td>2 s.d. 4 Januari 2019</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Kuliah Teori &amp; Praktikum minggu ke 18</td></tr><tr><td>3</td><td>7 s.d. 10 Januari 2019</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Ujian Akhir Semester (UAS) GMF</td></tr><tr><td>4</td><td>7 s.d. 08 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td></td><td>PJJ</td><td>Seminar Kerja Praktek</td></tr><tr><td>5</td><td>9 s.d. 10 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Proyek Akhir dan Susulan Proyek Akhir</td></tr><tr><td>6</td><td>15 s.d. 17 Januari 2019</td><td></td><td></td><td></td><td></td><td></td><td>S2</td><td></td><td>Seminar Proposal , Progres Tesis 1 &amp; 2, Tesis Akhir S2</td></tr><tr><td>7</td><td>14 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Rabid 1 kenaikan kelas</td></tr><tr><td>8</td><td>14 s.d. 17 Januari 2019</td><td></td><td></td><td></td><td>GMF</td><td></td><td></td><td></td><td>Ujian Amto GMF</td></tr><tr><td>9</td><td>18 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Senat Kenaikan Kelas</td></tr><tr><td>10</td><td>14 Januari 2019 s.d. 12 April 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td></td><td></td><td>Kerja Praktek Mahasiswa D4</td></tr><tr><td>11</td><td>22 s.d. 25 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td></td><td></td><td>Seminar Proposal Proyek Akhir D3 &amp; Proyek Akhir tahap 1 D4</td></tr><tr><td>12</td><td>21 Januari 13 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Pembayaran UKT, Ikoma dan Her Regestrasi On Line</td></tr><tr><td>13</td><td>28 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td></td><td>Rabid 1 Yudisium</td></tr><tr><td>14</td><td>31 Januari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td></td><td>Senat Yudisium</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"10\">SEMESTER GENAP 2018/2019</td></tr><tr><td></td><td>FEBRUARI 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>09 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td></td><td>LJ</td><td>S2</td><td>PJJ</td><td>Pembagian hasil belajar semester gasal 2018/2019</td></tr><tr><td>2</td><td>18 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Awal kuliah semester genap 2018/2019</td></tr><tr><td>3</td><td>18 s.d. 28 Februari 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah semester genap 2018/2019 minggu ke 1 dan 2</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>MARET 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>02 Maret 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Prakiraan Wisuda PENS ke 12</td></tr><tr><td>2</td><td>04 s.d. 29 Maret 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Kuliah teori &amp; praktek semester genap 2018/2019 minggu ke 3 s.d. 6</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>APRIL 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>01 s.d. 31 April 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>kuliah teori &amp; Praktikum minggu ke 7 s.d. 11</td></tr><tr><td>2</td><td>08 s.d. 12 April 2019</td><td>D3</td><td>D4</td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>Ujian Tengah Semester (UTS) dilaksanakan oleh prodi masing - masing</td></tr><tr><td>3</td><td>15 s.d. 14 Juni 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Teori dan Praktikum semester pendek minggu ke 1 dan 2</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>MEI 2019</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>02 s.d. 31 Mei 2019</td><td>D3</td><td></td><td>PLN</td><td>GMF</td><td>LJ</td><td>S2</td><td>PJJ</td><td>kuliah teori dan praktikum minggu ke 11 s.d. 15 dan GMF</td></tr><tr><td>2</td><td>02 s.d. 31 Mei 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Teori semester pendek D4 minggu ke 7 s.d. 14</td></tr><tr><td>3</td><td>15 s.d. 14 Juni 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah Praktikum semester pendek D4 minggu ke 7 s.d. 15</td></tr><tr><td>4</td><td>06 s.d. 10 Juni 2019</td><td></td><td>D4</td><td></td><td></td><td></td><td></td><td></td><td>Kuliah minggu ke 7 dan UTS untuk semester pendek D4 dilaksanakan oleh prodi masing - masing</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>"
+      },
+      "asset_refs": [
+        "ae23eec7f5c3157acd0626daf8b67065daf85c8aef9451fa363cfeea61029565"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ea59462180ed7d34e686952013fc31de1113f1da145b75a3f80c4ccf6d22f884",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.679,
+        0.799,
+        0.872,
+        0.92
+      ],
+      "raw_text": "OLTEKNKEEKTRONIKA NEGERI SURABAY\n小\npens",
+      "normalized_text": "OLTEKNKEEKTRONIKA NEGERI SURABAY 小 pens",
+      "offset_start": 7781,
+      "offset_end": 7820,
+      "table": null,
+      "asset_refs": [
+        "77dbea5d4739521ac91f435de22e1920d6b0516eef0bc69e0f1ec54a088d09a3"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fa3215fe3d7619c0fb5e5b981408a4146bbac138229fa358750cfa8411a6334b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 2"
+      ],
+      "bbox": [
+        0.925,
+        0.792,
+        0.94,
+        0.81
+      ],
+      "raw_text": "b",
+      "normalized_text": "b",
+      "offset_start": 7821,
+      "offset_end": 7822,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "276bea771c88e36a09b09f424415b789421175147c4168cd7bfc9cbbaadd7d42",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.489,
+        0.047,
+        0.592,
+        0.058
+      ],
+      "raw_text": "LAMPIRAN 3",
+      "normalized_text": "LAMPIRAN 3",
+      "offset_start": 7823,
+      "offset_end": 7833,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c00382c99cf6467a47fb7266168c1380e55ba3b42c6c5a2857319d5127de3f81",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.489,
+        0.058,
+        0.719,
+        0.07
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": "KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 7834,
+      "offset_end": 7857,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28ac1d69182ae0cb04d23619e0bf27b78cd1875dfa148b24fb773ea237ae1958",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.488,
+        0.07,
+        0.754,
+        0.082
+      ],
+      "raw_text": "NOMOR : 4534/PL14/KP/2018",
+      "normalized_text": "NOMOR : 4534/PL14/KP/2018",
+      "offset_start": 7858,
+      "offset_end": 7883,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d4f4ed16f579d8963f5134f8a2f248263cda2a59c3629f0b357dfb4fd57c9f5",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.488,
+        0.08,
+        0.756,
+        0.092
+      ],
+      "raw_text": "TANGGAL : 03 SEPTEMBER 2018",
+      "normalized_text": "TANGGAL : 03 SEPTEMBER 2018",
+      "offset_start": 7884,
+      "offset_end": 7911,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf8be54eb9c6904651df2991e51692069d1bb6b131868fbe8b63783aa4b99fec",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.488,
+        0.092,
+        0.824,
+        0.104
+      ],
+      "raw_text": "TENTANG : REVISI KALENDER AKADEMIK",
+      "normalized_text": "TENTANG : REVISI KALENDER AKADEMIK",
+      "offset_start": 7912,
+      "offset_end": 7946,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc9e0822e7d55b2d602c479ec6c6b58100f72cbdc71a4498e037c272c2ffe68d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.587,
+        0.103,
+        0.868,
+        0.116
+      ],
+      "raw_text": "TAHUN AKADEMIK 2018/2019 PENS",
+      "normalized_text": "TAHUN AKADEMIK 2018/2019 PENS",
+      "offset_start": 7947,
+      "offset_end": 7976,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc91564efb5647a94c418e3912a7327099a0820e24b3b3238195c4db0296700c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.056,
+        0.137,
+        0.948,
+        0.774
+      ],
+      "raw_text": "| NO | JADWAL BULAN/TANGGAL | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | KEGIATAN |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  | JUNI 2019 |  |  |  |  |  |  |  |  |\n| 1 | 10 s.d. 28 Juni 2018 | D3 |  | PLN |  | LJ | S2 | PJJ | kuliah Praktikum minggu ke 16 s.d. 18 |\n| 2 | 11 s.d. 14 Juni 2018 | D3 |  | PLN |  | LJ | S2 | PJJ | Minggu Pengganti Teori |\n| 3 | 10 s.d. 28 Juni 2018 |  |  |  | GMF |  |  |  | kuliah Teori dan Praktikum GMF minggu ke 16 s.d. 18 |\n| 4 | 11 s.d. 28 Juni 2018 |  | D4 |  |  |  |  |  | Kuliah Praktikum semester pendek D4 minggu ke 15 dan 16 |\n| 5 | 12 s.d. 28 Juni 2018 |  | D4 |  |  |  |  |  | Kuliah Teori semester pendek minggu ke 15 |\n| 6 | 17 s.d. 21 Juni 2018 | D3 | D4 | PLN |  | LJ | S2 | PJJ | Ujian Akhir Semester (UAS) |\n| 7 | 24 s.d. 28 Juni 2018 | D3 | D4 | PLN |  | LJ | S2 | PJJ | Ujian Perbaikan dan Nilai Masuk di MIS |\n|  |  |  |  |  |  |  |  |  |  |\n|  | JULI 2019 |  |  |  |  |  |  |  |  |\n| 1 | 01 s.d. 05 Juli 2019 |  |  |  | GMF |  |  |  | Ujian Akhir Semester ( UAS ) GMF |\n| 2 | 08 s.d. 10 Juli 2019 |  |  |  | GMF |  |  |  | Ujian Amto GMF |\n| 3 | 15 s.d. 31 Juli 2019 | D3 |  |  |  |  |  |  | Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt ) , 1 bulan (15 juli s.d 16 Agustus Prodi Elka,TI dan MMB) |\n| 4 | 08 s.d. 31 Juli 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Pembayaran UKT, Ikoma dan Her Regestrasi On Line |\n| 5 | 01 s.d. 02 Juli 2019 |  | D4 | PLN | GMF | LJ | S2 | PJJ | Seminar Kerja Praktek |\n| 6 | 03 s.d. 05 Juli 2019 |  |  |  |  |  | S2 |  | Seminar Proposal , Progres Tesis 1 &amp; 2, Tesis Akhir |\n| 7 | 10 Juli 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Rabid 1 kenaikan kelas |\n| 8 | 16 s.d. 19 Juli 2019 | D3 |  | PLN | GMF | LJ |  |  | Ujian Proyek Akhir dan Susulan Proyek Akhir |\n| 9 | 23 s.d. 26 Juli 2019 | D4 |  | PLN | GMF | LJ |  |  | Seminar Proposal Proyek Akhir |\n| 10 | 12 Juli 2019 | D3 | D4 | PLN | GMF | LJ | S2 |  | Senat Kenaikan Kelas |\n|  |  |  |  |  |  |  |  |  |  |\n|  | AGUSTUS 2019 |  |  |  |  |  |  |  |  |\n| 1 | 01 s.d. 09 Agustus 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Pembayaran UKT, Ikoma dan Her Regestrasi On Line |\n| 2 | 02 Agustus 2019 | D3 | D4 | PLN |  | LJ | S2 | PJJ | Pembagian hasil belajar semester gasal 2018/2019 |\n| 3 | 07 Agustus 2019 | D3 | D4 | PLN |  | LJ | S2 | PJJ | Rabid 1 Yudisium |\n| 4 | 09 Agustus 2019 | D3 | D4 | PLN |  | LJ | S2 | PJJ | Senat Yudisium |\n| 5 | 19 s.d. 30 Agustus 2019 |  |  |  | GMF |  |  |  | kuliah teori dan praktikum minggu ke 1 dan 2 dan GMF |\n| 6 | 26 s.d. 30 Agustus 2019 | D3 | D4 | PLN |  | LJ | S2 | PJJ | Awal kuliah semester gasal 2019/2020 |\n| 7 | 01 s.d. 30 Agustus 2019 | D3 |  |  |  |  |  |  | Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt ) , 1 bulan (15 juli s.d 16 Agustus Prodi Elka,TI dan MMB) |\n|  |  |  |  |  |  |  |  |  |  |\n|  | SEPTEMBER 2019 |  |  |  |  |  |  |  |  |\n| 1 | 14 September 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Prakiraan Wisuda PENS ke 13 |\n| 2 | 02 s.d. 30 September 2019 |  |  |  | GMF |  |  |  | kuliah teori dan praktikum minggu ke 3 s.d. 5 dan GMF |\n| 3 | 02 s.d. 30 September 2019 | D3 | D4 | PLN | GMF | LJ | S2 |  | kuliah teori minggu ke 2 s.d. 5 |\n| 4 | 02 s.d. 30 September 2019 | D3 |  |  |  |  |  |  | Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt) |",
+      "normalized_text": "| NO | JADWAL BULAN/TANGGAL | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | KEGIATAN | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | | JUNI 2019 | | | | | | | | | | 1 | 10 s.d. 28 Juni 2018 | D3 | | PLN | | LJ | S2 | PJJ | kuliah Praktikum minggu ke 16 s.d. 18 | | 2 | 11 s.d. 14 Juni 2018 | D3 | | PLN | | LJ | S2 | PJJ | Minggu Pengganti Teori | | 3 | 10 s.d. 28 Juni 2018 | | | | GMF | | | | kuliah Teori dan Praktikum GMF minggu ke 16 s.d. 18 | | 4 | 11 s.d. 28 Juni 2018 | | D4 | | | | | | Kuliah Praktikum semester pendek D4 minggu ke 15 dan 16 | | 5 | 12 s.d. 28 Juni 2018 | | D4 | | | | | | Kuliah Teori semester pendek minggu ke 15 | | 6 | 17 s.d. 21 Juni 2018 | D3 | D4 | PLN | | LJ | S2 | PJJ | Ujian Akhir Semester (UAS) | | 7 | 24 s.d. 28 Juni 2018 | D3 | D4 | PLN | | LJ | S2 | PJJ | Ujian Perbaikan dan Nilai Masuk di MIS | | | | | | | | | | | | | | JULI 2019 | | | | | | | | | | 1 | 01 s.d. 05 Juli 2019 | | | | GMF | | | | Ujian Akhir Semester ( UAS ) GMF | | 2 | 08 s.d. 10 Juli 2019 | | | | GMF | | | | Ujian Amto GMF | | 3 | 15 s.d. 31 Juli 2019 | D3 | | | | | | | Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt ) , 1 bulan (15 juli s.d 16 Agustus Prodi Elka,TI dan MMB) | | 4 | 08 s.d. 31 Juli 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Pembayaran UKT, Ikoma dan Her Regestrasi On Line | | 5 | 01 s.d. 02 Juli 2019 | | D4 | PLN | GMF | LJ | S2 | PJJ | Seminar Kerja Praktek | | 6 | 03 s.d. 05 Juli 2019 | | | | | | S2 | | Seminar Proposal , Progres Tesis 1 & 2, Tesis Akhir | | 7 | 10 Juli 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Rabid 1 kenaikan kelas | | 8 | 16 s.d. 19 Juli 2019 | D3 | | PLN | GMF | LJ | | | Ujian Proyek Akhir dan Susulan Proyek Akhir | | 9 | 23 s.d. 26 Juli 2019 | D4 | | PLN | GMF | LJ | | | Seminar Proposal Proyek Akhir | | 10 | 12 Juli 2019 | D3 | D4 | PLN | GMF | LJ | S2 | | Senat Kenaikan Kelas | | | | | | | | | | | | | | AGUSTUS 2019 | | | | | | | | | | 1 | 01 s.d. 09 Agustus 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Pembayaran UKT, Ikoma dan Her Regestrasi On Line | | 2 | 02 Agustus 2019 | D3 | D4 | PLN | | LJ | S2 | PJJ | Pembagian hasil belajar semester gasal 2018/2019 | | 3 | 07 Agustus 2019 | D3 | D4 | PLN | | LJ | S2 | PJJ | Rabid 1 Yudisium | | 4 | 09 Agustus 2019 | D3 | D4 | PLN | | LJ | S2 | PJJ | Senat Yudisium | | 5 | 19 s.d. 30 Agustus 2019 | | | | GMF | | | | kuliah teori dan praktikum minggu ke 1 dan 2 dan GMF | | 6 | 26 s.d. 30 Agustus 2019 | D3 | D4 | PLN | | LJ | S2 | PJJ | Awal kuliah semester gasal 2019/2020 | | 7 | 01 s.d. 30 Agustus 2019 | D3 | | | | | | | Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt ) , 1 bulan (15 juli s.d 16 Agustus Prodi Elka,TI dan MMB) | | | | | | | | | | | | | | SEPTEMBER 2019 | | | | | | | | | | 1 | 14 September 2019 | D3 | D4 | PLN | GMF | LJ | S2 | PJJ | Prakiraan Wisuda PENS ke 13 | | 2 | 02 s.d. 30 September 2019 | | | | GMF | | | | kuliah teori dan praktikum minggu ke 3 s.d. 5 dan GMF | | 3 | 02 s.d. 30 September 2019 | D3 | D4 | PLN | GMF | LJ | S2 | | kuliah teori minggu ke 2 s.d. 5 | | 4 | 02 s.d. 30 September 2019 | D3 | | | | | | | Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt) |",
+      "offset_start": 7977,
+      "offset_end": 11143,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "NO",
+              "JADWAL BULAN/TANGGAL",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "PJJ",
+              "KEGIATAN"
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "JUNI 2019",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "10 s.d. 28 Juni 2018",
+              "D3",
+              "",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "kuliah Praktikum minggu ke 16 s.d. 18"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "11 s.d. 14 Juni 2018",
+              "D3",
+              "",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Minggu Pengganti Teori"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "10 s.d. 28 Juni 2018",
+              "",
+              "",
+              "",
+              "GMF",
+              "",
+              "",
+              "",
+              "kuliah Teori dan Praktikum GMF minggu ke 16 s.d. 18"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "11 s.d. 28 Juni 2018",
+              "",
+              "D4",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Kuliah Praktikum semester pendek D4 minggu ke 15 dan 16"
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "12 s.d. 28 Juni 2018",
+              "",
+              "D4",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Kuliah Teori semester pendek minggu ke 15"
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "17 s.d. 21 Juni 2018",
+              "D3",
+              "D4",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Ujian Akhir Semester (UAS)"
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "24 s.d. 28 Juni 2018",
+              "D3",
+              "D4",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Ujian Perbaikan dan Nilai Masuk di MIS"
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "JULI 2019",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "01 s.d. 05 Juli 2019",
+              "",
+              "",
+              "",
+              "GMF",
+              "",
+              "",
+              "",
+              "Ujian Akhir Semester ( UAS ) GMF"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "08 s.d. 10 Juli 2019",
+              "",
+              "",
+              "",
+              "GMF",
+              "",
+              "",
+              "",
+              "Ujian Amto GMF"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "15 s.d. 31 Juli 2019",
+              "D3",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt ) , 1 bulan (15 juli s.d 16 Agustus Prodi Elka,TI dan MMB)"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "08 s.d. 31 Juli 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Pembayaran UKT, Ikoma dan Her Regestrasi On Line"
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "01 s.d. 02 Juli 2019",
+              "",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Seminar Kerja Praktek"
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "03 s.d. 05 Juli 2019",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "S2",
+              "",
+              "Seminar Proposal , Progres Tesis 1 &amp; 2, Tesis Akhir"
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "10 Juli 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Rabid 1 kenaikan kelas"
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "16 s.d. 19 Juli 2019",
+              "D3",
+              "",
+              "PLN",
+              "GMF",
+              "LJ",
+              "",
+              "",
+              "Ujian Proyek Akhir dan Susulan Proyek Akhir"
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "23 s.d. 26 Juli 2019",
+              "D4",
+              "",
+              "PLN",
+              "GMF",
+              "LJ",
+              "",
+              "",
+              "Seminar Proposal Proyek Akhir"
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "12 Juli 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "",
+              "Senat Kenaikan Kelas"
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "AGUSTUS 2019",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "01 s.d. 09 Agustus 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Pembayaran UKT, Ikoma dan Her Regestrasi On Line"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "02 Agustus 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Pembagian hasil belajar semester gasal 2018/2019"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "07 Agustus 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Rabid 1 Yudisium"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "09 Agustus 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Senat Yudisium"
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "19 s.d. 30 Agustus 2019",
+              "",
+              "",
+              "",
+              "GMF",
+              "",
+              "",
+              "",
+              "kuliah teori dan praktikum minggu ke 1 dan 2 dan GMF"
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "26 s.d. 30 Agustus 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Awal kuliah semester gasal 2019/2020"
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "01 s.d. 30 Agustus 2019",
+              "D3",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt ) , 1 bulan (15 juli s.d 16 Agustus Prodi Elka,TI dan MMB)"
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "SEPTEMBER 2019",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "14 September 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "PJJ",
+              "Prakiraan Wisuda PENS ke 13"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "02 s.d. 30 September 2019",
+              "",
+              "",
+              "",
+              "GMF",
+              "",
+              "",
+              "",
+              "kuliah teori dan praktikum minggu ke 3 s.d. 5 dan GMF"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "02 s.d. 30 September 2019",
+              "D3",
+              "D4",
+              "PLN",
+              "GMF",
+              "LJ",
+              "S2",
+              "",
+              "kuliah teori minggu ke 2 s.d. 5"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "02 s.d. 30 September 2019",
+              "D3",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Kerja Praktek Mahasiswa D3 - 3 bulan (15 juli s.d. 11 Okt)"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "940b868dddc5c80f1d850601c30ff15a82f0ea1b8698e9b41e8b0f79ddf49fde"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79c7b60c0f066a97869fe1d8f0d53a6184e9bf44d5c0c33d4d20eb6ca3f98721",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.495,
+        0.808,
+        0.936,
+        0.821
+      ],
+      "raw_text": "AREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "AREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 11144,
+      "offset_end": 11191,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c1287673213ddf1e56b3f140606ab085b6b127ecc1b11d0367c76d10323eac4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 4534/PL14/AK/2018 TENTANG REVISI KALENDER AKADEMIK TAHUN AKADEMIK 2018/2019 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "LAMPIRAN 3"
+      ],
+      "bbox": [
+        0.425,
+        0.796,
+        0.718,
+        0.914
+      ],
+      "raw_text": "KENIENTERIAN RSET, NIKU KAN PELOKANY NEGERI SHARAVA\nPOLITEKNIK ELEKTROMIJA NEGERI SHARAVA\nPERS",
+      "normalized_text": "KENIENTERIAN RSET, NIKU KAN PELOKANY NEGERI SHARAVA POLITEKNIK ELEKTROMIJA NEGERI SHARAVA PERS",
+      "offset_start": 11192,
+      "offset_end": 11286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

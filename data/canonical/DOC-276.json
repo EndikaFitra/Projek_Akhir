@@ -1,0 +1,383 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-276",
+  "source_path": "data/documents_extracted/output_09_formulir/surat-pernyataan-pens-attendance.zip",
+  "source_sha256": "3d07de1b1ff42d414c45f3ea2dbcdacb1d2b929f158679a0fdc03812adde8e62",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "2441d4a4bff2838cce574f9537224b9b6ce51ce1a564ff334e7c7201bbf48b0b",
+      "member": "images/page_0_table_7.jpg",
+      "size": 122599,
+      "sha256": "27d7f06be338228d642e387a4ad9ddddbf83dcec99778172570076ed0ff91163"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "a3faab2a24c53aecf06cd3c4df5c8c2f4069b5556812e7862239b03acd32d2bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.044,
+        0.046,
+        0.168,
+        0.138
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c34f0e5f003bccab42a076850756c389b4587fb2d238f70df90b466708b4386a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.268,
+        0.045,
+        0.871,
+        0.119
+      ],
+      "raw_text": "FORM 14\nSUB BAGIAN AKADEMIK DAN KEMAHASISWAAN\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "FORM 14 SUB BAGIAN AKADEMIK DAN KEMAHASISWAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 5,
+      "offset_end": 89,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ffc5e975f44d8af01de6e45df3db8a3d9d0b7bc8828ad695dbe45127333ea3d4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.214,
+        0.159,
+        0.784,
+        0.215
+      ],
+      "raw_text": "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE",
+      "normalized_text": "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE",
+      "offset_start": 90,
+      "offset_end": 140,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2a636b80ddc3e3800f27288709656c2ac16e9f60bedc128bbaaa6f99c4f05977",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.043,
+        0.236,
+        0.393,
+        0.265
+      ],
+      "raw_text": "Yang bertanda tangan di bawah ini :",
+      "normalized_text": "Yang bertanda tangan di bawah ini :",
+      "offset_start": 141,
+      "offset_end": 176,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e3ea7defbe2a25b61789f0981457478b47e77ca18fb581bb8707d8a688762450",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.043,
+        0.289,
+        0.957,
+        0.32
+      ],
+      "raw_text": "NAMA :",
+      "normalized_text": "NAMA :",
+      "offset_start": 177,
+      "offset_end": 183,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5416bfe5bed1e73d5473ff54ccc7de96a7017c95417b488715633291ac7c6d44",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.043,
+        0.319,
+        0.178,
+        0.346
+      ],
+      "raw_text": "NRP/KELAS",
+      "normalized_text": "NRP/KELAS",
+      "offset_start": 184,
+      "offset_end": 193,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c43288160c563e3c0513815b8ad9c28d22644691fd45441b50750d06bb56c6f5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.043,
+        0.35,
+        0.239,
+        0.377
+      ],
+      "raw_text": "PROGRAM STUDI",
+      "normalized_text": "PROGRAM STUDI",
+      "offset_start": 194,
+      "offset_end": 207,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ea5e557fff2ae315db8621b46ab4babc2818a8eda2b78475bd55fd56d9270ba",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.041,
+        0.399,
+        0.954,
+        0.698
+      ],
+      "raw_text": "| NO | TANGGAL | MATA KULIAH | MINGGU KE | NAMA &amp; TTD. DOSEN | ALASAN |\n| --- | --- | --- | --- | --- | --- |\n| 1 |  |  |  |  |  |\n| 2 |  |  |  |  |  |\n| 3 |  |  |  |  |  |\n| 4 |  |  |  |  |  |\n| 5 |  |  |  |  |  |",
+      "normalized_text": "| NO | TANGGAL | MATA KULIAH | MINGGU KE | NAMA & TTD. DOSEN | ALASAN | | --- | --- | --- | --- | --- | --- | | 1 | | | | | | | 2 | | | | | | | 3 | | | | | | | 4 | | | | | | | 5 | | | | | |",
+      "offset_start": 208,
+      "offset_end": 397,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "NO",
+              "TANGGAL",
+              "MATA KULIAH",
+              "MINGGU KE",
+              "NAMA &amp; TTD. DOSEN",
+              "ALASAN"
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "2441d4a4bff2838cce574f9537224b9b6ce51ce1a564ff334e7c7201bbf48b0b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1dbb41617ce1f487837ea5b9193a647b05a10eaf7943a07c21f5bef576caa905",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.042,
+        0.722,
+        0.963,
+        0.779
+      ],
+      "raw_text": "Demikian pernyataan ini saya buat dengan penuh tanggung jawab dan untuk dipergunakan sesuai Peraturan Akademik yang berlaku di Politeknik Elektronika Negeri Surabaya.",
+      "normalized_text": "Demikian pernyataan ini saya buat dengan penuh tanggung jawab dan untuk dipergunakan sesuai Peraturan Akademik yang berlaku di Politeknik Elektronika Negeri Surabaya.",
+      "offset_start": 398,
+      "offset_end": 564,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c357d8d3e189ceb0f6d024293878d5ad6ddaa220287e592a5e251f3c2a91d7d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.501,
+        0.8,
+        0.688,
+        0.855
+      ],
+      "raw_text": "Surabaya, .....\nYang menyatakan,",
+      "normalized_text": "Surabaya, ..... Yang menyatakan,",
+      "offset_start": 565,
+      "offset_end": 597,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "430f809e419448daea2b811cc2ca7f5dcf98ff92c5cf07d9afa5107a791727e8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.502,
+        0.928,
+        0.562,
+        0.952
+      ],
+      "raw_text": "NRP.",
+      "normalized_text": "NRP.",
+      "offset_start": 598,
+      "offset_end": 602,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d8c27de107e3f29bd1ec0869ce0fd325273c077b9dde6eb87b3e734aad8a29e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.028,
+        0.939,
+        0.111,
+        0.959
+      ],
+      "raw_text": "Catatan :",
+      "normalized_text": "Catatan :",
+      "offset_start": 603,
+      "offset_end": 612,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7cbe0edec34792d1481408845e47bc7c0b735f586aff87e82d427b867ac5b326",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MENGGUNAKAN PENS ATTENDANCE"
+      ],
+      "bbox": [
+        0.026,
+        0.958,
+        0.24,
+        0.978
+      ],
+      "raw_text": "Format ukuran cetak B5",
+      "normalized_text": "Format ukuran cetak B5",
+      "offset_start": 613,
+      "offset_end": 635,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

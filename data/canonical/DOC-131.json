@@ -1,0 +1,1485 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-131",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-d3-elin-24-nov-2016-24-nov-2021.zip",
+  "source_sha256": "b8a5197ba5ff4ed1c3fbe9b9b2390089bf2b95403f1243646938a9d140240b99",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "b490da3aeff9547e269a77710cf69043069a79626fb450383aa06267aa675bda",
+      "member": "images/page_2_image_4.jpg",
+      "size": 66142,
+      "sha256": "c5c521a4255437fb7bb2b58cf9708c29a82585fa29ef9b0acdca19fcd2aa5989"
+    },
+    {
+      "id": "51f4e305ab5492594f9f1dc8e91e0efcda2491178dc30a1386d43e7a1e5d0b01",
+      "member": "images/page_4_image_10.jpg",
+      "size": 48552,
+      "sha256": "3e42f0bd35f704c5106d4797f3b59603a31caffc83b9a7b4e03bd6eb2d966c4c"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6fadea36e317cf79e7b4368fd2d58314108b7fd7667994b52dd99f5b453b93e1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.427,
+        0.066,
+        0.577,
+        0.126
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57e1eb5ab0fd637d84cdbff2e0d0a6c4a182536779a8c825bc7b3a91c42b6e70",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "aside_text",
+      "heading_path": [],
+      "bbox": [
+        0.15,
+        0.741,
+        0.236,
+        0.759
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1,
+      "offset_end": 10,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "541d14d4793f7ff483977e5adeeb9eb8a9a11e0b8fc5a8eb0071340f2c96f912",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.447,
+        0.126,
+        0.561,
+        0.151
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 11,
+      "offset_end": 17,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "13e0a36b8e27ba1155c1ca6452afd46e6cc01f26e1df9b726d62e9ef60c0dae6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.262,
+        0.169,
+        0.741,
+        0.204
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 18,
+      "offset_end": 70,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9a33463f402f43cc7b938d2b895a1ae55c35ab73cf4ed9ead6ff13151a63e6fe",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "NOMOR : 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016"
+      ],
+      "bbox": [
+        0.296,
+        0.216,
+        0.707,
+        0.234
+      ],
+      "raw_text": "NOMOR : 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016",
+      "normalized_text": "NOMOR : 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016",
+      "offset_start": 71,
+      "offset_end": 116,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf5bb09f3ba0f3dbb3b6302e099f7ca03843f1144bdf38b03655228a784d841e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "TENTANG"
+      ],
+      "bbox": [
+        0.454,
+        0.242,
+        0.549,
+        0.259
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 117,
+      "offset_end": 124,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5777081bdd68d13346b479da06d5969fd79b88c18d5860fb20f5528fe509b357",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM DIPLOMA-III POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA"
+      ],
+      "bbox": [
+        0.188,
+        0.267,
+        0.814,
+        0.313
+      ],
+      "raw_text": "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM DIPLOMA-III POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM DIPLOMA-III POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "offset_start": 125,
+      "offset_end": 281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e0f78941b099bdcc30ad5ccf01d30ca5c868b97fbc08169ea1c15a149e68069",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.26,
+        0.325,
+        0.737,
+        0.342
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 282,
+      "offset_end": 324,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e37c6526851d38bee0856fe221731787cbc0a8aa4efccf7f7830a83fafc18b81",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.153,
+        0.356,
+        0.249,
+        0.373
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 325,
+      "offset_end": 334,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1de7844d3be7b6fa4eb1340b88f91ce9d4aadb12482a515711fc660756cfc1ee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.329,
+        0.357,
+        0.846,
+        0.422
+      ],
+      "raw_text": ": a. bahwa sesuai ketentuan Pasal 33 ayat (6) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, program studi wajib diakreditasi ulang pada saat jangka waktu akreditasinya berakhir;",
+      "normalized_text": ": a. bahwa sesuai ketentuan Pasal 33 ayat (6) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, program studi wajib diakreditasi ulang pada saat jangka waktu akreditasinya berakhir;",
+      "offset_start": 335,
+      "offset_end": 546,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3306f9257a8388cf2045065c1741065195772941cb1e9094ea8310efffc62d4e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.349,
+        0.433,
+        0.845,
+        0.512
+      ],
+      "raw_text": "b. bahwa sesuai ketentuan Pasal 55 ayat (5) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, akreditasi program studi sebagai bentuk akuntabilitas publik dilakukan oleh lembaga akreditasi mandiri;",
+      "normalized_text": "b. bahwa sesuai ketentuan Pasal 55 ayat (5) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, akreditasi program studi sebagai bentuk akuntabilitas publik dilakukan oleh lembaga akreditasi mandiri;",
+      "offset_start": 547,
+      "offset_end": 774,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5e69ba962b744dfc6dc5f588e06047c28e25832edb195485e11f580a74fec85",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.349,
+        0.526,
+        0.844,
+        0.606
+      ],
+      "raw_text": "c. bahwa sesuai ketentuan Pasal 95 Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, sebelum terbentuknya lembaga akreditasi mandiri, akreditasi program studi dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "c. bahwa sesuai ketentuan Pasal 95 Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, sebelum terbentuknya lembaga akreditasi mandiri, akreditasi program studi dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 775,
+      "offset_end": 1022,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "69de01ae8cc11709d130255cc8376e34685c7964ddb640ceb62e418fe29e8bd4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.349,
+        0.618,
+        0.843,
+        0.729
+      ],
+      "raw_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro Industri pada Program Diploma-III Politeknik Elektronik Negeri Surabaya, Surabaya.",
+      "normalized_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro Industri pada Program Diploma-III Politeknik Elektronik Negeri Surabaya, Surabaya.",
+      "offset_start": 1023,
+      "offset_end": 1348,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c30424a62c24f34009ef98b861f97ecbaa3e42fac0628afbe68e8fdcf01108c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.326,
+        0.741,
+        0.842,
+        0.806
+      ],
+      "raw_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": ": 1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 1349,
+      "offset_end": 1528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "339cc24c986bbd285ca440fb3f204a0a1c6a327e1c5d6b98d70185a0bdc5a23f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.489,
+        0.049,
+        0.506,
+        0.061
+      ],
+      "raw_text": "-2-",
+      "normalized_text": "-2-",
+      "offset_start": 1529,
+      "offset_end": 1532,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6def88196fca3f8ff3a5e57699ca0f0f1fb379643cdf7b544db48ab6f17b3e16",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.149,
+        0.403,
+        0.247,
+        0.42
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1533,
+      "offset_end": 1543,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a9f42a2e485a656b4329313a2dd07fae45a8a461751c5039a19cd371e21b3bc9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.149,
+        0.509,
+        0.243,
+        0.525
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 1544,
+      "offset_end": 1551,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3fed1d545b30eaab98cb2dde8648d47bcf4562cf55797b2d82cd181fd2b3c046",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.149,
+        0.616,
+        0.219,
+        0.633
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 1552,
+      "offset_end": 1557,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0eac1ed264a5e83c6bc3e81780617a50056e4b718e8a0211033a30e965f7b4d1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.149,
+        0.678,
+        0.223,
+        0.694
+      ],
+      "raw_text": "KETIGA",
+      "normalized_text": "KETIGA",
+      "offset_start": 1558,
+      "offset_end": 1564,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "05d7957c637f2edd7e74f8814c453f93b233effae2196798ddbf97413d1ff388",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.348,
+        0.078,
+        0.847,
+        0.128
+      ],
+      "raw_text": "2. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "2. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1565,
+      "offset_end": 1708,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2301561686696c2ed1fedd1166cb16896021183748a1a1d64d0771c15a4a413f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.349,
+        0.14,
+        0.847,
+        0.191
+      ],
+      "raw_text": "3. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 32 Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 32 Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "offset_start": 1709,
+      "offset_end": 1863,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b64ba34bdff6184af26918f5d823ad59812116de854b2f5a97474f4de9f53a8b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.348,
+        0.202,
+        0.847,
+        0.267
+      ],
+      "raw_text": "4. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 328/M/KPT/2016 tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "normalized_text": "4. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 328/M/KPT/2016 tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "offset_start": 1864,
+      "offset_end": 2041,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ebbb77d82703e2b0ead918aecc424af4e25d6524457ee53fd0b8238cddf92bc6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.348,
+        0.279,
+        0.846,
+        0.36
+      ],
+      "raw_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "normalized_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "offset_start": 2042,
+      "offset_end": 2294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5879651d626c42a2d3b771d1cd72113de4c5309079e031359140e62a6364e17b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.546,
+        0.372,
+        0.688,
+        0.389
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2295,
+      "offset_end": 2305,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9963fe28f5549ee808290ebfd2fe4140b7cd46e813864cd76c7910d2f3598b5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.388,
+        0.402,
+        0.845,
+        0.496
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM DIPLOMA-III POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI TENTANG STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM DIPLOMA-III POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "offset_start": 2306,
+      "offset_end": 2523,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99e991dc33827be5bb28db645aa4c3dbb1fc924004605f93628cd53733dd4192",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.389,
+        0.508,
+        0.844,
+        0.571
+      ],
+      "raw_text": "Menetapkan Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro Industri pada Program Diploma-III Politeknik Elektronik Negeri Surabaya, Surabaya sebagai berikut:",
+      "normalized_text": "Menetapkan Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Elektro Industri pada Program Diploma-III Politeknik Elektronik Negeri Surabaya, Surabaya sebagai berikut:",
+      "offset_start": 2524,
+      "offset_end": 2708,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc441ef143fa1b1bccbddf99af3ce7daa38fc8750890df10bbcc5bee22d31e80",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.39,
+        0.57,
+        0.712,
+        0.586
+      ],
+      "raw_text": "a. Status Akreditasi : Terakreditasi;",
+      "normalized_text": "a. Status Akreditasi : Terakreditasi;",
+      "offset_start": 2709,
+      "offset_end": 2746,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bd3c3c6d08b9de02f92967b4d209ab3875b3866b09d1f3dfa374f6dc4a8c5780",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.39,
+        0.585,
+        0.758,
+        0.604
+      ],
+      "raw_text": "b. Peringkat Terakreditasi : A dengan Nilai 370.",
+      "normalized_text": "b. Peringkat Terakreditasi : A dengan Nilai 370.",
+      "offset_start": 2747,
+      "offset_end": 2795,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c399413811c498442667b1229a6d881529c4ee631a6c0fc4a1d27280fedc9370",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.388,
+        0.616,
+        0.844,
+        0.666
+      ],
+      "raw_text": "Status Akreditasi dan Peringkat Terakreditasi sebagaimana dimaksud pada Diktum Pertama berlaku selama 5 (lima) tahun terhitung mulai tanggal Keputusan ini ditetapkan.",
+      "normalized_text": "Status Akreditasi dan Peringkat Terakreditasi sebagaimana dimaksud pada Diktum Pertama berlaku selama 5 (lima) tahun terhitung mulai tanggal Keputusan ini ditetapkan.",
+      "offset_start": 2796,
+      "offset_end": 2962,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edeb5de344cc6f93d3002960dd078d3ca3dd3e3010556a20e7922c84730cbc98",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.387,
+        0.677,
+        0.845,
+        0.758
+      ],
+      "raw_text": "Status Akreditasi dan Peringkat Terakreditasi Program Studi sebagaimana dimaksud pada Diktum Pertama dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi tersebut terbukti tidak lagi memenuhi syarat Status Akreditasi dan Peringkat Terakreditasi.",
+      "normalized_text": "Status Akreditasi dan Peringkat Terakreditasi Program Studi sebagaimana dimaksud pada Diktum Pertama dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi tersebut terbukti tidak lagi memenuhi syarat Status Akreditasi dan Peringkat Terakreditasi.",
+      "offset_start": 2963,
+      "offset_end": 3225,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "757f4e13b6f8883738be353f51a8d54408e56675a1d204119ccee64952a649ca",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.5,
+        0.049,
+        0.517,
+        0.061
+      ],
+      "raw_text": "3",
+      "normalized_text": "3",
+      "offset_start": 3226,
+      "offset_end": 3227,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9314cacd88615cecdd32fe0192ae900e091ae8b39dbb3f8d518eff95a710de36",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.16,
+        0.109,
+        0.253,
+        0.126
+      ],
+      "raw_text": "KEEMPAT",
+      "normalized_text": "KEEMPAT",
+      "offset_start": 3228,
+      "offset_end": 3235,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c14b57eff3004fc0c42700a07fa99c69e0050f6d30a42a3b545cdc58c539f2b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.4,
+        0.109,
+        0.805,
+        0.129
+      ],
+      "raw_text": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 3236,
+      "offset_end": 3288,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92aa9513a087268f170634338e540fab0005dff05e1720afff491c35b26b0f48",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.401,
+        0.141,
+        0.653,
+        0.175
+      ],
+      "raw_text": "Ditetapkan di Jakarta\npada tanggal 24 November 2016",
+      "normalized_text": "Ditetapkan di Jakarta pada tanggal 24 November 2016",
+      "offset_start": 3289,
+      "offset_end": 3340,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "39cd603c2114616ab4dd274b0bb0b1c27065bd26e50832330c7f22a4dbde87db",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.262,
+        0.187,
+        0.537,
+        0.29
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3341,
+      "offset_end": 3341,
+      "table": null,
+      "asset_refs": [
+        "b490da3aeff9547e269a77710cf69043069a79626fb450383aa06267aa675bda"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d43862734087cf5276084e4910c5ba5680eec4943f86f043fa18697b27edefa0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.399,
+        0.187,
+        0.838,
+        0.217
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "offset_start": 3342,
+      "offset_end": 3410,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "495817de3aee10584d060ee5aba5a4d9f2daca617b343548430865c631154fb9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.177,
+        0.308,
+        0.436,
+        0.325
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth;",
+      "normalized_text": "Salinan disampaikan kepada Yth;",
+      "offset_start": 3411,
+      "offset_end": 3442,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "40c9f7a35cce8ba50ec1c154701a3fabaebb0a3bf5be273626bf0c12bb16937e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.178,
+        0.333,
+        0.584,
+        0.351
+      ],
+      "raw_text": "1. Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "1. Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3443,
+      "offset_end": 3493,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b38b34d19187fa70c00c926e2503fdce4d45f98a58008913aac8d62533fc9974",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.177,
+        0.355,
+        0.715,
+        0.373
+      ],
+      "raw_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "normalized_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "offset_start": 3494,
+      "offset_end": 3558,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9cebe2d5bd015cd64e057a4948d06b781713147dcb43d8e9170ab0ad0932525",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.177,
+        0.378,
+        0.488,
+        0.395
+      ],
+      "raw_text": "3. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "3. Kepala Badan Kepegawaian Negara",
+      "offset_start": 3559,
+      "offset_end": 3593,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b697c52dec70d87f901b1605cf620a45479edaaf052a4916e3934ec819e404c0",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.177,
+        0.399,
+        0.867,
+        0.432
+      ],
+      "raw_text": "4. Direktur Jenderal Pembelajaran dan Kemahasiswaan - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "4. Direktur Jenderal Pembelajaran dan Kemahasiswaan - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3594,
+      "offset_end": 3699,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1de89a2f2afd1eb72c9fea57a838eb68eccdc4aa348cc2b271e62101a4029225",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.176,
+        0.436,
+        0.868,
+        0.47
+      ],
+      "raw_text": "5. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "5. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3700,
+      "offset_end": 3837,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d1b3d08d67bf3c2a2e0de9a9cf06fd9954380cd7ba63d7773ac0566ce3bc8c7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.176,
+        0.473,
+        0.801,
+        0.491
+      ],
+      "raw_text": "6. Koordinator Koordinasi Perguruan Tinggi Swasta Wilayah yang bersangkutan",
+      "normalized_text": "6. Koordinator Koordinasi Perguruan Tinggi Swasta Wilayah yang bersangkutan",
+      "offset_start": 3838,
+      "offset_end": 3913,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe073d0c2f0313341f8f5882e4a652940f9d221c1c268da6a844b84459ed706e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.177,
+        0.495,
+        0.666,
+        0.514
+      ],
+      "raw_text": "7. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "normalized_text": "7. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "offset_start": 3914,
+      "offset_end": 3973,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "074220015713afb626733588431390145a88597f92e5514029432cfb68e7309e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.7,
+        0.465,
+        0.736,
+        0.565
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 3974,
+      "offset_end": 3980,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4b9874b116234b2404dda4e9fb3794d33f0cf72947bb522272e0b6dfc445696e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.547,
+        0.175,
+        0.605,
+        0.892
+      ],
+      "raw_text": "berdasarkan Keputusan BAN-PT No. 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016, menyatakan bahwa Program Studi Teknik Elektro Industri, Pada Program Diploma Tiga Politeknik Elektronik Negeri Surabaya,",
+      "normalized_text": "berdasarkan Keputusan BAN-PT No. 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016, menyatakan bahwa Program Studi Teknik Elektro Industri, Pada Program Diploma Tiga Politeknik Elektronik Negeri Surabaya,",
+      "offset_start": 3981,
+      "offset_end": 4173,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2c228b3ad2b144389e846b99c9cd882839771e279a760f6fcd8aee64d2dc37c8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.392,
+        0.266,
+        0.45,
+        0.749
+      ],
+      "raw_text": "Sertifikat akreditasi ini berlaku 5 (lima) tahun\nsejak tanggal 24 - November - 2016 sampai dengan 24 - November - 2021.",
+      "normalized_text": "Sertifikat akreditasi ini berlaku 5 (lima) tahun sejak tanggal 24 - November - 2016 sampai dengan 24 - November - 2021.",
+      "offset_start": 4174,
+      "offset_end": 4293,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63951879fc24e3196442bcbb3a1c4c6ed42719bc28e624fa7c60d39c5d67d018",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.329,
+        0.654,
+        0.361,
+        0.858
+      ],
+      "raw_text": "Jakarta, 24 - November - 2016",
+      "normalized_text": "Jakarta, 24 - November - 2016",
+      "offset_start": 4294,
+      "offset_end": 4323,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4dbef416e454c10e1edba5f2ad227f9c50d30f42ec7cbf06fd05ea3cea9c1b57",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.108,
+        0.038,
+        0.254,
+        0.128
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 4324,
+      "offset_end": 4328,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ea0bab592a57bfcc12d8c143f2dfa272892ae46c0a0d2d753dc26c4515828ac",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.309,
+        0.046,
+        0.878,
+        0.127
+      ],
+      "raw_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo Surabaya 60111\nTelepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114\nLaman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "normalized_text": "KEMENTERIAN RISET, TEKNOLOGI, DAN PENDIDIKAN TINGGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo Surabaya 60111 Telepon: +62-31-594 7280 (hunting) Faksimile: +62-31-594 6114 Laman: http://www.pens.ac.id Email: pens@pens.ac.id",
+      "offset_start": 4329,
+      "offset_end": 4573,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc37820b6e74090e46d347097cfb6ccdfa329a6646404d06feafc72c9bc702ba",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.38,
+        0.139,
+        0.642,
+        0.172
+      ],
+      "raw_text": "SURAT KETERANGAN\nNomor : 5321/PL14/AK/2018",
+      "normalized_text": "SURAT KETERANGAN Nomor : 5321/PL14/AK/2018",
+      "offset_start": 4574,
+      "offset_end": 4616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ca19dfbb1a70f220b1d01364f5df402a58cd284173774c7227d7c2fa99d971b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.135,
+        0.214,
+        0.886,
+        0.292
+      ],
+      "raw_text": "Berdasarkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016, tanggal 24 November 2016, kami menerangkan dengan sebenarnya bahwa Program Studi Diploma III (D-III), Teknik Elektro Industri, Politeknik Elektronika Negeri Surabaya, telah terakreditasi dengan peringkat;",
+      "normalized_text": "Berdasarkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 2683/SK/BAN-PT/Akred/Dipl-III/XI/2016, tanggal 24 November 2016, kami menerangkan dengan sebenarnya bahwa Program Studi Diploma III (D-III), Teknik Elektro Industri, Politeknik Elektronika Negeri Surabaya, telah terakreditasi dengan peringkat;",
+      "offset_start": 4617,
+      "offset_end": 4931,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b071e952aec75ab925957c94cb140dc127dae42d1a2e258c4950714d4e033092",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.408,
+        0.303,
+        0.614,
+        0.319
+      ],
+      "raw_text": "TERAKREDITASI A",
+      "normalized_text": "TERAKREDITASI A",
+      "offset_start": 4932,
+      "offset_end": 4947,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e8991a84fa2a86c989e5f5a8e96c37b824fe708ffd8a739001b3c6d0add2ec2",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.136,
+        0.333,
+        0.884,
+        0.365
+      ],
+      "raw_text": "Akreditasi tersebut di atas berlaku 5 (lima) tahun sejak ditetapkannya pada tanggal 24 November 2016 sampai dengan 24 November 2021.",
+      "normalized_text": "Akreditasi tersebut di atas berlaku 5 (lima) tahun sejak ditetapkannya pada tanggal 24 November 2016 sampai dengan 24 November 2021.",
+      "offset_start": 4948,
+      "offset_end": 5080,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "95bf326a3b79ef99c6240e0bb8c86b9994191baac12a097a6e8996e2b25a38c8",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.136,
+        0.377,
+        0.843,
+        0.395
+      ],
+      "raw_text": "Demikian Surat Keterangan ini dibuat untuk dipergunakan sebagaimana mestinya.",
+      "normalized_text": "Demikian Surat Keterangan ini dibuat untuk dipergunakan sebagaimana mestinya.",
+      "offset_start": 5081,
+      "offset_end": 5158,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c99c97ea2f67723140879e5fd430be9718f9c356cc90dcc6f6b7d62c01f368b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.509,
+        0.434,
+        0.75,
+        0.451
+      ],
+      "raw_text": "Surabaya, 03 Oktober 2018",
+      "normalized_text": "Surabaya, 03 Oktober 2018",
+      "offset_start": 5159,
+      "offset_end": 5184,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7ba65ca3ace62a0023c76e093ae01520df3c4b4c19192b39841285570a5c8cf5",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.51,
+        0.451,
+        0.809,
+        0.468
+      ],
+      "raw_text": "Wakir Direktur Bidang Akademik,",
+      "normalized_text": "Wakir Direktur Bidang Akademik,",
+      "offset_start": 5185,
+      "offset_end": 5216,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b60109add39d571c62cb02d7bd612e8cfa00cc6feebae7ec5afb6fe44cea131f",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.481,
+        0.524,
+        0.884,
+        0.541
+      ],
+      "raw_text": "Dr.Eng. Indra Adji Sulistijono, ST., M.Eng.",
+      "normalized_text": "Dr.Eng. Indra Adji Sulistijono, ST., M.Eng.",
+      "offset_start": 5217,
+      "offset_end": 5260,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0b1893cd92c4628f8ca5a050ef339bd72af419d5045c5eac9dbc2658c95d144c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.479,
+        0.431,
+        0.652,
+        0.554
+      ],
+      "raw_text": "POLITERNELBERISURABAYA",
+      "normalized_text": "POLITERNELBERISURABAYA",
+      "offset_start": 5261,
+      "offset_end": 5283,
+      "table": null,
+      "asset_refs": [
+        "51f4e305ab5492594f9f1dc8e91e0efcda2491178dc30a1386d43e7a1e5d0b01"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "76624942a321506c16b0de3083aeadb890776c172849c65fe9d4a83ac57b17cd",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.506,
+        0.539,
+        0.768,
+        0.555
+      ],
+      "raw_text": "NIP. 19670527 199403 1 018",
+      "normalized_text": "NIP. 19670527 199403 1 018",
+      "offset_start": 5284,
+      "offset_end": 5310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "af09851f82750361195f8826703f499837459e7bd11d9e5f6fcb354aba2b7359",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "TERAKREDITASI A"
+      ],
+      "bbox": [
+        0.544,
+        0.507,
+        0.715,
+        0.526
+      ],
+      "raw_text": "pers",
+      "normalized_text": "pers",
+      "offset_start": 5311,
+      "offset_end": 5315,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

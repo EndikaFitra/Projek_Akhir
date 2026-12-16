@@ -1,0 +1,2307 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-194",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/kurikulum/penetapan-2019-sk-kurikulum-s2-informatika-dan-komputer.zip",
+  "source_sha256": "450a20d1b780d38d3a9957330fcc7b2decf83d53b00aa7681d4929b226d099ba",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "3e8ae4875a183103f2e1e371626d3f4b68f1252c771b423fa6a91cd587688788",
+      "member": "images/page_0_image_24.jpg",
+      "size": 10821,
+      "sha256": "9a2bacf4b91ca918adf0be01f7fcbfd751d3d588c7d4dbacc3bec0a604a2b586"
+    },
+    {
+      "id": "590c287b1867014b6452a3fcad49d9c32b707e3d1c9e35b494b2247c40d83b0e",
+      "member": "images/page_1_table_2.jpg",
+      "size": 166113,
+      "sha256": "32628ff9a9517905b96002482b7019c4839061650de08b6a4232dd0ec55f66ce"
+    },
+    {
+      "id": "a2cab3566b07d0f6ce14e6c746ba57f6912334060cbc71a617581461ff6aa10a",
+      "member": "images/page_1_table_3.jpg",
+      "size": 235675,
+      "sha256": "cd099281918500192173859bf4ab142546db8e56f7ed140a4efcba5678f6b45c"
+    },
+    {
+      "id": "2172c6d7ce80cd72b683996a87de1efc410023802bd5fd68d10c2c3d63e4d359",
+      "member": "images/page_2_table_2.jpg",
+      "size": 280147,
+      "sha256": "a01d42d67061de0481cf6e7ab51fa83e2feda91c194b9eb0a7f5b505aa4ff4bb"
+    },
+    {
+      "id": "8b86d9685b63be290bba28c6fd2b746e3d86b32723e4999ae0e60be0613af0f2",
+      "member": "images/page_2_table_3.jpg",
+      "size": 116004,
+      "sha256": "a9732ba0564c90855ada022c094df0f4001b74e6a2e0289d910715b8e2044d21"
+    },
+    {
+      "id": "aa6e93f35855cebecd47bd0b89d86a1c4c10c9a4d35f20aa3f0cfeed3589e822",
+      "member": "images/page_2_table_5.jpg",
+      "size": 11625,
+      "sha256": "c688229e54e95429d9ff853ab525d73e3d5e41e4bb4b0aa3fa826686addb2231"
+    },
+    {
+      "id": "3b29521ee8ac0df36fd2f78909423f322773ba3796066608a0b8c86ca06e1785",
+      "member": "images/page_3_image_3.jpg",
+      "size": 288288,
+      "sha256": "e6c3808430ce10d5117ac7209258e9ff5d7f4516952d198a5b44a39eac205b3f"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "d1799ff11e396fbbd5d59d8188e4b87088764f5a02df25f0754ba29d457945cb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.083,
+        0.027,
+        0.228,
+        0.125
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc0fe6e0a637774c25c9a5e4fba6e83a1628a906693fb9710c47daf97fd4076b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.282,
+        0.043,
+        0.895,
+        0.129
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nKampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111\nTelepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114\nLaman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Kampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114 Laman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 255,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a009464305323266616597ea1db703cc45227efdf874a3a8046bc96bdfbe0cf5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.147,
+        0.149,
+        0.842,
+        0.235
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "normalized_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "offset_start": 256,
+      "offset_end": 456,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f5a88fd4cc8ee269d814c8b5a3b5b67017dd03a7ea87d16f68ee5b52e9e8cf82",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.212,
+        0.247,
+        0.773,
+        0.262
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 457,
+      "offset_end": 505,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "66085fc93b1a570725b7df10e9d6242ed17b7dae505294d3670afa9d080d1269",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.223,
+        0.262,
+        0.895,
+        0.319
+      ],
+      "raw_text": "a. Bahwa kurikulum pendidikan tinggi merupakan seperangkat rencana dan pengaturan mengenai tujuan, isi, dan bahan ajar serta cara yang digunakan sebagai pedoman dan penyelenggaraan program studi dalam kegiatan pembelajaran untuk mencapai Pendidikan Tinggi;",
+      "normalized_text": "a. Bahwa kurikulum pendidikan tinggi merupakan seperangkat rencana dan pengaturan mengenai tujuan, isi, dan bahan ajar serta cara yang digunakan sebagai pedoman dan penyelenggaraan program studi dalam kegiatan pembelajaran untuk mencapai Pendidikan Tinggi;",
+      "offset_start": 506,
+      "offset_end": 762,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "58cf16a83904f01efc022cb8536221576421df0e1454fbfc5f44298f7b48d667",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.227,
+        0.318,
+        0.894,
+        0.381
+      ],
+      "raw_text": "b. Bahwa sesuai persetujuan rapat Senat PENS tanggal 22 Agustus 2019 terdapat perubahan dalam dokumen kurikulum untuk Program Studi S2 Teknik Informatika dan Komputer di lingkungan Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "b. Bahwa sesuai persetujuan rapat Senat PENS tanggal 22 Agustus 2019 terdapat perubahan dalam dokumen kurikulum untuk Program Studi S2 Teknik Informatika dan Komputer di lingkungan Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 763,
+      "offset_end": 983,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "12f268853070ad4bf2a5638d9cbbe34895c9f2f5df70d0cf8704683570ad4feb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.233,
+        0.381,
+        0.894,
+        0.429
+      ],
+      "raw_text": "c. Bahwa sesuai huruf a dan huruf b tersebut perlu diterbitkan Keputusan Direktur PENS tentang Kurikulum Program Studi S2 Teknik Elektro Politeknik Elektronika Negeri Surabaya.",
+      "normalized_text": "c. Bahwa sesuai huruf a dan huruf b tersebut perlu diterbitkan Keputusan Direktur PENS tentang Kurikulum Program Studi S2 Teknik Elektro Politeknik Elektronika Negeri Surabaya.",
+      "offset_start": 984,
+      "offset_end": 1160,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f91437066694838b02f9fcf7ea16a37fdff5af25b5fb09479b2fc11258d670ba",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.094,
+        0.442,
+        0.223,
+        0.458
+      ],
+      "raw_text": "Mengingat :",
+      "normalized_text": "Mengingat :",
+      "offset_start": 1161,
+      "offset_end": 1172,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38c17cc2b7eaedb9a316c457e1f31e1d8ec05a23aef8c0830e501354b8372b9c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.235,
+        0.442,
+        0.861,
+        0.458
+      ],
+      "raw_text": "1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 1173,
+      "offset_end": 1236,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a3944f4eee9d04adca9ede8eea90068be3442dc1ba934185978036b3bedd85d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.233,
+        0.457,
+        0.894,
+        0.485
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 44 tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 44 tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1237,
+      "offset_end": 1324,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fafe7fea054ca1b557f036e97565af65ca068d482dbee9bcced02db0a5fbaafd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.233,
+        0.485,
+        0.894,
+        0.513
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan;",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan;",
+      "offset_start": 1325,
+      "offset_end": 1420,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c825256647fedf414ed85e00a526bc8adaeba9b5eecc6054c6598ae8572154f3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.234,
+        0.513,
+        0.894,
+        0.554
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 tahun 2014 tentang Organisasi dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 5 tahun 2014 tentang Organisasi dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1421,
+      "offset_end": 1560,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56877c34d55df80630daccf935b5c0af840a894eb77c83239e538424a52b7cb1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.233,
+        0.554,
+        0.894,
+        0.582
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 49 tahun 2014 Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "5. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 49 tahun 2014 Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1561,
+      "offset_end": 1663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32e1cf58b007213c24dffab483535e74ac2296544fa6336e56c6ade72466aa41",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.233,
+        0.582,
+        0.894,
+        0.61
+      ],
+      "raw_text": "6. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "6. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1664,
+      "offset_end": 1788,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e6d1d1aab772341a73170c992c455bead2d63aaeaec723f3fe70c088c4710360",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "Mengingat :"
+      ],
+      "bbox": [
+        0.235,
+        0.609,
+        0.895,
+        0.653
+      ],
+      "raw_text": "7. Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 246/M/KPT.KP/2017 tanggal 16 APRIL 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "7. Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 246/M/KPT.KP/2017 tanggal 16 APRIL 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1789,
+      "offset_end": 1965,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3059ce283deda2a65122f6e6daa5065bf0fdee5709f9b0027b4033a50f7a155c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.416,
+        0.664,
+        0.572,
+        0.678
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 1966,
+      "offset_end": 1978,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "37b19ee24d79174c0b0be507b9126551726c7255fd04097b60f47692acdcb7b9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.094,
+        0.677,
+        0.895,
+        0.734
+      ],
+      "raw_text": "Menetapkan : KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "normalized_text": "Menetapkan : KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "offset_start": 1979,
+      "offset_end": 2166,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "355da7a356542c42894e5032221b481ea4b064c307b82c2930438d082dc8cf76",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KESATU"
+      ],
+      "bbox": [
+        0.096,
+        0.734,
+        0.179,
+        0.749
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 2167,
+      "offset_end": 2173,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5c26c9459dd588e75faa68d032b58aec265e48fc08fc3e87e44a7fff344fd064",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KESATU"
+      ],
+      "bbox": [
+        0.213,
+        0.735,
+        0.895,
+        0.791
+      ],
+      "raw_text": ": Kurikulum Program Studi S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya untuk tahun 2019, sebagaimana tercantum dalam lampiran yang merupakan bagian tidak terpisahkan dari Keputusan ini.",
+      "normalized_text": ": Kurikulum Program Studi S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya untuk tahun 2019, sebagaimana tercantum dalam lampiran yang merupakan bagian tidak terpisahkan dari Keputusan ini.",
+      "offset_start": 2174,
+      "offset_end": 2388,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3bf23aaab355d0fcf61f514c35621a3987167cf339f317025e1a03b8b160961",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.096,
+        0.79,
+        0.171,
+        0.804
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2389,
+      "offset_end": 2394,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b1fe185188c2ac1fac0e1c4fb63b98953ed27a1956d7c04cec8f39ae8bf711d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.212,
+        0.79,
+        0.895,
+        0.833
+      ],
+      "raw_text": ": Keputusan Direktur ini berlaku sejak tanggal ditetapkan, dengan ketentuan apabila ternyata dikemudian hari terdapat kekeliruan dalam keputusan ini akan diadakan perubahan sebagaimana mestinya.",
+      "normalized_text": ": Keputusan Direktur ini berlaku sejak tanggal ditetapkan, dengan ketentuan apabila ternyata dikemudian hari terdapat kekeliruan dalam keputusan ini akan diadakan perubahan sebagaimana mestinya.",
+      "offset_start": 2395,
+      "offset_end": 2589,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e4fadad3a535e847013620b77d275b39f36bb9d194b33cc68fd3cdd91c0d9a6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.353,
+        0.845,
+        0.573,
+        0.86
+      ],
+      "raw_text": "Ditetapkan di Surabaya",
+      "normalized_text": "Ditetapkan di Surabaya",
+      "offset_start": 2590,
+      "offset_end": 2612,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1506e42991c537695d87a968c86dfaf842f27ae251a306cc0d5f701e8a57675",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.353,
+        0.859,
+        0.648,
+        0.873
+      ],
+      "raw_text": "Pada tanggal 25 November 2019",
+      "normalized_text": "Pada tanggal 25 November 2019",
+      "offset_start": 2613,
+      "offset_end": 2642,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0508bc2e6517079983d092e69b545541a11efd420b76443bc3832405231a5471",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.353,
+        0.872,
+        0.882,
+        0.887
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 2643,
+      "offset_end": 2691,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "232c82e701d4e57be99c8915e95ab33f89f4a132cd421ecb2d5c71c71e1685f2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.363,
+        0.89,
+        0.521,
+        0.941
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 2692,
+      "offset_end": 2692,
+      "table": null,
+      "asset_refs": [
+        "3e8ae4875a183103f2e1e371626d3f4b68f1252c771b423fa6a91cd587688788"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e0f9009865d896b9a0ef542270caf519948d28c363e83f6cc4dc85ea8274f403",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.325,
+        0.939,
+        0.606,
+        0.97
+      ],
+      "raw_text": "ZAINAL ARIEF\nNIP. 196701281990031002",
+      "normalized_text": "ZAINAL ARIEF NIP. 196701281990031002",
+      "offset_start": 2693,
+      "offset_end": 2729,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "debf70390df22725a819a2edfa83c34e6b18d69d8c4e1a43b4ce5356f715b2a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.057,
+        0.957,
+        0.252,
+        0.974
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 2730,
+      "offset_end": 2750,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "69387428b324669627abdfb5eb3eea71bcd383ddf17baa7388cb65b58af35f08",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.397,
+        0.071,
+        0.894,
+        0.175
+      ],
+      "raw_text": "LAMPIRAN 1 : KEPUTUSAN DIREKTUR PENS\nNOMOR      : 7290/PL14/KR/2019\nTANGGAL     : 25 NOVEMBER 2019\nTENTANG     : KURIKULUM PROGRAM STUDI S2\nTEKNIK    INFORMATIKA   DAN   KOMPUTER\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nTAHUN 2019",
+      "normalized_text": "LAMPIRAN 1 : KEPUTUSAN DIREKTUR PENS NOMOR : 7290/PL14/KR/2019 TANGGAL : 25 NOVEMBER 2019 TENTANG : KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "offset_start": 2751,
+      "offset_end": 2959,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1f3deb1a8f7864b6e97166bc1486e5e6ee199118455ebcf1a179ddd4d2ac699",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.136,
+        0.202,
+        0.852,
+        0.248
+      ],
+      "raw_text": "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "normalized_text": "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "offset_start": 2960,
+      "offset_end": 3068,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d3f762bb54583b1b2f2658da14ebaba74efd3e9b8b76d91884289a342d820367",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.088,
+        0.259,
+        0.897,
+        0.449
+      ],
+      "raw_text": "<table><tr><td colspan=\"4\">SEMESTER 1</td></tr><tr><td>Kode</td><td>Nama</td><td>SKS</td><td>Jam</td></tr><tr><td>VI201101</td><td>Kecerdasan Buatan</td><td>2</td><td>2</td></tr><tr><td>VI201102</td><td>Praktikum Kecerdasan Buatan</td><td>1</td><td>3</td></tr><tr><td>VI201103</td><td>Research Methodology &amp; Scientific Writing</td><td>2</td><td>2</td></tr><tr><td>VI201104</td><td>Signals and Systems</td><td>2</td><td>2</td></tr><tr><td></td><td>Mata Kuliah Pilihan 1</td><td>2</td><td>2</td></tr><tr><td></td><td>Prakt Mata Kuliah Pilihan 1</td><td>1</td><td>3</td></tr><tr><td>VI201401</td><td>Proposal Thesis</td><td>1</td><td>3</td></tr><tr><td></td><td></td><td>11</td><td>17</td></tr></table>",
+      "normalized_text": "SEMESTER 1 Kode Nama SKS Jam VI201101 Kecerdasan Buatan 2 2 VI201102 Praktikum Kecerdasan Buatan 1 3 VI201103 Research Methodology & Scientific Writing 2 2 VI201104 Signals and Systems 2 2  Mata Kuliah Pilihan 1 2 2  Prakt Mata Kuliah Pilihan 1 1 3 VI201401 Proposal Thesis 1 3   11 17",
+      "offset_start": 3069,
+      "offset_end": 3354,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "SEMESTER 1",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Kode",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SKS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI201101",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kecerdasan Buatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI201102",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktikum Kecerdasan Buatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI201103",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Research Methodology & Scientific Writing",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI201104",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Signals and Systems",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mata Kuliah Pilihan 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakt Mata Kuliah Pilihan 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI201401",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Proposal Thesis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "17",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td colspan=\"4\">SEMESTER 1</td></tr><tr><td>Kode</td><td>Nama</td><td>SKS</td><td>Jam</td></tr><tr><td>VI201101</td><td>Kecerdasan Buatan</td><td>2</td><td>2</td></tr><tr><td>VI201102</td><td>Praktikum Kecerdasan Buatan</td><td>1</td><td>3</td></tr><tr><td>VI201103</td><td>Research Methodology &amp; Scientific Writing</td><td>2</td><td>2</td></tr><tr><td>VI201104</td><td>Signals and Systems</td><td>2</td><td>2</td></tr><tr><td></td><td>Mata Kuliah Pilihan 1</td><td>2</td><td>2</td></tr><tr><td></td><td>Prakt Mata Kuliah Pilihan 1</td><td>1</td><td>3</td></tr><tr><td>VI201401</td><td>Proposal Thesis</td><td>1</td><td>3</td></tr><tr><td></td><td></td><td>11</td><td>17</td></tr></table>"
+      },
+      "asset_refs": [
+        "590c287b1867014b6452a3fcad49d9c32b707e3d1c9e35b494b2247c40d83b0e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "33d33f45d63223ef62b5832380dc3dce49b28cb38d05cf8e177714c86d7d7855",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.09,
+        0.478,
+        0.899,
+        0.742
+      ],
+      "raw_text": "<table><tr><td colspan=\"4\">SEMESTER 2</td></tr><tr><td>Kode</td><td>Nama</td><td>SKS</td><td>Jam</td></tr><tr><td>VI202101</td><td>Dynamic System</td><td>2</td><td>2</td></tr><tr><td>VI202102</td><td>Prakt Dynamic System</td><td>1</td><td>3</td></tr><tr><td></td><td>Mata Kuliah Konsentrasi 1 (teori)</td><td>2</td><td>2</td></tr><tr><td>VI202201</td><td>- Data Science</td><td></td><td></td></tr><tr><td>VI202203</td><td>- Digital Communication System</td><td></td><td></td></tr><tr><td></td><td>Prakt Mata Kuliah Konsentrasi 1 (praktek)</td><td>1</td><td>3</td></tr><tr><td>VI202202</td><td>- Prakt. Data Science</td><td></td><td></td></tr><tr><td>VI202204</td><td>- Prakt. Digital Communication System</td><td></td><td></td></tr><tr><td></td><td>Mata Kuliah Pilihan 2</td><td>2</td><td>2</td></tr><tr><td></td><td>Prakt Mata Kuliah Pilihan 2</td><td>1</td><td>3</td></tr><tr><td>VI202401</td><td>Progress Thesis 1</td><td>2</td><td>6</td></tr><tr><td></td><td></td><td>11</td><td>21</td></tr></table>",
+      "normalized_text": "SEMESTER 2 Kode Nama SKS Jam VI202101 Dynamic System 2 2 VI202102 Prakt Dynamic System 1 3  Mata Kuliah Konsentrasi 1 (teori) 2 2 VI202201 - Data Science   VI202203 - Digital Communication System    Prakt Mata Kuliah Konsentrasi 1 (praktek) 1 3 VI202202 - Prakt. Data Science   VI202204 - Prakt. Digital Communication System    Mata Kuliah Pilihan 2 2 2  Prakt Mata Kuliah Pilihan 2 1 3 VI202401 Progress Thesis 1 2 6   11 21",
+      "offset_start": 3355,
+      "offset_end": 3780,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "SEMESTER 2",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Kode",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SKS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202101",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dynamic System",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202102",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakt Dynamic System",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mata Kuliah Konsentrasi 1 (teori)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202201",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Data Science",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202203",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Digital Communication System",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakt Mata Kuliah Konsentrasi 1 (praktek)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202202",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Prakt. Data Science",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202204",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Prakt. Digital Communication System",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mata Kuliah Pilihan 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakt Mata Kuliah Pilihan 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI202401",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Progress Thesis 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td colspan=\"4\">SEMESTER 2</td></tr><tr><td>Kode</td><td>Nama</td><td>SKS</td><td>Jam</td></tr><tr><td>VI202101</td><td>Dynamic System</td><td>2</td><td>2</td></tr><tr><td>VI202102</td><td>Prakt Dynamic System</td><td>1</td><td>3</td></tr><tr><td></td><td>Mata Kuliah Konsentrasi 1 (teori)</td><td>2</td><td>2</td></tr><tr><td>VI202201</td><td>- Data Science</td><td></td><td></td></tr><tr><td>VI202203</td><td>- Digital Communication System</td><td></td><td></td></tr><tr><td></td><td>Prakt Mata Kuliah Konsentrasi 1 (praktek)</td><td>1</td><td>3</td></tr><tr><td>VI202202</td><td>- Prakt. Data Science</td><td></td><td></td></tr><tr><td>VI202204</td><td>- Prakt. Digital Communication System</td><td></td><td></td></tr><tr><td></td><td>Mata Kuliah Pilihan 2</td><td>2</td><td>2</td></tr><tr><td></td><td>Prakt Mata Kuliah Pilihan 2</td><td>1</td><td>3</td></tr><tr><td>VI202401</td><td>Progress Thesis 1</td><td>2</td><td>6</td></tr><tr><td></td><td></td><td>11</td><td>21</td></tr></table>"
+      },
+      "asset_refs": [
+        "a2cab3566b07d0f6ce14e6c746ba57f6912334060cbc71a617581461ff6aa10a"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2db63b8757e207d0b418ee5a0702c619fdf8ea09e7cb749512e4ba1a46959fb1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.412,
+        0.784,
+        0.874,
+        0.802
+      ],
+      "raw_text": "Direktur Politeknik Elektronika Negeri Surabaya,",
+      "normalized_text": "Direktur Politeknik Elektronika Negeri Surabaya,",
+      "offset_start": 3781,
+      "offset_end": 3829,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "708c1a8f4ca6d5912ed592f2fbf47a6056e765d5f9ddb54119be04ab07e9da9e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.414,
+        0.819,
+        0.665,
+        0.87
+      ],
+      "raw_text": "F",
+      "normalized_text": "F",
+      "offset_start": 3830,
+      "offset_end": 3831,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c09f8ad54514f1993872406ed7ae43db85b444d6759a0b635d49cf7febca8aa9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.384,
+        0.869,
+        0.676,
+        0.903
+      ],
+      "raw_text": "ZAINAL ARIEF\nNIP. 196701281990031002",
+      "normalized_text": "ZAINAL ARIEF NIP. 196701281990031002",
+      "offset_start": 3832,
+      "offset_end": 3868,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "234912621a0f049fff6ed33102fcc9dd99fb4c224d09e951fedd0e10e1669b8f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.393,
+        0.058,
+        0.892,
+        0.163
+      ],
+      "raw_text": "LAMPIRAN 2 : KEPUTUSAN DIREKTUR PENS\nNOMOR     : 7290/PL14/KR/2019\nTANGGAL    : 25 NOVEMBER 2019\nTENTANG    : KURIKULUM PROGRAM STUDI S2\nTEKNIK    INFORMATIKA   DAN   KOMPUTER\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nTAHUN 2019",
+      "normalized_text": "LAMPIRAN 2 : KEPUTUSAN DIREKTUR PENS NOMOR : 7290/PL14/KR/2019 TANGGAL : 25 NOVEMBER 2019 TENTANG : KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "offset_start": 3869,
+      "offset_end": 4077,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38cdb1becc9e0e94f30e8a8e0b89b496abd25ef7a6a3ad87f40c41ffa880205b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.133,
+        0.189,
+        0.85,
+        0.236
+      ],
+      "raw_text": "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "normalized_text": "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+      "offset_start": 4078,
+      "offset_end": 4186,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "05ce3e7d47a4d951f668fab94f722a6d475929e6def5624b5829975cd60efeab",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.084,
+        0.246,
+        0.896,
+        0.512
+      ],
+      "raw_text": "<table><tr><td colspan=\"4\">SEMESTER 3</td></tr><tr><td>Kode</td><td>Nama</td><td>SKS</td><td>Jam</td></tr><tr><td></td><td>Mata Kuliah Pilihan 3</td><td>2</td><td>2</td></tr><tr><td></td><td>Prakt Mata Kuliah Pilihan 3</td><td>1</td><td>3</td></tr><tr><td></td><td>Mata Kuliah Konsentrasi 2 (teori)</td><td>2</td><td>2</td></tr><tr><td>VI203201</td><td>- Cyber Physical System</td><td></td><td></td></tr><tr><td>VI203203</td><td>- Network Communication</td><td></td><td></td></tr><tr><td></td><td>Prakt Mata Kuliah Wajib 2 (praktek)</td><td>1</td><td>3</td></tr><tr><td>VI203202</td><td>- Prakt. Cyber Physical System</td><td></td><td></td></tr><tr><td>VI203204</td><td>- Prakt. Network Communication</td><td></td><td></td></tr><tr><td>VI203401</td><td>Progress Thesis 2</td><td>2</td><td>6</td></tr><tr><td>VI203402</td><td>Inter.-disc. Research Seminar 1 (IRS 1)</td><td>1</td><td>3</td></tr><tr><td>VI203403</td><td>Lab-based Workshop 1</td><td>1</td><td>3</td></tr><tr><td colspan=\"2\"></td><td>10</td><td>22</td></tr></table>",
+      "normalized_text": "SEMESTER 3 Kode Nama SKS Jam  Mata Kuliah Pilihan 3 2 2  Prakt Mata Kuliah Pilihan 3 1 3  Mata Kuliah Konsentrasi 2 (teori) 2 2 VI203201 - Cyber Physical System   VI203203 - Network Communication    Prakt Mata Kuliah Wajib 2 (praktek) 1 3 VI203202 - Prakt. Cyber Physical System   VI203204 - Prakt. Network Communication   VI203401 Progress Thesis 2 2 6 VI203402 Inter.-disc. Research Seminar 1 (IRS 1) 1 3 VI203403 Lab-based Workshop 1 1 3  10 22",
+      "offset_start": 4187,
+      "offset_end": 4634,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "SEMESTER 3",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Kode",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SKS",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mata Kuliah Pilihan 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakt Mata Kuliah Pilihan 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Mata Kuliah Konsentrasi 2 (teori)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203201",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Cyber Physical System",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203203",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Network Communication",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakt Mata Kuliah Wajib 2 (praktek)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203202",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Prakt. Cyber Physical System",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203204",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- Prakt. Network Communication",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203401",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Progress Thesis 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203402",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Inter.-disc. Research Seminar 1 (IRS 1)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI203403",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lab-based Workshop 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td colspan=\"4\">SEMESTER 3</td></tr><tr><td>Kode</td><td>Nama</td><td>SKS</td><td>Jam</td></tr><tr><td></td><td>Mata Kuliah Pilihan 3</td><td>2</td><td>2</td></tr><tr><td></td><td>Prakt Mata Kuliah Pilihan 3</td><td>1</td><td>3</td></tr><tr><td></td><td>Mata Kuliah Konsentrasi 2 (teori)</td><td>2</td><td>2</td></tr><tr><td>VI203201</td><td>- Cyber Physical System</td><td></td><td></td></tr><tr><td>VI203203</td><td>- Network Communication</td><td></td><td></td></tr><tr><td></td><td>Prakt Mata Kuliah Wajib 2 (praktek)</td><td>1</td><td>3</td></tr><tr><td>VI203202</td><td>- Prakt. Cyber Physical System</td><td></td><td></td></tr><tr><td>VI203204</td><td>- Prakt. Network Communication</td><td></td><td></td></tr><tr><td>VI203401</td><td>Progress Thesis 2</td><td>2</td><td>6</td></tr><tr><td>VI203402</td><td>Inter.-disc. Research Seminar 1 (IRS 1)</td><td>1</td><td>3</td></tr><tr><td>VI203403</td><td>Lab-based Workshop 1</td><td>1</td><td>3</td></tr><tr><td colspan=\"2\"></td><td>10</td><td>22</td></tr></table>"
+      },
+      "asset_refs": [
+        "2172c6d7ce80cd72b683996a87de1efc410023802bd5fd68d10c2c3d63e4d359"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "28bfde60aaef8bd685ac1c2ac6ab9b0e515e8da71832ea6947adbbd5a353d7e9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.087,
+        0.54,
+        0.897,
+        0.673
+      ],
+      "raw_text": "<table><tr><td colspan=\"4\">SEMESTER 4</td></tr><tr><td>Kode</td><td>Nama</td><td>sks</td><td>Jam</td></tr><tr><td>VI204401</td><td>Thesis Akhir</td><td>6</td><td>18</td></tr><tr><td>VI204402</td><td>Inter.-disc. Research Seminar 2 (IRS 2)</td><td>1</td><td>3</td></tr><tr><td>VI204403</td><td>Lab-based Workshop 2</td><td>1</td><td>3</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\"></td><td>8</td><td>24</td></tr></table>",
+      "normalized_text": "SEMESTER 4 Kode Nama sks Jam VI204401 Thesis Akhir 6 18 VI204402 Inter.-disc. Research Seminar 2 (IRS 2) 1 3 VI204403 Lab-based Workshop 2 1 3      8 24",
+      "offset_start": 4635,
+      "offset_end": 4787,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "SEMESTER 4",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Kode",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "sks",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jam",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI204401",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Thesis Akhir",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI204402",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Inter.-disc. Research Seminar 2 (IRS 2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "VI204403",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Lab-based Workshop 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "24",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td colspan=\"4\">SEMESTER 4</td></tr><tr><td>Kode</td><td>Nama</td><td>sks</td><td>Jam</td></tr><tr><td>VI204401</td><td>Thesis Akhir</td><td>6</td><td>18</td></tr><tr><td>VI204402</td><td>Inter.-disc. Research Seminar 2 (IRS 2)</td><td>1</td><td>3</td></tr><tr><td>VI204403</td><td>Lab-based Workshop 2</td><td>1</td><td>3</td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td colspan=\"2\"></td><td>8</td><td>24</td></tr></table>"
+      },
+      "asset_refs": [
+        "8b86d9685b63be290bba28c6fd2b746e3d86b32723e4999ae0e60be0613af0f2"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7cd193b53f706149f73fae04b963d7cc2d3cd4eb626cd30c4b1a8dc3d2db5c4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.642,
+        0.717,
+        0.712,
+        0.733
+      ],
+      "raw_text": "TOTAL",
+      "normalized_text": "TOTAL",
+      "offset_start": 4788,
+      "offset_end": 4793,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c5ba2ada32695fcdd2e125ba79b065062c0ca77f50a387b72e28da86ebda0d43",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.716,
+        0.701,
+        0.893,
+        0.733
+      ],
+      "raw_text": "| SKS | Jam |\n| --- | --- |\n| 40 | 84 |",
+      "normalized_text": "| SKS | Jam | | --- | --- | | 40 | 84 |",
+      "offset_start": 4794,
+      "offset_end": 4833,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "SKS",
+              "Jam"
+            ]
+          },
+          {
+            "cells": [
+              "40",
+              "84"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "aa6e93f35855cebecd47bd0b89d86a1c4c10c9a4d35f20aa3f0cfeed3589e822"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "27b5135309f6b9d6c8b5ccfe218363c3e5ba030f74f4af0b211433ccf5a42677",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.41,
+        0.776,
+        0.872,
+        0.793
+      ],
+      "raw_text": "Direktur Politeknik Elektronika Negeri Surabaya,",
+      "normalized_text": "Direktur Politeknik Elektronika Negeri Surabaya,",
+      "offset_start": 4834,
+      "offset_end": 4882,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d3f6f5a8dc83bf71faea7147cb49982bca07f66db3147b2bc1f1f32941fb12b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.393,
+        0.807,
+        0.684,
+        0.862
+      ],
+      "raw_text": "F",
+      "normalized_text": "F",
+      "offset_start": 4883,
+      "offset_end": 4884,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32b1a5556b4824fd5351ca8072247777868d7de4ee6650faa9431f29f6e775c7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 7290/PL14/KR/2019 TENTANG KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019",
+        "KURIKULUM PROGRAM STUDI S2 TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2019"
+      ],
+      "bbox": [
+        0.382,
+        0.86,
+        0.675,
+        0.894
+      ],
+      "raw_text": "ZAINAL ARIEF\nNIP. 196701281990031002",
+      "normalized_text": "ZAINAL ARIEF NIP. 196701281990031002",
+      "offset_start": 4885,
+      "offset_end": 4921,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc86c1bbabca55678593262687c749f726c8b782c56ca7c7089137e98688b9b0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Rapat Senat Revisi Kurikulum S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya (PENS) Kamis, 22 Agustus 2019"
+      ],
+      "bbox": [
+        0.258,
+        0.146,
+        0.73,
+        0.287
+      ],
+      "raw_text": "Rapat Senat Revisi Kurikulum S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya (PENS) Kamis, 22 Agustus 2019",
+      "normalized_text": "Rapat Senat Revisi Kurikulum S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya (PENS) Kamis, 22 Agustus 2019",
+      "offset_start": 4922,
+      "offset_end": 5054,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b5b3cfa5bdca3f46fa6ce10debd20d18237c39c235b838e44c10d1253502b1b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Rapat Senat Revisi Kurikulum S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya (PENS) Kamis, 22 Agustus 2019"
+      ],
+      "bbox": [
+        0.095,
+        0.327,
+        0.89,
+        0.384
+      ],
+      "raw_text": "Senat Akademik PENS menyetujui revisi Kurikulum S2 Teknik Informatika dan Komputer tahun 2019 dan akan diterapkan di mahasiswa baru angkatan 2019/2020 dan angkatan selanjutnya, sampai ada perubahan/revisi kurikulum berikutnya.",
+      "normalized_text": "Senat Akademik PENS menyetujui revisi Kurikulum S2 Teknik Informatika dan Komputer tahun 2019 dan akan diterapkan di mahasiswa baru angkatan 2019/2020 dan angkatan selanjutnya, sampai ada perubahan/revisi kurikulum berikutnya.",
+      "offset_start": 5055,
+      "offset_end": 5281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dd969b3bfff7acd644de798a29b6c6c0d971c61b7310d77be8855f51f5df32a4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Rapat Senat Revisi Kurikulum S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya (PENS) Kamis, 22 Agustus 2019"
+      ],
+      "bbox": [
+        0.096,
+        0.402,
+        0.272,
+        0.427
+      ],
+      "raw_text": "Tanda tangan Anggota Senat:",
+      "normalized_text": "Tanda tangan Anggota Senat:",
+      "offset_start": 5282,
+      "offset_end": 5309,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c3005574aba22d359f14f493d7d9e746c9476755a4b373a3b438c19faaca6e42",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "Rapat Senat Revisi Kurikulum S2 Teknik Informatika dan Komputer Politeknik Elektronika Negeri Surabaya (PENS) Kamis, 22 Agustus 2019"
+      ],
+      "bbox": [
+        0.067,
+        0.459,
+        0.936,
+        0.891
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 5310,
+      "offset_end": 5310,
+      "table": null,
+      "asset_refs": [
+        "3b29521ee8ac0df36fd2f78909423f322773ba3796066608a0b8c86ca06e1785"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

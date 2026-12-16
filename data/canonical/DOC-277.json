@@ -1,0 +1,319 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-277",
+  "source_path": "data/documents_extracted/output_09_formulir/surat-pernyataan-smart-card.zip",
+  "source_sha256": "4fe052232b02192ed681b0505754c5b2f76d5e4eebe51edc9bb1261c3b77c9a2",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "dc4c3d158854bd4aa60a1331d1007de7ba158c989b54a9c4271953d8af50c953",
+      "member": "images/page_0_image_0.jpg",
+      "size": 21798,
+      "sha256": "dcf6b5c07d117e7a8545f4b4d3037e9cc5930aba8f2ef0ebc8ebe8ce37298117"
+    },
+    {
+      "id": "8781b92879ceb41668cdebab6a2f1c3d88605484fd7d118c902cb609ce89fe32",
+      "member": "images/page_0_table_5.jpg",
+      "size": 125497,
+      "sha256": "c96bdfef7227218158ec571f550faf6650d138ef8c49603312c5d1df271b967c"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6eea1e5b815bbba52e94165bc1d12b4ee7f49953fea6b8df46adeeb06fc71233",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.031,
+        0.041,
+        0.229,
+        0.179
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "dc4c3d158854bd4aa60a1331d1007de7ba158c989b54a9c4271953d8af50c953"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b00f0912e48a95f0605702954f3ee4b1ac39819da4200926287b51698c59f27",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.306,
+        0.176,
+        0.689,
+        0.22
+      ],
+      "raw_text": "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD",
+      "normalized_text": "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD",
+      "offset_start": 1,
+      "offset_end": 42,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "16f4124efb00e347f11087a3197e922eb9e58c072643a72f2b6f2b827c44b467",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.025,
+        0.219,
+        0.36,
+        0.243
+      ],
+      "raw_text": "Yang bertanda tangan dubawah ini:",
+      "normalized_text": "Yang bertanda tangan dubawah ini:",
+      "offset_start": 43,
+      "offset_end": 76,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0450d7f4979c7d9374d63ae24d536b305708e7b3df2d45dd61a75a05a59c3951",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.096,
+        0.28,
+        0.851,
+        0.305
+      ],
+      "raw_text": "Kelas : 1/2/3/4 (S2/D4/D3/D4-LJ).\\* Lingkari yang diperlukan",
+      "normalized_text": "Kelas : 1/2/3/4 (S2/D4/D3/D4-LJ).\\* Lingkari yang diperlukan",
+      "offset_start": 77,
+      "offset_end": 137,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9c21401201439451e46154dc0d8e93f99f1e412c7a0f6d69626eb7ca415f4faa",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.097,
+        0.304,
+        0.237,
+        0.328
+      ],
+      "raw_text": "Program Studi",
+      "normalized_text": "Program Studi",
+      "offset_start": 138,
+      "offset_end": 151,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7228d72c70bf44f13cca3bcba3c6a5e18c982df95dc25070e4468c636f1e5b27",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.024,
+        0.341,
+        0.959,
+        0.583
+      ],
+      "raw_text": "| NO | TANGGAL | MATA KULIAH | MINGGU KE | TANDA TANGAN DOSEN |\n| --- | --- | --- | --- | --- |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |\n|  |  |  |  |  |",
+      "normalized_text": "| NO | TANGGAL | MATA KULIAH | MINGGU KE | TANDA TANGAN DOSEN | | --- | --- | --- | --- | --- | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |",
+      "offset_start": 152,
+      "offset_end": 307,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "NO",
+              "TANGGAL",
+              "MATA KULIAH",
+              "MINGGU KE",
+              "TANDA TANGAN DOSEN"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "8781b92879ceb41668cdebab6a2f1c3d88605484fd7d118c902cb609ce89fe32"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2625081ac3e7fa12119c0067b0acf2de5faf8def8aa51c48662c3cf439922e0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.022,
+        0.6,
+        0.972,
+        0.667
+      ],
+      "raw_text": "Bersama ini Saya menyatakan bahwa pada hari .... Tanggal .... Saya tidak membawa smart card dan telah mengikuti perkuliahan/praktikum (sesuai tanda tangan dosen pengampu mata kuliah) tersebut diatas.",
+      "normalized_text": "Bersama ini Saya menyatakan bahwa pada hari .... Tanggal .... Saya tidak membawa smart card dan telah mengikuti perkuliahan/praktikum (sesuai tanda tangan dosen pengampu mata kuliah) tersebut diatas.",
+      "offset_start": 308,
+      "offset_end": 507,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "045ca0723068de72008a47b2a11fd2ed5e7a2871e1a7b424f1a65cc0fffb3516",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.022,
+        0.664,
+        0.971,
+        0.73
+      ],
+      "raw_text": "Selanjutnya apabila Saya tidak membawa smart card selama pelaksanaan perkuliahan/praktikum, maka diwajibkan untuk mencetak ulang Smart Card Baru dengan biaya Rp.50.000,- (lima puluh ribu rupiah).",
+      "normalized_text": "Selanjutnya apabila Saya tidak membawa smart card selama pelaksanaan perkuliahan/praktikum, maka diwajibkan untuk mencetak ulang Smart Card Baru dengan biaya Rp.50.000,- (lima puluh ribu rupiah).",
+      "offset_start": 508,
+      "offset_end": 703,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b1ec85c533b88ae6f40ec671dc316a070678a5938c28c925bab9358369c7556",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.023,
+        0.726,
+        0.938,
+        0.772
+      ],
+      "raw_text": "Demikian surat pernyataan ini Saya buat dengan sesungguhnya dan sesuai ketentuan yang berlaku. Surabaya,",
+      "normalized_text": "Demikian surat pernyataan ini Saya buat dengan sesungguhnya dan sesuai ketentuan yang berlaku. Surabaya,",
+      "offset_start": 704,
+      "offset_end": 808,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77f9fba2040995e6ca2a421b50a9881dfbc66a4e74609dacf06d6508cf20f7d5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.657,
+        0.795,
+        0.836,
+        0.821
+      ],
+      "raw_text": "Yang menyatakan",
+      "normalized_text": "Yang menyatakan",
+      "offset_start": 809,
+      "offset_end": 824,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8912d59846d518af2fa345724eab90a6bd20ee7335c9c4b137ffc99111a42ce4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.657,
+        0.916,
+        0.718,
+        0.939
+      ],
+      "raw_text": "NRP.",
+      "normalized_text": "NRP.",
+      "offset_start": 825,
+      "offset_end": 829,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ead68463c1a855c86b30631d2b592769211723ffbb92960804d4d7694a8d310c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "SURAT PERNYATAAN TIDAK MEMBAWA SMART CARD"
+      ],
+      "bbox": [
+        0.011,
+        0.949,
+        0.231,
+        0.988
+      ],
+      "raw_text": "Catatan : Format ukuran cetak B5",
+      "normalized_text": "Catatan : Format ukuran cetak B5",
+      "offset_start": 830,
+      "offset_end": 862,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

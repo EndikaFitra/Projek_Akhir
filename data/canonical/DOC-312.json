@@ -1,0 +1,1235 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-312",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/perjanjian-kinerja-pens-ta-2018.zip",
+  "source_sha256": "e18babc334c4b3df2542d507da31aa78fe11a4e40273ed33297ec579eddc4a97",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "a815fe6f424a18eb2bb6dd58fb69cdbad41fe88094377ad2b99c7e4fd9a15d72",
+      "member": "images/page_1_table_1.jpg",
+      "size": 568815,
+      "sha256": "dd9e64f160c68c98de1d36c2f3cfb398c5aa8fb0654f99f150729e1880730486"
+    },
+    {
+      "id": "f23be30d79cc4395cd9b1e4b568fe9ac290665693a4accf6fe20f35b7fa3c56e",
+      "member": "images/page_2_table_0.jpg",
+      "size": 77097,
+      "sha256": "33621afd2228a8c95baa29e8979e2377b405d706e578cfe5a140b6d6782a6477"
+    },
+    {
+      "id": "c525079287a93a65cfb5bc97646196bc0fa7b7c80395ee99634a9277e22fdf79",
+      "member": "images/page_3_table_0.jpg",
+      "size": 114658,
+      "sha256": "a6bdf994bd24de07a8905ff80a90005927879759d269ffb2cb788d23d148c683"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ed113601a0c72a5a67e4042e5bec8545621e3eedb66653b79f20cbce9556029d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.428,
+        0.072,
+        0.55,
+        0.144
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2342fca0c72d637f7c43701122f821f300e6d1734953c486147f36e0668d49c1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.424,
+        0.143,
+        0.542,
+        0.16
+      ],
+      "raw_text": "RISTEKDIKTI",
+      "normalized_text": "RISTEKDIKTI",
+      "offset_start": 1,
+      "offset_end": 12,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5c0df310850d9a40e079ba5529608b41c77d17241ae25b8b975aad2b2d7f0699",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.293,
+        0.224,
+        0.706,
+        0.247
+      ],
+      "raw_text": "PERJANJIAN KINERJA TAHUN 2018",
+      "normalized_text": "PERJANJIAN KINERJA TAHUN 2018",
+      "offset_start": 13,
+      "offset_end": 42,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a4e42e42ff23e228ed071e626f05eaaa4c9fca593731620ac96cf586f0ff065",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.117,
+        0.268,
+        0.88,
+        0.305
+      ],
+      "raw_text": "Dalam rangka mewujudkan manajemen pemerintahan yang efektif, transparan dan akuntabel serta berorientasi pada hasil, yang bertanda tangan di bawah ini:",
+      "normalized_text": "Dalam rangka mewujudkan manajemen pemerintahan yang efektif, transparan dan akuntabel serta berorientasi pada hasil, yang bertanda tangan di bawah ini:",
+      "offset_start": 43,
+      "offset_end": 194,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "604fdb051d184f8d3ef5df4eac8e2619e8e5d66707113d50a2f08621cc778233",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.138,
+        0.319,
+        0.452,
+        0.337
+      ],
+      "raw_text": "Nama : Dr. Zainal Arief, ST. MT",
+      "normalized_text": "Nama : Dr. Zainal Arief, ST. MT",
+      "offset_start": 195,
+      "offset_end": 226,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "014d8cc38ffde8161ad842d9272101965fb52c482cc6c39cdb932029d1b3e5d8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.138,
+        0.337,
+        0.314,
+        0.354
+      ],
+      "raw_text": "Jabatan : Direktur",
+      "normalized_text": "Jabatan : Direktur",
+      "offset_start": 227,
+      "offset_end": 245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "654cf0600fb558c7e1df6956191c4cddcabbc1289ffd926f665391c99a225244",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.119,
+        0.369,
+        0.406,
+        0.389
+      ],
+      "raw_text": "Selanjutnya disebut pihak pertama",
+      "normalized_text": "Selanjutnya disebut pihak pertama",
+      "offset_start": 246,
+      "offset_end": 279,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7a8ff9b1c5319a44a39f20f5343ec9846060be6adac2c93896faf6172c4b6bb7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.138,
+        0.403,
+        0.529,
+        0.421
+      ],
+      "raw_text": "Nama : Prof. H. Mohamad Nasir, Ph.D.Ak",
+      "normalized_text": "Nama : Prof. H. Mohamad Nasir, Ph.D.Ak",
+      "offset_start": 280,
+      "offset_end": 318,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "faef8c51f1a7c3c9c26c1b2d3bc7d2ac0c6b8fc2d036caa0573c902ee73a272f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.138,
+        0.421,
+        0.641,
+        0.44
+      ],
+      "raw_text": "Jabatan : Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "Jabatan : Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 319,
+      "offset_end": 376,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "793870642231bbf526f72d0a5dc2080e9c90ad8504f243c9cda99f7099b3ea0a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.119,
+        0.454,
+        0.626,
+        0.473
+      ],
+      "raw_text": "Selaku atasan pihak pertama, selanjutnya disebut pihak kedua",
+      "normalized_text": "Selaku atasan pihak pertama, selanjutnya disebut pihak kedua",
+      "offset_start": 377,
+      "offset_end": 437,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "777d5d9f7028978c87e0c25bf67f24978a72dc86ff4356b6a3108db6d83e1429",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.117,
+        0.487,
+        0.88,
+        0.559
+      ],
+      "raw_text": "Pihak pertama berjanji akan mewujudkan target kinerja yang seharusnya sesuai lampiran perjanjian ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "normalized_text": "Pihak pertama berjanji akan mewujudkan target kinerja yang seharusnya sesuai lampiran perjanjian ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "offset_start": 438,
+      "offset_end": 740,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b6ba121149c9b32822a6e8e2cf19568c3cc855f04688a157fbf0ee83f68a1a6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.117,
+        0.571,
+        0.88,
+        0.626
+      ],
+      "raw_text": "Pihak kedua akan melakukan supervisi yang diperlukan serta melakukan evaluasi terhadap capaian kinerja dari perjanjian ini dan mengambil tindakan yang diperlukan dalam rangka pemberian penghargaan dan sanksi.",
+      "normalized_text": "Pihak kedua akan melakukan supervisi yang diperlukan serta melakukan evaluasi terhadap capaian kinerja dari perjanjian ini dan mengambil tindakan yang diperlukan dalam rangka pemberian penghargaan dan sanksi.",
+      "offset_start": 741,
+      "offset_end": 949,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "865c966724b9c6459e379ee65320fa7e5f00a27d134782a3095db87be1562425",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.206,
+        0.69,
+        0.318,
+        0.707
+      ],
+      "raw_text": "Pihak Kedua",
+      "normalized_text": "Pihak Kedua",
+      "offset_start": 950,
+      "offset_end": 961,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4dd2059fe2161e43389ac93038e685025abd8fd4871eedb5fc1ba73214f2b76d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.617,
+        0.673,
+        0.811,
+        0.69
+      ],
+      "raw_text": "Jakarta, 21 Maret 2018",
+      "normalized_text": "Jakarta, 21 Maret 2018",
+      "offset_start": 962,
+      "offset_end": 984,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d80c201ae11a0cdf02f4209d9f4ff9aa3fdaf6a86ef955529eb35f858a03e7a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.651,
+        0.69,
+        0.778,
+        0.708
+      ],
+      "raw_text": "Pihak Pertama",
+      "normalized_text": "Pihak Pertama",
+      "offset_start": 985,
+      "offset_end": 998,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b8688a243049aff2981c0ca7a5476d3a1b3afff4a063683b075cd30957978255",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.117,
+        0.79,
+        0.406,
+        0.809
+      ],
+      "raw_text": "Prof. H. Mohamad Nasir, Ph.D.Ak",
+      "normalized_text": "Prof. H. Mohamad Nasir, Ph.D.Ak",
+      "offset_start": 999,
+      "offset_end": 1030,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5bcc043bfed5be9e7489c2ac0de1929d75a2f6b2a3a18fc4ed0174115245604b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018"
+      ],
+      "bbox": [
+        0.607,
+        0.789,
+        0.82,
+        0.809
+      ],
+      "raw_text": "Dr. Zainal Arief, ST. MT",
+      "normalized_text": "Dr. Zainal Arief, ST. MT",
+      "offset_start": 1031,
+      "offset_end": 1055,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8bb1c42be6f8a8d1085021b63fa31d7871d3e1c60eead54c4b86826d178fbffd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.289,
+        0.098,
+        0.757,
+        0.152
+      ],
+      "raw_text": "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 1056,
+      "offset_end": 1124,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56fd2026ca0a26c68e989720560b0a0869ccc9a97703d1a558ae390cadc0419e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.093,
+        0.166,
+        0.906,
+        0.909
+      ],
+      "raw_text": "<table><tbody><tr><td>Sasaran</td><td>Indikator Kinerja</td><td>Target</td></tr><tr><td>(1)</td><td>(2)</td><td>(3)</td></tr><tr><td rowspan=\"5\">Meningkatnya mutu pembelajaran dan mahasiswa pendidikan tinggi</td><td>Persentase Prodi Terakreditasi Minimal B</td><td>100 %</td></tr><tr><td>Persentase lulusan tepat waktu</td><td>90 %</td></tr><tr><td>Rata-rata IPK lulusan</td><td>3.45</td></tr><tr><td>Persentase Lulusan yang Bersertifikat Kompetensi dan Profesi</td><td>82 %</td></tr><tr><td>Persentase Lulusan yang Langsung Bekerja Sesuai Bidangnya</td><td>75 %</td></tr><tr><td rowspan=\"7\">Meningkatnya relevansi, mutu dan kuantitas sumber daya</td><td>Persentase Dosen Berkualifikasi S3</td><td>26 %</td></tr><tr><td>Persentase Dosen yang Bersertifikat Pendidik</td><td>90 %</td></tr><tr><td>Persentase dosen dengan jabatan lektor kepala</td><td>47 %</td></tr><tr><td>Persentase dosen dengan jabatan guru besar</td><td>1 %</td></tr><tr><td>Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan dalam negeri</td><td>11 MoU</td></tr><tr><td>Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan luar negeri</td><td>4 MoU</td></tr><tr><td>Jumlah kerjasama bidang tri dharma perguruan tinggi dengan instansi maupun DU/DI</td><td>18 MoU</td></tr><tr><td rowspan=\"7\">Meningkatnya relevansi dan produktivitas penelitian</td><td>Jumlah Publikasi Internasional</td><td>145 Judul</td></tr><tr><td>Jumlah Publikasi Nasional</td><td>34 Judul</td></tr><tr><td>Jumlah HKI yang didaftarkan</td><td>10 Judul</td></tr><tr><td>Jumlah sitasi karya ilmiah</td><td>280 Sitasi</td></tr><tr><td>Jumlah prototipe R&amp;D</td><td>6 Prototipe</td></tr><tr><td>Jumlah prototipe industri</td><td>6 Prototipe</td></tr><tr><td>Jumlah penelitian yang dimanfaatkan masyarakat</td><td>34 Judul</td></tr><tr><td>Menguatnya kapasitas inovasi</td><td>Jumlah produk inovasi</td><td>12 Produk</td></tr><tr><td rowspan=\"2\">Meningkatnya mutu dan kreativitas mahasiswa</td><td>Jumlah Mahasiswa Berprestasi</td><td>250 Mahasiswa</td></tr><tr><td>Jumlah Mahasiswa yang Berwirausaha</td><td>52 Mahasiswa</td></tr><tr><td>Meningkatnya mutu kelembagaan institusi</td><td>Ranking PT Nasional (Politeknik)</td><td>1</td></tr></tbody></table>",
+      "normalized_text": "Sasaran Indikator Kinerja Target (1) (2) (3) Meningkatnya mutu pembelajaran dan mahasiswa pendidikan tinggi Persentase Prodi Terakreditasi Minimal B 100 % Persentase lulusan tepat waktu 90 % Rata-rata IPK lulusan 3.45 Persentase Lulusan yang Bersertifikat Kompetensi dan Profesi 82 % Persentase Lulusan yang Langsung Bekerja Sesuai Bidangnya 75 % Meningkatnya relevansi, mutu dan kuantitas sumber daya Persentase Dosen Berkualifikasi S3 26 % Persentase Dosen yang Bersertifikat Pendidik 90 % Persentase dosen dengan jabatan lektor kepala 47 % Persentase dosen dengan jabatan guru besar 1 % Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan dalam negeri 11 MoU Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan luar negeri 4 MoU Jumlah kerjasama bidang tri dharma perguruan tinggi dengan instansi maupun DU/DI 18 MoU Meningkatnya relevansi dan produktivitas penelitian Jumlah Publikasi Internasional 145 Judul Jumlah Publikasi Nasional 34 Judul Jumlah HKI yang didaftarkan 10 Judul Jumlah sitasi karya ilmiah 280 Sitasi Jumlah prototipe R&D 6 Prototipe Jumlah prototipe industri 6 Prototipe Jumlah penelitian yang dimanfaatkan masyarakat 34 Judul Menguatnya kapasitas inovasi Jumlah produk inovasi 12 Produk Meningkatnya mutu dan kreativitas mahasiswa Jumlah Mahasiswa Berprestasi 250 Mahasiswa Jumlah Mahasiswa yang Berwirausaha 52 Mahasiswa Meningkatnya mutu kelembagaan institusi Ranking PT Nasional (Politeknik) 1",
+      "offset_start": 1125,
+      "offset_end": 2601,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Sasaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator Kinerja",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Target",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "(1)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "(2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "(3)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Meningkatnya mutu pembelajaran dan mahasiswa pendidikan tinggi",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase Prodi Terakreditasi Minimal B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Persentase lulusan tepat waktu",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "90 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Rata-rata IPK lulusan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.45",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Persentase Lulusan yang Bersertifikat Kompetensi dan Profesi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "82 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Persentase Lulusan yang Langsung Bekerja Sesuai Bidangnya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "75 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Meningkatnya relevansi, mutu dan kuantitas sumber daya",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase Dosen Berkualifikasi S3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "26 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Persentase Dosen yang Bersertifikat Pendidik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "90 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Persentase dosen dengan jabatan lektor kepala",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "47 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Persentase dosen dengan jabatan guru besar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan dalam negeri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11 MoU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan luar negeri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4 MoU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah kerjasama bidang tri dharma perguruan tinggi dengan instansi maupun DU/DI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18 MoU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Meningkatnya relevansi dan produktivitas penelitian",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jumlah Publikasi Internasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "145 Judul",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah Publikasi Nasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "34 Judul",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah HKI yang didaftarkan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10 Judul",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah sitasi karya ilmiah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "280 Sitasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah prototipe R&D",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6 Prototipe",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah prototipe industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "6 Prototipe",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah penelitian yang dimanfaatkan masyarakat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "34 Judul",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Menguatnya kapasitas inovasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jumlah produk inovasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "12 Produk",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Meningkatnya mutu dan kreativitas mahasiswa",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jumlah Mahasiswa Berprestasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "250 Mahasiswa",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah Mahasiswa yang Berwirausaha",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "52 Mahasiswa",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Meningkatnya mutu kelembagaan institusi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ranking PT Nasional (Politeknik)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Sasaran</td><td>Indikator Kinerja</td><td>Target</td></tr><tr><td>(1)</td><td>(2)</td><td>(3)</td></tr><tr><td rowspan=\"5\">Meningkatnya mutu pembelajaran dan mahasiswa pendidikan tinggi</td><td>Persentase Prodi Terakreditasi Minimal B</td><td>100 %</td></tr><tr><td>Persentase lulusan tepat waktu</td><td>90 %</td></tr><tr><td>Rata-rata IPK lulusan</td><td>3.45</td></tr><tr><td>Persentase Lulusan yang Bersertifikat Kompetensi dan Profesi</td><td>82 %</td></tr><tr><td>Persentase Lulusan yang Langsung Bekerja Sesuai Bidangnya</td><td>75 %</td></tr><tr><td rowspan=\"7\">Meningkatnya relevansi, mutu dan kuantitas sumber daya</td><td>Persentase Dosen Berkualifikasi S3</td><td>26 %</td></tr><tr><td>Persentase Dosen yang Bersertifikat Pendidik</td><td>90 %</td></tr><tr><td>Persentase dosen dengan jabatan lektor kepala</td><td>47 %</td></tr><tr><td>Persentase dosen dengan jabatan guru besar</td><td>1 %</td></tr><tr><td>Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan dalam negeri</td><td>11 MoU</td></tr><tr><td>Jumlah kerjasama bidang tri dharma perguruan tinggi dengan institusi pendidikan luar negeri</td><td>4 MoU</td></tr><tr><td>Jumlah kerjasama bidang tri dharma perguruan tinggi dengan instansi maupun DU/DI</td><td>18 MoU</td></tr><tr><td rowspan=\"7\">Meningkatnya relevansi dan produktivitas penelitian</td><td>Jumlah Publikasi Internasional</td><td>145 Judul</td></tr><tr><td>Jumlah Publikasi Nasional</td><td>34 Judul</td></tr><tr><td>Jumlah HKI yang didaftarkan</td><td>10 Judul</td></tr><tr><td>Jumlah sitasi karya ilmiah</td><td>280 Sitasi</td></tr><tr><td>Jumlah prototipe R&amp;D</td><td>6 Prototipe</td></tr><tr><td>Jumlah prototipe industri</td><td>6 Prototipe</td></tr><tr><td>Jumlah penelitian yang dimanfaatkan masyarakat</td><td>34 Judul</td></tr><tr><td>Menguatnya kapasitas inovasi</td><td>Jumlah produk inovasi</td><td>12 Produk</td></tr><tr><td rowspan=\"2\">Meningkatnya mutu dan kreativitas mahasiswa</td><td>Jumlah Mahasiswa Berprestasi</td><td>250 Mahasiswa</td></tr><tr><td>Jumlah Mahasiswa yang Berwirausaha</td><td>52 Mahasiswa</td></tr><tr><td>Meningkatnya mutu kelembagaan institusi</td><td>Ranking PT Nasional (Politeknik)</td><td>1</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "a815fe6f424a18eb2bb6dd58fb69cdbad41fe88094377ad2b99c7e4fd9a15d72"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4779728f22a7ab7694af6cf0918e8f2b7d1d0c272ee5d28c18d2d5d4c31c1ea7",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.094,
+        0.099,
+        0.905,
+        0.202
+      ],
+      "raw_text": "<table><tbody><tr><td rowspan=\"2\"></td><td>Akreditasi Institusi</td><td>A</td></tr><tr><td>Jumlah Pusat Unggulan Teknologi (PUT)</td><td>1</td></tr><tr><td>Meningkatnya mutu aparatur negara dan layanan berbasis reformasi birokrasi</td><td>Persentase Indek Kepuasan Mahasiswa (IKM) &gt;= 2,85</td><td>100 %</td></tr></tbody></table>",
+      "normalized_text": " Akreditasi Institusi A Jumlah Pusat Unggulan Teknologi (PUT) 1 Meningkatnya mutu aparatur negara dan layanan berbasis reformasi birokrasi Persentase Indek Kepuasan Mahasiswa (IKM) >= 2,85 100 %",
+      "offset_start": 2602,
+      "offset_end": 2796,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akreditasi Institusi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Jumlah Pusat Unggulan Teknologi (PUT)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Meningkatnya mutu aparatur negara dan layanan berbasis reformasi birokrasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase Indek Kepuasan Mahasiswa (IKM) >= 2,85",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100 %",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td rowspan=\"2\"></td><td>Akreditasi Institusi</td><td>A</td></tr><tr><td>Jumlah Pusat Unggulan Teknologi (PUT)</td><td>1</td></tr><tr><td>Meningkatnya mutu aparatur negara dan layanan berbasis reformasi birokrasi</td><td>Persentase Indek Kepuasan Mahasiswa (IKM) &gt;= 2,85</td><td>100 %</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "f23be30d79cc4395cd9b1e4b568fe9ac290665693a4accf6fe20f35b7fa3c56e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "87018d9e8a0640f321f465fdb40ec908f7ed6de37c77e5e6cc1eda8462bf1aa1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.097,
+        0.089,
+        0.724,
+        0.218
+      ],
+      "raw_text": "<table><tr><td></td><td colspan=\"2\">Kegiatan</td><td>Anggaran</td></tr><tr><td>[5702]</td><td>Dukungan Manajemen Untuk Program Pembelajaran Dan Kemahasiswaan</td><td>Rp.</td><td>8.000.000.000</td></tr><tr><td>[2642]</td><td>Penyediaan Dana Bantuan Operasional Untuk Perguruan Tinggi Negeri Dan Bantuan Pendanaan Ptn-bh</td><td>Rp.</td><td>10.400.000.000</td></tr><tr><td>[5741]</td><td>Dukungan Manajemen Ptn/kopertis</td><td>Rp.</td><td>36.369.522.000</td></tr><tr><td>[5742]</td><td>Peningkatan Layanan Tridharma Perguruan Tinggi</td><td>Rp.</td><td>25.200.747.000</td></tr><tr><td>[5697]</td><td>Pengembangan Kelembagaan Perguruan Tinggi</td><td>Rp.</td><td>18.394.000.000</td></tr></table>",
+      "normalized_text": " Kegiatan Anggaran [5702] Dukungan Manajemen Untuk Program Pembelajaran Dan Kemahasiswaan Rp. 8.000.000.000 [2642] Penyediaan Dana Bantuan Operasional Untuk Perguruan Tinggi Negeri Dan Bantuan Pendanaan Ptn-bh Rp. 10.400.000.000 [5741] Dukungan Manajemen Ptn/kopertis Rp. 36.369.522.000 [5742] Peningkatan Layanan Tridharma Perguruan Tinggi Rp. 25.200.747.000 [5697] Pengembangan Kelembagaan Perguruan Tinggi Rp. 18.394.000.000",
+      "offset_start": 2797,
+      "offset_end": 3224,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kegiatan",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Anggaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[5702]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Manajemen Untuk Program Pembelajaran Dan Kemahasiswaan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "8.000.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[2642]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penyediaan Dana Bantuan Operasional Untuk Perguruan Tinggi Negeri Dan Bantuan Pendanaan Ptn-bh",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10.400.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[5741]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Manajemen Ptn/kopertis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "36.369.522.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[5742]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peningkatan Layanan Tridharma Perguruan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "25.200.747.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[5697]",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengembangan Kelembagaan Perguruan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "18.394.000.000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td></td><td colspan=\"2\">Kegiatan</td><td>Anggaran</td></tr><tr><td>[5702]</td><td>Dukungan Manajemen Untuk Program Pembelajaran Dan Kemahasiswaan</td><td>Rp.</td><td>8.000.000.000</td></tr><tr><td>[2642]</td><td>Penyediaan Dana Bantuan Operasional Untuk Perguruan Tinggi Negeri Dan Bantuan Pendanaan Ptn-bh</td><td>Rp.</td><td>10.400.000.000</td></tr><tr><td>[5741]</td><td>Dukungan Manajemen Ptn/kopertis</td><td>Rp.</td><td>36.369.522.000</td></tr><tr><td>[5742]</td><td>Peningkatan Layanan Tridharma Perguruan Tinggi</td><td>Rp.</td><td>25.200.747.000</td></tr><tr><td>[5697]</td><td>Pengembangan Kelembagaan Perguruan Tinggi</td><td>Rp.</td><td>18.394.000.000</td></tr></table>"
+      },
+      "asset_refs": [
+        "c525079287a93a65cfb5bc97646196bc0fa7b7c80395ee99634a9277e22fdf79"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5f2ed715655ca992ddebcb7dfd1094906bbdd0fde955be0e573abcfff2203ed1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.167,
+        0.295,
+        0.376,
+        0.325
+      ],
+      "raw_text": "Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3225,
+      "offset_end": 3272,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3274f17ca994ac692d7b024047b278d5342f387a2a7f336599d680a9e55181e8",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.643,
+        0.281,
+        0.804,
+        0.31
+      ],
+      "raw_text": "Jakarta, 21 Maret 2018 Direktur",
+      "normalized_text": "Jakarta, 21 Maret 2018 Direktur",
+      "offset_start": 3273,
+      "offset_end": 3304,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc63e32604ff5edc9dd7c792a6c4eb0e762e99c8a9d1c6486c00c744f9234c14",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.15,
+        0.389,
+        0.392,
+        0.406
+      ],
+      "raw_text": "Prof. H. Mohamad Nasir, Ph.D.Ak",
+      "normalized_text": "Prof. H. Mohamad Nasir, Ph.D.Ak",
+      "offset_start": 3305,
+      "offset_end": 3336,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5fc030ad2d4b2b05d561da531d7222deeb0c541cfc9f0bca825445bf33adad58",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERJANJIAN KINERJA TAHUN 2018",
+        "PERJANJIAN KINERJA TAHUN 2018 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.634,
+        0.389,
+        0.812,
+        0.405
+      ],
+      "raw_text": "Dr. Zainal Arief, ST. MT",
+      "normalized_text": "Dr. Zainal Arief, ST. MT",
+      "offset_start": 3337,
+      "offset_end": 3361,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

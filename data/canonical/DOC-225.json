@@ -1,0 +1,2157 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-225",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/pendirian_izin_programstudi/2007-sk-penataan-dan-penetapan-kembali-ijin-penyelengaraan-elkatelkom-listrik.zip",
+  "source_sha256": "b28d443e9cc59310dc330d5888e04f08e091e96171ed158cb487dd9affbf2fd3",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "d060b949bd66e0c5aa8ba455b81df1d24ee6f730a2546c4ce36b5a0ab34415a7",
+      "member": "images/page_2_image_9.jpg",
+      "size": 74776,
+      "sha256": "20dcfa162d3aeefd69b7b751246b839c7c5190619cc09629360278249f47c58b"
+    },
+    {
+      "id": "f9cda4206ba78bac2fb08aced486b379f9690f0b1bb85baaa42d03de46c81e43",
+      "member": "images/page_3_image_9.jpg",
+      "size": 81945,
+      "sha256": "1976ed196469dbc9fb37dda131d971910c963f84eed7fefacfcd0586e52cb9ae"
+    },
+    {
+      "id": "77779116f088a3ac0e09b969ee5fd183b575be4bb911c6c7367075c7698a0e04",
+      "member": "images/page_3_table_4.jpg",
+      "size": 291589,
+      "sha256": "05416b4a31ec2c7c0d502b2db47fd354c0e52d2a26a1562d56d0fb734ef2db97"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "2a1465cacae3bdcb89145413a88e369050dbf27ecad7c73d83655cdc09baa152",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.767,
+        0.025,
+        0.999,
+        0.08
+      ],
+      "raw_text": "Kepocky Jth P. Aogu\nKABAG. BAAK IT.",
+      "normalized_text": "Kepocky Jth P. Aogu KABAG. BAAK IT.",
+      "offset_start": 0,
+      "offset_end": 35,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "812ca5bc15138a11775ef92e989f4602c0190cae4fe13822f4316686976eb893",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.137,
+        0.16,
+        0.224,
+        0.179
+      ],
+      "raw_text": "SALINAN",
+      "normalized_text": "SALINAN",
+      "offset_start": 36,
+      "offset_end": 43,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8391a6ae815e047813d2ed9ba953ef0dba2e7f1ec777debdf42b135887dee3c6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR JENDERAL PENDIDIKAN TINGGI DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA Nomor : 42/DIKTI/Kep/2007"
+      ],
+      "bbox": [
+        0.337,
+        0.158,
+        0.73,
+        0.251
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR JENDERAL PENDIDIKAN TINGGI DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA Nomor : 42/DIKTI/Kep/2007",
+      "normalized_text": "KEPUTUSAN DIREKTUR JENDERAL PENDIDIKAN TINGGI DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA Nomor : 42/DIKTI/Kep/2007",
+      "offset_start": 44,
+      "offset_end": 165,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aaa12ba5bb79814d70de894547f48e20bf161211d6b09da9322b82192de92b67",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "tentang"
+      ],
+      "bbox": [
+        0.491,
+        0.263,
+        0.571,
+        0.282
+      ],
+      "raw_text": "tentang",
+      "normalized_text": "tentang",
+      "offset_start": 166,
+      "offset_end": 173,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d9e237f05b89efa4b977a1294cfe5c3f3100b44533298745489a527909232a1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA"
+      ],
+      "bbox": [
+        0.158,
+        0.293,
+        0.902,
+        0.334
+      ],
+      "raw_text": "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+      "normalized_text": "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+      "offset_start": 174,
+      "offset_end": 294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a96f41b070bf2e9771183bcb614763a91a1c57dd5b302be6457e6ac67754e6b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "DIREKTUR JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.331,
+        0.347,
+        0.727,
+        0.367
+      ],
+      "raw_text": "DIREKTUR JENDERAL PENDIDIKAN TINGGI",
+      "normalized_text": "DIREKTUR JENDERAL PENDIDIKAN TINGGI",
+      "offset_start": 295,
+      "offset_end": 330,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c41d9a26417ca42af9d364fe0311207707435d278b25225ac5f6096cb2ea8f94",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "DIREKTUR JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.136,
+        0.387,
+        0.924,
+        0.454
+      ],
+      "raw_text": "Menimbang : 1. bahwa dengan Keputusan Menteri Pendidikan Nasional Nomor 184/U/2001 telah ditetapkan Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana, dan Pascasarjana Perguruan Tinggi;",
+      "normalized_text": "Menimbang : 1. bahwa dengan Keputusan Menteri Pendidikan Nasional Nomor 184/U/2001 telah ditetapkan Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana, dan Pascasarjana Perguruan Tinggi;",
+      "offset_start": 331,
+      "offset_end": 537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "98a636b607b976cf7f47e043b672a8d755008b8ceaf922f14049505854536b25",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "DIREKTUR JENDERAL PENDIDIKAN TINGGI"
+      ],
+      "bbox": [
+        0.275,
+        0.454,
+        0.924,
+        0.522
+      ],
+      "raw_text": "2. bahwa telah dilakukan evaluasi dengan menggunakan Sistem Evaluasi Program Studi Berbasis Evaluasi Diri (EPSBED) terhadap penyelenggaraan program studi program Diploma, Sarjana, dan Pascasarjana serta program Profesi pada Perguruan Tinggi Negeri.",
+      "normalized_text": "2. bahwa telah dilakukan evaluasi dengan menggunakan Sistem Evaluasi Program Studi Berbasis Evaluasi Diri (EPSBED) terhadap penyelenggaraan program studi program Diploma, Sarjana, dan Pascasarjana serta program Profesi pada Perguruan Tinggi Negeri.",
+      "offset_start": 538,
+      "offset_end": 786,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bdbe73855c3f825d02642757578e46390dfc315c42e7cb40640f0ce498578877",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.134,
+        0.53,
+        0.243,
+        0.549
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 787,
+      "offset_end": 796,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "657017f5a19637e8c4b15882bae8e4f5058562310c30bdf86f68daecf3e4665f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.273,
+        0.528,
+        0.683,
+        0.547
+      ],
+      "raw_text": ": 1. Undang undang Nomor 20 Tahun 2003;",
+      "normalized_text": ": 1. Undang undang Nomor 20 Tahun 2003;",
+      "offset_start": 797,
+      "offset_end": 836,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dcabca4016282e210a26ea57e3acdf0747483dd2a3d724ac2657628cbdf28da3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.548,
+        0.903,
+        0.567
+      ],
+      "raw_text": "2. Peraturan Pemerintah Republik Indonesia Nomor 60 Tahun 1999;",
+      "normalized_text": "2. Peraturan Pemerintah Republik Indonesia Nomor 60 Tahun 1999;",
+      "offset_start": 837,
+      "offset_end": 900,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "91629a19030c665fd2cb71c4017e726ffa3bbb0bbc5b64c5d584475e39ca9414",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.282,
+        0.568,
+        0.679,
+        0.587
+      ],
+      "raw_text": "3. Keputusan Presiden Republik Indonesia :",
+      "normalized_text": "3. Keputusan Presiden Republik Indonesia :",
+      "offset_start": 901,
+      "offset_end": 943,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "398bdcfeba2225314e07914fa33a36b6afac6ea7365e3695172148b349ad3f0c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.324,
+        0.588,
+        0.604,
+        0.607
+      ],
+      "raw_text": "a. Nomor 85/M Tahun 1999;",
+      "normalized_text": "a. Nomor 85/M Tahun 1999;",
+      "offset_start": 944,
+      "offset_end": 969,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "34e86d9c08591a5dae0fc6602f32e56d8a466eacf23caea901b811ec9c31eeb3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.323,
+        0.607,
+        0.922,
+        0.642
+      ],
+      "raw_text": "b. Nomor 136 Tahun 1999, sebagaimana telah diubah terakhir dengan keputusan Nomor 165 Tahun 2001;",
+      "normalized_text": "b. Nomor 136 Tahun 1999, sebagaimana telah diubah terakhir dengan keputusan Nomor 165 Tahun 2001;",
+      "offset_start": 970,
+      "offset_end": 1067,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ee4040123d13054e480665b44841f8675c519b34d40f2a86bf9dcaf90980682",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.324,
+        0.643,
+        0.612,
+        0.661
+      ],
+      "raw_text": "c. Nomor 187/M Tahun 2004.",
+      "normalized_text": "c. Nomor 187/M Tahun 2004.",
+      "offset_start": 1068,
+      "offset_end": 1094,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "44eb9c36cd1ee14c94fe37cbd05179c9f8ad05f41f71e8547a2cd76378f87b21",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.663,
+        0.687,
+        0.681
+      ],
+      "raw_text": "4. Keputusan Menteri Pendidikan Nasional :",
+      "normalized_text": "4. Keputusan Menteri Pendidikan Nasional :",
+      "offset_start": 1095,
+      "offset_end": 1137,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ce19f0ad414d0271c89c136c1b24d1260976a05a249144825c65d8a379011eee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.323,
+        0.682,
+        0.799,
+        0.701
+      ],
+      "raw_text": "a. Nomor 232/U/2000 tanggal 20 Desember 2000;",
+      "normalized_text": "a. Nomor 232/U/2000 tanggal 20 Desember 2000;",
+      "offset_start": 1138,
+      "offset_end": 1183,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "778f05080cbbd22a78ca2e3516954fd74a3433aaea78ad59532215cee27bdc08",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.323,
+        0.701,
+        0.8,
+        0.721
+      ],
+      "raw_text": "b. Nomor 234/U/2000 tanggal 20 Desember 2000;",
+      "normalized_text": "b. Nomor 234/U/2000 tanggal 20 Desember 2000;",
+      "offset_start": 1184,
+      "offset_end": 1229,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fbc14ea776f95775b9cbc62651d6c7154d62a28cbde49344d1a44df655707f51",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.324,
+        0.721,
+        0.804,
+        0.74
+      ],
+      "raw_text": "c. Nomor 184/U/2001 tanggal 23 Nopember 2001;",
+      "normalized_text": "c. Nomor 184/U/2001 tanggal 23 Nopember 2001;",
+      "offset_start": 1230,
+      "offset_end": 1275,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4fa11acd6238c7f9ffdb8cc5fed4ae2dbdb37ddbd0683958b5008c2a7f0ec541",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.323,
+        0.741,
+        0.74,
+        0.76
+      ],
+      "raw_text": "d. Nomor 045/U/2002 tanggal 2 April 2002.",
+      "normalized_text": "d. Nomor 045/U/2002 tanggal 2 April 2002.",
+      "offset_start": 1276,
+      "offset_end": 1317,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3da2ab58273cb8d2288b79fa7aad3baf6a3fcaed8fd9d89c5e2fd2a6cb14388d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.761,
+        0.872,
+        0.781
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan Nasional nomor 15 Tahun 2005;",
+      "normalized_text": "5. Peraturan Menteri Pendidikan Nasional nomor 15 Tahun 2005;",
+      "offset_start": 1318,
+      "offset_end": 1379,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "47c7eb3718400c4315ea5f8de0aaa5ccf8755b5beb4d715bf0ac037d0fac4c38",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.281,
+        0.781,
+        0.921,
+        0.818
+      ],
+      "raw_text": "6. Keputusan Direktur Jenderal Pendidikan Tinggi No. 34/DIKTI/Kep/2002 tanggal 3 Juli 2002.",
+      "normalized_text": "6. Keputusan Direktur Jenderal Pendidikan Tinggi No. 34/DIKTI/Kep/2002 tanggal 3 Juli 2002.",
+      "offset_start": 1380,
+      "offset_end": 1471,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25844a125e0c770a93b11b6d7594857d143751d0cc2c689f415051f4f849ccc2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.414,
+        0.145,
+        0.608,
+        0.162
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 1472,
+      "offset_end": 1482,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "af4db80b0c0086b3b50b982b9bb8667f460b7db3e57ac4ba2687de77d9391f03",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.115,
+        0.16,
+        0.241,
+        0.179
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1483,
+      "offset_end": 1493,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79ff21226765d2979da838031e73a8f9a173bca47c3d67282abe5328c5df9d71",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.114,
+        0.182,
+        0.903,
+        0.233
+      ],
+      "raw_text": "Pertama : Penataan dan penetapan kembali ijin penyelenggaraan program studi pada Politeknik Elektronik Negeri Surabaya sebagaimana tercantum dalam lampiran Keputusan ini;",
+      "normalized_text": "Pertama : Penataan dan penetapan kembali ijin penyelenggaraan program studi pada Politeknik Elektronik Negeri Surabaya sebagaimana tercantum dalam lampiran Keputusan ini;",
+      "offset_start": 1494,
+      "offset_end": 1664,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c789bfd21280c5549b7163d19b9990628789dab41d30fde3a574db199b801e8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kedua"
+      ],
+      "bbox": [
+        0.115,
+        0.238,
+        0.187,
+        0.254
+      ],
+      "raw_text": "Kedua",
+      "normalized_text": "Kedua",
+      "offset_start": 1665,
+      "offset_end": 1670,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "146d313606e72796fc589d9caaf403324b6550491019620e8777b270147eb08b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kedua"
+      ],
+      "bbox": [
+        0.24,
+        0.238,
+        0.902,
+        0.27
+      ],
+      "raw_text": ": Jangka waktu masa berlakunya ijin penyelenggaraan sebagaimana ditetapkan dalam Keputusan ini adalah:",
+      "normalized_text": ": Jangka waktu masa berlakunya ijin penyelenggaraan sebagaimana ditetapkan dalam Keputusan ini adalah:",
+      "offset_start": 1671,
+      "offset_end": 1773,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5085e331c33b808c0364cdd24389d62c833d04ff4a330c2a6f2480598e093041",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kedua"
+      ],
+      "bbox": [
+        0.248,
+        0.269,
+        0.762,
+        0.286
+      ],
+      "raw_text": "1. Jenjang program Diploma DI, DII, DIII : 3 (tiga) tahun;",
+      "normalized_text": "1. Jenjang program Diploma DI, DII, DIII : 3 (tiga) tahun;",
+      "offset_start": 1774,
+      "offset_end": 1832,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "27ec06fd4c273bd85c9963c9e73b9a80160b0c0392ecd1b8e8d6576ddfc5a685",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kedua"
+      ],
+      "bbox": [
+        0.248,
+        0.285,
+        0.813,
+        0.302
+      ],
+      "raw_text": "2. Jenjang program Diploma IV dan Sarjana : 4 (empat) tahun;",
+      "normalized_text": "2. Jenjang program Diploma IV dan Sarjana : 4 (empat) tahun;",
+      "offset_start": 1833,
+      "offset_end": 1893,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63b681bb104fc18a8513c954a994e57844fd6fd59d8bf80d89199ec3e0d2fe31",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kedua"
+      ],
+      "bbox": [
+        0.247,
+        0.301,
+        0.762,
+        0.319
+      ],
+      "raw_text": "3. Jenjang program Magister dan Doktor : 3 (tiga) tahun.",
+      "normalized_text": "3. Jenjang program Magister dan Doktor : 3 (tiga) tahun.",
+      "offset_start": 1894,
+      "offset_end": 1950,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a07adb76953904e675b1396acc3af68475dcd330f343e839f0292e7c1f7bf1c0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketiga"
+      ],
+      "bbox": [
+        0.113,
+        0.325,
+        0.183,
+        0.343
+      ],
+      "raw_text": "Ketiga",
+      "normalized_text": "Ketiga",
+      "offset_start": 1951,
+      "offset_end": 1957,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4362e800423370497576deff2dea6d79f0889ee125396c647877317daafbd70b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketiga"
+      ],
+      "bbox": [
+        0.237,
+        0.324,
+        0.9,
+        0.376
+      ],
+      "raw_text": ": Program studi baru yang ijin penyelenggaraannya diterbitkan berdasarkan Keputusan Direktur Jenderal Pendidikan Tinggi nomor 108/DIKTI/Kep/2001 jangka waktu masa berlakunya ditetapkan dalam Keputusan tersendiri;",
+      "normalized_text": ": Program studi baru yang ijin penyelenggaraannya diterbitkan berdasarkan Keputusan Direktur Jenderal Pendidikan Tinggi nomor 108/DIKTI/Kep/2001 jangka waktu masa berlakunya ditetapkan dalam Keputusan tersendiri;",
+      "offset_start": 1958,
+      "offset_end": 2170,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2a95bc8b761fea61724447bc9cf141521975a2312d1258ace4473d64a4f00f74",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Keempat"
+      ],
+      "bbox": [
+        0.112,
+        0.381,
+        0.204,
+        0.399
+      ],
+      "raw_text": "Keempat",
+      "normalized_text": "Keempat",
+      "offset_start": 2171,
+      "offset_end": 2178,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a6d43572c8244e07e894e999b6fb8c7d6d31086cc44081cb2d6434a5c5cf8003",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Keempat"
+      ],
+      "bbox": [
+        0.235,
+        0.381,
+        0.901,
+        0.432
+      ],
+      "raw_text": ": Pimpinan perguruan tinggi wajib melaporkan proses belajar mengajar setiap program studinya sesuai dengan diktum kedua Keputusan Direktur Jenderal Pendidikan Tinggi nomor 34/DIKTI/Kep/2002;",
+      "normalized_text": ": Pimpinan perguruan tinggi wajib melaporkan proses belajar mengajar setiap program studinya sesuai dengan diktum kedua Keputusan Direktur Jenderal Pendidikan Tinggi nomor 34/DIKTI/Kep/2002;",
+      "offset_start": 2179,
+      "offset_end": 2369,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1b7b8cfbd688ae9c3b89479c584c2dd2178fd7c00899ae0438fe24ce6324c889",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kelima"
+      ],
+      "bbox": [
+        0.112,
+        0.437,
+        0.186,
+        0.455
+      ],
+      "raw_text": "Kelima",
+      "normalized_text": "Kelima",
+      "offset_start": 2370,
+      "offset_end": 2376,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1efd2868ddb0844101764480e5a08e728ff499db5741118a6ed5d1be61e0325e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Kelima"
+      ],
+      "bbox": [
+        0.235,
+        0.437,
+        0.901,
+        0.535
+      ],
+      "raw_text": ": Perpanjangan ijin penyelenggaraan selanjutnya akan dilakukan melalui mekanisme Evaluasi Program Studi Berbasis Evaluasi Diri (EPSBED) dengan ketentuan selambat-lambatnya 6 (enam) bulan sebelum ijin penyelenggaraan program studi ini berakhir, pimpinan perguruan tinggi wajib mengajukan perpanjangan ijin penyelenggaraan sesuai peraturan yang berlaku;",
+      "normalized_text": ": Perpanjangan ijin penyelenggaraan selanjutnya akan dilakukan melalui mekanisme Evaluasi Program Studi Berbasis Evaluasi Diri (EPSBED) dengan ketentuan selambat-lambatnya 6 (enam) bulan sebelum ijin penyelenggaraan program studi ini berakhir, pimpinan perguruan tinggi wajib mengajukan perpanjangan ijin penyelenggaraan sesuai peraturan yang berlaku;",
+      "offset_start": 2377,
+      "offset_end": 2728,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4e428d9fb391410f531083e64da7cc97a064d2d24da63ad7128f66c520d64530",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Keenam"
+      ],
+      "bbox": [
+        0.112,
+        0.541,
+        0.196,
+        0.559
+      ],
+      "raw_text": "Keenam",
+      "normalized_text": "Keenam",
+      "offset_start": 2729,
+      "offset_end": 2735,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9f0fb55972cf64bfb25344d0bb54cb1a43a6558bce633958d0a4403dbe84734e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Keenam"
+      ],
+      "bbox": [
+        0.233,
+        0.54,
+        0.9,
+        0.607
+      ],
+      "raw_text": ": Kelalaian untuk melaksanakan diktum keempat dan kelima di atas dapat menyebabkan dicabutnya ijin penyelenggaraan program studi sesuai Keputusan Menteri Pendidikan Nasional nomor 234/U/2000 dan Keputusan Direktur Jenderal Pendidikan Tinggi nomor 34/DIKTI/Kep/2002;",
+      "normalized_text": ": Kelalaian untuk melaksanakan diktum keempat dan kelima di atas dapat menyebabkan dicabutnya ijin penyelenggaraan program studi sesuai Keputusan Menteri Pendidikan Nasional nomor 234/U/2000 dan Keputusan Direktur Jenderal Pendidikan Tinggi nomor 34/DIKTI/Kep/2002;",
+      "offset_start": 2736,
+      "offset_end": 3001,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ef20c5f019e0f0bf8feef674829fa4c9c2abb33458fd0bd0efdc1b938854675",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.111,
+        0.612,
+        0.19,
+        0.631
+      ],
+      "raw_text": "Ketujuh",
+      "normalized_text": "Ketujuh",
+      "offset_start": 3002,
+      "offset_end": 3009,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a601656fbef693b31390ba7b736cbc412aa72962cc79e717635209360f9b2bc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.233,
+        0.612,
+        0.898,
+        0.648
+      ],
+      "raw_text": ": Dengan berlakunya Keputusan ini, maka semua ketentuan yang bertentangan dengan Keputusan ini dinyatakan tidak berlaku lagi;",
+      "normalized_text": ": Dengan berlakunya Keputusan ini, maka semua ketentuan yang bertentangan dengan Keputusan ini dinyatakan tidak berlaku lagi;",
+      "offset_start": 3010,
+      "offset_end": 3135,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "93bc1d1a95d64871047a4a4a43740df58ad03633cd82cbb955c01ddc4c3b6c4e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.137,
+        0.652,
+        0.899,
+        0.687
+      ],
+      "raw_text": "edelapan : Jika ternyata terdapat kekeliruan dalam Keputusan ini akan diadakan perbaikan sebagaimana mestinya;",
+      "normalized_text": "edelapan : Jika ternyata terdapat kekeliruan dalam Keputusan ini akan diadakan perbaikan sebagaimana mestinya;",
+      "offset_start": 3136,
+      "offset_end": 3246,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4732821237217377c66c60af68b6f59973f707c8df59b12bca6c20187c7c0247",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.109,
+        0.692,
+        0.711,
+        0.712
+      ],
+      "raw_text": "Kesembilan : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "normalized_text": "Kesembilan : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "offset_start": 3247,
+      "offset_end": 3313,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bfd38ab02c092c7e54273807188bd3122ad34e687814c324b04210ee0e96c29b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.502,
+        0.744,
+        0.691,
+        0.761
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 3314,
+      "offset_end": 3335,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "81aaaf15c463a5800bdb119dcdf542712ab3244adcabe6cbe829462831020c39",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.502,
+        0.761,
+        0.768,
+        0.778
+      ],
+      "raw_text": "Pada tanggal : 22 Maret 2007",
+      "normalized_text": "Pada tanggal : 22 Maret 2007",
+      "offset_start": 3336,
+      "offset_end": 3364,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1d99b0ea489973dba4385e8bc734893990c33632d9a81ed635029a4cc6df244d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.502,
+        0.777,
+        0.85,
+        0.795
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Tinggi",
+      "normalized_text": "Direktur Jenderal Pendidikan Tinggi",
+      "offset_start": 3365,
+      "offset_end": 3400,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0cdfb42a7b4dbe13e5a0e5308c3e7031339ed6858ad9ca111c418637a15d0d6f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.501,
+        0.808,
+        0.539,
+        0.826
+      ],
+      "raw_text": "Ttd,",
+      "normalized_text": "Ttd,",
+      "offset_start": 3401,
+      "offset_end": 3405,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "061da602292fd2e13007a878c450a9adff5de13801d3f85e5127fb1bdce997f0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.108,
+        0.889,
+        0.511,
+        0.908
+      ],
+      "raw_text": "SALINAN Keputusan ini disampaikan kepada:",
+      "normalized_text": "SALINAN Keputusan ini disampaikan kepada:",
+      "offset_start": 3406,
+      "offset_end": 3447,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4081e344c1620c98a8867aaef23da48a2af572cfb87137187c7ff38b912fd8d4",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.5,
+        0.847,
+        0.828,
+        0.882
+      ],
+      "raw_text": "SATRYO SOEMANTRI BRODJONEGORO NIP. 130 889 802",
+      "normalized_text": "SATRYO SOEMANTRI BRODJONEGORO NIP. 130 889 802",
+      "offset_start": 3448,
+      "offset_end": 3494,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d3a808a60964f396831cbec8be71f404ef576aa3fe55844bca508ee83289fc72",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.117,
+        0.164,
+        0.525,
+        0.182
+      ],
+      "raw_text": "SALINAN Keputusan ini disampaikan kepada :",
+      "normalized_text": "SALINAN Keputusan ini disampaikan kepada :",
+      "offset_start": 3495,
+      "offset_end": 3537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1942a821345411f87f45180be77a7b76ac17856eb6b102758c4675abaeb138a4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.118,
+        0.181,
+        0.421,
+        0.198
+      ],
+      "raw_text": "1. Menteri Pendidikan Nasional;",
+      "normalized_text": "1. Menteri Pendidikan Nasional;",
+      "offset_start": 3538,
+      "offset_end": 3569,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1030a3f215440ce71b7e0528f52ccf8041d5c26b9623eb8c76eb8f3d29f00524",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.117,
+        0.196,
+        0.623,
+        0.213
+      ],
+      "raw_text": "2. Sekretaris Jenderal Departemen Pendidikan Nasional;",
+      "normalized_text": "2. Sekretaris Jenderal Departemen Pendidikan Nasional;",
+      "offset_start": 3570,
+      "offset_end": 3624,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3445a2a1f77e7a8a10e76f882da85eeb2fa10b7aeb5375bdfdeec826362c5368",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.118,
+        0.212,
+        0.62,
+        0.228
+      ],
+      "raw_text": "3. Inspektur Jenderal Departemen Pendidikan Nasional;",
+      "normalized_text": "3. Inspektur Jenderal Departemen Pendidikan Nasional;",
+      "offset_start": 3625,
+      "offset_end": 3678,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a44a62c45406bd949ef655af7c06e41c412af65fc0c5399bdfb17da8866e314",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.117,
+        0.227,
+        0.581,
+        0.244
+      ],
+      "raw_text": "4. Sekretaris Direktorat Jenderal Pendidikan Tinggi;",
+      "normalized_text": "4. Sekretaris Direktorat Jenderal Pendidikan Tinggi;",
+      "offset_start": 3679,
+      "offset_end": 3731,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "015f90980415c436b5311c11dac9827735c9da461755e3fd1f242f39be31a3fd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.117,
+        0.243,
+        0.636,
+        0.26
+      ],
+      "raw_text": "5. Semua Direktur di lingkungan Ditjen Pendidikan Tinggi;",
+      "normalized_text": "5. Semua Direktur di lingkungan Ditjen Pendidikan Tinggi;",
+      "offset_start": 3732,
+      "offset_end": 3789,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "775ecdaf46e33b1db187b85204bbe2853f1d07fc52b6e6a379e2879f436b1450",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.117,
+        0.259,
+        0.566,
+        0.277
+      ],
+      "raw_text": "6. Pimpinan perguruan tinggi yang bersangkutan.",
+      "normalized_text": "6. Pimpinan perguruan tinggi yang bersangkutan.",
+      "offset_start": 3790,
+      "offset_end": 3837,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "86b916bb5a4faf9f9bdb09122dbab27175aa578356bbe56d8b36e18a7bdcc9dd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.508,
+        0.304,
+        0.766,
+        0.321
+      ],
+      "raw_text": "Disalin sesuai dengan aslinya",
+      "normalized_text": "Disalin sesuai dengan aslinya",
+      "offset_start": 3838,
+      "offset_end": 3867,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2bd0050448392b3215452aeab9f7c859aea684b130179242e2093f24193389a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.51,
+        0.321,
+        0.832,
+        0.337
+      ],
+      "raw_text": "Direktorat Jenderal Pendidikan Tinggi",
+      "normalized_text": "Direktorat Jenderal Pendidikan Tinggi",
+      "offset_start": 3868,
+      "offset_end": 3905,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5678c731b56222ccbe10b79cdfa177669d58e33e013729d5853281d736a3bf9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.345,
+        0.316,
+        0.561,
+        0.474
+      ],
+      "raw_text": "DEPARTEMEN PENDIDISN NASIVDA\nEFN",
+      "normalized_text": "DEPARTEMEN PENDIDISN NASIVDA EFN",
+      "offset_start": 3906,
+      "offset_end": 3938,
+      "table": null,
+      "asset_refs": [
+        "d060b949bd66e0c5aa8ba455b81df1d24ee6f730a2546c4ce36b5a0ab34415a7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e9393039023ea12f45a7c970e9def7f97d394d227c79d8acfb5d3686e2019757",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.511,
+        0.336,
+        0.806,
+        0.353
+      ],
+      "raw_text": "Departemen Pendidikan Nasional",
+      "normalized_text": "Departemen Pendidikan Nasional",
+      "offset_start": 3939,
+      "offset_end": 3969,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d15c5f1852d7881043b62e1feb039460f9ea1666f427cdd85faf3a735f096a83",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.391,
+        0.374,
+        0.547,
+        0.39
+      ],
+      "raw_text": "DIREKTORAT JENESSAL",
+      "normalized_text": "DIREKTORAT JENESSAL",
+      "offset_start": 3970,
+      "offset_end": 3989,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dad245cee88fcf699d0401b8578afd2bc6e9342d6fde285cf5e007170367c3d4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.512,
+        0.352,
+        0.9,
+        0.37
+      ],
+      "raw_text": "Kepla Bagian Tatalaksana dan Kepegawaian",
+      "normalized_text": "Kepla Bagian Tatalaksana dan Kepegawaian",
+      "offset_start": 3990,
+      "offset_end": 4030,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b15439fe02b8c94e7a19252557b248bf997f6db322fd8ccb10b73d46a9d628bc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.498,
+        0.45,
+        0.655,
+        0.467
+      ],
+      "raw_text": "KIP.130818954",
+      "normalized_text": "KIP.130818954",
+      "offset_start": 4031,
+      "offset_end": 4044,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a9a04502549d66f8bd8c987c7fd4b2e77b95d41fdb160af1b51fc7746515d43d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.506,
+        0.433,
+        0.809,
+        0.451
+      ],
+      "raw_text": "Drs. Syuaiban Muhammad, M.Si",
+      "normalized_text": "Drs. Syuaiban Muhammad, M.Si",
+      "offset_start": 4045,
+      "offset_end": 4073,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf807106bf790c0c775a1e695ce70f76fec7c842ef45aca5b1f0b12383645205",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.128,
+        0.106,
+        0.619,
+        0.126
+      ],
+      "raw_text": "Lampiran Keputusan Direktur Jenderal Pendidikan Tinggi",
+      "normalized_text": "Lampiran Keputusan Direktur Jenderal Pendidikan Tinggi",
+      "offset_start": 4074,
+      "offset_end": 4128,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ed563078c7587f5e5a460c3c4ba4d2fb6f69529b6b1d3c9200f31c35190df031",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.128,
+        0.126,
+        0.402,
+        0.145
+      ],
+      "raw_text": "Nomor : 42/DIKTI/Kep/2007",
+      "normalized_text": "Nomor : 42/DIKTI/Kep/2007",
+      "offset_start": 4129,
+      "offset_end": 4154,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23a59a5738b01fd1d37d0023438d28a9e5a4618292d09ced61182eadac360052",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.129,
+        0.147,
+        0.362,
+        0.165
+      ],
+      "raw_text": "Tanggal : 22 Maret 2007",
+      "normalized_text": "Tanggal : 22 Maret 2007",
+      "offset_start": 4155,
+      "offset_end": 4178,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dcd97bf5ccfa8df6db36354d08b1337de672c5854419bf21b311c523b3082cf6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.128,
+        0.165,
+        0.614,
+        0.185
+      ],
+      "raw_text": "Perguruan Tinggi : Politeknik Elektronik Negeri Surabaya",
+      "normalized_text": "Perguruan Tinggi : Politeknik Elektronik Negeri Surabaya",
+      "offset_start": 4179,
+      "offset_end": 4235,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "87b2847a56c609156ad4a660741367bf2f0e2900c9dcd0d4feff84dbb6f41bea",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.127,
+        0.199,
+        0.91,
+        0.483
+      ],
+      "raw_text": "<table><tr><td>No</td><td>Kode</td><td>Program Studi</td><td>Jen-lang</td><td>Nomor Keputusan Sebelumnya</td><td>Masa Berlaku</td></tr><tr><td>1</td><td>10260</td><td>Teknik Listrik</td><td>D-IV</td><td>254/DIKTI/KEP/199924-05-1999</td><td rowspan=\"3\">4 (empat)tahun sejak tanggalKeputusan ini</td></tr><tr><td>2</td><td>10261</td><td>Teknik Telekomunikasi</td><td>D-IV</td><td>254/DIKTI/KEP/199924-05-1999</td></tr><tr><td>3</td><td>10262</td><td>Teknik Elektronika</td><td>D-IV</td><td>254/DIKTI/KEP/199924-05-1999</td></tr><tr><td>4</td><td>10260</td><td>Teknik Listrik</td><td>D-III</td><td>0313/O/199106-06-1991</td><td rowspan=\"4\">3 (tiga) tahunsejak tanggalKeputusan ini</td></tr><tr><td>5</td><td>10261</td><td>Teknik Telekomunikasi</td><td>D-III</td><td>0313/O/199106-06-1991</td></tr><tr><td>6</td><td>10262</td><td>Teknik Elektronika</td><td>D-III</td><td>0313/O/199106-06-1991</td></tr><tr><td>7</td><td>10802</td><td>Teknologi Informasi.</td><td>D-III</td><td>244/DIKTI/KEP/200007-07-2000</td></tr></table>",
+      "normalized_text": "No Kode Program Studi Jen-lang Nomor Keputusan Sebelumnya Masa Berlaku 1 10260 Teknik Listrik D-IV 254/DIKTI/KEP/199924-05-1999 4 (empat)tahun sejak tanggalKeputusan ini 2 10261 Teknik Telekomunikasi D-IV 254/DIKTI/KEP/199924-05-1999 3 10262 Teknik Elektronika D-IV 254/DIKTI/KEP/199924-05-1999 4 10260 Teknik Listrik D-III 0313/O/199106-06-1991 3 (tiga) tahunsejak tanggalKeputusan ini 5 10261 Teknik Telekomunikasi D-III 0313/O/199106-06-1991 6 10262 Teknik Elektronika D-III 0313/O/199106-06-1991 7 10802 Teknologi Informasi. D-III 244/DIKTI/KEP/200007-07-2000",
+      "offset_start": 4236,
+      "offset_end": 4799,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kode",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jen-lang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nomor Keputusan Sebelumnya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Masa Berlaku",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10260",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Listrik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-IV",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "254/DIKTI/KEP/199924-05-1999",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4 (empat)tahun sejak tanggalKeputusan ini",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10261",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-IV",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "254/DIKTI/KEP/199924-05-1999",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10262",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-IV",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "254/DIKTI/KEP/199924-05-1999",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10260",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Listrik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-III",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0313/O/199106-06-1991",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3 (tiga) tahunsejak tanggalKeputusan ini",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10261",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-III",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0313/O/199106-06-1991",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10262",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-III",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0313/O/199106-06-1991",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10802",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknologi Informasi.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D-III",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "244/DIKTI/KEP/200007-07-2000",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>No</td><td>Kode</td><td>Program Studi</td><td>Jen-lang</td><td>Nomor Keputusan Sebelumnya</td><td>Masa Berlaku</td></tr><tr><td>1</td><td>10260</td><td>Teknik Listrik</td><td>D-IV</td><td>254/DIKTI/KEP/199924-05-1999</td><td rowspan=\"3\">4 (empat)tahun sejak tanggalKeputusan ini</td></tr><tr><td>2</td><td>10261</td><td>Teknik Telekomunikasi</td><td>D-IV</td><td>254/DIKTI/KEP/199924-05-1999</td></tr><tr><td>3</td><td>10262</td><td>Teknik Elektronika</td><td>D-IV</td><td>254/DIKTI/KEP/199924-05-1999</td></tr><tr><td>4</td><td>10260</td><td>Teknik Listrik</td><td>D-III</td><td>0313/O/199106-06-1991</td><td rowspan=\"4\">3 (tiga) tahunsejak tanggalKeputusan ini</td></tr><tr><td>5</td><td>10261</td><td>Teknik Telekomunikasi</td><td>D-III</td><td>0313/O/199106-06-1991</td></tr><tr><td>6</td><td>10262</td><td>Teknik Elektronika</td><td>D-III</td><td>0313/O/199106-06-1991</td></tr><tr><td>7</td><td>10802</td><td>Teknologi Informasi.</td><td>D-III</td><td>244/DIKTI/KEP/200007-07-2000</td></tr></table>"
+      },
+      "asset_refs": [
+        "77779116f088a3ac0e09b969ee5fd183b575be4bb911c6c7367075c7698a0e04"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3de3cd75948206ae6be18b869d2b08c11fd4a404b08e4755bbd8e20e0c347459",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.518,
+        0.537,
+        0.867,
+        0.591
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Tinggi\nTid,",
+      "normalized_text": "Direktur Jenderal Pendidikan Tinggi Tid,",
+      "offset_start": 4800,
+      "offset_end": 4840,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ad5d7fad3ad22603f575f7acef1939566f5235730d8432e68f4f0e6ce9231953",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.519,
+        0.61,
+        0.845,
+        0.645
+      ],
+      "raw_text": "SATRYO SOEMANTRI BRODJONEGORO NIP. 130 889 802",
+      "normalized_text": "SATRYO SOEMANTRI BRODJONEGORO NIP. 130 889 802",
+      "offset_start": 4841,
+      "offset_end": 4887,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59b61dbe245c0083384f9cb7c324ffbaec293037bd56b8c206df2e5241fb3c8d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.13,
+        0.674,
+        0.387,
+        0.692
+      ],
+      "raw_text": "Disalin sesuai dengan aslinya",
+      "normalized_text": "Disalin sesuai dengan aslinya",
+      "offset_start": 4888,
+      "offset_end": 4917,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "97464d4d9caa9c5fd5ad4334d8eb522a1ea25dbdd4c01444edec8abcaa76156f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.127,
+        0.69,
+        0.455,
+        0.708
+      ],
+      "raw_text": "Direktorat Jenderal Pendidikan Tinggi",
+      "normalized_text": "Direktorat Jenderal Pendidikan Tinggi",
+      "offset_start": 4918,
+      "offset_end": 4955,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "50923c25a4dc76edf1dccf3dcdd6e41d642b83598b059aa05e9aa610b66e0897",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.039,
+        0.674,
+        0.258,
+        0.842
+      ],
+      "raw_text": "Dis\nDEPARTEMENASION\n3",
+      "normalized_text": "Dis DEPARTEMENASION 3",
+      "offset_start": 4956,
+      "offset_end": 4977,
+      "table": null,
+      "asset_refs": [
+        "f9cda4206ba78bac2fb08aced486b379f9690f0b1bb85baaa42d03de46c81e43"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c7b727e14a72dffdc494f8d81de6500f5d950083514abf06bab3de0a4accbe9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.131,
+        0.706,
+        0.424,
+        0.723
+      ],
+      "raw_text": "Departmenten Pendidikan Nasional",
+      "normalized_text": "Departmenten Pendidikan Nasional",
+      "offset_start": 4978,
+      "offset_end": 5010,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9df0aa5582b2c1a10fc11a6e26d62ef03ae9ae4d09200a7aa9d2feb24141ae6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.127,
+        0.721,
+        0.525,
+        0.74
+      ],
+      "raw_text": "Kepala-Bagian Tatalaksana dan Kepegawaian",
+      "normalized_text": "Kepala-Bagian Tatalaksana dan Kepegawaian",
+      "offset_start": 5011,
+      "offset_end": 5052,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5182769858bc34e509153af479c707dcedf5ec072477ed902e59bc9db0a83e00",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.119,
+        0.821,
+        0.276,
+        0.839
+      ],
+      "raw_text": "NIP 130818954",
+      "normalized_text": "NIP 130818954",
+      "offset_start": 5053,
+      "offset_end": 5066,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "645bf4864c9dfcdaf2c24076dda046f9a15a91ef0632187e456226577ceb2589",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PENATAAN DAN PENETAPAN KEMBALI IJIN PENYELENGGARAAN PROGRAM STUDI PADA POLITEKNIK ELEKTRONIK NEGERI SURABAYA DI SURABAYA",
+        "Ketujuh"
+      ],
+      "bbox": [
+        0.123,
+        0.804,
+        0.434,
+        0.823
+      ],
+      "raw_text": "Drs. Syuqiban Muhammad, M.Si",
+      "normalized_text": "Drs. Syuqiban Muhammad, M.Si",
+      "offset_start": 5067,
+      "offset_end": 5095,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

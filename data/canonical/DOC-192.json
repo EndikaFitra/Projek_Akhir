@@ -1,0 +1,4898 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-192",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/kalender_akademik/sk-kalender-akademik-tahun-akademik-2026-2027-1.zip",
+  "source_sha256": "006955861c589c9e102965c1e79a2a6224f1af31f82d3798ed2ba36fe839361b",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "ff8a2f5683ae5c4a55e404ee2518e9039686b1eec27e6041d83a62f6c8ff4363",
+      "member": "images/page_1_image_7.jpg",
+      "size": 40877,
+      "sha256": "9c26f989949d3b90156b0d35fb01c16d17c18ff7f6edac6b95a1614283543adc"
+    },
+    {
+      "id": "67774c5c78bbffa2af90a1124912181a939cc191222c86b34eb20d568aaaa464",
+      "member": "images/page_1_table_6.jpg",
+      "size": 1008969,
+      "sha256": "f06230820d6fc56f7cf3229462c64738f6c96b0f7360c9e1477ff68f9cb05635"
+    },
+    {
+      "id": "2ef7e8ee5f4a017c91405faab6bbc50000988d314fff21af257e7e1bff78958c",
+      "member": "images/page_2_image_10.jpg",
+      "size": 41852,
+      "sha256": "71088f199785d73e9eb63f5ea115e82873d36031a6b62d343519bc3547a9b24d"
+    },
+    {
+      "id": "44e489e056b96453b659d306831131ff22ac09c1238ded68dec3a1c3851f4ee0",
+      "member": "images/page_2_table_9.jpg",
+      "size": 470813,
+      "sha256": "1e7d01c728e940f7f7149d2f3583a63762ef3afbca38ae016773ec616c85d364"
+    },
+    {
+      "id": "3f479f5b97788d59320d020c4ac35ccaefdccd4083863b42d3fe720747ee83b0",
+      "member": "images/page_3_image_8.jpg",
+      "size": 41773,
+      "sha256": "9077a317b8ddd16640320ce2caed5040484373bcda7083a1fa14dbc2abfd2a07"
+    },
+    {
+      "id": "a59e3cb6f950e61c7bccd3050865c846d891ff03d150f8fe2f34212e82fbd3fd",
+      "member": "images/page_3_table_7.jpg",
+      "size": 1010725,
+      "sha256": "8d0dcbd2fa1febef20b698240203414f1d27b2c65b2f199c7b17e2354c2d6242"
+    },
+    {
+      "id": "b81ceb9424fb24cd3307bbecced2ab1c6859b255eef398a8cb5f4982bb1f7c9b",
+      "member": "images/page_4_image_2.jpg",
+      "size": 37233,
+      "sha256": "5369711a4b407d87443ee138252c8ed97246ea34e088b021fde6031a3c44e9b0"
+    },
+    {
+      "id": "172c23b1b4c0b6c99dac3d86c471226b640d7c66a3f5a9baab6306e92ffff40b",
+      "member": "images/page_4_table_1.jpg",
+      "size": 1176180,
+      "sha256": "b31b1e6e670d50aca325a2e5452414a76c4d10c9934d3c9822a3aaa9472f9f14"
+    },
+    {
+      "id": "0b934d50ccb6615ccc300f3f4b546b38d634df706de685ddc39ab7417699e8e2",
+      "member": "images/page_5_image_9.jpg",
+      "size": 51248,
+      "sha256": "8ea9107459da8789caf6d5f6e59097c5d1fc7de6bf9a8b5c2261f09280c087a0"
+    },
+    {
+      "id": "1a4ab0553f94e712140e7728b26adb1f585c0c86fb3cb611d4ba26e993ae4585",
+      "member": "images/page_5_table_8.jpg",
+      "size": 156506,
+      "sha256": "9d735ae61bcc9b39e5e6fc8be613aeba48ddb0ec2c816a6a0f2ecd4168b2b862"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "344638f2a0d5a2301efb049f71488db4b801f7a9d8201ddda0a2449e42d917e1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.063,
+        0.047,
+        0.213,
+        0.141
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "672bb75b568d6e2ab3cae25281689285d27331d77f000b21bf9167a04135cc5e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.306,
+        0.029,
+        0.864,
+        0.068
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN TINGGI, SAINS,\nDAN TEKNOLOGI",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI",
+      "offset_start": 5,
+      "offset_end": 56,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92399d8acd2251bdf3fa1d94a45e3c7ab28d0e64f00db671c7a7225e6950c72b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.265,
+        0.077,
+        0.905,
+        0.095
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 57,
+      "offset_end": 95,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "617f70e5d17725994b88fa85f83162db0919701102a4d294c5dbc377dbceb2ac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.348,
+        0.1,
+        0.822,
+        0.153
+      ],
+      "raw_text": "Jalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 96,
+      "offset_end": 247,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8622e3a2671870bec257b025b5229ccb45a464e77c7f1c5b3f52b2fd077b4e02",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.192,
+        0.158,
+        0.832,
+        0.24
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nNOMOR : 11/DST/PL14/PK.00.01/IV/2026\nTENTANG\nKALENDER AKADEMIK\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nTAHUN AKADEMIK 2026/2027",
+      "normalized_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 11/DST/PL14/PK.00.01/IV/2026 TENTANG KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027",
+      "offset_start": 248,
+      "offset_end": 432,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a5dba6fc1e48e8d91647d8133799074f9385ae58a3539103a8de73ccdd1266d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.249,
+        0.251,
+        0.774,
+        0.266
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 433,
+      "offset_end": 480,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "94b57c110f02e3da005bc43d8eace36f2a661d077553c15ef7f22bb124c398b8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.118,
+        0.279,
+        0.226,
+        0.294
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 481,
+      "offset_end": 490,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d52d3bf2738f2d12a8a341a732ba01592f6329988cd1d096eee13f93446c796",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.247,
+        0.278,
+        0.906,
+        0.332
+      ],
+      "raw_text": "a. Bahwa jadwal penyelenggaraan kegiatan penyelenggaraan akadmeik selama jangka waktu 2 semester yaitu semester gasal dan semester genap, disusun dalam bentuk kalender yang bertujuan untuk mendorong efisiensi dan efektivitas proses pembelajaran;",
+      "normalized_text": "a. Bahwa jadwal penyelenggaraan kegiatan penyelenggaraan akadmeik selama jangka waktu 2 semester yaitu semester gasal dan semester genap, disusun dalam bentuk kalender yang bertujuan untuk mendorong efisiensi dan efektivitas proses pembelajaran;",
+      "offset_start": 491,
+      "offset_end": 736,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1b6d993aaef47243aee8c3f7377f2f8c7b09484f900ad9858f14ec0d7fc90885",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.267,
+        0.331,
+        0.906,
+        0.37
+      ],
+      "raw_text": "b. Bahwa Kalender Akademik disusun untuk menunjang Pelaksanaan Belajar Mengajar di lingkungan Politeknik Elektronika Negeri Surabaya Tahun Akademik 2026/2027;",
+      "normalized_text": "b. Bahwa Kalender Akademik disusun untuk menunjang Pelaksanaan Belajar Mengajar di lingkungan Politeknik Elektronika Negeri Surabaya Tahun Akademik 2026/2027;",
+      "offset_start": 737,
+      "offset_end": 895,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99ff067779ebd1b453570f78a90e1902b87823a2540b4cbb0400ed6b8b9dfac9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.268,
+        0.37,
+        0.906,
+        0.423
+      ],
+      "raw_text": "c. Bahwa sesuai huruf a dan huruf b tersebut diatas perlu diterbitkan Keputusan Direktur Politeknik Elektronika Negeri Surabaya tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2026/2027;",
+      "normalized_text": "c. Bahwa sesuai huruf a dan huruf b tersebut diatas perlu diterbitkan Keputusan Direktur Politeknik Elektronika Negeri Surabaya tentang Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2026/2027;",
+      "offset_start": 896,
+      "offset_end": 1114,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c084e43aebc79ce5a3ab877db10fb1ed8db494b3c68e159fdef1ce89160db1ab",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.119,
+        0.423,
+        0.216,
+        0.438
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1115,
+      "offset_end": 1124,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2df55cec4e834ff75ab0165d665e92090fa5c56fecb38adf5e4e34e11487eb2f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.423,
+        0.905,
+        0.448
+      ],
+      "raw_text": "1. Undang-undang Nomor. 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "normalized_text": "1. Undang-undang Nomor. 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "offset_start": 1125,
+      "offset_end": 1198,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "12e9ab48d54c9dc757f303701cae5760a9bc8cf54a7750119121540ce3a5e45b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.447,
+        0.843,
+        0.461
+      ],
+      "raw_text": "2. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "2. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 1199,
+      "offset_end": 1262,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d7af86b8c694d1e5dd3d88bc58c0294181af11c1c4a850bc53f8111b95c6d55",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.461,
+        0.905,
+        0.486
+      ],
+      "raw_text": "3. Peraturan Pemerintah RI Nomor 4 tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Pemerintah RI Nomor 4 tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi dan Pengelolaan Perguruan Tinggi;",
+      "offset_start": 1263,
+      "offset_end": 1384,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "34bb0b8645e8bd40f68997e567de7475610b148a4d79d7847a5d79c7dbf90b44",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.485,
+        0.905,
+        0.524
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan Tinggi, Sains, Dan Teknologi Nomor 17 Tahun 2025 tentang Organisasi dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "4. Peraturan Menteri Pendidikan Tinggi, Sains, Dan Teknologi Nomor 17 Tahun 2025 tentang Organisasi dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1385,
+      "offset_end": 1539,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b783a42c5207847dc2b3a3e35c927eaf7481c3a3e5bf85224954fa4188026a9b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.523,
+        0.906,
+        0.549
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan Tinggi, Sains, dan Teknologi Nomor 39 Tahun 2025 tentang Penjaminan Mutu Pendidikan Tinggi;",
+      "normalized_text": "5. Peraturan Menteri Pendidikan Tinggi, Sains, dan Teknologi Nomor 39 Tahun 2025 tentang Penjaminan Mutu Pendidikan Tinggi;",
+      "offset_start": 1540,
+      "offset_end": 1663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1b8bcc871513fde290b0adcdd913d9294b2963df9c45314b9d3d8ef5196379e7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.271,
+        0.548,
+        0.907,
+        0.587
+      ],
+      "raw_text": "6. Keputusan Menteri Pendidikan Tinggi, Sains, Dan Teknologi Nomor 178/M/KEP/2025 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya Periode Tahun 2025-2029;",
+      "normalized_text": "6. Keputusan Menteri Pendidikan Tinggi, Sains, Dan Teknologi Nomor 178/M/KEP/2025 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya Periode Tahun 2025-2029;",
+      "offset_start": 1664,
+      "offset_end": 1839,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bd9e6cf650cef1001aee6be961f3fe2fd6bfcaea4299e3065f73426831b4a7e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.444,
+        0.599,
+        0.583,
+        0.613
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 1840,
+      "offset_end": 1850,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f173c396afbad025470adc6edbf51665fd7fe24152e21efa3e2f7d41b6ad58a2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.12,
+        0.62,
+        0.907,
+        0.662
+      ],
+      "raw_text": "Menetapkan : KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027",
+      "normalized_text": "Menetapkan : KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027",
+      "offset_start": 1851,
+      "offset_end": 2011,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "85a3ac81114670aff1c3539eaba3fbc2e34ba4f63adb73374821801683ed3422",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KESATU"
+      ],
+      "bbox": [
+        0.121,
+        0.667,
+        0.2,
+        0.681
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 2012,
+      "offset_end": 2018,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ccfbd1b9a1ed9464b31269c333b8e54f11798b4da3f7b39ef9f1bb812ad2d524",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KESATU"
+      ],
+      "bbox": [
+        0.237,
+        0.667,
+        0.904,
+        0.709
+      ],
+      "raw_text": ": Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2026/2027 di lingkungan Politeknik Elektronika Negeri Surabaya, sebagaimana dalam lampiran Keputusan ini.",
+      "normalized_text": ": Kalender Akademik Politeknik Elektronika Negeri Surabaya Tahun Akademik 2026/2027 di lingkungan Politeknik Elektronika Negeri Surabaya, sebagaimana dalam lampiran Keputusan ini.",
+      "offset_start": 2019,
+      "offset_end": 2198,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51a1ef2c140e6381aebccdfb5610da181e6e76781da3988fbe98bcedf7c8e95a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.121,
+        0.713,
+        0.192,
+        0.726
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2199,
+      "offset_end": 2204,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0e0a07e2625b39d4c17378bd6cdcdbab9f51053e37256f3278495993e81cbd3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.248,
+        0.713,
+        0.908,
+        0.754
+      ],
+      "raw_text": ": Keputusan ini berlaku mulai tanggal ditetapkan dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "normalized_text": ": Keputusan ini berlaku mulai tanggal ditetapkan dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "offset_start": 2205,
+      "offset_end": 2361,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5976de4d98e681118a274a71ea1ea00ae13daf7d10fe0a04ec1af04f5ab119c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.381,
+        0.772,
+        0.589,
+        0.786
+      ],
+      "raw_text": "Dit DUMIKAN TINGGASI Surabaya",
+      "normalized_text": "Dit DUMIKAN TINGGASI Surabaya",
+      "offset_start": 2362,
+      "offset_end": 2391,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8820a1f61eb2d4bc041292101d3ba57558cc3a5adfba1a8cb0218f420b4bbe94",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.389,
+        0.785,
+        0.632,
+        0.798
+      ],
+      "raw_text": "SABETANGAL, APRIL 2026",
+      "normalized_text": "SABETANGAL, APRIL 2026",
+      "offset_start": 2392,
+      "offset_end": 2414,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb83af0343f8037aa5fd54cfe1e9a7450f6a3407b8618cc2f1768bc6e554e56a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.534,
+        0.798,
+        0.908,
+        0.812
+      ],
+      "raw_text": "EKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "EKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 2415,
+      "offset_end": 2449,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62a3a34f70c08810d90c653b1d9e353330b4c9e3ec291db6afd33af60e77820e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.354,
+        0.862,
+        0.776,
+        0.891
+      ],
+      "raw_text": "Dr.-Ing. Ir. ARIF IRWANSYAH, S.T., M.Eng.\nNIP. 197703182001121002",
+      "normalized_text": "Dr.-Ing. Ir. ARIF IRWANSYAH, S.T., M.Eng. NIP. 197703182001121002",
+      "offset_start": 2450,
+      "offset_end": 2515,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "569807a9e96614d08bdb99463c15ac244710dafb3732584bf990dfcacf1c2b0b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.07,
+        0.923,
+        0.289,
+        0.941
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 2516,
+      "offset_end": 2536,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "584a998bba92b3a7f11ee1ef38c5ef11c9b73b42a2e1b65d28e1ec22d27f7b5d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.822,
+        0.924,
+        0.874,
+        0.94
+      ],
+      "raw_text": "BLU",
+      "normalized_text": "BLU",
+      "offset_start": 2537,
+      "offset_end": 2540,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ad45d0c00cc5652d2833b9f447fad28c01a02a6476fa97acb1ed9441d781cf98",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.514,
+        0.05,
+        0.731,
+        0.061
+      ],
+      "raw_text": ": KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": ": KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 2541,
+      "offset_end": 2566,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7be24e3076db1a2b6be99598ec4b1342c4f421a946956588e29293cdeb253111",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.514,
+        0.061,
+        0.754,
+        0.073
+      ],
+      "raw_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "normalized_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "offset_start": 2567,
+      "offset_end": 2597,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bb70f6cc69139f2b9a00750f5ad0f5ae1031fd06d55e97f934c5de3f0cec483",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.515,
+        0.073,
+        0.629,
+        0.084
+      ],
+      "raw_text": ": 01 APRIL 2026",
+      "normalized_text": ": 01 APRIL 2026",
+      "offset_start": 2598,
+      "offset_end": 2613,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b32d074c66099ca8a8bbc131d28fb9d985763d319b81a9302a07bca8d2b4e100",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.325,
+        0.118,
+        0.668,
+        0.152
+      ],
+      "raw_text": "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027",
+      "normalized_text": "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027",
+      "offset_start": 2614,
+      "offset_end": 2695,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cb43aee11a54b17341ed57d37954f948a90ce2c2ebab2d4073680c6bf21bc4d9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.515,
+        0.084,
+        0.727,
+        0.095
+      ],
+      "raw_text": ": KALENDER AKADEMIK PENS",
+      "normalized_text": ": KALENDER AKADEMIK PENS",
+      "offset_start": 2696,
+      "offset_end": 2720,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1fff3e70128afaf149aa317e96f00de949267c49542d06ebd89cca504176642f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.522,
+        0.095,
+        0.735,
+        0.107
+      ],
+      "raw_text": "TAHUN AKADEMIK 2026/2027",
+      "normalized_text": "TAHUN AKADEMIK 2026/2027",
+      "offset_start": 2721,
+      "offset_end": 2745,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c6b90b3f60b878ab79ccfd17671ea0fd01f20ea108601559ba2e1f68a18d2ba",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.059,
+        0.163,
+        0.932,
+        0.87
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">PENERIMAAN MAHASISWA BARU TAHUN AKADEMIK 2026/2027</td></tr><tr><td>1.</td><td colspan=\"2\">JALUR SELEKSI NASIONAL BERDASARKAN PRESTASI (SNBP)</td></tr><tr><td rowspan=\"4\"></td><td>03 s.d. 18 Februari 2026✓</td><td>Pendaftaran Mahasiswa Baru Jalur SNBP</td></tr><tr><td>31 Maret 2026 ✓</td><td>Pengumuman Kelulusan Mahasiswa Baru Jalur SNBP</td></tr><tr><td>08 s.d. 13 April 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SNBP</td></tr><tr><td>09 s.d. 10 April 2026✓</td><td>Wawancara KIP-K Mahasiswa Baru Jalur SNBP</td></tr><tr><td>2.</td><td colspan=\"2\">JALUR SELEKSI NASIONAL BERBASIS TES (SNBT)</td></tr><tr><td rowspan=\"5\"></td><td>25 Maret s.d. 07 April 2026✓</td><td>Pendaftaran Mahasiswa Baru Jalur SNBT</td></tr><tr><td>21 s.d. 30 April 2026✓</td><td>UTBK Jalur SNBT</td></tr><tr><td>25 Mei 2026 ✓</td><td>Pengumuman Kelulusan Mahasiswa Baru Jalur SNBT</td></tr><tr><td>03 s.d. 09 Juni 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SNBT</td></tr><tr><td>04 s.d. 05 Juni 2026✓</td><td>Wawancara KIP-K Mahasiswa Baru Jalur SNBP</td></tr><tr><td>3.</td><td colspan=\"2\">JALUR SELEKSI MANDIRI (SIMANDIRI)</td></tr><tr><td rowspan=\"10\"></td><td colspan=\"2\">GELOMBANG 1 (UTBK)</td></tr><tr><td>01 April s.d. 31 Mei 2026✓</td><td>Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>06 Juni 2026 ✓</td><td>UTBK Online Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>09 Juni 2026 ✓</td><td>Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>10 s.d. 11 Juni 2026✓</td><td>Wawancara Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>14 Juni 2026 ✓</td><td>Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>15 s.d. 18 Juni 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>18 Juni 2026 ✓</td><td>Pengumuman Cadangan Kelulusan Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>19 s.d. 21 Juni 2026✓</td><td>Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2 (PRESTASI)</td></tr><tr><td></td><td>11 Mei s.d. 23 Juni 2026</td><td>Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 2</td></tr><tr><td rowspan=\"13\"></td><td>24 s.d. 25 Juli 2026✓</td><td>Verifikasi Dokumen</td></tr><tr><td>26 Juni 2026 ✓</td><td>Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 2</td></tr><tr><td>29 s.d. 30 Juni 2026✓</td><td>Wawancara Jalur SIMANDIRI Gelombang 2</td></tr><tr><td>01 Juli 2026 ✓</td><td>Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 2</td></tr><tr><td>1 s.d. 05 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 2</td></tr><tr><td colspan=\"2\">GELOMBANG 3</td></tr><tr><td>29 Juni s.d. 17 Juli 2025✓</td><td>Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>21 Juli 2026 ✓</td><td>Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>22 Juli 2026 ✓</td><td>Wawancara Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>23 Juli 2026 ✓</td><td>Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>23 s.d. 27 Juli 2026✓</td><td>Daftar Ulang Utama Mahasiswa Baru Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>28 Juli 2026 ✓</td><td>Pengumuman Cadangan Kelulusan Gelombang 3</td></tr><tr><td>28 s.d. 31 Juli 2026✓</td><td>Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>4.</td><td colspan=\"2\">JALUR SELEKSI PENDIDIKAN JARAK JAUH (PJJ)</td></tr><tr><td rowspan=\"9\"></td><td colspan=\"2\">GELOMBANG 1 (KHUSUS KERJASAMA PROGRAM PJJ D3 TI)</td></tr><tr><td>02 Juni s.d. 10 Juli 2026✓</td><td>Pendaftaran Gelombang 1</td></tr><tr><td>14 Juli 2026 ✓</td><td>Pengumuman Kelulusan Gelombang 1</td></tr><tr><td>14 s.d. 22 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2 (KHUSUS POTENSI AKADEMIK)</td></tr><tr><td>06 s.d. 17 Juli 2026✓</td><td>Pendaftaran Gelombang 2</td></tr><tr><td>18 Juli 2026 ✓</td><td>UTBK PJJ</td></tr><tr><td>21 Juli 2026 ✓</td><td>Pengumuman Kelulusan Gelombang 2</td></tr><tr><td>21-31 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 2</td></tr><tr><td>5.</td><td colspan=\"2\">JALUR SELEKSI SARJANA TERAPAN REKOGNISI PEMBELAJARAN LAMPAU (RPL) / LANJUT JENJANG</td></tr><tr><td rowspan=\"6\"></td><td>29 Juni s.d 12 Juli 2026✓</td><td>Pendaftaran dan Pengisian Protofolio</td></tr><tr><td>14 Juli 2026 ✓</td><td>Ujian Tertulis</td></tr><tr><td>17 Juli 2026 ✓</td><td>Pengumuman Peserta Wawancara</td></tr><tr><td>20 Juli 2026 ✓</td><td>Tes Wawancara</td></tr><tr><td>27 Juli 2026 ✓</td><td>Pengumuman Kelulusan</td></tr><tr><td>27 s.d. 31 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur Lanjut Jenjang</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN PENERIMAAN MAHASISWA BARU TAHUN AKADEMIK 2026/2027 1. JALUR SELEKSI NASIONAL BERDASARKAN PRESTASI (SNBP)  03 s.d. 18 Februari 2026✓ Pendaftaran Mahasiswa Baru Jalur SNBP 31 Maret 2026 ✓ Pengumuman Kelulusan Mahasiswa Baru Jalur SNBP 08 s.d. 13 April 2026✓ Daftar Ulang Mahasiswa Baru Jalur SNBP 09 s.d. 10 April 2026✓ Wawancara KIP-K Mahasiswa Baru Jalur SNBP 2. JALUR SELEKSI NASIONAL BERBASIS TES (SNBT)  25 Maret s.d. 07 April 2026✓ Pendaftaran Mahasiswa Baru Jalur SNBT 21 s.d. 30 April 2026✓ UTBK Jalur SNBT 25 Mei 2026 ✓ Pengumuman Kelulusan Mahasiswa Baru Jalur SNBT 03 s.d. 09 Juni 2026✓ Daftar Ulang Mahasiswa Baru Jalur SNBT 04 s.d. 05 Juni 2026✓ Wawancara KIP-K Mahasiswa Baru Jalur SNBP 3. JALUR SELEKSI MANDIRI (SIMANDIRI)  GELOMBANG 1 (UTBK) 01 April s.d. 31 Mei 2026✓ Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 1 06 Juni 2026 ✓ UTBK Online Jalur SIMANDIRI Gelombang 1 09 Juni 2026 ✓ Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 1 10 s.d. 11 Juni 2026✓ Wawancara Jalur SIMANDIRI Gelombang 1 14 Juni 2026 ✓ Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 1 15 s.d. 18 Juni 2026✓ Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 1 18 Juni 2026 ✓ Pengumuman Cadangan Kelulusan Jalur SIMANDIRI Gelombang 1 19 s.d. 21 Juni 2026✓ Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 1 GELOMBANG 2 (PRESTASI)  11 Mei s.d. 23 Juni 2026 Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 2  24 s.d. 25 Juli 2026✓ Verifikasi Dokumen 26 Juni 2026 ✓ Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 2 29 s.d. 30 Juni 2026✓ Wawancara Jalur SIMANDIRI Gelombang 2 01 Juli 2026 ✓ Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 2 1 s.d. 05 Juli 2026✓ Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 2 GELOMBANG 3 29 Juni s.d. 17 Juli 2025✓ Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 3 21 Juli 2026 ✓ Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 3 22 Juli 2026 ✓ Wawancara Jalur SIMANDIRI Gelombang 3 23 Juli 2026 ✓ Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 3 23 s.d. 27 Juli 2026✓ Daftar Ulang Utama Mahasiswa Baru Jalur SIMANDIRI Gelombang 3 28 Juli 2026 ✓ Pengumuman Cadangan Kelulusan Gelombang 3 28 s.d. 31 Juli 2026✓ Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 3 4. JALUR SELEKSI PENDIDIKAN JARAK JAUH (PJJ)  GELOMBANG 1 (KHUSUS KERJASAMA PROGRAM PJJ D3 TI) 02 Juni s.d. 10 Juli 2026✓ Pendaftaran Gelombang 1 14 Juli 2026 ✓ Pengumuman Kelulusan Gelombang 1 14 s.d. 22 Juli 2026✓ Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 1 GELOMBANG 2 (KHUSUS POTENSI AKADEMIK) 06 s.d. 17 Juli 2026✓ Pendaftaran Gelombang 2 18 Juli 2026 ✓ UTBK PJJ 21 Juli 2026 ✓ Pengumuman Kelulusan Gelombang 2 21-31 Juli 2026✓ Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 2 5. JALUR SELEKSI SARJANA TERAPAN REKOGNISI PEMBELAJARAN LAMPAU (RPL) / LANJUT JENJANG  29 Juni s.d 12 Juli 2026✓ Pendaftaran dan Pengisian Protofolio 14 Juli 2026 ✓ Ujian Tertulis 17 Juli 2026 ✓ Pengumuman Peserta Wawancara 20 Juli 2026 ✓ Tes Wawancara 27 Juli 2026 ✓ Pengumuman Kelulusan 27 s.d. 31 Juli 2026✓ Daftar Ulang Mahasiswa Baru Jalur Lanjut Jenjang",
+      "offset_start": 2746,
+      "offset_end": 5922,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "PENERIMAAN MAHASISWA BARU TAHUN AKADEMIK 2026/2027",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI NASIONAL BERDASARKAN PRESTASI (SNBP)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03 s.d. 18 Februari 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Mahasiswa Baru Jalur SNBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Maret 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Mahasiswa Baru Jalur SNBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d. 13 April 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur SNBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 s.d. 10 April 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara KIP-K Mahasiswa Baru Jalur SNBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI NASIONAL BERBASIS TES (SNBT)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "25 Maret s.d. 07 April 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Mahasiswa Baru Jalur SNBT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 s.d. 30 April 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTBK Jalur SNBT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 Mei 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Mahasiswa Baru Jalur SNBT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 09 Juni 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur SNBT",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 s.d. 05 Juni 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara KIP-K Mahasiswa Baru Jalur SNBP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI MANDIRI (SIMANDIRI)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GELOMBANG 1 (UTBK)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 April s.d. 31 Mei 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 Juni 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTBK Online Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Juni 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 s.d. 11 Juni 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Juni 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 s.d. 18 Juni 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Juni 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Cadangan Kelulusan Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 s.d. 21 Juni 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "GELOMBANG 2 (PRESTASI)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11 Mei s.d. 23 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 13,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "24 s.d. 25 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Verifikasi Dokumen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 Juni 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 s.d. 30 Juni 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara Jalur SIMANDIRI Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1 s.d. 05 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "GELOMBANG 3",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 Juni s.d. 17 Juli 2025✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara Jalur SIMANDIRI Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 s.d. 27 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Utama Mahasiswa Baru Jalur SIMANDIRI Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Cadangan Kelulusan Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 s.d. 31 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI PENDIDIKAN JARAK JAUH (PJJ)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GELOMBANG 1 (KHUSUS KERJASAMA PROGRAM PJJ D3 TI)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 Juni s.d. 10 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 s.d. 22 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "GELOMBANG 2 (KHUSUS POTENSI AKADEMIK)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 17 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTBK PJJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21-31 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI SARJANA TERAPAN REKOGNISI PEMBELAJARAN LAMPAU (RPL) / LANJUT JENJANG",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 6,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "29 Juni s.d 12 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran dan Pengisian Protofolio",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tertulis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Peserta Wawancara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tes Wawancara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 Juli 2026 ✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 s.d. 31 Juli 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Mahasiswa Baru Jalur Lanjut Jenjang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">PENERIMAAN MAHASISWA BARU TAHUN AKADEMIK 2026/2027</td></tr><tr><td>1.</td><td colspan=\"2\">JALUR SELEKSI NASIONAL BERDASARKAN PRESTASI (SNBP)</td></tr><tr><td rowspan=\"4\"></td><td>03 s.d. 18 Februari 2026✓</td><td>Pendaftaran Mahasiswa Baru Jalur SNBP</td></tr><tr><td>31 Maret 2026 ✓</td><td>Pengumuman Kelulusan Mahasiswa Baru Jalur SNBP</td></tr><tr><td>08 s.d. 13 April 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SNBP</td></tr><tr><td>09 s.d. 10 April 2026✓</td><td>Wawancara KIP-K Mahasiswa Baru Jalur SNBP</td></tr><tr><td>2.</td><td colspan=\"2\">JALUR SELEKSI NASIONAL BERBASIS TES (SNBT)</td></tr><tr><td rowspan=\"5\"></td><td>25 Maret s.d. 07 April 2026✓</td><td>Pendaftaran Mahasiswa Baru Jalur SNBT</td></tr><tr><td>21 s.d. 30 April 2026✓</td><td>UTBK Jalur SNBT</td></tr><tr><td>25 Mei 2026 ✓</td><td>Pengumuman Kelulusan Mahasiswa Baru Jalur SNBT</td></tr><tr><td>03 s.d. 09 Juni 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SNBT</td></tr><tr><td>04 s.d. 05 Juni 2026✓</td><td>Wawancara KIP-K Mahasiswa Baru Jalur SNBP</td></tr><tr><td>3.</td><td colspan=\"2\">JALUR SELEKSI MANDIRI (SIMANDIRI)</td></tr><tr><td rowspan=\"10\"></td><td colspan=\"2\">GELOMBANG 1 (UTBK)</td></tr><tr><td>01 April s.d. 31 Mei 2026✓</td><td>Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>06 Juni 2026 ✓</td><td>UTBK Online Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>09 Juni 2026 ✓</td><td>Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>10 s.d. 11 Juni 2026✓</td><td>Wawancara Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>14 Juni 2026 ✓</td><td>Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>15 s.d. 18 Juni 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>18 Juni 2026 ✓</td><td>Pengumuman Cadangan Kelulusan Jalur SIMANDIRI Gelombang 1</td></tr><tr><td>19 s.d. 21 Juni 2026✓</td><td>Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2 (PRESTASI)</td></tr><tr><td></td><td>11 Mei s.d. 23 Juni 2026</td><td>Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 2</td></tr><tr><td rowspan=\"13\"></td><td>24 s.d. 25 Juli 2026✓</td><td>Verifikasi Dokumen</td></tr><tr><td>26 Juni 2026 ✓</td><td>Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 2</td></tr><tr><td>29 s.d. 30 Juni 2026✓</td><td>Wawancara Jalur SIMANDIRI Gelombang 2</td></tr><tr><td>01 Juli 2026 ✓</td><td>Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 2</td></tr><tr><td>1 s.d. 05 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur SIMANDIRI Gelombang 2</td></tr><tr><td colspan=\"2\">GELOMBANG 3</td></tr><tr><td>29 Juni s.d. 17 Juli 2025✓</td><td>Pendaftaran Mahasiswa Baru Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>21 Juli 2026 ✓</td><td>Pengumuman Untuk Seleksi Wawancara Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>22 Juli 2026 ✓</td><td>Wawancara Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>23 Juli 2026 ✓</td><td>Pengumuman Hasil Wawancara Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>23 s.d. 27 Juli 2026✓</td><td>Daftar Ulang Utama Mahasiswa Baru Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>28 Juli 2026 ✓</td><td>Pengumuman Cadangan Kelulusan Gelombang 3</td></tr><tr><td>28 s.d. 31 Juli 2026✓</td><td>Daftar Ulang Cadangan Mahasiswa Baru Jalur SIMANDIRI Gelombang 3</td></tr><tr><td>4.</td><td colspan=\"2\">JALUR SELEKSI PENDIDIKAN JARAK JAUH (PJJ)</td></tr><tr><td rowspan=\"9\"></td><td colspan=\"2\">GELOMBANG 1 (KHUSUS KERJASAMA PROGRAM PJJ D3 TI)</td></tr><tr><td>02 Juni s.d. 10 Juli 2026✓</td><td>Pendaftaran Gelombang 1</td></tr><tr><td>14 Juli 2026 ✓</td><td>Pengumuman Kelulusan Gelombang 1</td></tr><tr><td>14 s.d. 22 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2 (KHUSUS POTENSI AKADEMIK)</td></tr><tr><td>06 s.d. 17 Juli 2026✓</td><td>Pendaftaran Gelombang 2</td></tr><tr><td>18 Juli 2026 ✓</td><td>UTBK PJJ</td></tr><tr><td>21 Juli 2026 ✓</td><td>Pengumuman Kelulusan Gelombang 2</td></tr><tr><td>21-31 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur PJJ Gelombang 2</td></tr><tr><td>5.</td><td colspan=\"2\">JALUR SELEKSI SARJANA TERAPAN REKOGNISI PEMBELAJARAN LAMPAU (RPL) / LANJUT JENJANG</td></tr><tr><td rowspan=\"6\"></td><td>29 Juni s.d 12 Juli 2026✓</td><td>Pendaftaran dan Pengisian Protofolio</td></tr><tr><td>14 Juli 2026 ✓</td><td>Ujian Tertulis</td></tr><tr><td>17 Juli 2026 ✓</td><td>Pengumuman Peserta Wawancara</td></tr><tr><td>20 Juli 2026 ✓</td><td>Tes Wawancara</td></tr><tr><td>27 Juli 2026 ✓</td><td>Pengumuman Kelulusan</td></tr><tr><td>27 s.d. 31 Juli 2026✓</td><td>Daftar Ulang Mahasiswa Baru Jalur Lanjut Jenjang</td></tr></table>"
+      },
+      "asset_refs": [
+        "67774c5c78bbffa2af90a1124912181a939cc191222c86b34eb20d568aaaa464"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "150776c2a5da568a614408387b5b12f7d555d3a0f8aaf47c55a0dd8b6c37293b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.74,
+        0.842,
+        0.928,
+        0.966
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKANEGERISURABAYA\nO0\npens",
+      "normalized_text": "POLITEKNIK ELEKTRONIKANEGERISURABAYA O0 pens",
+      "offset_start": 5923,
+      "offset_end": 5967,
+      "table": null,
+      "asset_refs": [
+        "ff8a2f5683ae5c4a55e404ee2518e9039686b1eec27e6041d83a62f6c8ff4363"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4b279098e9bd22075d67f84feb2f314e169404a648f894c3afc6707a079f4764",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.38,
+        0.049,
+        0.468,
+        0.059
+      ],
+      "raw_text": "LAMPIRAN 2",
+      "normalized_text": "LAMPIRAN 2",
+      "offset_start": 5968,
+      "offset_end": 5978,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ebcdd81c973ef4794a0a582ced0ec547870bd6ac141760cfb5cec45039c8e57",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.515,
+        0.048,
+        0.731,
+        0.059
+      ],
+      "raw_text": ": KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": ": KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 5979,
+      "offset_end": 6004,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c52fa788df9655664cc77b3643562815642608cfe1474df2f1d20ff3af62f4d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.38,
+        0.06,
+        0.439,
+        0.071
+      ],
+      "raw_text": "NOMOR",
+      "normalized_text": "NOMOR",
+      "offset_start": 6005,
+      "offset_end": 6010,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "163b6be953837e4fbd84fa7e1e7c30c3707f4b6f37252a720b55d31b711e43c2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.515,
+        0.06,
+        0.754,
+        0.072
+      ],
+      "raw_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "normalized_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "offset_start": 6011,
+      "offset_end": 6041,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0349104b49dd00f94913eee8e20795dbcecff5b8b9b7ffefca7f60d9bebce44",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.38,
+        0.072,
+        0.451,
+        0.083
+      ],
+      "raw_text": "TANGGAL",
+      "normalized_text": "TANGGAL",
+      "offset_start": 6042,
+      "offset_end": 6049,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0582bd03d9c2c8d7580148591f825a0c8ba618e826d7b2de472f4985fc31a352",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.515,
+        0.072,
+        0.629,
+        0.083
+      ],
+      "raw_text": ": 01 APRIL 2026",
+      "normalized_text": ": 01 APRIL 2026",
+      "offset_start": 6050,
+      "offset_end": 6065,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ac3de149e7f257a79e7654e33bd6c0b291c8945bba191fcd62233c4b85e2c7e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.38,
+        0.084,
+        0.45,
+        0.094
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 6066,
+      "offset_end": 6073,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7a4dcdf89e372716753629272c82c2d8afa58f8861c5fd0bf3061682b34d161d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.515,
+        0.083,
+        0.726,
+        0.094
+      ],
+      "raw_text": ": KALENDER AKADEMIK PENS",
+      "normalized_text": ": KALENDER AKADEMIK PENS",
+      "offset_start": 6074,
+      "offset_end": 6098,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4e42b3bf55552e0538e7d430f3b8cf9b6251c54998038674edc76e484a347ea1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.523,
+        0.094,
+        0.735,
+        0.106
+      ],
+      "raw_text": "TAHUN AKADEMIK 2026/2027",
+      "normalized_text": "TAHUN AKADEMIK 2026/2027",
+      "offset_start": 6099,
+      "offset_end": 6123,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17ceedce692f768b31f19aefadd7c651b24f0bd1f1a7559b92f82b9ff6bd9903",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.06,
+        0.117,
+        0.932,
+        0.492
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td>6.</td><td colspan=\"2\">JALUR SELEKSI MAGISTER TERAPAN (S2) DAN DOKTOR TERAPAN (S3)</td></tr><tr><td rowspan=\"10\"></td><td colspan=\"2\">GELOMBANG 1</td></tr><tr><td>09 Maret s.d. 29 Mei 2026</td><td>Pendaftaran Gelombang 1</td></tr><tr><td>09 s.d. 11 Juni 2026</td><td>Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 1</td></tr><tr><td>16 Juni 2026</td><td>Pengumuman Kelulusan Gelombang 1</td></tr><tr><td>17 s.d. 23 Juni 2026</td><td>Daftar Ulang Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2</td></tr><tr><td>11 Juni s.d. 09 Juli 2026</td><td>Pendaftaran Gelombang 2</td></tr><tr><td>14 s.d. 16 Juli 2026</td><td>Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 2</td></tr><tr><td>20 Juli 2026</td><td>Pengumuman Kelulusan Gelombang 2</td></tr><tr><td>21 s.d. 29 Juli 2026</td><td>Daftar Ulang Gelombang 2</td></tr><tr><td>7</td><td colspan=\"2\">JALUR SELEKSI INTERNASIONAL</td></tr><tr><td rowspan=\"11\"></td><td colspan=\"2\">GELOMBANG 1</td></tr><tr><td>05 s.d. 18 Januari 2026</td><td>Roadshow Jalur Seleksi Internasional</td></tr><tr><td>19 Januari s.d. 17 Februari 2026</td><td>Pendaftaran Jalur Seleksi Internasional Gelombang 1</td></tr><tr><td>18 s.d. 20 Februari 2026</td><td>Wawancara Jalur Seleksi Intersional Gelombang 1</td></tr><tr><td>23 Februari 2026</td><td>Pengumuman Kelulusan Gelombang 1</td></tr><tr><td>23 Februari s.d. 01 Maret 2026</td><td>Daftar Ulang Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2</td></tr><tr><td>02 s.d. 31 Maret 2026</td><td>Pendaftaran Jalur Seleksi Internasional Gelombang 2</td></tr><tr><td>06 s.d. 08 April 2026</td><td>Wawancara Jalur Seleksi Intersional Gelombang 2</td></tr><tr><td>10 April 2026</td><td>Pengumuman Kelulusan Gelombang 2</td></tr><tr><td>10 s.d. 17 April 2026</td><td>Daftar Ulang Gelombang 2</td></tr><tr><td rowspan=\"5\"></td><td colspan=\"2\">GELOMBANG 3</td></tr><tr><td>23 Juni s.d. 10 Juli 2026</td><td>Pendaftaran Jalur Seleksi Internasional Gelombang 3</td></tr><tr><td>13 s.d. 15 Juli 2026</td><td>Wawancara Jalur Seleksi Intersional Gelombang 3</td></tr><tr><td>17 Juli 2026</td><td>Pengumuman Kelulusan Gelombang 3</td></tr><tr><td>20 s.d. 23 Juli 2026</td><td>Daftar Ulang Gelombang 3</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN 6. JALUR SELEKSI MAGISTER TERAPAN (S2) DAN DOKTOR TERAPAN (S3)  GELOMBANG 1 09 Maret s.d. 29 Mei 2026 Pendaftaran Gelombang 1 09 s.d. 11 Juni 2026 Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 1 16 Juni 2026 Pengumuman Kelulusan Gelombang 1 17 s.d. 23 Juni 2026 Daftar Ulang Gelombang 1 GELOMBANG 2 11 Juni s.d. 09 Juli 2026 Pendaftaran Gelombang 2 14 s.d. 16 Juli 2026 Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 2 20 Juli 2026 Pengumuman Kelulusan Gelombang 2 21 s.d. 29 Juli 2026 Daftar Ulang Gelombang 2 7 JALUR SELEKSI INTERNASIONAL  GELOMBANG 1 05 s.d. 18 Januari 2026 Roadshow Jalur Seleksi Internasional 19 Januari s.d. 17 Februari 2026 Pendaftaran Jalur Seleksi Internasional Gelombang 1 18 s.d. 20 Februari 2026 Wawancara Jalur Seleksi Intersional Gelombang 1 23 Februari 2026 Pengumuman Kelulusan Gelombang 1 23 Februari s.d. 01 Maret 2026 Daftar Ulang Gelombang 1 GELOMBANG 2 02 s.d. 31 Maret 2026 Pendaftaran Jalur Seleksi Internasional Gelombang 2 06 s.d. 08 April 2026 Wawancara Jalur Seleksi Intersional Gelombang 2 10 April 2026 Pengumuman Kelulusan Gelombang 2 10 s.d. 17 April 2026 Daftar Ulang Gelombang 2  GELOMBANG 3 23 Juni s.d. 10 Juli 2026 Pendaftaran Jalur Seleksi Internasional Gelombang 3 13 s.d. 15 Juli 2026 Wawancara Jalur Seleksi Intersional Gelombang 3 17 Juli 2026 Pengumuman Kelulusan Gelombang 3 20 s.d. 23 Juli 2026 Daftar Ulang Gelombang 3",
+      "offset_start": 6124,
+      "offset_end": 7590,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI MAGISTER TERAPAN (S2) DAN DOKTOR TERAPAN (S3)",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GELOMBANG 1",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Maret s.d. 29 Mei 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 s.d. 11 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 s.d. 23 Juni 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "GELOMBANG 2",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 Juni s.d. 09 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 s.d. 16 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 s.d. 29 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JALUR SELEKSI INTERNASIONAL",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 11,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GELOMBANG 1",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d. 18 Januari 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Roadshow Jalur Seleksi Internasional",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 Januari s.d. 17 Februari 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Jalur Seleksi Internasional Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 s.d. 20 Februari 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara Jalur Seleksi Intersional Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Februari 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Februari s.d. 01 Maret 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Gelombang 1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "GELOMBANG 2",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d. 31 Maret 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Jalur Seleksi Internasional Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 08 April 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara Jalur Seleksi Intersional Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 April 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 s.d. 17 April 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Gelombang 2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "GELOMBANG 3",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Juni s.d. 10 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pendaftaran Jalur Seleksi Internasional Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13 s.d. 15 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wawancara Jalur Seleksi Intersional Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pengumuman Kelulusan Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 s.d. 23 Juli 2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Daftar Ulang Gelombang 3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td>6.</td><td colspan=\"2\">JALUR SELEKSI MAGISTER TERAPAN (S2) DAN DOKTOR TERAPAN (S3)</td></tr><tr><td rowspan=\"10\"></td><td colspan=\"2\">GELOMBANG 1</td></tr><tr><td>09 Maret s.d. 29 Mei 2026</td><td>Pendaftaran Gelombang 1</td></tr><tr><td>09 s.d. 11 Juni 2026</td><td>Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 1</td></tr><tr><td>16 Juni 2026</td><td>Pengumuman Kelulusan Gelombang 1</td></tr><tr><td>17 s.d. 23 Juni 2026</td><td>Daftar Ulang Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2</td></tr><tr><td>11 Juni s.d. 09 Juli 2026</td><td>Pendaftaran Gelombang 2</td></tr><tr><td>14 s.d. 16 Juli 2026</td><td>Ujian PKA, PKD, Interview, Presentasi Rencana Penelitian (S3) Gelombang 2</td></tr><tr><td>20 Juli 2026</td><td>Pengumuman Kelulusan Gelombang 2</td></tr><tr><td>21 s.d. 29 Juli 2026</td><td>Daftar Ulang Gelombang 2</td></tr><tr><td>7</td><td colspan=\"2\">JALUR SELEKSI INTERNASIONAL</td></tr><tr><td rowspan=\"11\"></td><td colspan=\"2\">GELOMBANG 1</td></tr><tr><td>05 s.d. 18 Januari 2026</td><td>Roadshow Jalur Seleksi Internasional</td></tr><tr><td>19 Januari s.d. 17 Februari 2026</td><td>Pendaftaran Jalur Seleksi Internasional Gelombang 1</td></tr><tr><td>18 s.d. 20 Februari 2026</td><td>Wawancara Jalur Seleksi Intersional Gelombang 1</td></tr><tr><td>23 Februari 2026</td><td>Pengumuman Kelulusan Gelombang 1</td></tr><tr><td>23 Februari s.d. 01 Maret 2026</td><td>Daftar Ulang Gelombang 1</td></tr><tr><td colspan=\"2\">GELOMBANG 2</td></tr><tr><td>02 s.d. 31 Maret 2026</td><td>Pendaftaran Jalur Seleksi Internasional Gelombang 2</td></tr><tr><td>06 s.d. 08 April 2026</td><td>Wawancara Jalur Seleksi Intersional Gelombang 2</td></tr><tr><td>10 April 2026</td><td>Pengumuman Kelulusan Gelombang 2</td></tr><tr><td>10 s.d. 17 April 2026</td><td>Daftar Ulang Gelombang 2</td></tr><tr><td rowspan=\"5\"></td><td colspan=\"2\">GELOMBANG 3</td></tr><tr><td>23 Juni s.d. 10 Juli 2026</td><td>Pendaftaran Jalur Seleksi Internasional Gelombang 3</td></tr><tr><td>13 s.d. 15 Juli 2026</td><td>Wawancara Jalur Seleksi Intersional Gelombang 3</td></tr><tr><td>17 Juli 2026</td><td>Pengumuman Kelulusan Gelombang 3</td></tr><tr><td>20 s.d. 23 Juli 2026</td><td>Daftar Ulang Gelombang 3</td></tr></table>"
+      },
+      "asset_refs": [
+        "44e489e056b96453b659d306831131ff22ac09c1238ded68dec3a1c3851f4ee0"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32822858fca834ae7df251177e0d11573b04256a2fbb6df6c5bb7fffb7e90e52",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.748,
+        0.469,
+        0.936,
+        0.595
+      ],
+      "raw_text": "POLITEKNKELEKTRONKANEGERISURABAYA\nCC\nW\npens",
+      "normalized_text": "POLITEKNKELEKTRONKANEGERISURABAYA CC W pens",
+      "offset_start": 7591,
+      "offset_end": 7634,
+      "table": null,
+      "asset_refs": [
+        "2ef7e8ee5f4a017c91405faab6bbc50000988d314fff21af257e7e1bff78958c"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2f771d8fec4f95cd14689cd63225c5097515bab8df3315d60faac423f0bb943c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.516,
+        0.048,
+        0.733,
+        0.059
+      ],
+      "raw_text": ": KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": ": KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 7635,
+      "offset_end": 7660,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6b2466bb67d04df80decad3539c375fb998d5242912a8bffa843dd70d31eb757",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.382,
+        0.06,
+        0.441,
+        0.07
+      ],
+      "raw_text": "NOMOR",
+      "normalized_text": "NOMOR",
+      "offset_start": 7661,
+      "offset_end": 7666,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d359fa826cdca4155a70f1f7810ce63769d1e6c299c87a3fe438154c513b5d3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.516,
+        0.059,
+        0.755,
+        0.071
+      ],
+      "raw_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "normalized_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "offset_start": 7667,
+      "offset_end": 7697,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a75e78328ac27f708c5658eeaffcaaa0024b95aed39c0dd56f3d6dcf16f8ee0b",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.382,
+        0.071,
+        0.454,
+        0.082
+      ],
+      "raw_text": "TANGGAL",
+      "normalized_text": "TANGGAL",
+      "offset_start": 7698,
+      "offset_end": 7705,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a0ab30cbbc22411a4bb06533e1ab423348134553cb4d571391150891eb574402",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.382,
+        0.082,
+        0.453,
+        0.093
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 7706,
+      "offset_end": 7713,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2cd6be6c7a96b256b453f015491bf8dff520da927dea731b3e429b77a41d9f74",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.517,
+        0.071,
+        0.631,
+        0.082
+      ],
+      "raw_text": ": 01 APRIL 2026",
+      "normalized_text": ": 01 APRIL 2026",
+      "offset_start": 7714,
+      "offset_end": 7729,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2a58e5aefd37213bec1c622860ca33d0c788a4df5f0701a8990a29f3d1884d52",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.517,
+        0.082,
+        0.737,
+        0.105
+      ],
+      "raw_text": ": KALENDER AKADEMIK PENS\nTAHUN AKADEMIK 2026/2027",
+      "normalized_text": ": KALENDER AKADEMIK PENS TAHUN AKADEMIK 2026/2027",
+      "offset_start": 7730,
+      "offset_end": 7779,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bccc058766ce077d744a94c8b1b85392e5eb51d8330b7c534061d23812b8bd4a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "table",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.062,
+        0.116,
+        0.934,
+        0.794
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2026/2027</td></tr><tr><td rowspan=\"10\">1</td><td colspan=\"2\">AGUSTUS 2026</td></tr><tr><td>29 Juni s.d. 14 Agustus 2026✓</td><td>Perkuliahan Semester Antara</td></tr><tr><td>10 s.d 14 Agustus 2026✓</td><td>Perwalian dan Pengisian FRS Semester Gasal 2026/2027</td></tr><tr><td>14 Agustus 2026✓</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>18 Agustus 2026✓</td><td>Rabid 1 : Hasil Pembelajaran Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2026✓</td><td>Senat : Hasil Pembelajaran Semester Antara Genap 2025/2026</td></tr><tr><td>21 Agustus 2026✓</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>24 Agustus 2026✓</td><td>Awal Kuliah Semester Gasal 2025/2026</td></tr><tr><td>24 s.d 28 Agustus 2026✓</td><td>Pekan 1 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td>31 Agustus s.d 02 Oktober 2026✓</td><td>Pekan 2 s.d 6 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td>2</td><td colspan=\"2\">SEPTEMBER 2026</td></tr><tr><td rowspan=\"2\"></td><td>31 Agustus s.d 04 September 2026✓</td><td>Batas Akhir perubahan Mata Kuliah</td></tr><tr><td>27 September s.d 02 Oktober 2026✓</td><td>Drop FRS (Pembatalan Mata Kuliah)</td></tr><tr><td rowspan=\"3\">3</td><td colspan=\"2\">OKTOBER 2026</td></tr><tr><td>05 s.d. 30 Oktober 2026✓</td><td>Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td>10 Oktober 2026✓</td><td>Rencana Wisuda ke 27</td></tr><tr><td rowspan=\"2\">4</td><td colspan=\"2\">NOVEMBER 2026</td></tr><tr><td>02 s.d 27 November 2026✓</td><td>Pekan 11 s.d. 14 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td rowspan=\"11\">5</td><td colspan=\"2\">DESEMBER 2026</td></tr><tr><td>30 November s.d 04 Desember 2026✓</td><td>Praktikum Minggu ke 15</td></tr><tr><td>07 s.d 11 Desember 2026✓</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>14 s.d. 18 Desember 2026✓</td><td>Praktikum Minggu Ke 16</td></tr><tr><td>21 s.d. 23 Desember 2026✓</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>23 Desember 2026✓</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>23 Desember 2026✓</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>28 Desember 2026✓</td><td>Rabid 1 : Hasil Pembelajaran Gasal 2026/2027</td></tr><tr><td>28 Desember 2026 s.d. 21 Mei 2027✓</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>30 Desember 2026✓</td><td>Senat : Hasil Pembelajaran Gasal 2026/2027</td></tr><tr><td>30 Desember 2026 s.d. 06 Januari 2027✓</td><td>Pembayaran Biaya ,Perwalian dan pengisian FRS Semester Antara Semester Gasal 2025/2026</td></tr><tr><td rowspan=\"8\">6</td><td colspan=\"2\">JANUARI 2027</td></tr><tr><td>06 s.d. 08 Januari 2027✓</td><td>Ujian Tesis (S2); Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>11 s.d. 15 Januari 2027✓</td><td>Ujian PA, PA-1, dan SPPA</td></tr><tr><td>11 Januari s.d. 12 Februari 2027✓</td><td>Perkuliahan Semester Antara</td></tr><tr><td>16 Januari 2027✓</td><td>Batas Nilai PA, PA1 dan SPPA</td></tr><tr><td>18 Januari 2027✓</td><td>Rabid 1 : Yudisium Semester Gasal 2026/2027</td></tr><tr><td>18 Januari s.d 05 Februari 2027✓</td><td>Pembayaran UKT dan daftar ulang online Semester Genap 2025/2026</td></tr><tr><td>21 Januari 2026✓</td><td>Senat : Yudisium Semester Gasal 2026/2027</td></tr><tr><td colspan=\"2\">SEMESTER GENAP 2026/2027</td><td></td></tr><tr><td rowspan=\"7\">1</td><td colspan=\"2\">FEBRUARI 2027</td></tr><tr><td>08 s.d. 12 Februari 2027✓</td><td>Perwalian dan Pengisian FRS Semester Genap 2026/2027</td></tr><tr><td>12 Februari 2027✓</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>15 Februari 2027✓</td><td>Rabid 1 : Hasil Pembelajaran Semester Antara Gasal 2026/2027</td></tr><tr><td>18 Februari 2027✓</td><td>Senat : Hasil Pembelajaran Semester Antara Gasal 2026/2027</td></tr><tr><td>22 Februari 2027✓</td><td>Awal Perkuliahan Semester Genap 2026/2027</td></tr><tr><td>22 s.d. 26 Februari 2027✓</td><td>Pekan 1 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td rowspan=\"5\">2</td><td colspan=\"2\">MARET 2027</td></tr><tr><td>01 s.d 05 Maret 2027✓</td><td>Pekan 2 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td>01 s.d 05 Maret 2027✓</td><td>Batas Akhir Perubahan Mata Kuliah</td></tr><tr><td>08 s.d 14 Maret 2027✓</td><td>Prakiraan Libur Akademik (Hari Raya Idul Fitri)</td></tr><tr><td>15 Maret s.d 02 April 2027✓</td><td>Pekan 3 s.d 5 Perkuliahan Semester Genap 2026/2027</td></tr><tr><td rowspan=\"4\">3</td><td colspan=\"2\">APRIL 2027</td></tr><tr><td>03 April 2027✓</td><td>Rencana Wisuda ke 28</td></tr><tr><td>05 s.d. 09 April 2027✓</td><td>Batas Akhir Pembatalan Mata Kuliah (Pembatalan Mata Kuliah)</td></tr><tr><td>05 s.d 30 April 2027✓</td><td>Pekan 6 s.d 9 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td rowspan=\"2\">4</td><td colspan=\"2\">MEI 2027</td></tr><tr><td>03 s.d. 28 Mei 2026✓</td><td>Pekan 10 s.d. 13 : Perkuliahan Semester Genap 2026/2027</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN SEMESTER GASAL 2026/2027 1 AGUSTUS 2026 29 Juni s.d. 14 Agustus 2026✓ Perkuliahan Semester Antara 10 s.d 14 Agustus 2026✓ Perwalian dan Pengisian FRS Semester Gasal 2026/2027 14 Agustus 2026✓ Nilai Semester Antara ditutup pukul 23.59 WIB 18 Agustus 2026✓ Rabid 1 : Hasil Pembelajaran Semester Antara Genap 2025/2026 20 Agustus 2026✓ Senat : Hasil Pembelajaran Semester Antara Genap 2025/2026 21 Agustus 2026✓ Penerimaan Senat untuk mahasiswa Baru 24 Agustus 2026✓ Awal Kuliah Semester Gasal 2025/2026 24 s.d 28 Agustus 2026✓ Pekan 1 : Perkuliahan Semester Gasal 2026/2027 31 Agustus s.d 02 Oktober 2026✓ Pekan 2 s.d 6 : Perkuliahan Semester Gasal 2026/2027 2 SEPTEMBER 2026  31 Agustus s.d 04 September 2026✓ Batas Akhir perubahan Mata Kuliah 27 September s.d 02 Oktober 2026✓ Drop FRS (Pembatalan Mata Kuliah) 3 OKTOBER 2026 05 s.d. 30 Oktober 2026✓ Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2026/2027 10 Oktober 2026✓ Rencana Wisuda ke 27 4 NOVEMBER 2026 02 s.d 27 November 2026✓ Pekan 11 s.d. 14 : Perkuliahan Semester Gasal 2026/2027 5 DESEMBER 2026 30 November s.d 04 Desember 2026✓ Praktikum Minggu ke 15 07 s.d 11 Desember 2026✓ Ujian Akhir Semester (UAS) 14 s.d. 18 Desember 2026✓ Praktikum Minggu Ke 16 21 s.d. 23 Desember 2026✓ Seminar Kerja Praktek 5 bulan 23 Desember 2026✓ Nilai ditutup pukul 23.59 WIB 23 Desember 2026✓ Batas Nilai Seminar Kerja Praktek 5 bulan 28 Desember 2026✓ Rabid 1 : Hasil Pembelajaran Gasal 2026/2027 28 Desember 2026 s.d. 21 Mei 2027✓ Kerja Praktek 5 bulan 30 Desember 2026✓ Senat : Hasil Pembelajaran Gasal 2026/2027 30 Desember 2026 s.d. 06 Januari 2027✓ Pembayaran Biaya ,Perwalian dan pengisian FRS Semester Antara Semester Gasal 2025/2026 6 JANUARI 2027 06 s.d. 08 Januari 2027✓ Ujian Tesis (S2); Progress (S2); Tesis Akhir (S2) 11 s.d. 15 Januari 2027✓ Ujian PA, PA-1, dan SPPA 11 Januari s.d. 12 Februari 2027✓ Perkuliahan Semester Antara 16 Januari 2027✓ Batas Nilai PA, PA1 dan SPPA 18 Januari 2027✓ Rabid 1 : Yudisium Semester Gasal 2026/2027 18 Januari s.d 05 Februari 2027✓ Pembayaran UKT dan daftar ulang online Semester Genap 2025/2026 21 Januari 2026✓ Senat : Yudisium Semester Gasal 2026/2027 SEMESTER GENAP 2026/2027  1 FEBRUARI 2027 08 s.d. 12 Februari 2027✓ Perwalian dan Pengisian FRS Semester Genap 2026/2027 12 Februari 2027✓ Nilai Semester Antara ditutup pukul 23.59 WIB 15 Februari 2027✓ Rabid 1 : Hasil Pembelajaran Semester Antara Gasal 2026/2027 18 Februari 2027✓ Senat : Hasil Pembelajaran Semester Antara Gasal 2026/2027 22 Februari 2027✓ Awal Perkuliahan Semester Genap 2026/2027 22 s.d. 26 Februari 2027✓ Pekan 1 : Perkuliahan Semester Genap 2026/2027 2 MARET 2027 01 s.d 05 Maret 2027✓ Pekan 2 : Perkuliahan Semester Genap 2026/2027 01 s.d 05 Maret 2027✓ Batas Akhir Perubahan Mata Kuliah 08 s.d 14 Maret 2027✓ Prakiraan Libur Akademik (Hari Raya Idul Fitri) 15 Maret s.d 02 April 2027✓ Pekan 3 s.d 5 Perkuliahan Semester Genap 2026/2027 3 APRIL 2027 03 April 2027✓ Rencana Wisuda ke 28 05 s.d. 09 April 2027✓ Batas Akhir Pembatalan Mata Kuliah (Pembatalan Mata Kuliah) 05 s.d 30 April 2027✓ Pekan 6 s.d 9 : Perkuliahan Semester Genap 2026/2027 4 MEI 2027 03 s.d. 28 Mei 2026✓ Pekan 10 s.d. 13 : Perkuliahan Semester Genap 2026/2027",
+      "offset_start": 7780,
+      "offset_end": 11021,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2026/2027",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 Juni s.d. 14 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perkuliahan Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 s.d 14 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Semester Antara ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penerimaan Senat untuk mahasiswa Baru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Gasal 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 s.d 28 Agustus 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 : Perkuliahan Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Agustus s.d 02 Oktober 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 2 s.d 6 : Perkuliahan Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SEPTEMBER 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "31 Agustus s.d 04 September 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir perubahan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 September s.d 02 Oktober 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Drop FRS (Pembatalan Mata Kuliah)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "OKTOBER 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d. 30 Oktober 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 Oktober 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda ke 27",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NOVEMBER 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 s.d 27 November 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 11 s.d. 14 : Perkuliahan Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 11,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DESEMBER 2026",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 November s.d 04 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktikum Minggu ke 15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 s.d 11 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 s.d. 18 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktikum Minggu Ke 16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 s.d. 23 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Desember 2026 s.d. 21 Mei 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Desember 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Desember 2026 s.d. 06 Januari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran Biaya ,Perwalian dan pengisian FRS Semester Antara Semester Gasal 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JANUARI 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 08 Januari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis (S2); Progress (S2); Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 s.d. 15 Januari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PA, PA-1, dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 Januari s.d. 12 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perkuliahan Semester Antara",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 Januari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai PA, PA1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Januari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Yudisium Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Januari s.d 05 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Januari 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Yudisium Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GENAP 2026/2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FEBRUARI 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d. 12 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Semester Antara ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Semester Antara Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Semester Antara Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 s.d. 26 Februari 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 : Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MARET 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 s.d 05 Maret 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 2 : Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 s.d 05 Maret 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Perubahan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 s.d 14 Maret 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakiraan Libur Akademik (Hari Raya Idul Fitri)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 Maret s.d 02 April 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 3 s.d 5 Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "APRIL 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 April 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda ke 28",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d. 09 April 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Pembatalan Mata Kuliah (Pembatalan Mata Kuliah)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 s.d 30 April 2027✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 6 s.d 9 : Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MEI 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 Mei 2026✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 10 s.d. 13 : Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2026/2027</td></tr><tr><td rowspan=\"10\">1</td><td colspan=\"2\">AGUSTUS 2026</td></tr><tr><td>29 Juni s.d. 14 Agustus 2026✓</td><td>Perkuliahan Semester Antara</td></tr><tr><td>10 s.d 14 Agustus 2026✓</td><td>Perwalian dan Pengisian FRS Semester Gasal 2026/2027</td></tr><tr><td>14 Agustus 2026✓</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>18 Agustus 2026✓</td><td>Rabid 1 : Hasil Pembelajaran Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2026✓</td><td>Senat : Hasil Pembelajaran Semester Antara Genap 2025/2026</td></tr><tr><td>21 Agustus 2026✓</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>24 Agustus 2026✓</td><td>Awal Kuliah Semester Gasal 2025/2026</td></tr><tr><td>24 s.d 28 Agustus 2026✓</td><td>Pekan 1 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td>31 Agustus s.d 02 Oktober 2026✓</td><td>Pekan 2 s.d 6 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td>2</td><td colspan=\"2\">SEPTEMBER 2026</td></tr><tr><td rowspan=\"2\"></td><td>31 Agustus s.d 04 September 2026✓</td><td>Batas Akhir perubahan Mata Kuliah</td></tr><tr><td>27 September s.d 02 Oktober 2026✓</td><td>Drop FRS (Pembatalan Mata Kuliah)</td></tr><tr><td rowspan=\"3\">3</td><td colspan=\"2\">OKTOBER 2026</td></tr><tr><td>05 s.d. 30 Oktober 2026✓</td><td>Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td>10 Oktober 2026✓</td><td>Rencana Wisuda ke 27</td></tr><tr><td rowspan=\"2\">4</td><td colspan=\"2\">NOVEMBER 2026</td></tr><tr><td>02 s.d 27 November 2026✓</td><td>Pekan 11 s.d. 14 : Perkuliahan Semester Gasal 2026/2027</td></tr><tr><td rowspan=\"11\">5</td><td colspan=\"2\">DESEMBER 2026</td></tr><tr><td>30 November s.d 04 Desember 2026✓</td><td>Praktikum Minggu ke 15</td></tr><tr><td>07 s.d 11 Desember 2026✓</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>14 s.d. 18 Desember 2026✓</td><td>Praktikum Minggu Ke 16</td></tr><tr><td>21 s.d. 23 Desember 2026✓</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>23 Desember 2026✓</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>23 Desember 2026✓</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>28 Desember 2026✓</td><td>Rabid 1 : Hasil Pembelajaran Gasal 2026/2027</td></tr><tr><td>28 Desember 2026 s.d. 21 Mei 2027✓</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>30 Desember 2026✓</td><td>Senat : Hasil Pembelajaran Gasal 2026/2027</td></tr><tr><td>30 Desember 2026 s.d. 06 Januari 2027✓</td><td>Pembayaran Biaya ,Perwalian dan pengisian FRS Semester Antara Semester Gasal 2025/2026</td></tr><tr><td rowspan=\"8\">6</td><td colspan=\"2\">JANUARI 2027</td></tr><tr><td>06 s.d. 08 Januari 2027✓</td><td>Ujian Tesis (S2); Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>11 s.d. 15 Januari 2027✓</td><td>Ujian PA, PA-1, dan SPPA</td></tr><tr><td>11 Januari s.d. 12 Februari 2027✓</td><td>Perkuliahan Semester Antara</td></tr><tr><td>16 Januari 2027✓</td><td>Batas Nilai PA, PA1 dan SPPA</td></tr><tr><td>18 Januari 2027✓</td><td>Rabid 1 : Yudisium Semester Gasal 2026/2027</td></tr><tr><td>18 Januari s.d 05 Februari 2027✓</td><td>Pembayaran UKT dan daftar ulang online Semester Genap 2025/2026</td></tr><tr><td>21 Januari 2026✓</td><td>Senat : Yudisium Semester Gasal 2026/2027</td></tr><tr><td colspan=\"2\">SEMESTER GENAP 2026/2027</td><td></td></tr><tr><td rowspan=\"7\">1</td><td colspan=\"2\">FEBRUARI 2027</td></tr><tr><td>08 s.d. 12 Februari 2027✓</td><td>Perwalian dan Pengisian FRS Semester Genap 2026/2027</td></tr><tr><td>12 Februari 2027✓</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>15 Februari 2027✓</td><td>Rabid 1 : Hasil Pembelajaran Semester Antara Gasal 2026/2027</td></tr><tr><td>18 Februari 2027✓</td><td>Senat : Hasil Pembelajaran Semester Antara Gasal 2026/2027</td></tr><tr><td>22 Februari 2027✓</td><td>Awal Perkuliahan Semester Genap 2026/2027</td></tr><tr><td>22 s.d. 26 Februari 2027✓</td><td>Pekan 1 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td rowspan=\"5\">2</td><td colspan=\"2\">MARET 2027</td></tr><tr><td>01 s.d 05 Maret 2027✓</td><td>Pekan 2 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td>01 s.d 05 Maret 2027✓</td><td>Batas Akhir Perubahan Mata Kuliah</td></tr><tr><td>08 s.d 14 Maret 2027✓</td><td>Prakiraan Libur Akademik (Hari Raya Idul Fitri)</td></tr><tr><td>15 Maret s.d 02 April 2027✓</td><td>Pekan 3 s.d 5 Perkuliahan Semester Genap 2026/2027</td></tr><tr><td rowspan=\"4\">3</td><td colspan=\"2\">APRIL 2027</td></tr><tr><td>03 April 2027✓</td><td>Rencana Wisuda ke 28</td></tr><tr><td>05 s.d. 09 April 2027✓</td><td>Batas Akhir Pembatalan Mata Kuliah (Pembatalan Mata Kuliah)</td></tr><tr><td>05 s.d 30 April 2027✓</td><td>Pekan 6 s.d 9 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td rowspan=\"2\">4</td><td colspan=\"2\">MEI 2027</td></tr><tr><td>03 s.d. 28 Mei 2026✓</td><td>Pekan 10 s.d. 13 : Perkuliahan Semester Genap 2026/2027</td></tr></table>"
+      },
+      "asset_refs": [
+        "a59e3cb6f950e61c7bccd3050865c846d891ff03d150f8fe2f34212e82fbd3fd"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c42fa856ec4ea2d78869905693ff1612cfa274179b84d548490020eef5ecd1b3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.768,
+        0.782,
+        0.954,
+        0.904
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKAREGERISURABAYA\n西0\npens",
+      "normalized_text": "POLITEKNIK ELEKTRONIKAREGERISURABAYA 西0 pens",
+      "offset_start": 11022,
+      "offset_end": 11066,
+      "table": null,
+      "asset_refs": [
+        "3f479f5b97788d59320d020c4ac35ccaefdccd4083863b42d3fe720747ee83b0"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb9fc093f9595297cceae03c54f088059bd49006f027bc4a70f4af77fc173332",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.376,
+        0.046,
+        0.751,
+        0.105
+      ],
+      "raw_text": "LAMPIRAN 4 : KEPUTUSAN DIREKTUR PENS\nNOMOR : 11/DST/PL14/PK.00.01/IV/2026\nTANGGAL : 01 APRIL 2026\nTENTANG : KALENDER AKADEMIK PENS\nTAHUN AKADEMIK 2026/2027",
+      "normalized_text": "LAMPIRAN 4 : KEPUTUSAN DIREKTUR PENS NOMOR : 11/DST/PL14/PK.00.01/IV/2026 TANGGAL : 01 APRIL 2026 TENTANG : KALENDER AKADEMIK PENS TAHUN AKADEMIK 2026/2027",
+      "offset_start": 11067,
+      "offset_end": 11222,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d81ebf30406a76adf810f2a366387f5010bad91c30b33af88c75a4ef766db393",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.056,
+        0.115,
+        0.93,
+        0.881
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"5\">5</td><td colspan=\"2\">JUNI 2027</td></tr><tr><td>31 Mei s.d. 11 Juni 2027 √</td><td>Pekan 14 s.d. 15 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td>14 s.d. 18 Juni 2027 √</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>21 s.d. 25 Juni 2027 √</td><td>Praktikum Minggu ke 16</td></tr><tr><td>28 Juni s.d. 02 Juli 2027 √</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td rowspan=\"11\">6</td><td colspan=\"2\">JULI 2027</td></tr><tr><td>02 Juli 2027 √</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>02 Juli 2027 √</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>05 Juli 2027 √</td><td>Rabid 1 : Hasil Pembelajaran Semester Genap 2026/2027</td></tr><tr><td>05 Juli s.d. 19 November 2027 √</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>06 s.d. 08 Juli 2027 √</td><td>Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026</td></tr><tr><td>06 s.d. 08 Juli 2027 √</td><td>Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>09 Juli 2027 √</td><td>Senat : Hasil Pembelajaran Semester Genap 2026/2027</td></tr><tr><td>12 s.d. 16 Juli 2027 √</td><td>Ujian PA, PA 1 dan SPPA</td></tr><tr><td>12 Juli s.d. 06 Agustus 2027 √</td><td>Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027</td></tr><tr><td>12 Juli s.d. 13 Agustus 2027 √</td><td>Perkuliahan Semester Antara Genap 2025/2026</td></tr><tr><td rowspan=\"2\"></td><td>27 s.d. 28 Juli 2027 √</td><td>Final Project Competisi (FPC)</td></tr><tr><td>30 Juli 2027 √</td><td>Batas Nilai PA, PA1, SPPA, dan Tesis</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2027/2028</td></tr><tr><td rowspan=\"11\">1</td><td colspan=\"2\">AGUSTUS 2027</td></tr><tr><td>02 Agustus 2027 √</td><td>Rabid. 1 : Yudisium Semester Genap 2026/2027</td></tr><tr><td>06 Agustus 2027 √</td><td>Senat : Yudisium Semester Genap 2026/2027</td></tr><tr><td>09 s.d. 13 Agustus 2027 √</td><td>Perwalian dan Pengisian FRS Semester Gasal 2027/2028</td></tr><tr><td>13 Agustus 2027 √</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>16 Agustus 2027 √</td><td>Rabid 1 : Semester Antara Genap 2026/2027</td></tr><tr><td>19 Agustus 2027 √</td><td>Senat : Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2027 √</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>23 Agustus 2027 √</td><td>Awal Kuliah Semester Gasal 2027/2028</td></tr><tr><td>23 Agustus s.d. 03 September 2027 √</td><td>Pekan 1 dan 2 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td>30 Agustus s.d. 03 September 2027 √</td><td>Batas Akhir Perubahan Mata Kuliah</td></tr><tr><td rowspan=\"3\">2</td><td colspan=\"2\">SEPTEMBER 2027</td></tr><tr><td>06 September s.d. 01 Oktober 2027 √</td><td>Pekan 3 s.d. 6 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td>27 September s.d. 01 Oktober 2026 √</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td rowspan=\"3\">3</td><td colspan=\"2\">OKTOBER 2027</td></tr><tr><td>09 Oktober 2027 √</td><td>Rencana Wisuda PENS Ke 29</td></tr><tr><td>04 s.d. 29 Oktober 2027 √</td><td>Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td rowspan=\"2\">4</td><td colspan=\"2\">NOVEMBER 2027</td></tr><tr><td>01 November s.d. 03 Desember 2027 √</td><td>Pekan 11 s.d. 15 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td rowspan=\"10\">5</td><td colspan=\"2\">DESEMBER 2027</td></tr><tr><td>06 s.d. 10 Desember 2027 √</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>13 s.d. 17 Desember 2027 √</td><td>Praktikum Minggu ke 16</td></tr><tr><td>20 s.d. 24 Desember 2027 √</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>24 Desember 2027 √</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>24 Desember 2027 √</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>27 Desember s.d. 05 Mei 2027 √</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>27 Desember 2027 √</td><td>Rabid 1 : Hasil Pembelajaran Gasal 2027/2028</td></tr><tr><td>29 Desember 2027 √</td><td>Senat : Hasil Pembelajaran Gasal 2027/2028</td></tr><tr><td>30 Desember 2027 s.d. 04 Januari 2028 √</td><td>Pembayaran biaya, Perwalian dan Pengisian FRS Semester Antara Gasal 2027/2028</td></tr><tr><td colspan=\"3\">SEMESTER GENAP 2027/2028</td></tr><tr><td rowspan=\"9\">6</td><td colspan=\"2\">JANUARI 2028</td></tr><tr><td>03 s.d. 28 Januari 2028 √</td><td>Pembayaran UKT dan daftar ulang online Semester Genap 2027/2028</td></tr><tr><td>03 s.d. 07 Januari 2028 √</td><td>Ujian PA, PA1 dan SPPA</td></tr><tr><td>10 s.d. 14 Januari 2028 √</td><td>Ujian Tesis (S2), Progres (S2) dan Tesis Akhir (S2)</td></tr><tr><td>10 Januari s.d. 11 Februari 2028 √</td><td>Perkuliahan semester antara Semester Gasal 2027/2028</td></tr><tr><td>21 Januari 2028 √</td><td>Batas Nilai PA, PA1, SPPA dan Tesis</td></tr><tr><td>24 Januari 2028 √</td><td>Rabid 1 : Yudisium Semester Gasal 2027/2028</td></tr><tr><td>28 Januari 2028 √</td><td>Senat : Yudisium Semester Gasal 2027/2028</td></tr><tr><td>31 Januari s.d. 04 Februari 2028 √</td><td>Perwalian dan Pengisian FRS Semester Genap 2027/2028</td></tr><tr><td rowspan=\"7\">7</td><td colspan=\"2\">FEBRUARI 2028</td></tr><tr><td>11 Februari 2028 √</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>14 Februari 2028 √</td><td>Rabid 1 : Semester Antara Gasal 2027/2028</td></tr><tr><td>14 Februari 2028 √</td><td>Awal Kuliah Semester Genap 2027/2028</td></tr><tr><td>14 s.d. 25 Februari 2028 √</td><td>Pekan 1 dan 2 : Perkuliahan Semester Genap 2027/2028</td></tr><tr><td>16 Februari 2028 √</td><td>Senat : Semester Antara Gasal 2027/2028</td></tr><tr><td>24 Februari s.d. 01 Maret 2028 √</td><td>Prakiraan Libur Akademik (Hari Raya Idul Fitri)</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN 5 JUNI 2027 31 Mei s.d. 11 Juni 2027 √ Pekan 14 s.d. 15 : Perkuliahan Semester Genap 2026/2027 14 s.d. 18 Juni 2027 √ Ujian Akhir Semester (UAS) 21 s.d. 25 Juni 2027 √ Praktikum Minggu ke 16 28 Juni s.d. 02 Juli 2027 √ Seminar Kerja Praktek 5 bulan 6 JULI 2027 02 Juli 2027 √ Nilai ditutup pukul 23.59 WIB 02 Juli 2027 √ Batas Nilai Seminar Kerja Praktek 5 bulan 05 Juli 2027 √ Rabid 1 : Hasil Pembelajaran Semester Genap 2026/2027 05 Juli s.d. 19 November 2027 √ Kerja Praktek 5 bulan 06 s.d. 08 Juli 2027 √ Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026 06 s.d. 08 Juli 2027 √ Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2) 09 Juli 2027 √ Senat : Hasil Pembelajaran Semester Genap 2026/2027 12 s.d. 16 Juli 2027 √ Ujian PA, PA 1 dan SPPA 12 Juli s.d. 06 Agustus 2027 √ Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027 12 Juli s.d. 13 Agustus 2027 √ Perkuliahan Semester Antara Genap 2025/2026  27 s.d. 28 Juli 2027 √ Final Project Competisi (FPC) 30 Juli 2027 √ Batas Nilai PA, PA1, SPPA, dan Tesis SEMESTER GASAL 2027/2028 1 AGUSTUS 2027 02 Agustus 2027 √ Rabid. 1 : Yudisium Semester Genap 2026/2027 06 Agustus 2027 √ Senat : Yudisium Semester Genap 2026/2027 09 s.d. 13 Agustus 2027 √ Perwalian dan Pengisian FRS Semester Gasal 2027/2028 13 Agustus 2027 √ Nilai Semester Antara ditutup pukul 23.59 WIB 16 Agustus 2027 √ Rabid 1 : Semester Antara Genap 2026/2027 19 Agustus 2027 √ Senat : Semester Antara Genap 2025/2026 20 Agustus 2027 √ Penerimaan Senat untuk mahasiswa Baru 23 Agustus 2027 √ Awal Kuliah Semester Gasal 2027/2028 23 Agustus s.d. 03 September 2027 √ Pekan 1 dan 2 : Perkuliahan Semester Gasal 2027/2028 30 Agustus s.d. 03 September 2027 √ Batas Akhir Perubahan Mata Kuliah 2 SEPTEMBER 2027 06 September s.d. 01 Oktober 2027 √ Pekan 3 s.d. 6 : Perkuliahan Semester Gasal 2027/2028 27 September s.d. 01 Oktober 2026 √ Batas Akhir Pembatalan Mata Kuliah 3 OKTOBER 2027 09 Oktober 2027 √ Rencana Wisuda PENS Ke 29 04 s.d. 29 Oktober 2027 √ Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2027/2028 4 NOVEMBER 2027 01 November s.d. 03 Desember 2027 √ Pekan 11 s.d. 15 : Perkuliahan Semester Gasal 2027/2028 5 DESEMBER 2027 06 s.d. 10 Desember 2027 √ Ujian Akhir Semester (UAS) 13 s.d. 17 Desember 2027 √ Praktikum Minggu ke 16 20 s.d. 24 Desember 2027 √ Seminar Kerja Praktek 5 bulan 24 Desember 2027 √ Batas Nilai Seminar Kerja Praktek 5 bulan 24 Desember 2027 √ Nilai ditutup pukul 23.59 WIB 27 Desember s.d. 05 Mei 2027 √ Kerja Praktek 5 bulan 27 Desember 2027 √ Rabid 1 : Hasil Pembelajaran Gasal 2027/2028 29 Desember 2027 √ Senat : Hasil Pembelajaran Gasal 2027/2028 30 Desember 2027 s.d. 04 Januari 2028 √ Pembayaran biaya, Perwalian dan Pengisian FRS Semester Antara Gasal 2027/2028 SEMESTER GENAP 2027/2028 6 JANUARI 2028 03 s.d. 28 Januari 2028 √ Pembayaran UKT dan daftar ulang online Semester Genap 2027/2028 03 s.d. 07 Januari 2028 √ Ujian PA, PA1 dan SPPA 10 s.d. 14 Januari 2028 √ Ujian Tesis (S2), Progres (S2) dan Tesis Akhir (S2) 10 Januari s.d. 11 Februari 2028 √ Perkuliahan semester antara Semester Gasal 2027/2028 21 Januari 2028 √ Batas Nilai PA, PA1, SPPA dan Tesis 24 Januari 2028 √ Rabid 1 : Yudisium Semester Gasal 2027/2028 28 Januari 2028 √ Senat : Yudisium Semester Gasal 2027/2028 31 Januari s.d. 04 Februari 2028 √ Perwalian dan Pengisian FRS Semester Genap 2027/2028 7 FEBRUARI 2028 11 Februari 2028 √ Nilai Semester Antara ditutup pukul 23.59 WIB 14 Februari 2028 √ Rabid 1 : Semester Antara Gasal 2027/2028 14 Februari 2028 √ Awal Kuliah Semester Genap 2027/2028 14 s.d. 25 Februari 2028 √ Pekan 1 dan 2 : Perkuliahan Semester Genap 2027/2028 16 Februari 2028 √ Senat : Semester Antara Gasal 2027/2028 24 Februari s.d. 01 Maret 2028 √ Prakiraan Libur Akademik (Hari Raya Idul Fitri)",
+      "offset_start": 11223,
+      "offset_end": 15047,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JUNI 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Mei s.d. 11 Juni 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 14 s.d. 15 : Perkuliahan Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 s.d. 18 Juni 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 s.d. 25 Juni 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktikum Minggu ke 16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Juni s.d. 02 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 11,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JULI 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 Juli s.d. 19 November 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 08 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 08 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 s.d. 16 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PA, PA 1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 Juli s.d. 06 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12 Juli s.d. 13 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perkuliahan Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27 s.d. 28 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Final Project Competisi (FPC)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Juli 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai PA, PA1, SPPA, dan Tesis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2027/2028",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 11,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Yudisium Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Yudisium Semester Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 s.d. 13 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Semester Antara ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Semester Antara Genap 2026/2027",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Semester Antara Genap 2025/2026",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penerimaan Senat untuk mahasiswa Baru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Agustus 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23 Agustus s.d. 03 September 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 dan 2 : Perkuliahan Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Agustus s.d. 03 September 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Perubahan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SEPTEMBER 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 September s.d. 01 Oktober 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 3 s.d. 6 : Perkuliahan Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 September s.d. 01 Oktober 2026 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Pembatalan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "OKTOBER 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 Oktober 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda PENS Ke 29",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 s.d. 29 Oktober 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NOVEMBER 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 November s.d. 03 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 11 s.d. 15 : Perkuliahan Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DESEMBER 2027",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 10 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Akhir Semester (UAS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13 s.d. 17 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Praktikum Minggu ke 16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 s.d. 24 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai Seminar Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 Desember s.d. 05 Mei 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 5 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Hasil Pembelajaran Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29 Desember 2027 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Hasil Pembelajaran Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 Desember 2027 s.d. 04 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran biaya, Perwalian dan Pengisian FRS Semester Antara Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GENAP 2027/2028",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 9,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JANUARI 2028",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan daftar ulang online Semester Genap 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 07 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian PA, PA1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 s.d. 14 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Tesis (S2), Progres (S2) dan Tesis Akhir (S2)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10 Januari s.d. 11 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perkuliahan semester antara Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Nilai PA, PA1, SPPA dan Tesis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Yudisium Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Januari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Yudisium Semester Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Januari s.d. 04 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perwalian dan Pengisian FRS Semester Genap 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FEBRUARI 2028",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai Semester Antara ditutup pukul 23.59 WIB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 : Semester Antara Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Awal Kuliah Semester Genap 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 s.d. 25 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 dan 2 : Perkuliahan Semester Genap 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16 Februari 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat : Semester Antara Gasal 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Februari s.d. 01 Maret 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Prakiraan Libur Akademik (Hari Raya Idul Fitri)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"5\">5</td><td colspan=\"2\">JUNI 2027</td></tr><tr><td>31 Mei s.d. 11 Juni 2027 √</td><td>Pekan 14 s.d. 15 : Perkuliahan Semester Genap 2026/2027</td></tr><tr><td>14 s.d. 18 Juni 2027 √</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>21 s.d. 25 Juni 2027 √</td><td>Praktikum Minggu ke 16</td></tr><tr><td>28 Juni s.d. 02 Juli 2027 √</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td rowspan=\"11\">6</td><td colspan=\"2\">JULI 2027</td></tr><tr><td>02 Juli 2027 √</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>02 Juli 2027 √</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>05 Juli 2027 √</td><td>Rabid 1 : Hasil Pembelajaran Semester Genap 2026/2027</td></tr><tr><td>05 Juli s.d. 19 November 2027 √</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>06 s.d. 08 Juli 2027 √</td><td>Pembayaran Biaya, Perwalian dan pengisian FRS Semester Antara Semester Genap 2025/2026</td></tr><tr><td>06 s.d. 08 Juli 2027 √</td><td>Ujian Tesis(S2) ; Progress (S2); Tesis Akhir (S2)</td></tr><tr><td>09 Juli 2027 √</td><td>Senat : Hasil Pembelajaran Semester Genap 2026/2027</td></tr><tr><td>12 s.d. 16 Juli 2027 √</td><td>Ujian PA, PA 1 dan SPPA</td></tr><tr><td>12 Juli s.d. 06 Agustus 2027 √</td><td>Pembayaran UKT dan daftar ulang online Semester Gasal 2026/2027</td></tr><tr><td>12 Juli s.d. 13 Agustus 2027 √</td><td>Perkuliahan Semester Antara Genap 2025/2026</td></tr><tr><td rowspan=\"2\"></td><td>27 s.d. 28 Juli 2027 √</td><td>Final Project Competisi (FPC)</td></tr><tr><td>30 Juli 2027 √</td><td>Batas Nilai PA, PA1, SPPA, dan Tesis</td></tr><tr><td colspan=\"3\">SEMESTER GASAL 2027/2028</td></tr><tr><td rowspan=\"11\">1</td><td colspan=\"2\">AGUSTUS 2027</td></tr><tr><td>02 Agustus 2027 √</td><td>Rabid. 1 : Yudisium Semester Genap 2026/2027</td></tr><tr><td>06 Agustus 2027 √</td><td>Senat : Yudisium Semester Genap 2026/2027</td></tr><tr><td>09 s.d. 13 Agustus 2027 √</td><td>Perwalian dan Pengisian FRS Semester Gasal 2027/2028</td></tr><tr><td>13 Agustus 2027 √</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>16 Agustus 2027 √</td><td>Rabid 1 : Semester Antara Genap 2026/2027</td></tr><tr><td>19 Agustus 2027 √</td><td>Senat : Semester Antara Genap 2025/2026</td></tr><tr><td>20 Agustus 2027 √</td><td>Penerimaan Senat untuk mahasiswa Baru</td></tr><tr><td>23 Agustus 2027 √</td><td>Awal Kuliah Semester Gasal 2027/2028</td></tr><tr><td>23 Agustus s.d. 03 September 2027 √</td><td>Pekan 1 dan 2 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td>30 Agustus s.d. 03 September 2027 √</td><td>Batas Akhir Perubahan Mata Kuliah</td></tr><tr><td rowspan=\"3\">2</td><td colspan=\"2\">SEPTEMBER 2027</td></tr><tr><td>06 September s.d. 01 Oktober 2027 √</td><td>Pekan 3 s.d. 6 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td>27 September s.d. 01 Oktober 2026 √</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td rowspan=\"3\">3</td><td colspan=\"2\">OKTOBER 2027</td></tr><tr><td>09 Oktober 2027 √</td><td>Rencana Wisuda PENS Ke 29</td></tr><tr><td>04 s.d. 29 Oktober 2027 √</td><td>Pekan 7 s.d. 10 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td rowspan=\"2\">4</td><td colspan=\"2\">NOVEMBER 2027</td></tr><tr><td>01 November s.d. 03 Desember 2027 √</td><td>Pekan 11 s.d. 15 : Perkuliahan Semester Gasal 2027/2028</td></tr><tr><td rowspan=\"10\">5</td><td colspan=\"2\">DESEMBER 2027</td></tr><tr><td>06 s.d. 10 Desember 2027 √</td><td>Ujian Akhir Semester (UAS)</td></tr><tr><td>13 s.d. 17 Desember 2027 √</td><td>Praktikum Minggu ke 16</td></tr><tr><td>20 s.d. 24 Desember 2027 √</td><td>Seminar Kerja Praktek 5 bulan</td></tr><tr><td>24 Desember 2027 √</td><td>Batas Nilai Seminar Kerja Praktek 5 bulan</td></tr><tr><td>24 Desember 2027 √</td><td>Nilai ditutup pukul 23.59 WIB</td></tr><tr><td>27 Desember s.d. 05 Mei 2027 √</td><td>Kerja Praktek 5 bulan</td></tr><tr><td>27 Desember 2027 √</td><td>Rabid 1 : Hasil Pembelajaran Gasal 2027/2028</td></tr><tr><td>29 Desember 2027 √</td><td>Senat : Hasil Pembelajaran Gasal 2027/2028</td></tr><tr><td>30 Desember 2027 s.d. 04 Januari 2028 √</td><td>Pembayaran biaya, Perwalian dan Pengisian FRS Semester Antara Gasal 2027/2028</td></tr><tr><td colspan=\"3\">SEMESTER GENAP 2027/2028</td></tr><tr><td rowspan=\"9\">6</td><td colspan=\"2\">JANUARI 2028</td></tr><tr><td>03 s.d. 28 Januari 2028 √</td><td>Pembayaran UKT dan daftar ulang online Semester Genap 2027/2028</td></tr><tr><td>03 s.d. 07 Januari 2028 √</td><td>Ujian PA, PA1 dan SPPA</td></tr><tr><td>10 s.d. 14 Januari 2028 √</td><td>Ujian Tesis (S2), Progres (S2) dan Tesis Akhir (S2)</td></tr><tr><td>10 Januari s.d. 11 Februari 2028 √</td><td>Perkuliahan semester antara Semester Gasal 2027/2028</td></tr><tr><td>21 Januari 2028 √</td><td>Batas Nilai PA, PA1, SPPA dan Tesis</td></tr><tr><td>24 Januari 2028 √</td><td>Rabid 1 : Yudisium Semester Gasal 2027/2028</td></tr><tr><td>28 Januari 2028 √</td><td>Senat : Yudisium Semester Gasal 2027/2028</td></tr><tr><td>31 Januari s.d. 04 Februari 2028 √</td><td>Perwalian dan Pengisian FRS Semester Genap 2027/2028</td></tr><tr><td rowspan=\"7\">7</td><td colspan=\"2\">FEBRUARI 2028</td></tr><tr><td>11 Februari 2028 √</td><td>Nilai Semester Antara ditutup pukul 23.59 WIB</td></tr><tr><td>14 Februari 2028 √</td><td>Rabid 1 : Semester Antara Gasal 2027/2028</td></tr><tr><td>14 Februari 2028 √</td><td>Awal Kuliah Semester Genap 2027/2028</td></tr><tr><td>14 s.d. 25 Februari 2028 √</td><td>Pekan 1 dan 2 : Perkuliahan Semester Genap 2027/2028</td></tr><tr><td>16 Februari 2028 √</td><td>Senat : Semester Antara Gasal 2027/2028</td></tr><tr><td>24 Februari s.d. 01 Maret 2028 √</td><td>Prakiraan Libur Akademik (Hari Raya Idul Fitri)</td></tr></table>"
+      },
+      "asset_refs": [
+        "172c23b1b4c0b6c99dac3d86c471226b640d7c66a3f5a9baab6306e92ffff40b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e1bb85f47b46c7937648b32b65a02673242aaedbc7eb98888c91d984ac7cde13",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.77,
+        0.839,
+        0.956,
+        0.965
+      ],
+      "raw_text": "POLITEKNKELEKTRONIKANEGERISURABAYA\npens",
+      "normalized_text": "POLITEKNKELEKTRONIKANEGERISURABAYA pens",
+      "offset_start": 15048,
+      "offset_end": 15087,
+      "table": null,
+      "asset_refs": [
+        "b81ceb9424fb24cd3307bbecced2ab1c6859b255eef398a8cb5f4982bb1f7c9b"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c025a680e0c6a84520da2048bad16142239dc7e187a04938c5f99cf91cd5ed9f",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.377,
+        0.049,
+        0.73,
+        0.059
+      ],
+      "raw_text": "LAMPIRAN 5 : KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": "LAMPIRAN 5 : KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 15088,
+      "offset_end": 15124,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b06938ffee1f02cb0dab6da7d1f1d20fd55c7fdcd66638b20e8cf959391e4bfd",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.377,
+        0.06,
+        0.437,
+        0.07
+      ],
+      "raw_text": "NOMOR",
+      "normalized_text": "NOMOR",
+      "offset_start": 15125,
+      "offset_end": 15130,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "201e85067c4e8b14a9b49c45b77fe49e85ad8dc2f99d2e8d4ef2f15ac2880072",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.511,
+        0.06,
+        0.751,
+        0.071
+      ],
+      "raw_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "normalized_text": ": 11/DST/PL14/PK.00.01/IV/2026",
+      "offset_start": 15131,
+      "offset_end": 15161,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c9695258a5dbbe637bf4e076246fc9e8039a06b4b6b4116d9542d04c4503dc0",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.377,
+        0.072,
+        0.45,
+        0.082
+      ],
+      "raw_text": "TANGGAL",
+      "normalized_text": "TANGGAL",
+      "offset_start": 15162,
+      "offset_end": 15169,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a23a55db26fa15f0240537dc4bddb51e3c3e10f11e009233027e8fe437ffe3c5",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.512,
+        0.071,
+        0.626,
+        0.082
+      ],
+      "raw_text": ": 01 APRIL 2026",
+      "normalized_text": ": 01 APRIL 2026",
+      "offset_start": 15170,
+      "offset_end": 15185,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ead3bc9e0519ba71fdca8562ba1626a0fc22541e04a38a776da7dba4f72585e",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.377,
+        0.083,
+        0.448,
+        0.093
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 15186,
+      "offset_end": 15193,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "29baae6825fe7f0957c74acbd92b4f96400d54b50f9ebfec25416ce8a6236f8c",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.511,
+        0.082,
+        0.724,
+        0.093
+      ],
+      "raw_text": ": KALENDER AKADEMIK PENS",
+      "normalized_text": ": KALENDER AKADEMIK PENS",
+      "offset_start": 15194,
+      "offset_end": 15218,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1efc8a1714cf1afdb9623c22bdea62bc9f98fe63d57d474813e32b0818d84a58",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.52,
+        0.093,
+        0.732,
+        0.105
+      ],
+      "raw_text": "TAHUN AKADEMIK 2026/2027",
+      "normalized_text": "TAHUN AKADEMIK 2026/2027",
+      "offset_start": 15219,
+      "offset_end": 15243,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cffc7935ade21c79b7962596b8f4c29ba0a72f2a13fbef362f02ebee693df70a",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "table",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.057,
+        0.115,
+        0.928,
+        0.207
+      ],
+      "raw_text": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"5\">8</td><td colspan=\"2\">MARET 2028</td></tr><tr><td>28 Februari s.d. 03 Maret 2028 √</td><td>Batas Akhir Perubahan Mata Kuliah</td></tr><tr><td>06 s.d. 31 Maret 2028 √</td><td>Pekan 3 s.d. 6 : Perkuliahan Semester Genap 2027/2028</td></tr><tr><td>18 Maret 2028 √</td><td>Rencana Wisuda ke 30</td></tr><tr><td>27 s.d. 31 Maret 2028 √</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td rowspan=\"2\">9</td><td colspan=\"2\">APRIL 2028</td></tr><tr><td>03 s.d. 28 April 2028 √</td><td>Pekan 7 s.d. 10 : Perkuliahan Semester Genap 2027/2028</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) KEGIATAN 8 MARET 2028 28 Februari s.d. 03 Maret 2028 √ Batas Akhir Perubahan Mata Kuliah 06 s.d. 31 Maret 2028 √ Pekan 3 s.d. 6 : Perkuliahan Semester Genap 2027/2028 18 Maret 2028 √ Rencana Wisuda ke 30 27 s.d. 31 Maret 2028 √ Batas Akhir Pembatalan Mata Kuliah 9 APRIL 2028 03 s.d. 28 April 2028 √ Pekan 7 s.d. 10 : Perkuliahan Semester Genap 2027/2028",
+      "offset_start": 15244,
+      "offset_end": 15624,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "MARET 2028",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28 Februari s.d. 03 Maret 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Perubahan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 s.d. 31 Maret 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 3 s.d. 6 : Perkuliahan Semester Genap 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Maret 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rencana Wisuda ke 30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 s.d. 31 Maret 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Batas Akhir Pembatalan Mata Kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "APRIL 2028",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 s.d. 28 April 2028 √",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 7 s.d. 10 : Perkuliahan Semester Genap 2027/2028",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>NO</td><td>JADWAL (BULAN/TANGGAL)</td><td>KEGIATAN</td></tr><tr><td rowspan=\"5\">8</td><td colspan=\"2\">MARET 2028</td></tr><tr><td>28 Februari s.d. 03 Maret 2028 √</td><td>Batas Akhir Perubahan Mata Kuliah</td></tr><tr><td>06 s.d. 31 Maret 2028 √</td><td>Pekan 3 s.d. 6 : Perkuliahan Semester Genap 2027/2028</td></tr><tr><td>18 Maret 2028 √</td><td>Rencana Wisuda ke 30</td></tr><tr><td>27 s.d. 31 Maret 2028 √</td><td>Batas Akhir Pembatalan Mata Kuliah</td></tr><tr><td rowspan=\"2\">9</td><td colspan=\"2\">APRIL 2028</td></tr><tr><td>03 s.d. 28 April 2028 √</td><td>Pekan 7 s.d. 10 : Perkuliahan Semester Genap 2027/2028</td></tr></table>"
+      },
+      "asset_refs": [
+        "1a4ab0553f94e712140e7728b26adb1f585c0c86fb3cb611d4ba26e993ae4585"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2697add9feca2246eaff7fce35ff8cecfd114720ed84111a09690c31c796c40a",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "image",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.336,
+        0.208,
+        0.535,
+        0.329
+      ],
+      "raw_text": "POLITEKNIKELEKTRONIKANEGERI SRABAYA\nDIREKT\n福\nO\nWAN\nP\nNIP.197703",
+      "normalized_text": "POLITEKNIKELEKTRONIKANEGERI SRABAYA DIREKT 福 O WAN P NIP.197703",
+      "offset_start": 15625,
+      "offset_end": 15688,
+      "table": null,
+      "asset_refs": [
+        "0b934d50ccb6615ccc300f3f4b546b38d634df706de685ddc39ab7417699e8e2"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4af9b062dc9a171ebb837ffb479eefe9abd068b3252cc7ce0d62cc1799acf555",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.379,
+        0.309,
+        0.563,
+        0.321
+      ],
+      "raw_text": "NIP. 197703182001121002",
+      "normalized_text": "NIP. 197703182001121002",
+      "offset_start": 15689,
+      "offset_end": 15712,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1d17b1f920b33dbe397669e41ea1a5a8e3ace18dcb0e4fa4c3774730bd497634",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.377,
+        0.297,
+        0.668,
+        0.31
+      ],
+      "raw_text": "Dr.Ing. Ir. ARIF IRWANSYAH, S.T., M.Eng.",
+      "normalized_text": "Dr.Ing. Ir. ARIF IRWANSYAH, S.T., M.Eng.",
+      "offset_start": 15713,
+      "offset_end": 15753,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ecca3c370099b032fc26e5c4255dc2617eed69000ad96525940aed50073e6186",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN AKADEMIK 2026/2027"
+      ],
+      "bbox": [
+        0.35,
+        0.251,
+        0.784,
+        0.264
+      ],
+      "raw_text": "DIREKTUR POLETEKNIK ELIKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "DIREKTUR POLETEKNIK ELIKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 15754,
+      "offset_end": 15802,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

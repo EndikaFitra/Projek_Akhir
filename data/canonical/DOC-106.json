@@ -1,0 +1,342 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-106",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sertifikat-akreditasi-d4-spe-perpanjangan.zip",
+  "source_sha256": "3b017b1ec0474fe8714cf13e5b47f0e1cfab3983a336d367beadf526f1fd5132",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "9aa2c7d96e5e254910723364dd6192cc7f22fc3438c999bc686400e90223e3d6",
+      "member": "images/page_0_image_0.jpg",
+      "size": 26406,
+      "sha256": "4ed5b92ba662aeeb4608aae3232cd7dc1751eccbab3f444946549c659977bd0e"
+    },
+    {
+      "id": "90e4551950420e9f3000377b213555b584f66aef9a52c353ceebb4ce55dfbe2d",
+      "member": "images/page_0_image_11.jpg",
+      "size": 8510,
+      "sha256": "9ce90aeebfbd9986913589526f3f26822fa1554ec073c72c3040af640a1f0dba"
+    },
+    {
+      "id": "5b4d56750b1cd3f534018dcd53ee160c98d5e7451b0b4431153dc09e02bfdb20",
+      "member": "images/page_0_image_8.jpg",
+      "size": 23004,
+      "sha256": "80d406c2544d2531da429bc4edaa29a7f75a1ec208508873caf39841160a6773"
+    },
+    {
+      "id": "ee5177f353e817c01f5fd027aa2575a17662f9c90a91a6c2beb0a24dbee283d3",
+      "member": "images/page_0_image_9.jpg",
+      "size": 23807,
+      "sha256": "340aa5788835d08f7b37c1bef4745e5bae99dd12c72fc0cfd98eb249f986eb9f"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "910137d148ed4a4eb233d64fa409f1f29db2d3221c3b9da22c6792e2cd8175d9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.431,
+        0.091,
+        0.567,
+        0.219
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "9aa2c7d96e5e254910723364dd6192cc7f22fc3438c999bc686400e90223e3d6"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "42eccbfa2e7beb2ebb99001c3eaa0304bc98a6bc054c3ebe854627ec329328e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.22,
+        0.54,
+        0.258
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8df1f3bd0b7fc286fab646c8e5b1e035f1d831596282e96b8de19b7a5a8e3006",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.263,
+        0.285,
+        0.735,
+        0.345
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 8,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bcbd8893268b4362ae975569e920c5211e2b0a97e32680149fc5460366930a23",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.275,
+        0.365,
+        0.718,
+        0.404
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 30,
+      "offset_end": 72,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e7b8bb88b64cfc7ae697890501395c823b6cc6134c0fbff6f53ded9419ded8f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.083,
+        0.404,
+        0.91,
+        0.467
+      ],
+      "raw_text": "berdasarkan Keputusan BAN-PT No. 12965/SK/BAN-PT/Ak-PPJ/ST/XII/2021, menyatakan bahwa Program Studi **Teknik Sistem Pembangkitan Ergi**, Pada Program Sarjana Terapan **Politeknik Elektronik Negeri**",
+      "normalized_text": "berdasarkan Keputusan BAN-PT No. 12965/SK/BAN-PT/Ak-PPJ/ST/XII/2021, menyatakan bahwa Program Studi **Teknik Sistem Pembangkitan Ergi**, Pada Program Sarjana Terapan **Politeknik Elektronik Negeri**",
+      "offset_start": 73,
+      "offset_end": 271,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aabbf541d6cbb4753a7d9f379e230d4696524259f8b0bbe13f5c88f90577dfb2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.393,
+        0.464,
+        0.599,
+        0.519
+      ],
+      "raw_text": "**Surabaya, Kota Surabaya** memenuhi syarat peringkat",
+      "normalized_text": "**Surabaya, Kota Surabaya** memenuhi syarat peringkat",
+      "offset_start": 272,
+      "offset_end": 325,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f4beb46d942e8aa0c9eeb9dba8af4b451f455a9a50ecf99db75d6cf1358904fb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.4,
+        0.535,
+        0.59,
+        0.585
+      ],
+      "raw_text": "Akreditasi B",
+      "normalized_text": "Akreditasi B",
+      "offset_start": 326,
+      "offset_end": 338,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b66644f9cbe9d7b12ec017f02a8412f38fd11189a47d2ecfb05b75e381112e1b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.287,
+        0.599,
+        0.705,
+        0.652
+      ],
+      "raw_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 2 - Desember - 2021 sampai dengan 2 Desember 2026",
+      "normalized_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 2 - Desember - 2021 sampai dengan 2 Desember 2026",
+      "offset_start": 339,
+      "offset_end": 450,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff7d594a870a5745358c4ff205b29f70b18e658c5896f8d4b31229fc8d765fdb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.163,
+        0.725,
+        0.242,
+        0.885
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 451,
+      "offset_end": 451,
+      "table": null,
+      "asset_refs": [
+        "5b4d56750b1cd3f534018dcd53ee160c98d5e7451b0b4431153dc09e02bfdb20"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a30dc881bae50807c5b26d9e876d41f6cb63c52f3b32d96b61c6a9c0c1a55a50",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.454,
+        0.695,
+        0.538,
+        0.816
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 452,
+      "offset_end": 452,
+      "table": null,
+      "asset_refs": [
+        "ee5177f353e817c01f5fd027aa2575a17662f9c90a91a6c2beb0a24dbee283d3"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "45813882c18556c52030f7be4014929c7eb491f61250053debab8c809cfc040c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.646,
+        0.683,
+        0.823,
+        0.709
+      ],
+      "raw_text": "Jakarta, 8 - Desember - 2021",
+      "normalized_text": "Jakarta, 8 - Desember - 2021",
+      "offset_start": 453,
+      "offset_end": 481,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca9b43a98833dfb79cd46cdbef87366339ca02ef5ba60d7cb7eaceb4a2015a1c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.69,
+        0.712,
+        0.785,
+        0.803
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 482,
+      "offset_end": 482,
+      "table": null,
+      "asset_refs": [
+        "90e4551950420e9f3000377b213555b584f66aef9a52c353ceebb4ce55dfbe2d"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5974821cf1e739497b54cb8339aa870ca0557c05ee714e26136e19e0ce048f9a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.639,
+        0.808,
+        0.824,
+        0.866
+      ],
+      "raw_text": "Prof. Ari Purbayanto, Ph.D. Direktur Dewan Eksekutif",
+      "normalized_text": "Prof. Ari Purbayanto, Ph.D. Direktur Dewan Eksekutif",
+      "offset_start": 483,
+      "offset_end": 535,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

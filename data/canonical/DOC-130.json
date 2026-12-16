@@ -1,0 +1,4267 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-130",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-d3-elin-21-juli-2011-21-juli-2016.zip",
+  "source_sha256": "cdfbc82cf0e35e09bd65eee195537c3ffba2bcb27fac6d898fece4985a5ec928",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "c338c57ae80ab432d152d90f59c7ab68bec8e78b452dc3aef4be7854dedac0ed",
+      "member": "images/page_4_table_4.jpg",
+      "size": 1083012,
+      "sha256": "416108a0e05484a5c016db7a5db8b0146563ac9ed0e1a5f7e0c129e5292192bd"
+    },
+    {
+      "id": "647fda4892c7d63da4e3b44d8a82579850e75210c4735127dfdc0657eb923852",
+      "member": "images/page_5_table_0.jpg",
+      "size": 1223269,
+      "sha256": "3b7bed830cac6f6deca1c960d20828dc40b545da8f7ae2eb38ed44e996ed8a9c"
+    },
+    {
+      "id": "3ee48071cb89402716480e957d33b63140a33b1d1de4f14aaaa6eb10fcd133b5",
+      "member": "images/page_6_table_0.jpg",
+      "size": 1220726,
+      "sha256": "fce0d68bec4498de5d13d1936c0bdb8339192ac4433ac84cb08f5a4d4a6f12b8"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "1cec4fb024d2788de869e4ea65880a9640771b35630ac96e0a7d4ba7a0e3798f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.411,
+        0.064,
+        0.541,
+        0.119
+      ],
+      "raw_text": "[NO TEXT]",
+      "normalized_text": "[NO TEXT]",
+      "offset_start": 0,
+      "offset_end": 9,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f607ea0bed29c7f20adc0bd20800b3f5c0ccbb4638d05270907f78b6c397ad46",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.433,
+        0.123,
+        0.528,
+        0.145
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 10,
+      "offset_end": 16,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "193486da6247b435824858b7df21288d517fc85d4a357f17bbe5bdbca643ac1f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.223,
+        0.202,
+        0.756,
+        0.357
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+      "offset_start": 17,
+      "offset_end": 215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "743af4e5059c736666306abc5e2da910125c2dbdd6b9e3d016667d1d15860de3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,"
+      ],
+      "bbox": [
+        0.285,
+        0.388,
+        0.691,
+        0.407
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI,",
+      "offset_start": 216,
+      "offset_end": 259,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "37f8f82ddb6142ea7709a0cb5ad7faefebab76ba3926edc4a0664b6df00366d4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.098,
+        0.436,
+        0.189,
+        0.454
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 260,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "123990abe575eab07d6c0878eaef5502e61e0c7d7aab3be28625df5c45852923",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.229,
+        0.435,
+        0.881,
+        0.546
+      ],
+      "raw_text": ": a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan status, peringkat, dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi yang telah mengajukan permohonan akreditasi dan permohonannya telah diproses Badan Akreditasi Nasional Perguruan Tinggi sesuai dengan ketentuan yang berlaku;",
+      "normalized_text": ": a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan status, peringkat, dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi yang telah mengajukan permohonan akreditasi dan permohonannya telah diproses Badan Akreditasi Nasional Perguruan Tinggi sesuai dengan ketentuan yang berlaku;",
+      "offset_start": 270,
+      "offset_end": 616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ef98a67937684b3373c23f0bff4c86d0aaeb8c3c28156f8abe452b04b9e5f0b1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.24,
+        0.556,
+        0.881,
+        0.669
+      ],
+      "raw_text": "b. bahwa status, peringkat dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi sebagaimana dimaksudkan dalam huruf a, perlu ditetapkan dalam Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi tentang Status, Peringkat, dan Hasil Akreditasi Program Diploma di Perguruan Tinggi;",
+      "normalized_text": "b. bahwa status, peringkat dan nilai akreditasi program studi untuk program pendidikan diploma pada sejumlah perguruan tinggi sebagaimana dimaksudkan dalam huruf a, perlu ditetapkan dalam Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi tentang Status, Peringkat, dan Hasil Akreditasi Program Diploma di Perguruan Tinggi;",
+      "offset_start": 617,
+      "offset_end": 948,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e08cad2236f7310fe2c9c1ddca17df7bebac383acf2f48ef36832ac48532028b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.097,
+        0.702,
+        0.18,
+        0.721
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 949,
+      "offset_end": 958,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e2b574dd2cb197774b025be2044221a8ce863e98b3cb2529d5213bb94c7c60b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.229,
+        0.702,
+        0.879,
+        0.768
+      ],
+      "raw_text": ":1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78 Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "normalized_text": ":1. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78 Tambahan Lembaran Negara Republik Indonesia Nomor 4301);",
+      "offset_start": 959,
+      "offset_end": 1144,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1e37ddd7fa6360ff8f781eba3d5ee26665c35d25908e478dd924967312a11260",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.234,
+        0.777,
+        0.879,
+        0.819
+      ],
+      "raw_text": "2. Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (Lembaran Negara RI Tahun 2005 Nomor 157);",
+      "normalized_text": "2. Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen (Lembaran Negara RI Tahun 2005 Nomor 157);",
+      "offset_start": 1145,
+      "offset_end": 1247,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "42aa384bdb1374c322234de16f51642183a3cb50cee85fdf141e5bc2b0773d78",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.095,
+        0.726,
+        0.21,
+        0.742
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 1248,
+      "offset_end": 1261,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efaa47e01838245f07a5db55bc5877909f33a0de56dea49e8e00146dd1016c7d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.232,
+        0.086,
+        0.876,
+        0.152
+      ],
+      "raw_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "normalized_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 tahun 2005 tentang Standar Nasional Pendidikan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 4496);",
+      "offset_start": 1262,
+      "offset_end": 1474,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f5ee4a718def0a4507406131f0aa50b577e45ee723bef0c00f0b4321e97ba18",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.232,
+        0.162,
+        0.875,
+        0.205
+      ],
+      "raw_text": "4. Peraturan Pemerintah Republik Indonesia Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan ( Lembaran Negara Republik Indonesia Tahun 2010 Nomor 19 )",
+      "normalized_text": "4. Peraturan Pemerintah Republik Indonesia Nomor 14 Tahun 2010 tentang Pendidikan Kedinasan ( Lembaran Negara Republik Indonesia Tahun 2010 Nomor 19 )",
+      "offset_start": 1475,
+      "offset_end": 1625,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc0df4c15154a18dbb2e24f881272bd2832de92366640c79191942a5fe56e625",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.233,
+        0.215,
+        0.874,
+        0.258
+      ],
+      "raw_text": "5. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara RI Tahun 2010 Nomor 23);",
+      "normalized_text": "5. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010 tentang Pengelolaan dan Penyelenggaraan Pendidikan (Lembaran Negara RI Tahun 2010 Nomor 23);",
+      "offset_start": 1626,
+      "offset_end": 1781,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c0a8b566d06a9543925555975dcfeee2287c09c99f5ac2df2c0b907f063fe10",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.232,
+        0.268,
+        0.875,
+        0.311
+      ],
+      "raw_text": "6. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 28 Tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "6. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 28 Tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1782,
+      "offset_end": 1913,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "194e9ae4ca7b3c4c716624f6f2d4d3bafc57c4c51465ac6d09b2838bf58bb222",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.233,
+        0.321,
+        0.875,
+        0.409
+      ],
+      "raw_text": "7. Keputusan Menteri Pendidikan Nasional Republik Indonesia Nomor 064/P/2006 tentang Pengangkatan Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal;",
+      "normalized_text": "7. Keputusan Menteri Pendidikan Nasional Republik Indonesia Nomor 064/P/2006 tentang Pengangkatan Anggota Badan Akreditasi Nasional Perguruan Tinggi, Badan Akreditasi Nasional Sekolah/Madrasah, dan Badan Akreditasi Nasional Pendidikan Nonformal;",
+      "offset_start": 1914,
+      "offset_end": 2159,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "002a6597c8ac78137b72b00cedfc6ddca13e0e0367e9c4fa5324c39219ea3121",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.232,
+        0.42,
+        0.874,
+        0.463
+      ],
+      "raw_text": "8. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 30 Tahun 2009 tentang Penyelenggaraan Program Studi Di Luar Domisili Perguruan Tinggi;",
+      "normalized_text": "8. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 30 Tahun 2009 tentang Penyelenggaraan Program Studi Di Luar Domisili Perguruan Tinggi;",
+      "offset_start": 2160,
+      "offset_end": 2312,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8a474d624bba20cb4bdbb0e0316b5a600e708bce576cb967dfc1261b6b888168",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.232,
+        0.473,
+        0.874,
+        0.516
+      ],
+      "raw_text": "9. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 63 Tahun 2009 tentang Sistem Penjaminan Mutu Pendidikan;",
+      "normalized_text": "9. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 63 Tahun 2009 tentang Sistem Penjaminan Mutu Pendidikan;",
+      "offset_start": 2313,
+      "offset_end": 2435,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8a15325853bc089b2b333a9117929714efe957d25e0a1c2478b229c5b333233d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.234,
+        0.526,
+        0.876,
+        0.592
+      ],
+      "raw_text": "10. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 6 tahun 2010 tentang Perubahan Atas Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "10. Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 6 tahun 2010 tentang Perubahan Atas Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 2436,
+      "offset_end": 2648,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f7df267373ae4f71065fe58fbc8585a248b596389a88cec1ba575ca00dbf9a77",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.233,
+        0.602,
+        0.874,
+        0.645
+      ],
+      "raw_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/V/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "normalized_text": "11. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 001/SK/BAN-PT/V/2010 tentang Prosedur dan Mekanisme Akreditasi Program Studi;",
+      "offset_start": 2649,
+      "offset_end": 2789,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "90b803d8b59658b2f60c436a7e4cef99695217ebcefb35ca22b88ee7abc8209d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.233,
+        0.654,
+        0.875,
+        0.721
+      ],
+      "raw_text": "12. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/V/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "normalized_text": "12. Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor 002/SK/BAN-PT/V/2010 tentang Nilai, Peringkat dan Masa Berlaku Akreditasi Program Studi Jenjang Diploma, Sarjana, Magister, Doktor dan Profesi.",
+      "offset_start": 2790,
+      "offset_end": 2996,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f25dce8257bd38937406803dfbf5aeebbc1296b9d99a3948b534565cadbe48c3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.226,
+        0.725,
+        0.875,
+        0.767
+      ],
+      "raw_text": ": Hasil Keputusan rapat paripurna Badan Akreditasi Nasional Perguruan Tinggi tanggal 21 Juli 2011",
+      "normalized_text": ": Hasil Keputusan rapat paripurna Badan Akreditasi Nasional Perguruan Tinggi tanggal 21 Juli 2011",
+      "offset_start": 2997,
+      "offset_end": 3094,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "00501ed2c2337da6aa411850fff867d0f45dd364cdc6a263863f5449e7a1949f",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.463,
+        0.089,
+        0.587,
+        0.106
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 3095,
+      "offset_end": 3107,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "65767a622b2ef96cc19fa0bbe91c3ac70e66aec3d6c14bc19192854405530f23",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.134,
+        0.117,
+        0.279,
+        0.137
+      ],
+      "raw_text": "Menetapkan :",
+      "normalized_text": "Menetapkan :",
+      "offset_start": 3108,
+      "offset_end": 3120,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fb24da2c9e52ce54b880ce5e240fed224c65ec0d5e8f291f8986f56375e8c292",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.133,
+        0.146,
+        0.913,
+        0.215
+      ],
+      "raw_text": "PERTAMA : Status, peringkat, dan nilai program studi untuk program pendidikan diploma sebagaimana tercantum pada Lampiran I Keputusan ini, ditetapkan sebagai hasil penilaian Badan Akreditasi Nasional Perguruan Tinggi tahun 2011.",
+      "normalized_text": "PERTAMA : Status, peringkat, dan nilai program studi untuk program pendidikan diploma sebagaimana tercantum pada Lampiran I Keputusan ini, ditetapkan sebagai hasil penilaian Badan Akreditasi Nasional Perguruan Tinggi tahun 2011.",
+      "offset_start": 3121,
+      "offset_end": 3349,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b4384cfcf217ffb014ced0e58eb22004212f46ea18b070fb72d4c9cce6851bf",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.132,
+        0.223,
+        0.912,
+        0.266
+      ],
+      "raw_text": "KEDUA : Status, peringkat, dan nilai akreditasi dalam Keputusan ini berlaku selama 5 (lima) tahun.",
+      "normalized_text": "KEDUA : Status, peringkat, dan nilai akreditasi dalam Keputusan ini berlaku selama 5 (lima) tahun.",
+      "offset_start": 3350,
+      "offset_end": 3448,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca82965abbd67981b531b0ada1e7c32d9d5ebb816d43ae4d918558c956340466",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.131,
+        0.275,
+        0.912,
+        0.343
+      ],
+      "raw_text": "KETIGA : Bagi program studi yang mengajukan akreditasi ulang berlaku status, peringkat, dan nilai akreditasi yang ditetapkan pada keputusan ini sehingga status, peringkat dan nilai hasil akreditasi terdahulu tidak berlaku.",
+      "normalized_text": "KETIGA : Bagi program studi yang mengajukan akreditasi ulang berlaku status, peringkat, dan nilai akreditasi yang ditetapkan pada keputusan ini sehingga status, peringkat dan nilai hasil akreditasi terdahulu tidak berlaku.",
+      "offset_start": 3449,
+      "offset_end": 3671,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "976171963bf7cb65b6b86f4790b995b8bd0962a6662c38b4df94f60c1b189022",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.351,
+        0.911,
+        0.42
+      ],
+      "raw_text": "KEEMPAT : Keputusan ini hanya berlaku bagi program studi yang data dan informasinya dilaporkan dalam evaluasi diri, borang program studi dan borang unit pengelola program studi terlampir.",
+      "normalized_text": "KEEMPAT : Keputusan ini hanya berlaku bagi program studi yang data dan informasinya dilaporkan dalam evaluasi diri, borang program studi dan borang unit pengelola program studi terlampir.",
+      "offset_start": 3672,
+      "offset_end": 3859,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dde63af6f2fc32dde30eb5d9275f5f3446803ca0b1589f9883d8e1c037bdc2b3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.427,
+        0.911,
+        0.518
+      ],
+      "raw_text": "KELIMA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, hukum dan perundang-undangan yang menjadi acuan pengambilan keputusan ini.",
+      "normalized_text": "KELIMA : Keputusan ini berlaku selama proses pengelolaan dan penyelenggaraan program akademik di program studi terlampir memenuhi dan sesuai dengan ketentuan peraturan, hukum dan perundang-undangan yang menjadi acuan pengambilan keputusan ini.",
+      "offset_start": 3860,
+      "offset_end": 4103,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f7c0c138476ccc87428e7b27155d9cb99d8726636d5cbaa87968ef51434c8c88",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.129,
+        0.527,
+        0.909,
+        0.571
+      ],
+      "raw_text": "KEENAM : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "KEENAM : Jika ternyata terdapat kekeliruan dalam keputusan ini akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 4104,
+      "offset_end": 4212,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e726785bee42d6c96ca802c96791ba87b7849b5b9305a42e9c34708be89c71d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.128,
+        0.58,
+        0.691,
+        0.601
+      ],
+      "raw_text": "KETUJUH : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "normalized_text": "KETUJUH : Keputusan ini mulai berlaku sejak tanggal ditetapkan.",
+      "offset_start": 4213,
+      "offset_end": 4276,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "880adcc110817eb8f1fa8d341a20113b4c913630846bbbc7059b24d40f46d88a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.492,
+        0.627,
+        0.652,
+        0.646
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 4277,
+      "offset_end": 4298,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "85d96844bba7f793da2272b7a9f01fa25259cd8902c640e1c76c7e37b3dfb80d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.491,
+        0.65,
+        0.69,
+        0.67
+      ],
+      "raw_text": "pada tanggal 21 Juli 2011",
+      "normalized_text": "pada tanggal 21 Juli 2011",
+      "offset_start": 4299,
+      "offset_end": 4324,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77c949a594a282ed684e9d622dfc93b3d92c3ba4fcceb57740c635a8ee97cfa4",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.345,
+        0.677,
+        0.746,
+        0.792
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL\nPERGURUAN TINGGI\nKETUA\nKAMANTO SUNARTO",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI KETUA KAMANTO SUNARTO",
+      "offset_start": 4325,
+      "offset_end": 4389,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "48db52d63786efbf89c85e5886fac3eabbb2d560caae6fe4b3389c661384f42c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.108,
+        0.384,
+        0.127
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth.:",
+      "normalized_text": "Salinan disampaikan kepada Yth.:",
+      "offset_start": 4390,
+      "offset_end": 4422,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "78b6d67bc7edd4c1efd02a4e358a45f1200c23e30c60ef2ae1a5ddec4b7179dc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.138,
+        0.336,
+        0.157
+      ],
+      "raw_text": "1. Ketua Komisi X DPR RI",
+      "normalized_text": "1. Ketua Komisi X DPR RI",
+      "offset_start": 4423,
+      "offset_end": 4447,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2e1b335bf33bc76b8019f28b25a6ece6a80d7e6964c88caf5e7a7b9b2e062d0c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.168,
+        0.375,
+        0.186
+      ],
+      "raw_text": "2. Menteri Pendidikan Nasional",
+      "normalized_text": "2. Menteri Pendidikan Nasional",
+      "offset_start": 4448,
+      "offset_end": 4478,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "53345dba73b54a49d7c5b7db19539a61a4d71cbfae971069f4350fc57fce5d7a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.198,
+        0.276,
+        0.217
+      ],
+      "raw_text": "3. Menteri Agama",
+      "normalized_text": "3. Menteri Agama",
+      "offset_start": 4479,
+      "offset_end": 4495,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d367b4746054237dc2664fe00a71726e8c25633f9811f9d485ba777932b365f6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.129,
+        0.228,
+        0.627,
+        0.247
+      ],
+      "raw_text": "4. Menteri Pendayagunaan Aparatur Negara & Reformasi Birokrasi",
+      "normalized_text": "4. Menteri Pendayagunaan Aparatur Negara & Reformasi Birokrasi",
+      "offset_start": 4496,
+      "offset_end": 4558,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6771998c1554adcfff2e27dbe530d73b9d2f66ce749d991f5c814079f9e8c70d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.258,
+        0.426,
+        0.277
+      ],
+      "raw_text": "5. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "5. Kepala Badan Kepegawaian Negara",
+      "offset_start": 4559,
+      "offset_end": 4593,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2771698a6c374d60fed7fbc4682917b27f4a529729a17e0865397da54313685",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.129,
+        0.287,
+        0.555,
+        0.306
+      ],
+      "raw_text": "6. Sekretaris Jenderal Kementerian Pendidikan Nasional",
+      "normalized_text": "6. Sekretaris Jenderal Kementerian Pendidikan Nasional",
+      "offset_start": 4594,
+      "offset_end": 4648,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "05fc455cef032c0c39acd3fc614c7a590ba7fd74a32e70515c628db389caf2bb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.129,
+        0.318,
+        0.552,
+        0.336
+      ],
+      "raw_text": "7. Inspektur Jenderal Kementerian Pendidikan Nasional",
+      "normalized_text": "7. Inspektur Jenderal Kementerian Pendidikan Nasional",
+      "offset_start": 4649,
+      "offset_end": 4702,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "820a26db999ead2d5ad3a57e0e56a76f30fa4ba24ec2b8c7cb888e7efa779705",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.129,
+        0.347,
+        0.674,
+        0.366
+      ],
+      "raw_text": "8. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional",
+      "normalized_text": "8. Direktur Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional",
+      "offset_start": 4703,
+      "offset_end": 4773,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f3fc772bf786998ed0e5b0852eccc02c7dac82395688d470bbd5da8be0f929af",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.129,
+        0.377,
+        0.625,
+        0.396
+      ],
+      "raw_text": "9. Direktur Jenderal Pendidikan Agama Islam Kementerian Agama",
+      "normalized_text": "9. Direktur Jenderal Pendidikan Agama Islam Kementerian Agama",
+      "offset_start": 4774,
+      "offset_end": 4835,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "09eeed346093b3bd28e624fe2d6c7f7623d577e231948cba9becf39847f4aa1e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.407,
+        0.373,
+        0.425
+      ],
+      "raw_text": "10. Para Koordinator KOPERTIS",
+      "normalized_text": "10. Para Koordinator KOPERTIS",
+      "offset_start": 4836,
+      "offset_end": 4865,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "121f1c4c34865068ecfe5fa0adca3afcc1742da158b9ef997ff6786b05eb04c4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.131,
+        0.437,
+        0.29,
+        0.455
+      ],
+      "raw_text": "11. Pimpinan APTISI",
+      "normalized_text": "11. Pimpinan APTISI",
+      "offset_start": 4866,
+      "offset_end": 4885,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0dc805f9e5322b773a40d8b07839f832d202c1745c32d70784a7810969e78d7f",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.13,
+        0.466,
+        0.693,
+        0.486
+      ],
+      "raw_text": "12. Para Pimpinan Perguruan Tinggi Negeri, Swasta, Agama, dan Kedinasan.",
+      "normalized_text": "12. Para Pimpinan Perguruan Tinggi Negeri, Swasta, Agama, dan Kedinasan.",
+      "offset_start": 4886,
+      "offset_end": 4958,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59dc9d68b05746286cd099c3ad2441399c0e348e679b49ef08f60d79a0ffa5b8",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.161,
+        0.065,
+        0.435,
+        0.079
+      ],
+      "raw_text": "Nomor : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011",
+      "normalized_text": "Nomor : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011",
+      "offset_start": 4959,
+      "offset_end": 5000,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3833acf2ed428fcc890e304cd3b2330ce482a2a7ed6377c1a94f5372bd435a8b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.133,
+        0.08,
+        0.306,
+        0.097
+      ],
+      "raw_text": "Tanggal : 21 Juli 2011",
+      "normalized_text": "Tanggal : 21 Juli 2011",
+      "offset_start": 5001,
+      "offset_end": 5023,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fca88e821b010fd5a91517f0e039ca7164dbaf43119262fcea0f48e2705430a1",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA III DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.29,
+        0.159,
+        0.726,
+        0.191
+      ],
+      "raw_text": "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA III DI PERGURUAN TINGGI",
+      "normalized_text": "STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA III DI PERGURUAN TINGGI",
+      "offset_start": 5024,
+      "offset_end": 5123,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1c39fb0272087953d9d09033fe62d976c8a1cf3b40a26cf7b5fd4cf6d966afb",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.472,
+        0.138,
+        0.542,
+        0.153
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 5124,
+      "offset_end": 5131,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55b3eb1da4f1e2be58e72d78d978d6822f162fd785a64391358a5bd3a6103810",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.049,
+        0.202,
+        0.951,
+        0.914
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>01</td><td>Akademi Teknik Elektro Medik Binalita Sudama, Medan</td><td>Elektromedik</td><td>293</td><td>C</td><td>21-07-2016</td></tr><tr><td>2</td><td>01</td><td>Politeknik Negeri Medan, Medan</td><td>Teknik Mesin</td><td>294</td><td>C</td><td>21-07-2016</td></tr><tr><td>3</td><td>01</td><td>Politeknik Tanjungbalai, Tanjungbalai</td><td>Teknik Pendingin dan Tata Udara .</td><td>227</td><td>C</td><td>21-07-2016</td></tr><tr><td></td><td>02</td><td>Akademi Farmasi Yayasan Al-Fatah, Bengkulu</td><td>Farmasi</td><td>218</td><td>C</td><td>21-07-2016</td></tr><tr><td>5</td><td>04</td><td>Akademi Keperawatan Muhammadiyah Cirebon, Cirebon</td><td>Keperawatan</td><td>279</td><td>C</td><td>21-07-2016</td></tr><tr><td>6</td><td>04</td><td>Sekolah Tinggi Penerbangan Indonesia, Tangerang</td><td>Pertolongan Kecelakaan Penerbangan</td><td>305</td><td>B</td><td>21-07-2016</td></tr><tr><td>7</td><td>04</td><td>Sekolah Tinggi Penerbangan Indonesia, Tangerang</td><td>Penerangan Aeronautika</td><td>303</td><td>B</td><td>21-07-2016</td></tr><tr><td>8</td><td>04</td><td>Universitas Pendidikan Indonesia, Bandung</td><td>Teknik Sipil</td><td>304</td><td>B</td><td>21-07-2016</td></tr><tr><td>9</td><td>04</td><td>Universitas Pendidikan Indonesia, Bandung</td><td>Survey Pemetaan dan Informasi Geografis</td><td>299</td><td>C</td><td>21-07-2016</td></tr><tr><td>10</td><td>05</td><td>Universitas Kristen Immanuel, Yogyakarta</td><td>Akuntansi</td><td>292</td><td>C</td><td>21-07-2016</td></tr><tr><td></td><td>06</td><td>Akademi Fisioterapi Widya Husada, Semarang</td><td>Fisioterapi</td><td>243</td><td>C</td><td>21-07-2016</td></tr><tr><td>12</td><td>06</td><td>Politeknik Cilacap, Cilacap</td><td>Teknik Mesin</td><td>221</td><td>C</td><td>21-07-2016</td></tr><tr><td>13</td><td>06</td><td>Politeknik Cilacap, Cilacap</td><td>Teknik Informatika</td><td>253</td><td>C</td><td>21-07-2016</td></tr><tr><td>14</td><td>06</td><td>Politeknik Cilacap, Cilacap</td><td>Teknik Elektronika</td><td>250</td><td>C</td><td>21-07-2016</td></tr><tr><td>15</td><td>06</td><td>Sekolah Tinggi Ilmu Kesehatan Elizabeth Semarang, Semarang</td><td>Keperawatan</td><td>302</td><td>B</td><td>21-07-2016</td></tr><tr><td>15</td><td>06</td><td>Universitas Diponegoro, Semarang</td><td>Keuangan Daerah</td><td>341</td><td>B</td><td>21-07-2016</td></tr><tr><td>17</td><td>06</td><td>Universitas Diponegoro, Semarang</td><td>Perencanaan Wilayah dan Kota</td><td>336</td><td>B</td><td>21-07-2016</td></tr><tr><td>18</td><td>06</td><td>Universitas Diponegoro, Semarang</td><td>Pertanahan</td><td>297</td><td>C</td><td>21-07-2016</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 1 01 Akademi Teknik Elektro Medik Binalita Sudama, Medan Elektromedik 293 C 21-07-2016 2 01 Politeknik Negeri Medan, Medan Teknik Mesin 294 C 21-07-2016 3 01 Politeknik Tanjungbalai, Tanjungbalai Teknik Pendingin dan Tata Udara . 227 C 21-07-2016  02 Akademi Farmasi Yayasan Al-Fatah, Bengkulu Farmasi 218 C 21-07-2016 5 04 Akademi Keperawatan Muhammadiyah Cirebon, Cirebon Keperawatan 279 C 21-07-2016 6 04 Sekolah Tinggi Penerbangan Indonesia, Tangerang Pertolongan Kecelakaan Penerbangan 305 B 21-07-2016 7 04 Sekolah Tinggi Penerbangan Indonesia, Tangerang Penerangan Aeronautika 303 B 21-07-2016 8 04 Universitas Pendidikan Indonesia, Bandung Teknik Sipil 304 B 21-07-2016 9 04 Universitas Pendidikan Indonesia, Bandung Survey Pemetaan dan Informasi Geografis 299 C 21-07-2016 10 05 Universitas Kristen Immanuel, Yogyakarta Akuntansi 292 C 21-07-2016  06 Akademi Fisioterapi Widya Husada, Semarang Fisioterapi 243 C 21-07-2016 12 06 Politeknik Cilacap, Cilacap Teknik Mesin 221 C 21-07-2016 13 06 Politeknik Cilacap, Cilacap Teknik Informatika 253 C 21-07-2016 14 06 Politeknik Cilacap, Cilacap Teknik Elektronika 250 C 21-07-2016 15 06 Sekolah Tinggi Ilmu Kesehatan Elizabeth Semarang, Semarang Keperawatan 302 B 21-07-2016 15 06 Universitas Diponegoro, Semarang Keuangan Daerah 341 B 21-07-2016 17 06 Universitas Diponegoro, Semarang Perencanaan Wilayah dan Kota 336 B 21-07-2016 18 06 Universitas Diponegoro, Semarang Pertanahan 297 C 21-07-2016",
+      "offset_start": 5132,
+      "offset_end": 6667,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Teknik Elektro Medik Binalita Sudama, Medan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Elektromedik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "293",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Medan, Medan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Mesin",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "294",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Tanjungbalai, Tanjungbalai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Pendingin dan Tata Udara .",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "227",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "02",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Farmasi Yayasan Al-Fatah, Bengkulu",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Farmasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "218",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Keperawatan Muhammadiyah Cirebon, Cirebon",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "279",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Penerbangan Indonesia, Tangerang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pertolongan Kecelakaan Penerbangan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "305",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Penerbangan Indonesia, Tangerang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penerangan Aeronautika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "303",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Pendidikan Indonesia, Bandung",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sipil",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "304",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "04",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Pendidikan Indonesia, Bandung",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Survey Pemetaan dan Informasi Geografis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "299",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "05",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Kristen Immanuel, Yogyakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akuntansi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "292",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Fisioterapi Widya Husada, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Fisioterapi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "243",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Cilacap, Cilacap",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Mesin",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "221",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Cilacap, Cilacap",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "253",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Cilacap, Cilacap",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "250",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Elizabeth Semarang, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "302",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Diponegoro, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keuangan Daerah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "341",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Diponegoro, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perencanaan Wilayah dan Kota",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "336",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Diponegoro, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pertanahan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "297",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>01</td><td>Akademi Teknik Elektro Medik Binalita Sudama, Medan</td><td>Elektromedik</td><td>293</td><td>C</td><td>21-07-2016</td></tr><tr><td>2</td><td>01</td><td>Politeknik Negeri Medan, Medan</td><td>Teknik Mesin</td><td>294</td><td>C</td><td>21-07-2016</td></tr><tr><td>3</td><td>01</td><td>Politeknik Tanjungbalai, Tanjungbalai</td><td>Teknik Pendingin dan Tata Udara .</td><td>227</td><td>C</td><td>21-07-2016</td></tr><tr><td></td><td>02</td><td>Akademi Farmasi Yayasan Al-Fatah, Bengkulu</td><td>Farmasi</td><td>218</td><td>C</td><td>21-07-2016</td></tr><tr><td>5</td><td>04</td><td>Akademi Keperawatan Muhammadiyah Cirebon, Cirebon</td><td>Keperawatan</td><td>279</td><td>C</td><td>21-07-2016</td></tr><tr><td>6</td><td>04</td><td>Sekolah Tinggi Penerbangan Indonesia, Tangerang</td><td>Pertolongan Kecelakaan Penerbangan</td><td>305</td><td>B</td><td>21-07-2016</td></tr><tr><td>7</td><td>04</td><td>Sekolah Tinggi Penerbangan Indonesia, Tangerang</td><td>Penerangan Aeronautika</td><td>303</td><td>B</td><td>21-07-2016</td></tr><tr><td>8</td><td>04</td><td>Universitas Pendidikan Indonesia, Bandung</td><td>Teknik Sipil</td><td>304</td><td>B</td><td>21-07-2016</td></tr><tr><td>9</td><td>04</td><td>Universitas Pendidikan Indonesia, Bandung</td><td>Survey Pemetaan dan Informasi Geografis</td><td>299</td><td>C</td><td>21-07-2016</td></tr><tr><td>10</td><td>05</td><td>Universitas Kristen Immanuel, Yogyakarta</td><td>Akuntansi</td><td>292</td><td>C</td><td>21-07-2016</td></tr><tr><td></td><td>06</td><td>Akademi Fisioterapi Widya Husada, Semarang</td><td>Fisioterapi</td><td>243</td><td>C</td><td>21-07-2016</td></tr><tr><td>12</td><td>06</td><td>Politeknik Cilacap, Cilacap</td><td>Teknik Mesin</td><td>221</td><td>C</td><td>21-07-2016</td></tr><tr><td>13</td><td>06</td><td>Politeknik Cilacap, Cilacap</td><td>Teknik Informatika</td><td>253</td><td>C</td><td>21-07-2016</td></tr><tr><td>14</td><td>06</td><td>Politeknik Cilacap, Cilacap</td><td>Teknik Elektronika</td><td>250</td><td>C</td><td>21-07-2016</td></tr><tr><td>15</td><td>06</td><td>Sekolah Tinggi Ilmu Kesehatan Elizabeth Semarang, Semarang</td><td>Keperawatan</td><td>302</td><td>B</td><td>21-07-2016</td></tr><tr><td>15</td><td>06</td><td>Universitas Diponegoro, Semarang</td><td>Keuangan Daerah</td><td>341</td><td>B</td><td>21-07-2016</td></tr><tr><td>17</td><td>06</td><td>Universitas Diponegoro, Semarang</td><td>Perencanaan Wilayah dan Kota</td><td>336</td><td>B</td><td>21-07-2016</td></tr><tr><td>18</td><td>06</td><td>Universitas Diponegoro, Semarang</td><td>Pertanahan</td><td>297</td><td>C</td><td>21-07-2016</td></tr></table>"
+      },
+      "asset_refs": [
+        "c338c57ae80ab432d152d90f59c7ab68bec8e78b452dc3aef4be7854dedac0ed"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d1ba90299cbe8b0e060d79c81eeaf11cd31938fd09f75bbc0e1f23c3c532138c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.847,
+        0.95,
+        0.897,
+        0.964
+      ],
+      "raw_text": "1 dari 2",
+      "normalized_text": "1 dari 2",
+      "offset_start": 6668,
+      "offset_end": 6676,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cc54cc6daa47b117666935f95baf4f6ef4885389556c97bdd2a56ea4b7a92db4",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.053,
+        0.033,
+        0.955,
+        0.816
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>19</td><td>06</td><td>Universitas Pandanaran, Semarang</td><td>Administrasi Niaga</td><td>209</td><td>C</td><td>21-07-2016</td></tr><tr><td>20</td><td>07</td><td>Akademi Kebidanan Ar-Rahma Bangil, Pasuruan</td><td>Kebidanan</td><td>281</td><td>C</td><td>21-07-2016</td></tr><tr><td>21</td><td>07</td><td>Akademi Kebidanan Bina Husada Jember, Jember</td><td>Kebidanan</td><td>237</td><td>C</td><td>21-07-2016</td></tr><tr><td>22</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Informatika</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>23</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektro Industri</td><td>375</td><td>A</td><td>21-07-2016</td></tr><tr><td>24</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Telekomunikasi</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>25</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektronika</td><td>369</td><td>A</td><td>21-07-2016</td></tr><tr><td>26</td><td>07</td><td>Universitas Negeri Malang, Malang</td><td>Teknik Sipil dan Bangunan</td><td>306</td><td>B</td><td>21-07-2016</td></tr><tr><td>27</td><td>07</td><td>Universitas Pesantren Tinggi Darul &#x27;Ulum, Jombang</td><td>Bahasa Jepang</td><td>287</td><td>C</td><td>21-07-2016</td></tr><tr><td>28</td><td>09</td><td>Akademi Farmasi Sandi Karsa, Makassar</td><td>Farmasi</td><td>233</td><td>C</td><td>21-07-2016</td></tr><tr><td>29</td><td>09</td><td>Akademi Sekretari Manajemen Indonesia Klabat, Manado</td><td>Sekretari</td><td>238</td><td>C</td><td>21-07-2016</td></tr><tr><td>30</td><td>09</td><td>Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali</td><td>Kebidanan</td><td>235</td><td>C</td><td>21-07-2016</td></tr><tr><td>31</td><td>10</td><td>Akademi Perekam dan Informasi Kesehatan Iris, Padang</td><td>Rekam Medik dan Informasi Kesehatan</td><td>269</td><td>C</td><td>21-07-2016</td></tr><tr><td>32</td><td>10</td><td>Politeknik Bengkalis, Bengkalis</td><td>Teknik Informatika</td><td>259</td><td>C</td><td>21-07-2016</td></tr><tr><td>33</td><td>10</td><td>Politeknik Negeri Padang, Padang</td><td>Teknik Sipil</td><td>365</td><td>A</td><td>21-07-2016</td></tr><tr><td>34</td><td>10</td><td>Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi</td><td>Keperawatan</td><td>211</td><td>C</td><td>21-07-2016</td></tr><tr><td>35</td><td>10</td><td>Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru</td><td>Manajemen Informatika</td><td>296</td><td>C</td><td>21-07-2016</td></tr><tr><td>36</td><td>10</td><td>Universitas Muhammadiyah Riau, Pekanbaru</td><td>Keperawatan</td><td>274</td><td>C</td><td>21-07-2016</td></tr><tr><td>37</td><td>10</td><td>Universitas Negeri Padang, Padang</td><td>Tata Boga</td><td>346</td><td>B</td><td>21-07-2016</td></tr><tr><td>38</td><td>11</td><td>Universitas Muhammadiyah Palangkaraya, Palangka Raya</td><td>Farmasi</td><td>228</td><td>C</td><td>21-07-2016</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 19 06 Universitas Pandanaran, Semarang Administrasi Niaga 209 C 21-07-2016 20 07 Akademi Kebidanan Ar-Rahma Bangil, Pasuruan Kebidanan 281 C 21-07-2016 21 07 Akademi Kebidanan Bina Husada Jember, Jember Kebidanan 237 C 21-07-2016 22 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Informatika 377 A 21-07-2016 23 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Elektro Industri 375 A 21-07-2016 24 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Telekomunikasi 377 A 21-07-2016 25 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Elektronika 369 A 21-07-2016 26 07 Universitas Negeri Malang, Malang Teknik Sipil dan Bangunan 306 B 21-07-2016 27 07 Universitas Pesantren Tinggi Darul 'Ulum, Jombang Bahasa Jepang 287 C 21-07-2016 28 09 Akademi Farmasi Sandi Karsa, Makassar Farmasi 233 C 21-07-2016 29 09 Akademi Sekretari Manajemen Indonesia Klabat, Manado Sekretari 238 C 21-07-2016 30 09 Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali Kebidanan 235 C 21-07-2016 31 10 Akademi Perekam dan Informasi Kesehatan Iris, Padang Rekam Medik dan Informasi Kesehatan 269 C 21-07-2016 32 10 Politeknik Bengkalis, Bengkalis Teknik Informatika 259 C 21-07-2016 33 10 Politeknik Negeri Padang, Padang Teknik Sipil 365 A 21-07-2016 34 10 Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi Keperawatan 211 C 21-07-2016 35 10 Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru Manajemen Informatika 296 C 21-07-2016 36 10 Universitas Muhammadiyah Riau, Pekanbaru Keperawatan 274 C 21-07-2016 37 10 Universitas Negeri Padang, Padang Tata Boga 346 B 21-07-2016 38 11 Universitas Muhammadiyah Palangkaraya, Palangka Raya Farmasi 228 C 21-07-2016",
+      "offset_start": 6677,
+      "offset_end": 8485,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Pandanaran, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Administrasi Niaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "209",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Kebidanan Ar-Rahma Bangil, Pasuruan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kebidanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "281",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Kebidanan Bina Husada Jember, Jember",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kebidanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "237",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "377",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "375",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "377",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "369",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Negeri Malang, Malang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sipil dan Bangunan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "306",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Pesantren Tinggi Darul 'Ulum, Jombang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bahasa Jepang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "287",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Farmasi Sandi Karsa, Makassar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Farmasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "233",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Sekretari Manajemen Indonesia Klabat, Manado",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekretari",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "238",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kebidanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "235",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Perekam dan Informasi Kesehatan Iris, Padang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rekam Medik dan Informasi Kesehatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "269",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "32",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Bengkalis, Bengkalis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "259",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "33",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Padang, Padang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sipil",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "365",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "34",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "211",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "35",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "296",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "36",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Muhammadiyah Riau, Pekanbaru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "274",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "37",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Negeri Padang, Padang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tata Boga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "346",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "38",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Muhammadiyah Palangkaraya, Palangka Raya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Farmasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "228",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>19</td><td>06</td><td>Universitas Pandanaran, Semarang</td><td>Administrasi Niaga</td><td>209</td><td>C</td><td>21-07-2016</td></tr><tr><td>20</td><td>07</td><td>Akademi Kebidanan Ar-Rahma Bangil, Pasuruan</td><td>Kebidanan</td><td>281</td><td>C</td><td>21-07-2016</td></tr><tr><td>21</td><td>07</td><td>Akademi Kebidanan Bina Husada Jember, Jember</td><td>Kebidanan</td><td>237</td><td>C</td><td>21-07-2016</td></tr><tr><td>22</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Informatika</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>23</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektro Industri</td><td>375</td><td>A</td><td>21-07-2016</td></tr><tr><td>24</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Telekomunikasi</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>25</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektronika</td><td>369</td><td>A</td><td>21-07-2016</td></tr><tr><td>26</td><td>07</td><td>Universitas Negeri Malang, Malang</td><td>Teknik Sipil dan Bangunan</td><td>306</td><td>B</td><td>21-07-2016</td></tr><tr><td>27</td><td>07</td><td>Universitas Pesantren Tinggi Darul &#x27;Ulum, Jombang</td><td>Bahasa Jepang</td><td>287</td><td>C</td><td>21-07-2016</td></tr><tr><td>28</td><td>09</td><td>Akademi Farmasi Sandi Karsa, Makassar</td><td>Farmasi</td><td>233</td><td>C</td><td>21-07-2016</td></tr><tr><td>29</td><td>09</td><td>Akademi Sekretari Manajemen Indonesia Klabat, Manado</td><td>Sekretari</td><td>238</td><td>C</td><td>21-07-2016</td></tr><tr><td>30</td><td>09</td><td>Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali</td><td>Kebidanan</td><td>235</td><td>C</td><td>21-07-2016</td></tr><tr><td>31</td><td>10</td><td>Akademi Perekam dan Informasi Kesehatan Iris, Padang</td><td>Rekam Medik dan Informasi Kesehatan</td><td>269</td><td>C</td><td>21-07-2016</td></tr><tr><td>32</td><td>10</td><td>Politeknik Bengkalis, Bengkalis</td><td>Teknik Informatika</td><td>259</td><td>C</td><td>21-07-2016</td></tr><tr><td>33</td><td>10</td><td>Politeknik Negeri Padang, Padang</td><td>Teknik Sipil</td><td>365</td><td>A</td><td>21-07-2016</td></tr><tr><td>34</td><td>10</td><td>Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi</td><td>Keperawatan</td><td>211</td><td>C</td><td>21-07-2016</td></tr><tr><td>35</td><td>10</td><td>Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru</td><td>Manajemen Informatika</td><td>296</td><td>C</td><td>21-07-2016</td></tr><tr><td>36</td><td>10</td><td>Universitas Muhammadiyah Riau, Pekanbaru</td><td>Keperawatan</td><td>274</td><td>C</td><td>21-07-2016</td></tr><tr><td>37</td><td>10</td><td>Universitas Negeri Padang, Padang</td><td>Tata Boga</td><td>346</td><td>B</td><td>21-07-2016</td></tr><tr><td>38</td><td>11</td><td>Universitas Muhammadiyah Palangkaraya, Palangka Raya</td><td>Farmasi</td><td>228</td><td>C</td><td>21-07-2016</td></tr></table>"
+      },
+      "asset_refs": [
+        "647fda4892c7d63da4e3b44d8a82579850e75210c4735127dfdc0657eb923852"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3deeeabb99142482d1ff31d88478634020a9c5d256e3615c1fe98835438f25c8",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.34,
+        0.83,
+        0.765,
+        0.922
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi\nKetua,\nKamanto Sunarto",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi Ketua, Kamanto Sunarto",
+      "offset_start": 8486,
+      "offset_end": 8551,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2179c2d3232f51d4a866701bc2d28164edf5589fd22d792075c712884adcf91",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.093,
+        0.939,
+        0.737,
+        0.967
+      ],
+      "raw_text": "Catatan:\nA (Sangat Baik) : 361 - 400; B (Baik) : 301 - 360; C (Cukup) : 200 - 300; D (Tidak Terakreditasi) : < 200",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361 - 400; B (Baik) : 301 - 360; C (Cukup) : 200 - 300; D (Tidak Terakreditasi) : < 200",
+      "offset_start": 8552,
+      "offset_end": 8666,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d412bc81423969f3106b787e4b9c582655a143f329858088498823b8be3c1d37",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.847,
+        0.952,
+        0.9,
+        0.966
+      ],
+      "raw_text": "2 dari 2",
+      "normalized_text": "2 dari 2",
+      "offset_start": 8667,
+      "offset_end": 8675,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59105f51130374fc77ea899f98e4bb7fc48b63088e6a20f446aceddba0c1807c",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.057,
+        0.033,
+        0.958,
+        0.817
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>19</td><td>06</td><td>Universitas Pandanaran, Semarang</td><td>Administrasi Niaga</td><td>209</td><td>C</td><td>21-07-2016</td></tr><tr><td>20</td><td>07</td><td>Akademi Kebidanan Ar-Rahma Bangil, Pasuruan</td><td>Kebidanan</td><td>281</td><td>C</td><td>21-07-2016</td></tr><tr><td>21</td><td>07</td><td>Akademi Kebidanan Bina Husada Jember, Jember</td><td>Kebidanan</td><td>237</td><td>C</td><td>21-07-2016</td></tr><tr><td>22</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Informatika</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>23</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektro Industri</td><td>375</td><td>A</td><td>21-07-2016</td></tr><tr><td>24</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Telekomunikasi</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>25</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektronika</td><td>369</td><td>A</td><td>21-07-2016</td></tr><tr><td>26</td><td>07</td><td>Universitas Negeri Malang, Malang</td><td>Teknik Sipil dan Bangunan</td><td>306</td><td>B</td><td>21-07-2016</td></tr><tr><td>27</td><td>07</td><td>Universitas Pesantren Tinggi Darul &#x27;Ulum, Jombang</td><td>Bahasa Jepang</td><td>287</td><td>C</td><td>21-07-2016</td></tr><tr><td>28</td><td>09</td><td>Akademi Farmasi Sandi Karsa, Makassar</td><td>Farmasi</td><td>233</td><td>C</td><td>21-07-2016</td></tr><tr><td>29</td><td>09</td><td>Akademi Sekretari Manajemen Indonesia Klabat, Manado</td><td>Sekretari</td><td>238</td><td>C</td><td>21-07-2016</td></tr><tr><td>30</td><td>09</td><td>Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali</td><td>Kebidanan</td><td>235</td><td>C</td><td>21-07-2016</td></tr><tr><td>31</td><td>10</td><td>Akademi Perekam dan Informasi Kesehatan Iris, Padang</td><td>Rekam Medik dan Informasi Kesehatan</td><td>269</td><td>C</td><td>21-07-2016</td></tr><tr><td>32</td><td>10</td><td>Politeknik Bengkalis, Bengkalis</td><td>Teknik Informatika</td><td>259</td><td>C</td><td>21-07-2016</td></tr><tr><td>33</td><td>10</td><td>Politeknik Negeri Padang, Padang</td><td>Teknik Sipil</td><td>365</td><td>A</td><td>21-07-2016</td></tr><tr><td></td><td>10</td><td>Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi</td><td>Keperawatan</td><td>211</td><td>C</td><td>21-07-2016</td></tr><tr><td>35</td><td>10</td><td>Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru</td><td>Manajemen Informatika</td><td>296</td><td>C</td><td>21-07-2016</td></tr><tr><td>36</td><td>10</td><td>Universitas Muhammadiyah Riau, Pekanbaru</td><td>Keperawatan</td><td>274</td><td>C</td><td>21-07-2016</td></tr><tr><td>37</td><td>10</td><td>Universitas Negeri Padang, Padang</td><td>Tata Boga</td><td>346</td><td>B</td><td>21-07-2016</td></tr><tr><td>38</td><td>11</td><td>Universitas Muhammadiyah Palangkaraya, Palangka Raya</td><td>Farmasi</td><td>228</td><td>C</td><td>21-07-2016</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 19 06 Universitas Pandanaran, Semarang Administrasi Niaga 209 C 21-07-2016 20 07 Akademi Kebidanan Ar-Rahma Bangil, Pasuruan Kebidanan 281 C 21-07-2016 21 07 Akademi Kebidanan Bina Husada Jember, Jember Kebidanan 237 C 21-07-2016 22 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Informatika 377 A 21-07-2016 23 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Elektro Industri 375 A 21-07-2016 24 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Telekomunikasi 377 A 21-07-2016 25 07 Politeknik Elektronika Negeri Surabaya, Surabaya Teknik Elektronika 369 A 21-07-2016 26 07 Universitas Negeri Malang, Malang Teknik Sipil dan Bangunan 306 B 21-07-2016 27 07 Universitas Pesantren Tinggi Darul 'Ulum, Jombang Bahasa Jepang 287 C 21-07-2016 28 09 Akademi Farmasi Sandi Karsa, Makassar Farmasi 233 C 21-07-2016 29 09 Akademi Sekretari Manajemen Indonesia Klabat, Manado Sekretari 238 C 21-07-2016 30 09 Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali Kebidanan 235 C 21-07-2016 31 10 Akademi Perekam dan Informasi Kesehatan Iris, Padang Rekam Medik dan Informasi Kesehatan 269 C 21-07-2016 32 10 Politeknik Bengkalis, Bengkalis Teknik Informatika 259 C 21-07-2016 33 10 Politeknik Negeri Padang, Padang Teknik Sipil 365 A 21-07-2016  10 Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi Keperawatan 211 C 21-07-2016 35 10 Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru Manajemen Informatika 296 C 21-07-2016 36 10 Universitas Muhammadiyah Riau, Pekanbaru Keperawatan 274 C 21-07-2016 37 10 Universitas Negeri Padang, Padang Tata Boga 346 B 21-07-2016 38 11 Universitas Muhammadiyah Palangkaraya, Palangka Raya Farmasi 228 C 21-07-2016",
+      "offset_start": 8676,
+      "offset_end": 10482,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Pandanaran, Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Administrasi Niaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "209",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Kebidanan Ar-Rahma Bangil, Pasuruan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kebidanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "281",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Kebidanan Bina Husada Jember, Jember",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kebidanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "237",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "377",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "375",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "377",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya, Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "369",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Negeri Malang, Malang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sipil dan Bangunan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "306",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Pesantren Tinggi Darul 'Ulum, Jombang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bahasa Jepang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "287",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "28",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Farmasi Sandi Karsa, Makassar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Farmasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "233",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "29",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Sekretari Manajemen Indonesia Klabat, Manado",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekretari",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "238",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "09",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kebidanan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "235",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Perekam dan Informasi Kesehatan Iris, Padang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rekam Medik dan Informasi Kesehatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "269",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "32",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Bengkalis, Bengkalis",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "259",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "33",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Padang, Padang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Sipil",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "365",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "211",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "35",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "296",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "36",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Muhammadiyah Riau, Pekanbaru",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Keperawatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "274",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "37",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Negeri Padang, Padang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Tata Boga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "346",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "38",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Universitas Muhammadiyah Palangkaraya, Palangka Raya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Farmasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "228",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "21-07-2016",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>19</td><td>06</td><td>Universitas Pandanaran, Semarang</td><td>Administrasi Niaga</td><td>209</td><td>C</td><td>21-07-2016</td></tr><tr><td>20</td><td>07</td><td>Akademi Kebidanan Ar-Rahma Bangil, Pasuruan</td><td>Kebidanan</td><td>281</td><td>C</td><td>21-07-2016</td></tr><tr><td>21</td><td>07</td><td>Akademi Kebidanan Bina Husada Jember, Jember</td><td>Kebidanan</td><td>237</td><td>C</td><td>21-07-2016</td></tr><tr><td>22</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Informatika</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>23</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektro Industri</td><td>375</td><td>A</td><td>21-07-2016</td></tr><tr><td>24</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Telekomunikasi</td><td>377</td><td>A</td><td>21-07-2016</td></tr><tr><td>25</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya, Surabaya</td><td>Teknik Elektronika</td><td>369</td><td>A</td><td>21-07-2016</td></tr><tr><td>26</td><td>07</td><td>Universitas Negeri Malang, Malang</td><td>Teknik Sipil dan Bangunan</td><td>306</td><td>B</td><td>21-07-2016</td></tr><tr><td>27</td><td>07</td><td>Universitas Pesantren Tinggi Darul &#x27;Ulum, Jombang</td><td>Bahasa Jepang</td><td>287</td><td>C</td><td>21-07-2016</td></tr><tr><td>28</td><td>09</td><td>Akademi Farmasi Sandi Karsa, Makassar</td><td>Farmasi</td><td>233</td><td>C</td><td>21-07-2016</td></tr><tr><td>29</td><td>09</td><td>Akademi Sekretari Manajemen Indonesia Klabat, Manado</td><td>Sekretari</td><td>238</td><td>C</td><td>21-07-2016</td></tr><tr><td>30</td><td>09</td><td>Sekolah Tinggi Ilmu Kesehatan Bina Generasi Polewali Mandar, Polewali</td><td>Kebidanan</td><td>235</td><td>C</td><td>21-07-2016</td></tr><tr><td>31</td><td>10</td><td>Akademi Perekam dan Informasi Kesehatan Iris, Padang</td><td>Rekam Medik dan Informasi Kesehatan</td><td>269</td><td>C</td><td>21-07-2016</td></tr><tr><td>32</td><td>10</td><td>Politeknik Bengkalis, Bengkalis</td><td>Teknik Informatika</td><td>259</td><td>C</td><td>21-07-2016</td></tr><tr><td>33</td><td>10</td><td>Politeknik Negeri Padang, Padang</td><td>Teknik Sipil</td><td>365</td><td>A</td><td>21-07-2016</td></tr><tr><td></td><td>10</td><td>Sekolah Tinggi Ilmu Kesehatan Yarsi Sumatera Barat, Bukittinggi</td><td>Keperawatan</td><td>211</td><td>C</td><td>21-07-2016</td></tr><tr><td>35</td><td>10</td><td>Sekolah Tinggi Manajemen Informatika dan Komputer Amik Riau, Pekanbaru</td><td>Manajemen Informatika</td><td>296</td><td>C</td><td>21-07-2016</td></tr><tr><td>36</td><td>10</td><td>Universitas Muhammadiyah Riau, Pekanbaru</td><td>Keperawatan</td><td>274</td><td>C</td><td>21-07-2016</td></tr><tr><td>37</td><td>10</td><td>Universitas Negeri Padang, Padang</td><td>Tata Boga</td><td>346</td><td>B</td><td>21-07-2016</td></tr><tr><td>38</td><td>11</td><td>Universitas Muhammadiyah Palangkaraya, Palangka Raya</td><td>Farmasi</td><td>228</td><td>C</td><td>21-07-2016</td></tr></table>"
+      },
+      "asset_refs": [
+        "3ee48071cb89402716480e957d33b63140a33b1d1de4f14aaaa6eb10fcd133b5"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0006523cb5e9eab42dc531e3becbdeb17c2c233e2bc9cad0c46f609c757dad3c",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.343,
+        0.83,
+        0.768,
+        0.922
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi\nKetua,\nKamanto Sunarto",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi Ketua, Kamanto Sunarto",
+      "offset_start": 10483,
+      "offset_end": 10548,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9c9c032184225d15d9592dd4b659b8266e91de57034732c4511d608ffa763f8f",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.096,
+        0.94,
+        0.74,
+        0.967
+      ],
+      "raw_text": "Catatan:\nA (Sangat Baik) : 361 - 400; B (Balk) : 301 - 360; C (Cukup) : 200 - 300; D (Tidak.Terakreditasi) : < 200",
+      "normalized_text": "Catatan: A (Sangat Baik) : 361 - 400; B (Balk) : 301 - 360; C (Cukup) : 200 - 300; D (Tidak.Terakreditasi) : < 200",
+      "offset_start": 10549,
+      "offset_end": 10663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82974b11df34527194ab0bb7c421792058acf470cef275496081e471926ea15e",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.851,
+        0.952,
+        0.903,
+        0.966
+      ],
+      "raw_text": "2 dari 2",
+      "normalized_text": "2 dari 2",
+      "offset_start": 10664,
+      "offset_end": 10672,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9cf2451d9218007922037e5e4722704dc3357c1e8e43550411a4dfed713ffe50",
+      "page_idx": 7,
+      "display_page": 8,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.675,
+        0.298,
+        0.74,
+        0.714
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 10673,
+      "offset_end": 10694,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c97e952b1dcd69e89d59c05a49a37975362b64a1a2e05b69f7c961beea885001",
+      "page_idx": 7,
+      "display_page": 8,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI NOMOR : 007/BAN-PT/Ak-XI/Dpl-III/VII/2011 TENTANG STATUS, NILAI, PERINGKAT, DAN MASA BERLAKU HASIL AKREDITASI PROGRAM DIPLOMA DI PERGURUAN TINGGI",
+        "BAN-PT"
+      ],
+      "bbox": [
+        0.731,
+        0.438,
+        0.878,
+        0.577
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 10695,
+      "offset_end": 10701,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

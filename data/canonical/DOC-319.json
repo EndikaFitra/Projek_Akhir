@@ -1,0 +1,1232 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-319",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/perjanjian-kinerja-pens-ta-2026.zip",
+  "source_sha256": "b2280e39ec5efbe539e6001d23ba430e6ca37d33df6dc3cf660b76b66d8f44ab",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "c747d309f940b0246c8e649f3fd452e6e06965d225a69be246431094dc40b3e0",
+      "member": "images/page_0_image_12.jpg",
+      "size": 11038,
+      "sha256": "dc3949317521a4eec6fff9c810ffc8e30abc0e9bfb69c7069c5468a920e47abc"
+    },
+    {
+      "id": "7815267a0a9880a8389098e025267cc43f467096b854007351177c428a7884a8",
+      "member": "images/page_1_table_0.jpg",
+      "size": 606484,
+      "sha256": "aaedb9837ea111dfb1b802ea1b4cfefba86b815432d4911a861809ffb47b4cd6"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "17be4fe2e0884ab476ea2c2407ce4fe5b0e3ad85ef89d7a0783b3686c5d6e266",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.433,
+        0.051,
+        0.566,
+        0.144
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d8f63fd828af2f912f0e38c3974c9c88277e458d8c7b0299e2fd0043f30663c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.274,
+        0.156,
+        0.725,
+        0.173
+      ],
+      "raw_text": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "normalized_text": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "offset_start": 1,
+      "offset_end": 52,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b93c53b9a78f445daec0a5bc898a0783c74ef25f89fb1eadcf454444dfd6aebc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.296,
+        0.188,
+        0.703,
+        0.25
+      ],
+      "raw_text": "**Perjanjian Kinerja Tahun 2026 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Tinggi**",
+      "normalized_text": "**Perjanjian Kinerja Tahun 2026 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Tinggi**",
+      "offset_start": 53,
+      "offset_end": 177,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3579706cedaee8d40fbc2f243a80a424d8d2ac7b274fa42e182bc578e443fc6a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.091,
+        0.275,
+        0.906,
+        0.307
+      ],
+      "raw_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "normalized_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "offset_start": 178,
+      "offset_end": 332,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99d03224a1b245c5710131a1cfdcc6d76d2797de8e5e82deb5d6583b4f6639de",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.093,
+        0.319,
+        0.277,
+        0.333
+      ],
+      "raw_text": "Nama : Arif Irwansyah",
+      "normalized_text": "Nama : Arif Irwansyah",
+      "offset_start": 333,
+      "offset_end": 354,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "542caf0d51ca504311eba78265bc9831a3bcaa7b9582dd84ba92b54ef153f536",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.092,
+        0.334,
+        0.521,
+        0.35
+      ],
+      "raw_text": "Jabatan : Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Jabatan : Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 355,
+      "offset_end": 412,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5acfa02b25251e3510f714fc61b62b8e61a4e78f5ea3f3a2f17d11cb22fbd78e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.093,
+        0.35,
+        0.434,
+        0.365
+      ],
+      "raw_text": "untuk selanjutnya disebut **PIHAK PERTAMA**",
+      "normalized_text": "untuk selanjutnya disebut **PIHAK PERTAMA**",
+      "offset_start": 413,
+      "offset_end": 456,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b20a7824c16feb31e5cc3e87be118823701c4c580a9fbabf5878e7989d219e70",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.092,
+        0.381,
+        0.447,
+        0.396
+      ],
+      "raw_text": "Nama : Prof. Dr. Khairul Munadi, S.T., M.Eng.,",
+      "normalized_text": "Nama : Prof. Dr. Khairul Munadi, S.T., M.Eng.,",
+      "offset_start": 457,
+      "offset_end": 503,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cb88471a7284396055ab1a89214b6b9827003d3b9cdbf7c48d57836b40cf2da6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.093,
+        0.396,
+        0.432,
+        0.411
+      ],
+      "raw_text": "Jabatan : Direktur Jenderal Pendidikan Tinggi",
+      "normalized_text": "Jabatan : Direktur Jenderal Pendidikan Tinggi",
+      "offset_start": 504,
+      "offset_end": 549,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "73e0776dd68686f42062084988e86dcd8ebfa21932de47b9c3b06e9bd808c806",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.093,
+        0.412,
+        0.586,
+        0.426
+      ],
+      "raw_text": "selaku atasan pihak pertama, selanjutnya disebut **PIHAK KEDUA**",
+      "normalized_text": "selaku atasan pihak pertama, selanjutnya disebut **PIHAK KEDUA**",
+      "offset_start": 550,
+      "offset_end": 614,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf338c7008e67a9e730a1a41b7b51a1ca70edf48bee69b35aa8f820d178acb86",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.091,
+        0.44,
+        0.907,
+        0.487
+      ],
+      "raw_text": "**PIHAK PERTAMA** berjanji akan mewujudkan target kinerja sesuai lampiran Perjanjian Kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami",
+      "normalized_text": "**PIHAK PERTAMA** berjanji akan mewujudkan target kinerja sesuai lampiran Perjanjian Kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami",
+      "offset_start": 615,
+      "offset_end": 912,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "560e387f29723f7e5ecaa5ebb37a681e46ba48636bb0f583e8df66d0febd1eee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.091,
+        0.498,
+        0.906,
+        0.547
+      ],
+      "raw_text": "**PIHAK KEDUA** akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari Perjanjian Kinerja ini dan mengambil tindakan yang diperlukan dalam rangka optimalisasi pencapaian target Perjanjian Kinerja tersebut, baik dalam bentuk penghargaan maupun teguran.",
+      "normalized_text": "**PIHAK KEDUA** akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari Perjanjian Kinerja ini dan mengambil tindakan yang diperlukan dalam rangka optimalisasi pencapaian target Perjanjian Kinerja tersebut, baik dalam bentuk penghargaan maupun teguran.",
+      "offset_start": 913,
+      "offset_end": 1210,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "06f63be591da47559b080e692e4d584256b69d1fb49d247088ff1a01e6f76843",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.097,
+        0.605,
+        0.173,
+        0.664
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1211,
+      "offset_end": 1211,
+      "table": null,
+      "asset_refs": [
+        "c747d309f940b0246c8e649f3fd452e6e06965d225a69be246431094dc40b3e0"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6563c88415d183d0381bd55174450a1f80dfc27454ce744c2b2094e8dc8a7ba9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.177,
+        0.606,
+        0.405,
+        0.63
+      ],
+      "raw_text": "Ditandatangani secara elektronik oleh Direktur Jenderal Pendidikan Tinggi",
+      "normalized_text": "Ditandatangani secara elektronik oleh Direktur Jenderal Pendidikan Tinggi",
+      "offset_start": 1212,
+      "offset_end": 1285,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "85c52e59332e8459e47885df82b7ac4afe37d4c40f2597d8ed368908e2559d4b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.177,
+        0.639,
+        0.366,
+        0.665
+      ],
+      "raw_text": "Prof. Dr. Khairul Munadi, S.T., M.Eng.,",
+      "normalized_text": "Prof. Dr. Khairul Munadi, S.T., M.Eng.,",
+      "offset_start": 1286,
+      "offset_end": 1325,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79043cab6f5c396553f6f9c368eb4705a65422de49deb9be13c3c9ac2e79db13",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.579,
+        0.588,
+        0.736,
+        0.602
+      ],
+      "raw_text": "Surabaya, 28 April 2026",
+      "normalized_text": "Surabaya, 28 April 2026",
+      "offset_start": 1326,
+      "offset_end": 1349,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ef10e328df9773b352e4f2f98d0c6f7888006b24c23bfb0ecb97baac619a2b09",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.66,
+        0.606,
+        0.865,
+        0.642
+      ],
+      "raw_text": "Ditandatangani secara elektronik oleh Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Ditandatangani secara elektronik oleh Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 1350,
+      "offset_end": 1435,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e4cbbbba28c6458af9337ff72725dbd7e367c562633d89317da347c9df47ea5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.579,
+        0.605,
+        0.655,
+        0.664
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1436,
+      "offset_end": 1436,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c337ffcf0317b3e173ba4083737842fe59e084663f2663872d6fc25f9afff50",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.66,
+        0.651,
+        0.754,
+        0.665
+      ],
+      "raw_text": "Arif Irwansyah",
+      "normalized_text": "Arif Irwansyah",
+      "offset_start": 1437,
+      "offset_end": 1451,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8c5aee04765541427867806b0b4a7291e0bbea750ccb7c6ee8d72ae119b1a995",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.07,
+        0.932,
+        0.125,
+        0.969
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1452,
+      "offset_end": 1452,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7611a58996f1c3b20d875657df8d08147459380f0077bac04288fad3831a748b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.781,
+        0.931,
+        0.929,
+        0.97
+      ],
+      "raw_text": "Balai Besar Sertifikasi Elektronik",
+      "normalized_text": "Balai Besar Sertifikasi Elektronik",
+      "offset_start": 1453,
+      "offset_end": 1487,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5e54292bd72de420372e9f50f624c157ab7cd4cf485709118e44205ab8812ef2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.094,
+        0.053,
+        0.904,
+        0.842
+      ],
+      "raw_text": "<table><tbody><tr><td>Sasaran</td><td>Indikator</td><td>Satuan</td><td>Target</td></tr><tr><td rowspan=\"3\">[S 1] Talenta</td><td>[IKU 1.1] Angka Efisiensi Edukasi perguruan tinggi (AEE PT)</td><td>%</td><td>22.63</td></tr><tr><td>[IKU 1.2] Persentase lulusan pendidikan tinggi program diploma satu, diploma dua, diploma tiga, diploma empat/sarjana terapan, dan sarjana yang langsung bekerja, berwirausaha, atau melanjutkan studi dalam jangka waktu 1 (satu) tahun setelah kelulusan, serta sudah bekerja, atau berwirausaha sebelum lulus kuliah</td><td>%</td><td>87</td></tr><tr><td>[IKU 1.3] Persentase mahasiswa program Diploma dan Sarjana yang berkegiatan/meraih prestasi di luar program studi</td><td>%</td><td>23.75</td></tr><tr><td rowspan=\"3\">[S 2] Inovasi</td><td>[IKU 2.1] Persentase Dosen perguruan tinggi yang mendapatkan rekognisi internasional atau hasil penelitiannya diterapkan oleh masyarakat</td><td>%</td><td>34</td></tr><tr><td>[IKU 2.2] Persentase luaran hasil kerja sama dan hilirisasi antara perguruan tinggi dengan industri/Lembaga</td><td>%</td><td>53.56</td></tr><tr><td>[IKU 2.3] Persentase publikasi bereputasi internasional (Scopus/WoS)</td><td>%</td><td>13</td></tr><tr><td rowspan=\"2\">[S 3] Kontribusi/dedikasi pada masyarakat</td><td>[IKU 3.1] Persentase keterlibatan perguruan tinggi dalam SDG 1 (Tanpa Kemiskinan), SDG 4 (Pendidikan Berkualitas), SDG 17 (Kemitraan), dan 2 (dua) SDGs lain sesuai keunggulan</td><td>%</td><td>80</td></tr><tr><td>[IKU 3.2] Persentase Sumber Daya Manusia (SDM) perguruan tinggi yang terlibat langsung dalam penyusunan kebijakan (nasional/daerah/industri)</td><td>%</td><td>25</td></tr><tr><td rowspan=\"8\">[S 4] Tata kelola berintegritas</td><td>[IKU 4.1] Persentase pendapatan/penghasilan dari bidang nonakademik (selain UKT/uang kuliah)</td><td>%</td><td>5</td></tr><tr><td>[IKU 4.2] Zona Integritas yang terdiri dari Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM)</td><td>Unit Kerja</td><td>1</td></tr><tr><td>[IKU 4.3.a] Hasil audit atas Laporan Keuangan perguruan tinggi</td><td>Opini</td><td>WTP</td></tr><tr><td>[IKU 4.3.b] Predikat Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) Perguruan Tinggi</td><td>Predikat</td><td>A</td></tr><tr><td>[IKU 4.3.c] Pencegahan dan Penanganan Pelanggaran Integritas Akademik</td><td>Laporan</td><td>0</td></tr><tr><td>[IKU 4.3.d] Pencegahan dan Penanganan Anti Kekerasan; Anti Narkotika, Psikotropika dan Bahan Adiktif berbahaya lainnya (narkoba); dan Anti Korupsi</td><td>%</td><td>100</td></tr><tr><td>[IKU 4.4] Ketersediaan perencanaan strategis peningkatan kesejahteraan dosen</td><td>Dokumen</td><td>1</td></tr><tr><td>[IKU 4.5] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L</td><td>Nilai</td><td>98.06</td></tr></tbody></table>",
+      "normalized_text": "Sasaran Indikator Satuan Target [S 1] Talenta [IKU 1.1] Angka Efisiensi Edukasi perguruan tinggi (AEE PT) % 22.63 [IKU 1.2] Persentase lulusan pendidikan tinggi program diploma satu, diploma dua, diploma tiga, diploma empat/sarjana terapan, dan sarjana yang langsung bekerja, berwirausaha, atau melanjutkan studi dalam jangka waktu 1 (satu) tahun setelah kelulusan, serta sudah bekerja, atau berwirausaha sebelum lulus kuliah % 87 [IKU 1.3] Persentase mahasiswa program Diploma dan Sarjana yang berkegiatan/meraih prestasi di luar program studi % 23.75 [S 2] Inovasi [IKU 2.1] Persentase Dosen perguruan tinggi yang mendapatkan rekognisi internasional atau hasil penelitiannya diterapkan oleh masyarakat % 34 [IKU 2.2] Persentase luaran hasil kerja sama dan hilirisasi antara perguruan tinggi dengan industri/Lembaga % 53.56 [IKU 2.3] Persentase publikasi bereputasi internasional (Scopus/WoS) % 13 [S 3] Kontribusi/dedikasi pada masyarakat [IKU 3.1] Persentase keterlibatan perguruan tinggi dalam SDG 1 (Tanpa Kemiskinan), SDG 4 (Pendidikan Berkualitas), SDG 17 (Kemitraan), dan 2 (dua) SDGs lain sesuai keunggulan % 80 [IKU 3.2] Persentase Sumber Daya Manusia (SDM) perguruan tinggi yang terlibat langsung dalam penyusunan kebijakan (nasional/daerah/industri) % 25 [S 4] Tata kelola berintegritas [IKU 4.1] Persentase pendapatan/penghasilan dari bidang nonakademik (selain UKT/uang kuliah) % 5 [IKU 4.2] Zona Integritas yang terdiri dari Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM) Unit Kerja 1 [IKU 4.3.a] Hasil audit atas Laporan Keuangan perguruan tinggi Opini WTP [IKU 4.3.b] Predikat Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) Perguruan Tinggi Predikat A [IKU 4.3.c] Pencegahan dan Penanganan Pelanggaran Integritas Akademik Laporan 0 [IKU 4.3.d] Pencegahan dan Penanganan Anti Kekerasan; Anti Narkotika, Psikotropika dan Bahan Adiktif berbahaya lainnya (narkoba); dan Anti Korupsi % 100 [IKU 4.4] Ketersediaan perencanaan strategis peningkatan kesejahteraan dosen Dokumen 1 [IKU 4.5] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L Nilai 98.06",
+      "offset_start": 1488,
+      "offset_end": 3591,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "Sasaran",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Satuan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Target",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[S 1] Talenta",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 1.1] Angka Efisiensi Edukasi perguruan tinggi (AEE PT)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "22.63",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 1.2] Persentase lulusan pendidikan tinggi program diploma satu, diploma dua, diploma tiga, diploma empat/sarjana terapan, dan sarjana yang langsung bekerja, berwirausaha, atau melanjutkan studi dalam jangka waktu 1 (satu) tahun setelah kelulusan, serta sudah bekerja, atau berwirausaha sebelum lulus kuliah",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "87",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 1.3] Persentase mahasiswa program Diploma dan Sarjana yang berkegiatan/meraih prestasi di luar program studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "23.75",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[S 2] Inovasi",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 2.1] Persentase Dosen perguruan tinggi yang mendapatkan rekognisi internasional atau hasil penelitiannya diterapkan oleh masyarakat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "34",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 2.2] Persentase luaran hasil kerja sama dan hilirisasi antara perguruan tinggi dengan industri/Lembaga",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "53.56",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 2.3] Persentase publikasi bereputasi internasional (Scopus/WoS)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[S 3] Kontribusi/dedikasi pada masyarakat",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 3.1] Persentase keterlibatan perguruan tinggi dalam SDG 1 (Tanpa Kemiskinan), SDG 4 (Pendidikan Berkualitas), SDG 17 (Kemitraan), dan 2 (dua) SDGs lain sesuai keunggulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "80",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 3.2] Persentase Sumber Daya Manusia (SDM) perguruan tinggi yang terlibat langsung dalam penyusunan kebijakan (nasional/daerah/industri)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "25",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[S 4] Tata kelola berintegritas",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 4.1] Persentase pendapatan/penghasilan dari bidang nonakademik (selain UKT/uang kuliah)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.2] Zona Integritas yang terdiri dari Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Unit Kerja",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.3.a] Hasil audit atas Laporan Keuangan perguruan tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Opini",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "WTP",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.3.b] Predikat Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) Perguruan Tinggi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Predikat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.3.c] Pencegahan dan Penanganan Pelanggaran Integritas Akademik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Laporan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.3.d] Pencegahan dan Penanganan Anti Kekerasan; Anti Narkotika, Psikotropika dan Bahan Adiktif berbahaya lainnya (narkoba); dan Anti Korupsi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "100",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.4] Ketersediaan perencanaan strategis peningkatan kesejahteraan dosen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dokumen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.5] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "98.06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>Sasaran</td><td>Indikator</td><td>Satuan</td><td>Target</td></tr><tr><td rowspan=\"3\">[S 1] Talenta</td><td>[IKU 1.1] Angka Efisiensi Edukasi perguruan tinggi (AEE PT)</td><td>%</td><td>22.63</td></tr><tr><td>[IKU 1.2] Persentase lulusan pendidikan tinggi program diploma satu, diploma dua, diploma tiga, diploma empat/sarjana terapan, dan sarjana yang langsung bekerja, berwirausaha, atau melanjutkan studi dalam jangka waktu 1 (satu) tahun setelah kelulusan, serta sudah bekerja, atau berwirausaha sebelum lulus kuliah</td><td>%</td><td>87</td></tr><tr><td>[IKU 1.3] Persentase mahasiswa program Diploma dan Sarjana yang berkegiatan/meraih prestasi di luar program studi</td><td>%</td><td>23.75</td></tr><tr><td rowspan=\"3\">[S 2] Inovasi</td><td>[IKU 2.1] Persentase Dosen perguruan tinggi yang mendapatkan rekognisi internasional atau hasil penelitiannya diterapkan oleh masyarakat</td><td>%</td><td>34</td></tr><tr><td>[IKU 2.2] Persentase luaran hasil kerja sama dan hilirisasi antara perguruan tinggi dengan industri/Lembaga</td><td>%</td><td>53.56</td></tr><tr><td>[IKU 2.3] Persentase publikasi bereputasi internasional (Scopus/WoS)</td><td>%</td><td>13</td></tr><tr><td rowspan=\"2\">[S 3] Kontribusi/dedikasi pada masyarakat</td><td>[IKU 3.1] Persentase keterlibatan perguruan tinggi dalam SDG 1 (Tanpa Kemiskinan), SDG 4 (Pendidikan Berkualitas), SDG 17 (Kemitraan), dan 2 (dua) SDGs lain sesuai keunggulan</td><td>%</td><td>80</td></tr><tr><td>[IKU 3.2] Persentase Sumber Daya Manusia (SDM) perguruan tinggi yang terlibat langsung dalam penyusunan kebijakan (nasional/daerah/industri)</td><td>%</td><td>25</td></tr><tr><td rowspan=\"8\">[S 4] Tata kelola berintegritas</td><td>[IKU 4.1] Persentase pendapatan/penghasilan dari bidang nonakademik (selain UKT/uang kuliah)</td><td>%</td><td>5</td></tr><tr><td>[IKU 4.2] Zona Integritas yang terdiri dari Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM)</td><td>Unit Kerja</td><td>1</td></tr><tr><td>[IKU 4.3.a] Hasil audit atas Laporan Keuangan perguruan tinggi</td><td>Opini</td><td>WTP</td></tr><tr><td>[IKU 4.3.b] Predikat Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) Perguruan Tinggi</td><td>Predikat</td><td>A</td></tr><tr><td>[IKU 4.3.c] Pencegahan dan Penanganan Pelanggaran Integritas Akademik</td><td>Laporan</td><td>0</td></tr><tr><td>[IKU 4.3.d] Pencegahan dan Penanganan Anti Kekerasan; Anti Narkotika, Psikotropika dan Bahan Adiktif berbahaya lainnya (narkoba); dan Anti Korupsi</td><td>%</td><td>100</td></tr><tr><td>[IKU 4.4] Ketersediaan perencanaan strategis peningkatan kesejahteraan dosen</td><td>Dokumen</td><td>1</td></tr><tr><td>[IKU 4.5] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L</td><td>Nilai</td><td>98.06</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "7815267a0a9880a8389098e025267cc43f467096b854007351177c428a7884a8"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c04050c2e919374443c1165439d6f012d5f11195f434fb18efe45a97338bd49",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.07,
+        0.932,
+        0.125,
+        0.97
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3592,
+      "offset_end": 3592,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b3f6f72e4e9e57e087d0b450a7bfea11d7e85012dfbbd66ebd016eddcaa8b6d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_footnote",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.129,
+        0.932,
+        0.18,
+        0.943
+      ],
+      "raw_text": "Catatan :",
+      "normalized_text": "Catatan :",
+      "offset_start": 3593,
+      "offset_end": 3602,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f5ae2329d6119ae434ea50c18910e929b2c5c4258f40508f9ee44a06f2a20233",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.781,
+        0.931,
+        0.929,
+        0.97
+      ],
+      "raw_text": "Balai Besar Sertifikasi Elektronik",
+      "normalized_text": "Balai Besar Sertifikasi Elektronik",
+      "offset_start": 3603,
+      "offset_end": 3637,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e2324cc41d4d653d8b39d18bd6aa593da1113e91fd9e253bb352a9392a57c608",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.096,
+        0.052,
+        0.903,
+        0.214
+      ],
+      "raw_text": "No Kode Nama Kegiatan Anggaran 1 7731 Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi Rp13.833.104.000 2 7732 Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi Rp40.000.000.000 3 7734 Pendidikan Tinggi Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Rp69.447.166.000 Total Anggaran Rp123.280.270.000",
+      "normalized_text": "No Kode Nama Kegiatan Anggaran 1 7731 Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi Rp13.833.104.000 2 7732 Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi Rp40.000.000.000 3 7734 Pendidikan Tinggi Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Rp69.447.166.000 Total Anggaran Rp123.280.270.000",
+      "offset_start": 3638,
+      "offset_end": 3980,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "886f967185eb633a0b0a7f6c88f87ef3d1f4049b8860f685529adf3f64e1e466",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.097,
+        0.28,
+        0.173,
+        0.338
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3981,
+      "offset_end": 3981,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "be14ff99887dfb506ac677e247ca7a33718d716cae46ef239a0455f49096f731",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.177,
+        0.313,
+        0.366,
+        0.339
+      ],
+      "raw_text": "Prof. Dr. Khairul Munadi, S.T., M.Eng.,",
+      "normalized_text": "Prof. Dr. Khairul Munadi, S.T., M.Eng.,",
+      "offset_start": 3982,
+      "offset_end": 4021,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f90a24d2ca5991531683f0a85f3cb33a434584051e4b3788756b09e3efa24913",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.178,
+        0.28,
+        0.404,
+        0.304
+      ],
+      "raw_text": "Ditandatangani secara elektronik oleh Direktur Jenderal Pendidikan Tinggi",
+      "normalized_text": "Ditandatangani secara elektronik oleh Direktur Jenderal Pendidikan Tinggi",
+      "offset_start": 4022,
+      "offset_end": 4095,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1b597c684c78a2d647dfe2cb8f8d4ea537210a72c1ad2d6d0c482ffd46c8afbc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.579,
+        0.279,
+        0.655,
+        0.339
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4096,
+      "offset_end": 4096,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bbef1b01ad1df592b57bf39e95b13867dadad04d7f4c6091800ee34125f1240e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.579,
+        0.263,
+        0.736,
+        0.276
+      ],
+      "raw_text": "Surabaya, 28 April 2026",
+      "normalized_text": "Surabaya, 28 April 2026",
+      "offset_start": 4097,
+      "offset_end": 4120,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c9596c7b8a908248827a6c4a3b0c75f267d4a10070c54d27832d4c57dae0e43",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.66,
+        0.28,
+        0.864,
+        0.316
+      ],
+      "raw_text": "Ditandatangani secara elektronik oleh Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Ditandatangani secara elektronik oleh Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 4121,
+      "offset_end": 4206,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9732445e09e202234058b71d4b97a260a77980b551ddac8ce413c03935877458",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.66,
+        0.326,
+        0.754,
+        0.339
+      ],
+      "raw_text": "Arif Irwansyah",
+      "normalized_text": "Arif Irwansyah",
+      "offset_start": 4207,
+      "offset_end": 4221,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2dc2c811c55c2e0ec46a15db71b0a5477db3d0e68f4a7ca49005d696e4561be6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.071,
+        0.932,
+        0.125,
+        0.969
+      ],
+      "raw_text": "□: 1",
+      "normalized_text": "□: 1",
+      "offset_start": 4222,
+      "offset_end": 4226,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64891e94525981d40c417f563bec48337043bf868b9484f4fd593f5fcba277f8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.129,
+        0.936,
+        0.759,
+        0.969
+      ],
+      "raw_text": "Catatan : • UU ITE No 1 Tahun 2024 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah.” • Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang diterbitkan oleh BSrE",
+      "normalized_text": "Catatan : • UU ITE No 1 Tahun 2024 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau Dokumen Elektronik dan/atau hasil cetaknya merupakan alat bukti hukum yang sah.” • Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang diterbitkan oleh BSrE",
+      "offset_start": 4227,
+      "offset_end": 4502,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "47949d214f0afb246152367320a805a3ab15b5fc97d07a2dd69d549d320f74f3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Kementerian Pendidikan Tinggi, Sains, dan Teknologi"
+      ],
+      "bbox": [
+        0.781,
+        0.931,
+        0.929,
+        0.97
+      ],
+      "raw_text": "Balai Besar Sertifikasi Elektronik",
+      "normalized_text": "Balai Besar Sertifikasi Elektronik",
+      "offset_start": 4503,
+      "offset_end": 4537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

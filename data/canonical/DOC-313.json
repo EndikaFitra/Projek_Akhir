@@ -1,0 +1,1247 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-313",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/perjanjian-kinerja-pens-ta-2020.zip",
+  "source_sha256": "3384cb663590c27dc064b318aa40cb180ac3a1d7406fbbea26e287205482ce69",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "8951fd7a0a9b562dcc846c121a9ec98bb9e82b0d5abf204971a9d8ebdee11a83",
+      "member": "images/page_0_image_16.jpg",
+      "size": 10725,
+      "sha256": "fd879d2ae65dc678ccd00824f6587f80e51e0265819321e9eb647b3ac4d325a8"
+    },
+    {
+      "id": "abd8235e2fcad52cafc33c652d5f991b86c1c0e6e520f28f7ed8255377b356f3",
+      "member": "images/page_1_table_1.jpg",
+      "size": 432580,
+      "sha256": "486e0bb8413bd0f805a7f8f7b13987c35c8bdb0afbe6a7aa4645f3771f338aae"
+    },
+    {
+      "id": "21280c9103a3d8031fb17462d0a56da6d54c8ab82383696f73613f49db4a627e",
+      "member": "images/page_1_table_2.jpg",
+      "size": 64999,
+      "sha256": "0d5d32f06c81ce9ac71f3453e5d2f6d8760f1e877fdffdece8fd59334d70219a"
+    },
+    {
+      "id": "1ab802fed0950f08f15af8a5ca98faaa3dc76f8d53373514e2125fcb3653fa21",
+      "member": "images/page_2_image_5.jpg",
+      "size": 10210,
+      "sha256": "a9de4841a10d4b744963b90917173d250d3f54efb6486a3e4b7578f9c0e214a9"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "89200556a710a981412e07f32bf5c3719ffa291896c7f6d9a0994f59ab6216cf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.451,
+        0.072,
+        0.558,
+        0.142
+      ],
+      "raw_text": "TUT WURI HANDAYANY",
+      "normalized_text": "TUT WURI HANDAYANY",
+      "offset_start": 0,
+      "offset_end": 18,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "253412416ca392b3bb75093c79dce4ab6f462f4e823db39c45279fc9ccecdcc6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.202,
+        0.156,
+        0.799,
+        0.243
+      ],
+      "raw_text": "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 19,
+      "offset_end": 139,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17649107e0264f42071571643cc23cf9e447ea2e2c3d9b8ce2d0c47d5f79cf53",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.118,
+        0.255,
+        0.89,
+        0.294
+      ],
+      "raw_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "normalized_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "offset_start": 140,
+      "offset_end": 294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b24bf67a9a5271feb9210d00d305fbf9f757dc5d4a61ecad8ab2f19d6ecd1b3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.119,
+        0.296,
+        0.464,
+        0.314
+      ],
+      "raw_text": "Nama : Dr. Zainal Arief, ST., MT.",
+      "normalized_text": "Nama : Dr. Zainal Arief, ST., MT.",
+      "offset_start": 295,
+      "offset_end": 328,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6a45aa2731152b8c3858afbd8e15b3068532d7571f712515eff2da5dabdd3ed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.119,
+        0.315,
+        0.66,
+        0.334
+      ],
+      "raw_text": "Jabatan : Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Jabatan : Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 329,
+      "offset_end": 386,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9859c7b224e7d6e770d1beba8f3f5912baf0ac1c928bef197d654f6165a59893",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.119,
+        0.335,
+        0.517,
+        0.354
+      ],
+      "raw_text": "untuk selanjutnya disebut PIHAK PERTAMA",
+      "normalized_text": "untuk selanjutnya disebut PIHAK PERTAMA",
+      "offset_start": 387,
+      "offset_end": 426,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da24a75c5351314ee8f43bb83d7af3c6b867e8943194c3e5ca627cbb1eae8b32",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.119,
+        0.37,
+        0.445,
+        0.387
+      ],
+      "raw_text": "Nama : Wikan Sakarinto, Ph.D.",
+      "normalized_text": "Nama : Wikan Sakarinto, Ph.D.",
+      "offset_start": 427,
+      "offset_end": 456,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2fc8ec54f6e6c4bc69b7267ebc6ba0442887694253488efff7bebb574674c9c3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.119,
+        0.389,
+        0.562,
+        0.407
+      ],
+      "raw_text": "Jabatan : Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Jabatan : Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 457,
+      "offset_end": 502,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "622cece7ee5c1ce54a8d0fdf818dfc99c35ce1f2fcff22ccbd019ce60f96254d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.119,
+        0.409,
+        0.7,
+        0.428
+      ],
+      "raw_text": "selaku atasan pihak pertama, selanjutnya disebut PIHAK KEDUA",
+      "normalized_text": "selaku atasan pihak pertama, selanjutnya disebut PIHAK KEDUA",
+      "offset_start": 503,
+      "offset_end": 563,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4fdf626704f6f0d42b03375a8798098d411910b2e6302d173e78104a1eee26c3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.118,
+        0.449,
+        0.891,
+        0.53
+      ],
+      "raw_text": "PIHAK PERTAMA berjanji akan mewujudkan target kinerja yang seharusnya sesuai lampiran perjanjian kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "normalized_text": "PIHAK PERTAMA berjanji akan mewujudkan target kinerja yang seharusnya sesuai lampiran perjanjian kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "offset_start": 564,
+      "offset_end": 874,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "67ed7ba37d730e6f9067dbe716b09930f1daa1924e378e51c797a64b7855220c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.117,
+        0.548,
+        0.891,
+        0.61
+      ],
+      "raw_text": "PIHAK KEDUA akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari perjanjian kinerja ini dan mengambil tindakan yang diperlukan dalam rangka pemberian penghargaan dan sanksi.",
+      "normalized_text": "PIHAK KEDUA akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari perjanjian kinerja ini dan mengambil tindakan yang diperlukan dalam rangka pemberian penghargaan dan sanksi.",
+      "offset_start": 875,
+      "offset_end": 1096,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bec0d23ecd0da97f77ed55e0cdb828022fd9dbca84ee1892602162cad4247098",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.587,
+        0.62,
+        0.833,
+        0.638
+      ],
+      "raw_text": "Jakarta, Agustus 2020",
+      "normalized_text": "Jakarta, Agustus 2020",
+      "offset_start": 1097,
+      "offset_end": 1118,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "676121b02c7f20d64137286ec93b97c16104b80c4a1d903a645bf140d8312bdf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.12,
+        0.64,
+        0.448,
+        0.659
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 1119,
+      "offset_end": 1154,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "70eaf050ebb2a655539bb1d537a88aa8cbc6f2ad1ebcad08717f75fd173bc920",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.587,
+        0.64,
+        0.858,
+        0.658
+      ],
+      "raw_text": "Direktur Politeknik Elektronika",
+      "normalized_text": "Direktur Politeknik Elektronika",
+      "offset_start": 1155,
+      "offset_end": 1186,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79d36d02bee113ddd956c1b74f908b7660eeb0ac77daa8ef6e0516f49f6f2dda",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.12,
+        0.74,
+        0.348,
+        0.76
+      ],
+      "raw_text": "(Wikan Sakarinto, Ph.D.)",
+      "normalized_text": "(Wikan Sakarinto, Ph.D.)",
+      "offset_start": 1187,
+      "offset_end": 1211,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "397abb8b034795762168b00464030509d48ea37f5a4c49a7c2632c3a585b3dee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.587,
+        0.66,
+        0.745,
+        0.68
+      ],
+      "raw_text": "Negeri Surabaya",
+      "normalized_text": "Negeri Surabaya",
+      "offset_start": 1212,
+      "offset_end": 1227,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7141f6f8be94e2e5b84a5e13f34771e9646e80219df6dc12e8e4892e47044c22",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.583,
+        0.696,
+        0.858,
+        0.749
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1228,
+      "offset_end": 1228,
+      "table": null,
+      "asset_refs": [
+        "8951fd7a0a9b562dcc846c121a9ec98bb9e82b0d5abf204971a9d8ebdee11a83"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d1c4954a6611040975784df46da83b849857da6d3ecefeb05665dad48f23e55b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.588,
+        0.759,
+        0.833,
+        0.778
+      ],
+      "raw_text": "(Dr. Zainal Arief, ST., MT.)",
+      "normalized_text": "(Dr. Zainal Arief, ST., MT.)",
+      "offset_start": 1229,
+      "offset_end": 1257,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b19e9ab58d64cc1bcb4d1e53b1c12cb72ac59c70d37b31103ab4d75f0e39ac7d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.111,
+        0.904,
+        0.31,
+        0.949
+      ],
+      "raw_text": "[NO TEXT]",
+      "normalized_text": "[NO TEXT]",
+      "offset_start": 1258,
+      "offset_end": 1267,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aabf870161a48909d5c9e2b0bf807ef51edf1b46cd064ece44c229eb94fa1e7d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.128,
+        0.95,
+        0.293,
+        0.967
+      ],
+      "raw_text": "2008271101066",
+      "normalized_text": "2008271101066",
+      "offset_start": 1268,
+      "offset_end": 1281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56853db7ff2dc4f7fba09808b1e676dab3b4361aa28ee6faebb9d3a258175016",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.768,
+        0.954,
+        0.878,
+        0.968
+      ],
+      "raw_text": "Halaman 1 dari 3",
+      "normalized_text": "Halaman 1 dari 3",
+      "offset_start": 1282,
+      "offset_end": 1298,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f56b7a6e59cbb90abea3ccf9ce07eb00786176c6e3e0c336926c3559426ff959",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.115,
+        0.072,
+        0.897,
+        0.8
+      ],
+      "raw_text": "<table><tr><td>No</td><td>Sasaran Kegiatan</td><td colspan=\"2\">Indikator Kinerja Kegiatan</td><td>Satuan</td><td>Target</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>1.1</td><td>Rata-rata predikat SAKIP Satker minimal BB</td><td>predikat</td><td>BB</td></tr><tr><td>1.2</td><td>Rata-rata nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L Satker minimal 93</td><td>nilai</td><td>93,00</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">Meningkatnya kualitas lulusan pendidikan tinggi</td><td>1.1</td><td>Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.</td><td>%</td><td>80,00</td></tr><tr><td>1.2</td><td>Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>%</td><td>15,00</td></tr><tr><td rowspan=\"3\">2</td><td rowspan=\"3\">Meningkatnya kualitas dosen pendidikan tinggi</td><td>2.1</td><td>Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima)</td><td>%</td><td>20,00</td></tr><tr><td>2.2</td><td>Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.</td><td>%</td><td>40,00</td></tr><tr><td>2.3</td><td>Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.</td><td>hasil penelitian per jumlah dosen</td><td>0,15</td></tr><tr><td rowspan=\"3\">3</td><td rowspan=\"3\">Meningkatnya kualitas kurikulum dan pembelajaran</td><td>3.1</td><td>Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.</td><td>%</td><td>50,00</td></tr><tr><td>3.2</td><td>Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>%</td><td>50,00</td></tr><tr><td>3.3</td><td>Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>%</td><td>5,00</td></tr></table>",
+      "normalized_text": "No Sasaran Kegiatan Indikator Kinerja Kegiatan Satuan Target 1 Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi 1.1 Rata-rata predikat SAKIP Satker minimal BB predikat BB 1.2 Rata-rata nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L Satker minimal 93 nilai 93,00 1 Meningkatnya kualitas lulusan pendidikan tinggi 1.1 Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta. % 80,00 1.2 Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional. % 15,00 2 Meningkatnya kualitas dosen pendidikan tinggi 2.1 Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) % 20,00 2.2 Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja. % 40,00 2.3 Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen. hasil penelitian per jumlah dosen 0,15 3 Meningkatnya kualitas kurikulum dan pembelajaran 3.1 Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra. % 50,00 3.2 Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi. % 50,00 3.3 Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah. % 5,00",
+      "offset_start": 1299,
+      "offset_end": 3168,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sasaran Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator Kinerja Kegiatan",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Satuan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Target",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1.1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rata-rata predikat SAKIP Satker minimal BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "predikat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1.2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rata-rata nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L Satker minimal 93",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "93,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya kualitas lulusan pendidikan tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1.1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "80,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1.2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "15,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya kualitas dosen pendidikan tinggi",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "20,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2.2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "40,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2.3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "hasil penelitian per jumlah dosen",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "0,15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Meningkatnya kualitas kurikulum dan pembelajaran",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "3.1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "50,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3.2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "50,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3.3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "%",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "5,00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>No</td><td>Sasaran Kegiatan</td><td colspan=\"2\">Indikator Kinerja Kegiatan</td><td>Satuan</td><td>Target</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>1.1</td><td>Rata-rata predikat SAKIP Satker minimal BB</td><td>predikat</td><td>BB</td></tr><tr><td>1.2</td><td>Rata-rata nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L Satker minimal 93</td><td>nilai</td><td>93,00</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">Meningkatnya kualitas lulusan pendidikan tinggi</td><td>1.1</td><td>Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.</td><td>%</td><td>80,00</td></tr><tr><td>1.2</td><td>Persentase lulusan S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>%</td><td>15,00</td></tr><tr><td rowspan=\"3\">2</td><td rowspan=\"3\">Meningkatnya kualitas dosen pendidikan tinggi</td><td>2.1</td><td>Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima)</td><td>%</td><td>20,00</td></tr><tr><td>2.2</td><td>Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.</td><td>%</td><td>40,00</td></tr><tr><td>2.3</td><td>Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.</td><td>hasil penelitian per jumlah dosen</td><td>0,15</td></tr><tr><td rowspan=\"3\">3</td><td rowspan=\"3\">Meningkatnya kualitas kurikulum dan pembelajaran</td><td>3.1</td><td>Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.</td><td>%</td><td>50,00</td></tr><tr><td>3.2</td><td>Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>%</td><td>50,00</td></tr><tr><td>3.3</td><td>Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>%</td><td>5,00</td></tr></table>"
+      },
+      "asset_refs": [
+        "abd8235e2fcad52cafc33c652d5f991b86c1c0e6e520f28f7ed8255377b356f3"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dcc95ea16a531f8132ae0d20e7c3c180ecb11bfcc092dd4e4147e2c4889807fd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.116,
+        0.826,
+        0.896,
+        0.885
+      ],
+      "raw_text": "| No | Kode | Nama Kegiatan | Alokasi |\n| --- | --- | --- | --- |\n| 1 | 4261 | Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi | 45.111.449.000 |\n| 2 | 4263 | Pembinaan Pendidikan Tinggi Vokasi dan Profesi | 37.583.558.000 |",
+      "normalized_text": "| No | Kode | Nama Kegiatan | Alokasi | | --- | --- | --- | --- | | 1 | 4261 | Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi | 45.111.449.000 | | 2 | 4263 | Pembinaan Pendidikan Tinggi Vokasi dan Profesi | 37.583.558.000 |",
+      "offset_start": 3169,
+      "offset_end": 3426,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "No",
+              "Kode",
+              "Nama Kegiatan",
+              "Alokasi"
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "4261",
+              "Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi",
+              "45.111.449.000"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "4263",
+              "Pembinaan Pendidikan Tinggi Vokasi dan Profesi",
+              "37.583.558.000"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "21280c9103a3d8031fb17462d0a56da6d54c8ab82383696f73613f49db4a627e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "abee0248a14c7f603d67a6d61b305afee504b4bdc787f894bc82d6c8cd3d8c83",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.112,
+        0.905,
+        0.311,
+        0.948
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3427,
+      "offset_end": 3427,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0f4a3ebc0b06a0ae5ddcf559d039879ae2accd0e04c6a32cd7f3332414aa987",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.129,
+        0.951,
+        0.295,
+        0.966
+      ],
+      "raw_text": "2008271101066",
+      "normalized_text": "2008271101066",
+      "offset_start": 3428,
+      "offset_end": 3441,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82deaf710a9b20b27e8d6d1c4959d768585cd5b2eaf5680639ecd471c67dc4fd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.771,
+        0.954,
+        0.881,
+        0.968
+      ],
+      "raw_text": "Halaman 2 dari 3",
+      "normalized_text": "Halaman 2 dari 3",
+      "offset_start": 3442,
+      "offset_end": 3458,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe44eab923bba67a18432b39a72ffc8bf0aa3a8ff85a06b2bb3cc272830614dc",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.431,
+        0.067,
+        0.543,
+        0.101
+      ],
+      "raw_text": "Nama Kegiatan\nTOTAL",
+      "normalized_text": "Nama Kegiatan TOTAL",
+      "offset_start": 3459,
+      "offset_end": 3478,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82f1ac9141f150de6d8e5138e58eb3a27ad3b2c707c4430e4bcb763f1a6d800a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.111,
+        0.142,
+        0.44,
+        0.161
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 3479,
+      "offset_end": 3514,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d3ad56fbb8a8143a59837c22e78524a4915e297d97f629ea8d2fd4c6ae69dedb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.077,
+        0.177,
+        0.446,
+        0.224
+      ],
+      "raw_text": "— V###",
+      "normalized_text": "— V###",
+      "offset_start": 3515,
+      "offset_end": 3521,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca867a27084c456a32af746127ae58f95b1f1f2be969753a8e94b2f59e1aa3fa",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.111,
+        0.227,
+        0.339,
+        0.247
+      ],
+      "raw_text": "(Wikan Sakarinto, Ph.D/)",
+      "normalized_text": "(Wikan Sakarinto, Ph.D/)",
+      "offset_start": 3522,
+      "offset_end": 3546,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3315491b1a914ac33350ba3ef5fa44f065fc311c91ca2bde06dc53dc7f2fb7a1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.577,
+        0.117,
+        0.852,
+        0.17
+      ],
+      "raw_text": "Jakarta, Agustus 2020 Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Jakarta, Agustus 2020 Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 3547,
+      "offset_end": 3616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "76e076d4d578025cfd9957228d43cf442d9abc68cd98e8f89afccdebe0e9cbae",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.579,
+        0.182,
+        0.841,
+        0.23
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3617,
+      "offset_end": 3617,
+      "table": null,
+      "asset_refs": [
+        "1ab802fed0950f08f15af8a5ca98faaa3dc76f8d53373514e2125fcb3653fa21"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2f5e7556ef9eb4a5b0443a44951acee92c68c8fa3291d1d4f34bbdfeb2714c34",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.58,
+        0.235,
+        0.825,
+        0.254
+      ],
+      "raw_text": "(Dr. Zainal Arief, ST., MT.)",
+      "normalized_text": "(Dr. Zainal Arief, ST., MT.)",
+      "offset_start": 3618,
+      "offset_end": 3646,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a3ec1b6aba9aa21d714f8132b9048307f39f58df8f6e9876d71ddfdc5719bfeb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.112,
+        0.905,
+        0.311,
+        0.948
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3647,
+      "offset_end": 3647,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "84ac785a6bcd4fb39a0037c610d07166f4617c966f7a074f12b3c2b25a6e7436",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.129,
+        0.95,
+        0.294,
+        0.965
+      ],
+      "raw_text": "2008271101066",
+      "normalized_text": "2008271101066",
+      "offset_start": 3648,
+      "offset_end": 3661,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "053125f566f07c78297e8d66e8b7fee46a2a8fac84d5729d5dcdd6542bd35932",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2020 Direktur Politeknik Elektronika Negeri Surabaya dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.769,
+        0.953,
+        0.879,
+        0.967
+      ],
+      "raw_text": "Halaman 3 dari 3",
+      "normalized_text": "Halaman 3 dari 3",
+      "offset_start": 3662,
+      "offset_end": 3678,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

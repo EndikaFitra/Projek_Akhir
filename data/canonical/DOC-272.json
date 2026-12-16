@@ -1,0 +1,485 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-272",
+  "source_path": "data/documents_extracted/output_09_formulir/formulir_pendaftaran_beasiswa_ika-pens.zip",
+  "source_sha256": "75fc18b87abc48401e86906947da3dd47e2f9b7d39cde5f69ac53ada34257580",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "62c6e3e15ad4ceecc4994ead8eff433b8329659a38c3fb96556b7421c322caed",
+      "member": "images/page_0_table_0.jpg",
+      "size": 83800,
+      "sha256": "ceb8f4b56046a65be19b2246264c7c2fe5a5fb5a6335268e96aa6fe7f38549fe"
+    },
+    {
+      "id": "9b20c8ff2f293031b35030c414febf6eff7d93e596aa2e83c811da68da5b25e9",
+      "member": "images/page_0_table_2.jpg",
+      "size": 132273,
+      "sha256": "8a4bb697b9517a8c060311e4944c296af1223bb7a017f323fec31bcc0bb2326b"
+    },
+    {
+      "id": "348bccdc315434de92d1d3439c7183d1bdd7cfb8c5f1fd9c3fa98683aab422b7",
+      "member": "images/page_0_table_image_0_1.jpg",
+      "size": 5183,
+      "sha256": "3085cec774d3f9eecfbc5162c1460a4d86aa739ef60383729bc0a2214f0b88e1"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "31129d3b4b7f2d96c9200ad9a82874eee7d396cceb1849c193e45b223c719aed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.031,
+        0.041,
+        0.956,
+        0.149
+      ],
+      "raw_text": "<table><tr><td rowspan=\"4\"><img src=\"images/page_0_table_image_0_1.jpg\"/>FM.BAK-11.Rev.00</td><td>FORM 11UNIT AKADEMIK</td><td>No. Identifikasi</td><td>FM.BAK-11</td></tr><tr><td rowspan=\"2\">Formulir Pendaftaran Beasiswa IKA-PENS</td><td>No. Revisi</td><td>00</td></tr><tr><td>Tanggal Terbit</td><td>12 Juni 2024</td></tr><tr><td>Area: Semua Departemen &amp; Program Studi</td><td>Halaman</td><td>-</td></tr></table>",
+      "normalized_text": "FM.BAK-11.Rev.00 FORM 11UNIT AKADEMIK No. Identifikasi FM.BAK-11 Formulir Pendaftaran Beasiswa IKA-PENS No. Revisi 00 Tanggal Terbit 12 Juni 2024 Area: Semua Departemen & Program Studi Halaman -",
+      "offset_start": 0,
+      "offset_end": 194,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "FM.BAK-11.Rev.00",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FORM 11UNIT AKADEMIK",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Identifikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FM.BAK-11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Formulir Pendaftaran Beasiswa IKA-PENS",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Revisi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "00",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Tanggal Terbit",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "12 Juni 2024",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Area: Semua Departemen & Program Studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Halaman",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"4\">FM.BAK-11.Rev.00</td><td>FORM 11UNIT AKADEMIK</td><td>No. Identifikasi</td><td>FM.BAK-11</td></tr><tr><td rowspan=\"2\">Formulir Pendaftaran Beasiswa IKA-PENS</td><td>No. Revisi</td><td>00</td></tr><tr><td>Tanggal Terbit</td><td>12 Juni 2024</td></tr><tr><td>Area: Semua Departemen &amp; Program Studi</td><td>Halaman</td><td>-</td></tr></table>"
+      },
+      "asset_refs": [
+        "62c6e3e15ad4ceecc4994ead8eff433b8329659a38c3fb96556b7421c322caed"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "733adf58a891d758c1e1bf61d470358e669c93319aa223ddedcd2c1ba6996347",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.273,
+        0.173,
+        0.708,
+        0.192
+      ],
+      "raw_text": "Formulir Pendaftaran Beasiswa IKA-PENS",
+      "normalized_text": "Formulir Pendaftaran Beasiswa IKA-PENS",
+      "offset_start": 195,
+      "offset_end": 233,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "002e5efc48067c38aadaf184c3c5f0346685a55dec17328eca4270aca7ca7445",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.045,
+        0.212,
+        0.936,
+        0.567
+      ],
+      "raw_text": "| Nama Calon Mahasiswa | : |  |\n| --- | --- | --- |\n| NISN | : |  |\n| Asal Sekolah | : |  |\n| Program Studi tujuan | : |  |\n| -Pilihan 1 | : |  |\n| -Pilihan 2 | : |  |\n|  |  |  |\n| Nama Ayah | : |  |\n| Pekerjaan | : |  |\n| Nama Instansi | : |  |\n|  |  |  |\n| Nama Ibu | : |  |\n| Pekerjaan | : |  |\n| Nama Instansi | : |  |",
+      "normalized_text": "| Nama Calon Mahasiswa | : | | | --- | --- | --- | | NISN | : | | | Asal Sekolah | : | | | Program Studi tujuan | : | | | -Pilihan 1 | : | | | -Pilihan 2 | : | | | | | | | Nama Ayah | : | | | Pekerjaan | : | | | Nama Instansi | : | | | | | | | Nama Ibu | : | | | Pekerjaan | : | | | Nama Instansi | : | |",
+      "offset_start": 234,
+      "offset_end": 538,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "Nama Calon Mahasiswa",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "NISN",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Asal Sekolah",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Program Studi tujuan",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "-Pilihan 1",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "-Pilihan 2",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Nama Ayah",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Pekerjaan",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Nama Instansi",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Nama Ibu",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Pekerjaan",
+              ":",
+              ""
+            ]
+          },
+          {
+            "cells": [
+              "Nama Instansi",
+              ":",
+              ""
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "9b20c8ff2f293031b35030c414febf6eff7d93e596aa2e83c811da68da5b25e9"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da3ce1ed507c411954e6adb26cb91c30bdd64d6b2c0e29a8162888033b22a5ac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.047,
+        0.583,
+        0.934,
+        0.627
+      ],
+      "raw_text": "Saya menyatakan data yang saya tuliskan adalah benar sesuai dengan kondisi sesungguhnya. Jika ada ketidaksesuaian, saya bersedia menerima konsekuensi/sanksi yang diberikan. Sebagai dokumen pendukung, saya lampirkan foto copy **Kartu Keluarga (KK)/Akte Lahir**.",
+      "normalized_text": "Saya menyatakan data yang saya tuliskan adalah benar sesuai dengan kondisi sesungguhnya. Jika ada ketidaksesuaian, saya bersedia menerima konsekuensi/sanksi yang diberikan. Sebagai dokumen pendukung, saya lampirkan foto copy **Kartu Keluarga (KK)/Akte Lahir**.",
+      "offset_start": 539,
+      "offset_end": 799,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "45f3c4851e0f5ec2f1a5910d750d416fffcb682eae3a8ec903f37252f6d34650",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.047,
+        0.64,
+        0.905,
+        0.658
+      ],
+      "raw_text": "**Saya juga menyatakan bahwa saya tidak akan mengundurkan diri dari PENS jika diterima pada jalur SIMANDIRI PENS.**",
+      "normalized_text": "**Saya juga menyatakan bahwa saya tidak akan mengundurkan diri dari PENS jika diterima pada jalur SIMANDIRI PENS.**",
+      "offset_start": 800,
+      "offset_end": 915,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7221169aa421b2d0bbc42db8c7e274b4f76be2dbd18d0c546d84b3f6af89f052",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.715,
+        0.698,
+        0.931,
+        0.713
+      ],
+      "raw_text": "Surabaya, .........................20....",
+      "normalized_text": "Surabaya, .........................20....",
+      "offset_start": 916,
+      "offset_end": 957,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dfb0d25ac8c6181f3075bbdfcb48ce8b25c13ddbbb88ccd9c726ff18d0760a5c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.125,
+        0.736,
+        0.2,
+        0.751
+      ],
+      "raw_text": "Pemohon,",
+      "normalized_text": "Pemohon,",
+      "offset_start": 958,
+      "offset_end": 966,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4d194558e16c5e13317f872a1677a048a5a3bc2b15843be7a4a797c3a6468648",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.697,
+        0.735,
+        0.893,
+        0.751
+      ],
+      "raw_text": "Orang Tua (Pegawai PENS)",
+      "normalized_text": "Orang Tua (Pegawai PENS)",
+      "offset_start": 967,
+      "offset_end": 991,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c69779ffc27c7084de74218af254f02f4b78b041c181f4b18734b6191efef42",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.059,
+        0.805,
+        0.269,
+        0.824
+      ],
+      "raw_text": "( )",
+      "normalized_text": "( )",
+      "offset_start": 992,
+      "offset_end": 995,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "22ffef2f1234cbc28d34ece918893d3c3a9edf8cebcd3d71539340a44238a64f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.69,
+        0.805,
+        0.901,
+        0.823
+      ],
+      "raw_text": "( )",
+      "normalized_text": "( )",
+      "offset_start": 996,
+      "offset_end": 999,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c78da61539f4372f36be039eb8f70379b6b68606547d789fff38b94b85b8d4b6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.416,
+        0.842,
+        0.52,
+        0.877
+      ],
+      "raw_text": "Mengetahui, Direktur PENS",
+      "normalized_text": "Mengetahui, Direktur PENS",
+      "offset_start": 1000,
+      "offset_end": 1025,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a9e11d872c948bdae5723c151985527af544d13a5fab0f3db72cc503266ddd2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Formulir Pendaftaran Beasiswa IKA-PENS"
+      ],
+      "bbox": [
+        0.363,
+        0.929,
+        0.574,
+        0.948
+      ],
+      "raw_text": "( )",
+      "normalized_text": "( )",
+      "offset_start": 1026,
+      "offset_end": 1029,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

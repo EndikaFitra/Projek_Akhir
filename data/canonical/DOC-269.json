@@ -1,0 +1,639 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-269",
+  "source_path": "data/documents_extracted/output_09_formulir/form-permohonan-perbaikan-data-pokok.zip",
+  "source_sha256": "a3f557c1c0a1b8363a5c2bf9f80db50cbf65c93a685c41e83db3f42d8b58f246",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "08de727f805b45c6989e206dc807cd11273f13457983b145829a68b1447b4d5e",
+      "member": "images/page_0_table_11.jpg",
+      "size": 90847,
+      "sha256": "a4eeb51a8f8ddab8f2113daf6a6ccccc6ec9b95e77679b0c588d34ce9cf0406d"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6a5648fc20acea25b7c0497a29852ecc8366f674a37aa71e3310d4a213e32847",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.082,
+        0.046,
+        0.234,
+        0.149
+      ],
+      "raw_text": "8 pens",
+      "normalized_text": "8 pens",
+      "offset_start": 0,
+      "offset_end": 6,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "abc80d366b5e4ee866e10617628adef4a5f301fa93955f0797de1ae73043211f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.301,
+        0.044,
+        0.877,
+        0.086
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI",
+      "offset_start": 7,
+      "offset_end": 63,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f09c547728e613e77e708afdd3bf52e44a539d3586399c1d499de7e2aa8bf0ea",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.367,
+        0.106,
+        0.811,
+        0.149
+      ],
+      "raw_text": "Jalan Raya ITS, Sukolilo Surabaya 60111 Telepon:+62-41-5947280 (hunting), Faksimile: +62-31-5946114 Laman: http:/www.pens.ac.id; Email: pens@pens.ac.id",
+      "normalized_text": "Jalan Raya ITS, Sukolilo Surabaya 60111 Telepon:+62-41-5947280 (hunting), Faksimile: +62-31-5946114 Laman: http:/www.pens.ac.id; Email: pens@pens.ac.id",
+      "offset_start": 64,
+      "offset_end": 215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62f35510d6a0269f5972db699191f5bbc9a15bd38dfdddcfa1b63c196946341a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.163,
+        0.225,
+        0.18
+      ],
+      "raw_text": "Nomor",
+      "normalized_text": "Nomor",
+      "offset_start": 216,
+      "offset_end": 221,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4925b1e3611c5891ce7a6a2cefdad9adde4be0605b665e443dce2f7496ffe209",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.18,
+        0.237,
+        0.196
+      ],
+      "raw_text": "Lampiran : -",
+      "normalized_text": "Lampiran : -",
+      "offset_start": 222,
+      "offset_end": 234,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "99142dcaeebe1258682e14e0250f24f6a4cb635821ef99335d81152903e92fc7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.195,
+        0.627,
+        0.214
+      ],
+      "raw_text": "Hal : Pengajuan perubahan data mahasiswa di PDDikti",
+      "normalized_text": "Hal : Pengajuan perubahan data mahasiswa di PDDikti",
+      "offset_start": 235,
+      "offset_end": 286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ae1ea19492cca29f1792ed2932cb6ba341c889128d9326e5684bc6159984348",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.092,
+        0.229,
+        0.132,
+        0.245
+      ],
+      "raw_text": "Yth.",
+      "normalized_text": "Yth.",
+      "offset_start": 287,
+      "offset_end": 291,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2a08c740581d9f48986207570c2259767c15c8c6004386cf535e06989c8e958d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.245,
+        0.375,
+        0.262
+      ],
+      "raw_text": "Wakil Direktur Bidang Akademik",
+      "normalized_text": "Wakil Direktur Bidang Akademik",
+      "offset_start": 292,
+      "offset_end": 322,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "84a7c57e5fee4df37395bb692cad08b3b024ad4aa3f8646c41356c17b9a91b66",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.262,
+        0.419,
+        0.294
+      ],
+      "raw_text": "Politeknik Elektronika Negeri Surabaya di-",
+      "normalized_text": "Politeknik Elektronika Negeri Surabaya di-",
+      "offset_start": 323,
+      "offset_end": 365,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "36b88bb664162c53ae6001cc3265490fc36309a378391ca31c909df13e227c87",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.152,
+        0.296,
+        0.214,
+        0.313
+      ],
+      "raw_text": "tempat",
+      "normalized_text": "tempat",
+      "offset_start": 366,
+      "offset_end": 372,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2561d66453d4cc93743fbc9ce1437a633248521965d564ac2661d01525b1da51",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.089,
+        0.327,
+        0.903,
+        0.395
+      ],
+      "raw_text": "Sehubungan dengan perubahan data pokok PDDikti mahasiswa, bersama ini kami bermaksud untuk mengajukan Perubahan Data Mahasiswa (PDM) karena terdapat kesalah dan/atau kekurangan input data pokok mahasiswa. Tujuan pengajuan ini untuk meningkatkan validitas data PDDikti. Berikut adalah data Mahasiswa yang memerlukan perbaikan :",
+      "normalized_text": "Sehubungan dengan perubahan data pokok PDDikti mahasiswa, bersama ini kami bermaksud untuk mengajukan Perubahan Data Mahasiswa (PDM) karena terdapat kesalah dan/atau kekurangan input data pokok mahasiswa. Tujuan pengajuan ini untuk meningkatkan validitas data PDDikti. Berikut adalah data Mahasiswa yang memerlukan perbaikan :",
+      "offset_start": 373,
+      "offset_end": 699,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fee7ad030695d17e35a8d492e587030c201518a46ced8febd77d7cd6e3e5ee55",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.103,
+        0.407,
+        0.887,
+        0.56
+      ],
+      "raw_text": "<table><tbody><tr><td colspan=\"2\">DATALAMA</td><td colspan=\"2\">DATABARU</td></tr><tr><td>NAMA</td><td></td><td>NAMA</td><td></td></tr><tr><td>NIM</td><td></td><td>NIM</td><td></td></tr><tr><td>TEMPAT LAHIR</td><td></td><td>TEMPAT LAHIR</td><td></td></tr><tr><td>TANGGAL LAHIR</td><td></td><td>TANGGAL LAHIR</td><td></td></tr><tr><td>NAMAIBU</td><td></td><td>NAMAIBU</td><td></td></tr><tr><td>PRODI</td><td></td><td>PRODI</td><td></td></tr></tbody></table>",
+      "normalized_text": "DATALAMA DATABARU NAMA  NAMA  NIM  NIM  TEMPAT LAHIR  TEMPAT LAHIR  TANGGAL LAHIR  TANGGAL LAHIR  NAMAIBU  NAMAIBU  PRODI  PRODI ",
+      "offset_start": 700,
+      "offset_end": 829,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "DATALAMA",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "DATABARU",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "NAMA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NAMA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "NIM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NIM",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "TEMPAT LAHIR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "TEMPAT LAHIR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "TANGGAL LAHIR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "TANGGAL LAHIR",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "NAMAIBU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NAMAIBU",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "PRODI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PRODI",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td colspan=\"2\">DATALAMA</td><td colspan=\"2\">DATABARU</td></tr><tr><td>NAMA</td><td></td><td>NAMA</td><td></td></tr><tr><td>NIM</td><td></td><td>NIM</td><td></td></tr><tr><td>TEMPAT LAHIR</td><td></td><td>TEMPAT LAHIR</td><td></td></tr><tr><td>TANGGAL LAHIR</td><td></td><td>TANGGAL LAHIR</td><td></td></tr><tr><td>NAMAIBU</td><td></td><td>NAMAIBU</td><td></td></tr><tr><td>PRODI</td><td></td><td>PRODI</td><td></td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "08de727f805b45c6989e206dc807cd11273f13457983b145829a68b1447b4d5e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ebe44288393142af04833029766523f767c1746960b0c89d6075f4b06fb584cd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.578,
+        0.825,
+        0.612
+      ],
+      "raw_text": "Bersama dengan ini kami lampirkan berkas kelengkapan persyaratan perubahan data yang diperlukan.",
+      "normalized_text": "Bersama dengan ini kami lampirkan berkas kelengkapan persyaratan perubahan data yang diperlukan.",
+      "offset_start": 830,
+      "offset_end": 926,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6f123796b8b7dc6bdc83a4ca1fb57ec2902d9f4bd145d88f2c1cecf9381cf545",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.09,
+        0.626,
+        0.907,
+        0.661
+      ],
+      "raw_text": "Demikian permohonan yang dapat kami sampaikan. Atas perhatian Bapak/Ibu kami ucapkan terimakasih.",
+      "normalized_text": "Demikian permohonan yang dapat kami sampaikan. Atas perhatian Bapak/Ibu kami ucapkan terimakasih.",
+      "offset_start": 927,
+      "offset_end": 1024,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1032cda3dd669f8a1632f7deda176bec87fdcb091f290c6e10f9e13e3e2d192f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.091,
+        0.692,
+        0.199,
+        0.71
+      ],
+      "raw_text": "Mengetahui,",
+      "normalized_text": "Mengetahui,",
+      "offset_start": 1025,
+      "offset_end": 1036,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "97ae18bd6c06cedc73ff3f18a125b88ee7dde2ab89412ebff7b165ccb5f0b068",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.191,
+        0.708,
+        0.375,
+        0.727
+      ],
+      "raw_text": "Orang tua Mahasiswa",
+      "normalized_text": "Orang tua Mahasiswa",
+      "offset_start": 1037,
+      "offset_end": 1056,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b3c55cf3630cc5bd0c95e154ee9227aa6c5070cca8c3195b2da17415add28d31",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.664,
+        0.708,
+        0.748,
+        0.726
+      ],
+      "raw_text": "Pemohon",
+      "normalized_text": "Pemohon",
+      "offset_start": 1057,
+      "offset_end": 1064,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "465159db21d59feaf7066a9256455ea0dc55541673a05454d511c38d9a67f42f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.64,
+        0.741,
+        0.773,
+        0.759
+      ],
+      "raw_text": "Materai 10.000",
+      "normalized_text": "Materai 10.000",
+      "offset_start": 1065,
+      "offset_end": 1079,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ee99cdd48e560e0c1c9583a7f76a4645b1f3e0b3d3ca3c6d68b25b074316994",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.212,
+        0.774,
+        0.356,
+        0.793
+      ],
+      "raw_text": "(Nama Lengkap)",
+      "normalized_text": "(Nama Lengkap)",
+      "offset_start": 1080,
+      "offset_end": 1094,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8e1e981e0e15b22759b3acecb7ccb2cc476f2d9d2d3e5170b3ea808ee36aa66c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.634,
+        0.774,
+        0.778,
+        0.793
+      ],
+      "raw_text": "(Nama Lengkap)",
+      "normalized_text": "(Nama Lengkap)",
+      "offset_start": 1095,
+      "offset_end": 1109,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c8001adcd7cf83ec0cf1c01aa296775b53aa7f7a6da790ff542ec83c42fac8a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [],
+      "bbox": [
+        0.068,
+        0.922,
+        0.267,
+        0.941
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 1110,
+      "offset_end": 1130,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

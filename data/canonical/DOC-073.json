@@ -1,0 +1,3644 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-073",
+  "source_path": "data/documents_extracted/output_04_peraturan_direktur/gelar-lulusan-dalam-bahasa-inggris.zip",
+  "source_sha256": "2baea3834e60d7c80ecfb2b138ea3071d3e86e0f87b770e17615674146fae28b",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "8009f0386d8438a610a63233ab6a87423b4735a5470191b57e75caff053f22de",
+      "member": "images/page_2_table_0.jpg",
+      "size": 1003941,
+      "sha256": "ac3f7f299e5aeadf8268629f8448109ab4b42f9d2358b1ada5a029a76412490a"
+    },
+    {
+      "id": "4cffc84759500b969f8f9c9956e40541178dd966cad6eb722d55f65c4f94f98e",
+      "member": "images/page_3_image_16.jpg",
+      "size": 42288,
+      "sha256": "a0738541323979b7afdf54b5342c204b5162124aa441faf5528a2ad276036ec1"
+    },
+    {
+      "id": "01c0aabcbcf07ad005e754c16263e813adbfe46bc5b31e7e648d8f8c9486ff01",
+      "member": "images/page_4_table_3.jpg",
+      "size": 843672,
+      "sha256": "b8be0f144a7be60a9bed87fd8a88f24e100be633e8ed58e940278b30e4d1beca"
+    },
+    {
+      "id": "7cda300c921940935102f619320d2182b94ec2075e5064b8e66bba0c1c13c16f",
+      "member": "images/page_5_table_0.jpg",
+      "size": 1105494,
+      "sha256": "bd7a220511bf402c6f72c3bfe2f896119f667897d0cd3afd29ffa03ee8064635"
+    },
+    {
+      "id": "8127f70b846f852df06afaae46a79dba2ac786132303d88f193bf8c83894ec62",
+      "member": "images/page_6_image_1.jpg",
+      "size": 53493,
+      "sha256": "e21efc0aa4fc66471be3f246f41f9b325a77d454c874ab9416909f30e709139b"
+    },
+    {
+      "id": "79b2b085b891a15eafa8d1fcd53692a2cdaacdd4d4896efa77ae555a7a3ea032",
+      "member": "images/page_6_table_0.jpg",
+      "size": 274121,
+      "sha256": "7e972b37921fb25819c0d255829d218c0973ef48a8cb20d3b923fffbce5ba254"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "07f25122a70c808bdf918e881a3e7d3174ce14e7f75e297e5f6041d5a12d0a6c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.083,
+        0.024,
+        0.228,
+        0.112
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f3b8730bf62ee77dc672cb342b79e23895c44854fcd3de8455657b74d74624e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.315,
+        0.019,
+        0.874,
+        0.117
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "503141d64840d6e463f02eac701c7d468e85154ba41342b7fe08002c95f330e0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022"
+      ],
+      "bbox": [
+        0.143,
+        0.132,
+        0.866,
+        0.162
+      ],
+      "raw_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+      "normalized_text": "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+      "offset_start": 253,
+      "offset_end": 329,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c2ceb2ab202b5cdc3a4afe3932340ef8fa66dadd90c0a49da7f288c5010b0a2b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.178,
+        0.185,
+        0.831,
+        0.23
+      ],
+      "raw_text": "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 330,
+      "offset_end": 449,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1d0f12b767085f972a224220101453b594e6a34e33eb1410392b45861d86ea13",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,"
+      ],
+      "bbox": [
+        0.204,
+        0.256,
+        0.802,
+        0.271
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 450,
+      "offset_end": 498,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "51c17fa23510bf22761fa564c29ec95e8c4b78add8d8a06bac4a0549f7c7ed0c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.113,
+        0.285,
+        0.232,
+        0.3
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 499,
+      "offset_end": 508,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5304700eb1cfe2b082bb5e5414519a98702058632e3636672193e79abf32337c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.271,
+        0.284,
+        0.897,
+        0.34
+      ],
+      "raw_text": "a. bahwa mahasiswa yang telah menyelesaikan pendidikan di Politeknik Elektronika Negeri Surabaya (PENS) harus diberikan gelar sesuai dengan program studi yang di tempuh;",
+      "normalized_text": "a. bahwa mahasiswa yang telah menyelesaikan pendidikan di Politeknik Elektronika Negeri Surabaya (PENS) harus diberikan gelar sesuai dengan program studi yang di tempuh;",
+      "offset_start": 509,
+      "offset_end": 678,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2588c6e5c4350f57b08c821233fda8c927f0f164d7c742fd04240cc7b4a4a053",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.273,
+        0.34,
+        0.897,
+        0.396
+      ],
+      "raw_text": "b. bahwa penetapan gelar oleh Direktur setelah mendapatkan pertimbangan oleh Senat Politeknik Elektronika Negeri Surabaya dengan memperhatikan peraturan perundang-undangan yang berlaku;",
+      "normalized_text": "b. bahwa penetapan gelar oleh Direktur setelah mendapatkan pertimbangan oleh Senat Politeknik Elektronika Negeri Surabaya dengan memperhatikan peraturan perundang-undangan yang berlaku;",
+      "offset_start": 679,
+      "offset_end": 864,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7d22e43788fe68b015ccc844449f07ad53711b76df77250c108126330e99e111",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.273,
+        0.395,
+        0.897,
+        0.437
+      ],
+      "raw_text": "c. bahwa penulisan gelar lulusan dan program studi di lingkungan PENS dalam Bahasa Inggris perlu dibuat secara baku;",
+      "normalized_text": "c. bahwa penulisan gelar lulusan dan program studi di lingkungan PENS dalam Bahasa Inggris perlu dibuat secara baku;",
+      "offset_start": 865,
+      "offset_end": 981,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a3c9aa6b67090ca11e034f42d3758b81e5b906e87a49365a90a6348581d6d3fb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.274,
+        0.436,
+        0.898,
+        0.521
+      ],
+      "raw_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b dan c, perlu menetapkan Peraturan Direktur Politeknik Elektronika Negeri Surabaya tentang Gelar Bagi Lulusan dan Penamaan Program Studi Dalam Bahasa Inggris Di Lingkungan Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b dan c, perlu menetapkan Peraturan Direktur Politeknik Elektronika Negeri Surabaya tentang Gelar Bagi Lulusan dan Penamaan Program Studi Dalam Bahasa Inggris Di Lingkungan Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 982,
+      "offset_end": 1264,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c28994b7d1744fbee3b2e80ead22e0b3518c53f51d04975668beb407a9ec2e6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.114,
+        0.534,
+        0.219,
+        0.55
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1265,
+      "offset_end": 1274,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff76902ac0993263d7340cd3b5491aa28f8ce0249f843e75410ac1d3c84d1ca6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.534,
+        0.897,
+        0.561
+      ],
+      "raw_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 1275,
+      "offset_end": 1338,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "11430b8b2a83ba504c2c6255d138cc1df0f82595134f31736e4324335845b51b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.275,
+        0.561,
+        0.898,
+        0.59
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan Dan Penyelenggaraan Pendidikan;",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 17 Tahun 2010 tentang Pengelolaan Dan Penyelenggaraan Pendidikan;",
+      "offset_start": 1339,
+      "offset_end": 1434,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "baa14a17838608b08c53e66ed39c265e3fd8782a0d3fb671318f9c246f9815b9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.275,
+        0.589,
+        0.898,
+        0.631
+      ],
+      "raw_text": "3. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Pemerintah Nomor 04 Tahun 2014 tentang Penyelenggaraan Pendidikan Tinggi Dan Pengelolaan Perguruan Tinggi;",
+      "offset_start": 1435,
+      "offset_end": 1554,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a96f92d15208ccc3e87f3caa16946f532a56845f5d18bb4106d6117e83fda438",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.63,
+        0.898,
+        0.672
+      ],
+      "raw_text": "4. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standart Nasional Pendidikan Tinggi;",
+      "normalized_text": "4. Peraturan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 44 Tahun 2015 tentang Standart Nasional Pendidikan Tinggi;",
+      "offset_start": 1555,
+      "offset_end": 1680,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "564c66f8c9aa8e8547b14f74bd0f802a3fb48a5c5c6a6d95b63768f0f2426dc0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.672,
+        0.899,
+        0.728
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan, Kebudayaan, Riset, Dan Teknologi Nomor 6 Tahun 2022 tentang Ijazah, Sertifikat Kompetensi, Sertifikat Profesi, Gelar, Dan Kesetaraan Ijazah Perguruan Tinggi Negara Lain;",
+      "normalized_text": "5. Peraturan Menteri Pendidikan, Kebudayaan, Riset, Dan Teknologi Nomor 6 Tahun 2022 tentang Ijazah, Sertifikat Kompetensi, Sertifikat Profesi, Gelar, Dan Kesetaraan Ijazah Perguruan Tinggi Negara Lain;",
+      "offset_start": 1681,
+      "offset_end": 1883,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "353838f99d4442e7943892333c978c8d4dbb16ca82ed14f9ccf5f5ed3b9169a8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.275,
+        0.728,
+        0.899,
+        0.77
+      ],
+      "raw_text": "6. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "6. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1884,
+      "offset_end": 2035,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "035537f167dbce26ac7cc2ee298cdef0d31efc98cc89f67a2c7f3b2d9bf1736a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.276,
+        0.769,
+        0.899,
+        0.812
+      ],
+      "raw_text": "7. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 257 Tahun 2017 tentang Nama Program Studi Pada Perguruan Tinggi;",
+      "normalized_text": "7. Keputusan Menteri Riset, Teknologi, Dan Pendidikan Tinggi Nomor 257 Tahun 2017 tentang Nama Program Studi Pada Perguruan Tinggi;",
+      "offset_start": 2036,
+      "offset_end": 2167,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca9a5f2ccd043b48cecfcd6043ba17dc21e6abb96acbecb82e3c9aa3516f5172",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.645,
+        0.824,
+        0.898,
+        0.839
+      ],
+      "raw_text": "8. Keputusan Menteri .....",
+      "normalized_text": "8. Keputusan Menteri .....",
+      "offset_start": 2168,
+      "offset_end": 2194,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cfd3ed4f840425b594ecee35786d9fd632c5a5d04b356eb52fc641e6c6125ecc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.047,
+        0.882,
+        0.242,
+        0.899
+      ],
+      "raw_text": "Bridge to the Future",
+      "normalized_text": "Bridge to the Future",
+      "offset_start": 2195,
+      "offset_end": 2215,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "590c4bde9d300b700cb5115ba54797e68e13b3948ade3d6c79fb4cb1c57bbcc7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.266,
+        0.051,
+        0.889,
+        0.095
+      ],
+      "raw_text": "8. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi, Nomor 32054 Tahun 2021 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "8. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi, Nomor 32054 Tahun 2021 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 2216,
+      "offset_end": 2375,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0a2bb514e48c81d5ed9ced467de7793c2700980baaf2913a627e4c8a8bc3b87d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.266,
+        0.094,
+        0.888,
+        0.123
+      ],
+      "raw_text": "9. Peraturan Direktur Politeknik Elektronika Negeri Surabaya Nomor 1 Tahun 2022 tentang Peraturan Akademik;",
+      "normalized_text": "9. Peraturan Direktur Politeknik Elektronika Negeri Surabaya Nomor 1 Tahun 2022 tentang Peraturan Akademik;",
+      "offset_start": 2376,
+      "offset_end": 2483,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5eac47f85f2c69d6dd0c0a0fdbdc45648c6cfd5c8212da9ece2d726b6765690",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.414,
+        0.135,
+        0.58,
+        0.15
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 2484,
+      "offset_end": 2496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "10241ce9d52b3e9bcc76aea29c1b465d493bd48978d4e0445870b70cd802d9dd",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.23,
+        0.163,
+        0.898,
+        0.222
+      ],
+      "raw_text": ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": ": PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 2497,
+      "offset_end": 2684,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f14e614be47358288d438ce9fd4921853faed5ea498e71a31eed767e7a0a68f1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "BAB I KETENTUAN UMUM"
+      ],
+      "bbox": [
+        0.396,
+        0.248,
+        0.601,
+        0.277
+      ],
+      "raw_text": "BAB I KETENTUAN UMUM",
+      "normalized_text": "BAB I KETENTUAN UMUM",
+      "offset_start": 2685,
+      "offset_end": 2705,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e3b4086aa5b1e05ea4dfa07eb74b9c0828a63362c584029fb6e8bb7b4c3e488f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.458,
+        0.29,
+        0.538,
+        0.305
+      ],
+      "raw_text": "Pasal 1",
+      "normalized_text": "Pasal 1",
+      "offset_start": 2706,
+      "offset_end": 2713,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "911a4c9085ef5ca903488e7466623ac86d99291a7284925c860a8618f1aa7bef",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.106,
+        0.318,
+        0.552,
+        0.333
+      ],
+      "raw_text": "Dalam peraturan ini yang dimaksud dengan :",
+      "normalized_text": "Dalam peraturan ini yang dimaksud dengan :",
+      "offset_start": 2714,
+      "offset_end": 2756,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9e3e9eea2ad7fa2e8189c076abb1ed9a4e6e5a40d5aa1cd5ba550baa385069d0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.106,
+        0.331,
+        0.891,
+        0.388
+      ],
+      "raw_text": "(1) Ijazah adalah dokumen yang diberikan kepada lulusan pendidikan sebagai pengakuan terhadap prestasi belajar dan/atau penyelesaian program studi terakreditasi yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "(1) Ijazah adalah dokumen yang diberikan kepada lulusan pendidikan sebagai pengakuan terhadap prestasi belajar dan/atau penyelesaian program studi terakreditasi yang diselenggarakan oleh Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 2757,
+      "offset_end": 2983,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a7342e5149195ea34656076ef37100a1d33659452524a7b8fda9bd75ed6de1ac",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.106,
+        0.387,
+        0.892,
+        0.415
+      ],
+      "raw_text": "(2) Transkrip Akademik adalah kumpulan nilai mata kuliah kumulatif yang telah ditempuh;",
+      "normalized_text": "(2) Transkrip Akademik adalah kumpulan nilai mata kuliah kumulatif yang telah ditempuh;",
+      "offset_start": 2984,
+      "offset_end": 3071,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f8fb4c454d3b132e5cef166df6244286f58983f3de89ec1d86ac8f94aa5aef32",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.108,
+        0.415,
+        0.892,
+        0.457
+      ],
+      "raw_text": "(3) Surat Keterangan Pendamping Ijazah (SKPI) adalah dokumen yang memuat informasi tentang pemenuhan kompetensi lulusan dalam suatu Program Pendidikan Tinggi",
+      "normalized_text": "(3) Surat Keterangan Pendamping Ijazah (SKPI) adalah dokumen yang memuat informasi tentang pemenuhan kompetensi lulusan dalam suatu Program Pendidikan Tinggi",
+      "offset_start": 3072,
+      "offset_end": 3229,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17988f13314acfb77133a549d6115459289fec468c5e65747f552c52a8fb67c8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.108,
+        0.456,
+        0.892,
+        0.512
+      ],
+      "raw_text": "(4) Penomoran Ijazah Nasional (PIN) adalah sistem penomoran ijazah yang diberlakukan secara nasional dengan menggunakan format penomoran tertentu dan dikeluarkan oleh Kementerian Riset, Teknologi, Dan Pendidikan Tinggi;",
+      "normalized_text": "(4) Penomoran Ijazah Nasional (PIN) adalah sistem penomoran ijazah yang diberlakukan secara nasional dengan menggunakan format penomoran tertentu dan dikeluarkan oleh Kementerian Riset, Teknologi, Dan Pendidikan Tinggi;",
+      "offset_start": 3230,
+      "offset_end": 3449,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82d53ce45b59de48568eaa67c8c4616d413d32f47aaa26fe073de370f4793f1f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.108,
+        0.512,
+        0.782,
+        0.527
+      ],
+      "raw_text": "(5) Direktur adalah Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "(5) Direktur adalah Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 3450,
+      "offset_end": 3518,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8eb33d390abeca3758cd03771dfd20b3893f57a45ec69e1f81fbeb704a0dfe38",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.108,
+        0.526,
+        0.893,
+        0.568
+      ],
+      "raw_text": "(6) Wakil Direktur Bidang Akademik adalah pembantu Direktur dalam memimpin pelaksanaan pendidikan, penelitian, dan pengabdian kepada masyarakat",
+      "normalized_text": "(6) Wakil Direktur Bidang Akademik adalah pembantu Direktur dalam memimpin pelaksanaan pendidikan, penelitian, dan pengabdian kepada masyarakat",
+      "offset_start": 3519,
+      "offset_end": 3662,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5147dced9f0d5b922e8bbac7ed6cd674e7b8e840412de2a9f44f6d3b641d46f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 1"
+      ],
+      "bbox": [
+        0.108,
+        0.568,
+        0.894,
+        0.626
+      ],
+      "raw_text": "(7) Departemen/Jurusan adalah unsur pelaksana pendidikan akademik vokasi di Politeknik Elektronika Negeri Surabaya yang mengkoordinasikan dan melaksanakan kegiatan akademik dalam satu atau beberapa disiplin ilmu dan teknologi;",
+      "normalized_text": "(7) Departemen/Jurusan adalah unsur pelaksana pendidikan akademik vokasi di Politeknik Elektronika Negeri Surabaya yang mengkoordinasikan dan melaksanakan kegiatan akademik dalam satu atau beberapa disiplin ilmu dan teknologi;",
+      "offset_start": 3663,
+      "offset_end": 3889,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "04cb1aa14e84ecfb68d601d024add86cb72a4734416fcf7000821245f854a8be",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "BAB II JENIS DAN PENULISAN GELAR"
+      ],
+      "bbox": [
+        0.345,
+        0.651,
+        0.659,
+        0.68
+      ],
+      "raw_text": "BAB II JENIS DAN PENULISAN GELAR",
+      "normalized_text": "BAB II JENIS DAN PENULISAN GELAR",
+      "offset_start": 3890,
+      "offset_end": 3922,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cec1f16257b4bdd80109055bf3ef760ddff8d5685b8b3064436fc04d9b2734f1",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.464,
+        0.693,
+        0.539,
+        0.708
+      ],
+      "raw_text": "Pasal 2",
+      "normalized_text": "Pasal 2",
+      "offset_start": 3923,
+      "offset_end": 3930,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cb5be59404caef5fc2d27139dadfc340840e4a957f250860c6347c6d3537b62e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.109,
+        0.72,
+        0.894,
+        0.763
+      ],
+      "raw_text": "(1) Gelar adalah sebutan yang diberikan kepada mahasiswa yang dinyatakan lulus setelah mengikuti program pendidikan di Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "(1) Gelar adalah sebutan yang diberikan kepada mahasiswa yang dinyatakan lulus setelah mengikuti program pendidikan di Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 3931,
+      "offset_end": 4089,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "047dfcf2054758fdf4bd2f7ec76ccd05f18325d6f28b1b0660be3df4ca4d4469",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.11,
+        0.762,
+        0.894,
+        0.791
+      ],
+      "raw_text": "(2) Gelar ditulis di belakang nama lulusan dengan mencantumkan singkatan Gelar setiap Program Studi.",
+      "normalized_text": "(2) Gelar ditulis di belakang nama lulusan dengan mencantumkan singkatan Gelar setiap Program Studi.",
+      "offset_start": 4090,
+      "offset_end": 4190,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "de9fa1fa89ce71c2df76da4b24ed0b92b056c811f969c1f370bf92582758a7cb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.11,
+        0.79,
+        0.894,
+        0.819
+      ],
+      "raw_text": "(3) Gelar dan singkatan Gelar yang dimaksud pada ayat 2 adalah sebagai berikut :",
+      "normalized_text": "(3) Gelar dan singkatan Gelar yang dimaksud pada ayat 2 adalah sebagai berikut :",
+      "offset_start": 4191,
+      "offset_end": 4271,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5179d218b06e66d96ea1edbf8fd9b3ad24891b0e1e9d03223d8a19dd6cdf4404",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.819,
+        0.831,
+        0.893,
+        0.845
+      ],
+      "raw_text": "No. .....",
+      "normalized_text": "No. .....",
+      "offset_start": 4272,
+      "offset_end": 4281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c89f6d3c94400175d69d361b17b312572a52e1b31e309ac7293f5eb2992e454a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.106,
+        0.053,
+        0.889,
+        0.786
+      ],
+      "raw_text": "<table><tr><td>No.</td><td>Nama Departemen/ Program Studi</td><td>Gelar</td><td>Singkatan</td></tr><tr><td>I.</td><td>Program Pasca Sarjana</td><td></td><td></td></tr><tr><td>1</td><td>Program Studi Magister Terapan Teknik Elektro</td><td>Magister Terapan Teknik</td><td>M.Tr.T.</td></tr><tr><td>2</td><td>Program Studi Magister Terapan Teknik Informatika Dan Komputer</td><td>Magister Terapan Komputer</td><td>M.Tr.Kom.</td></tr><tr><td>II.</td><td>Departemen Teknik Elektro</td><td></td><td></td></tr><tr><td>3</td><td>Program Studi Sarjana Terapan Teknik Elektronika</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>4</td><td>Program Studi Diploma Tiga (D3) Teknik Elektronika</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td></tr><tr><td>5</td><td>Program Studi Sarjana Terapan Teknik Telekomunikasi</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>6</td><td>Program Studi Diploma Tiga (D3) Teknik Telekomunikasi</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td></tr><tr><td>7</td><td>Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>8</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Internet</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>9</td><td>Program Studi Sarjana Terapan Teknik Elektro Industri</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>10</td><td>Program Studi Diploma Tiga (D3) Teknik Elektro Industri</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td></tr><tr><td>III.</td><td colspan=\"2\">Departemen Teknik Informatika dan Komputer</td><td></td></tr><tr><td>11</td><td>Program Studi Sarjana Terapan Teknik Informatika</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>12</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>13</td><td>Program Studi Diploma Tiga (D3) Pjj Teknik Informatika</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>14</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>15</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>16</td><td>Program Studi Sarjana Terapan Sains Data</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>17</td><td>Program Studi Sarjana Terapan Teknik Komputer</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>IV.</td><td>Departemen Teknik Mekanika dan Energi</td><td></td><td></td></tr><tr><td>18</td><td>Program Studi Sarjana Terapan Teknik Mekatronika</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>19</td><td>Program Studi Sarjana Terapan Sistem Pembangkit Energi</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>V.</td><td>Departemen Teknologi Multimedia Kreatif</td><td></td><td></td></tr><tr><td>20</td><td>Program Studi Sarjana Terapan Teknologi Game</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>21</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>22</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>23</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Lamongan</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>24</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Sumenep</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr></table>",
+      "normalized_text": "No. Nama Departemen/ Program Studi Gelar Singkatan I. Program Pasca Sarjana   1 Program Studi Magister Terapan Teknik Elektro Magister Terapan Teknik M.Tr.T. 2 Program Studi Magister Terapan Teknik Informatika Dan Komputer Magister Terapan Komputer M.Tr.Kom. II. Departemen Teknik Elektro   3 Program Studi Sarjana Terapan Teknik Elektronika Sarjana Terapan Teknik S.Tr.T. 4 Program Studi Diploma Tiga (D3) Teknik Elektronika Ahli Madya Teknik A.Md.T. 5 Program Studi Sarjana Terapan Teknik Telekomunikasi Sarjana Terapan Teknik S.Tr.T. 6 Program Studi Diploma Tiga (D3) Teknik Telekomunikasi Ahli Madya Teknik A.Md.T. 7 Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi Sarjana Terapan Teknik S.Tr.T. 8 Program Studi Sarjana Terapan Teknologi Rekayasa Internet Sarjana Terapan Teknik S.Tr.T. 9 Program Studi Sarjana Terapan Teknik Elektro Industri Sarjana Terapan Teknik S.Tr.T. 10 Program Studi Diploma Tiga (D3) Teknik Elektro Industri Ahli Madya Teknik A.Md.T. III. Departemen Teknik Informatika dan Komputer  11 Program Studi Sarjana Terapan Teknik Informatika Sarjana Terapan Komputer S.Tr.Kom. 12 Program Studi Diploma Tiga (D3) Teknik Informatika Ahli Madya Komputer A.Md.Kom. 13 Program Studi Diploma Tiga (D3) Pjj Teknik Informatika Ahli Madya Komputer A.Md.Kom. 14 Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan Ahli Madya Komputer A.Md.Kom. 15 Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep Ahli Madya Komputer A.Md.Kom. 16 Program Studi Sarjana Terapan Sains Data Sarjana Terapan Komputer S.Tr.Kom. 17 Program Studi Sarjana Terapan Teknik Komputer Sarjana Terapan Teknik S.Tr.T. IV. Departemen Teknik Mekanika dan Energi   18 Program Studi Sarjana Terapan Teknik Mekatronika Sarjana Terapan Teknik S.Tr.T. 19 Program Studi Sarjana Terapan Sistem Pembangkit Energi Sarjana Terapan Teknik S.Tr.T. V. Departemen Teknologi Multimedia Kreatif   20 Program Studi Sarjana Terapan Teknologi Game Sarjana Terapan Komputer S.Tr.Kom. 21 Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia Sarjana Terapan Komputer S.Tr.Kom. 22 Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting Ahli Madya Komputer A.Md.Kom. 23 Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Lamongan Ahli Madya Komputer A.Md.Kom. 24 Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Sumenep Ahli Madya Komputer A.Md.Kom.",
+      "offset_start": 4282,
+      "offset_end": 6688,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama Departemen/ Program Studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Gelar",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Singkatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "I.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Pasca Sarjana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Magister Terapan Teknik Elektro",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Magister Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Magister Terapan Teknik Informatika Dan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Magister Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "II.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknik Elektro",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknologi Rekayasa Internet",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "III.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknik Informatika dan Komputer",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Pjj Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Sains Data",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "IV.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknik Mekanika dan Energi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Mekatronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Sistem Pembangkit Energi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "V.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknologi Multimedia Kreatif",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknologi Game",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "23",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Lamongan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Sumenep",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>No.</td><td>Nama Departemen/ Program Studi</td><td>Gelar</td><td>Singkatan</td></tr><tr><td>I.</td><td>Program Pasca Sarjana</td><td></td><td></td></tr><tr><td>1</td><td>Program Studi Magister Terapan Teknik Elektro</td><td>Magister Terapan Teknik</td><td>M.Tr.T.</td></tr><tr><td>2</td><td>Program Studi Magister Terapan Teknik Informatika Dan Komputer</td><td>Magister Terapan Komputer</td><td>M.Tr.Kom.</td></tr><tr><td>II.</td><td>Departemen Teknik Elektro</td><td></td><td></td></tr><tr><td>3</td><td>Program Studi Sarjana Terapan Teknik Elektronika</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>4</td><td>Program Studi Diploma Tiga (D3) Teknik Elektronika</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td></tr><tr><td>5</td><td>Program Studi Sarjana Terapan Teknik Telekomunikasi</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>6</td><td>Program Studi Diploma Tiga (D3) Teknik Telekomunikasi</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td></tr><tr><td>7</td><td>Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>8</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Internet</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>9</td><td>Program Studi Sarjana Terapan Teknik Elektro Industri</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>10</td><td>Program Studi Diploma Tiga (D3) Teknik Elektro Industri</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td></tr><tr><td>III.</td><td colspan=\"2\">Departemen Teknik Informatika dan Komputer</td><td></td></tr><tr><td>11</td><td>Program Studi Sarjana Terapan Teknik Informatika</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>12</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>13</td><td>Program Studi Diploma Tiga (D3) Pjj Teknik Informatika</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>14</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>15</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>16</td><td>Program Studi Sarjana Terapan Sains Data</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>17</td><td>Program Studi Sarjana Terapan Teknik Komputer</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>IV.</td><td>Departemen Teknik Mekanika dan Energi</td><td></td><td></td></tr><tr><td>18</td><td>Program Studi Sarjana Terapan Teknik Mekatronika</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>19</td><td>Program Studi Sarjana Terapan Sistem Pembangkit Energi</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td></tr><tr><td>V.</td><td>Departemen Teknologi Multimedia Kreatif</td><td></td><td></td></tr><tr><td>20</td><td>Program Studi Sarjana Terapan Teknologi Game</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>21</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td></tr><tr><td>22</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>23</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Lamongan</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr><tr><td>24</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting-Kampus Sumenep</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td></tr></table>"
+      },
+      "asset_refs": [
+        "8009f0386d8438a610a63233ab6a87423b4735a5470191b57e75caff053f22de"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e4151c9bf80a7ed73ed8bbbb0a7d6381c024d4e887f5fc980a2b87f2d5296a4c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "header",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.46,
+        0.039,
+        0.536,
+        0.052
+      ],
+      "raw_text": "Pasal 3",
+      "normalized_text": "Pasal 3",
+      "offset_start": 6689,
+      "offset_end": 6696,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1af555abd3168baad300a409eaefc4f074852995e002f12ef55d59729f1cedb2",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.104,
+        0.066,
+        0.89,
+        0.095
+      ],
+      "raw_text": "Gelar dan penulisan Gelar dalam Bahasa Inggris untuk lulusan pendidikan di Politeknik Elektronika Negeri Surabaya, adalah:",
+      "normalized_text": "Gelar dan penulisan Gelar dalam Bahasa Inggris untuk lulusan pendidikan di Politeknik Elektronika Negeri Surabaya, adalah:",
+      "offset_start": 6697,
+      "offset_end": 6819,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "29503133cbd52e46b3105d9492df7a1544fcae43e1a8385d6997d0a07080c743",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.105,
+        0.095,
+        0.889,
+        0.138
+      ],
+      "raw_text": "(1) Lulusan Program Studi yang memiliki gelar Magister Terapan Teknik, ditulis di belakang nama lulusan dengan mencantumkan huruf “M.Tr.T” (Master of Applied Engineering),",
+      "normalized_text": "(1) Lulusan Program Studi yang memiliki gelar Magister Terapan Teknik, ditulis di belakang nama lulusan dengan mencantumkan huruf “M.Tr.T” (Master of Applied Engineering),",
+      "offset_start": 6820,
+      "offset_end": 6991,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a281d8bd76678e6fbf93dd8b55db0a1265074f1986e98a20925c39b16f6a6a5c",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.105,
+        0.137,
+        0.891,
+        0.179
+      ],
+      "raw_text": "(2) Lulusan Program Studi yang memiliki gelar Magister Terapan Komputer, ditulis di belakang nama lulusan dengan mencantumkan huruf \"M.Tr.Kom\" (Master of Computer Engineering),",
+      "normalized_text": "(2) Lulusan Program Studi yang memiliki gelar Magister Terapan Komputer, ditulis di belakang nama lulusan dengan mencantumkan huruf \"M.Tr.Kom\" (Master of Computer Engineering),",
+      "offset_start": 6992,
+      "offset_end": 7168,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bac665cfa9226debb969886a743f62435f7d275c72d470e6aeb599607a310ef3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.106,
+        0.178,
+        0.892,
+        0.221
+      ],
+      "raw_text": "(3) Lulusan Program Studi yang memiliki gelar Sarjana Terapan Teknik, ditulis di belakang nama lulusan dengan mencantumkan huruf “S.Tr.T” (Bachelor of Applied Engineering),",
+      "normalized_text": "(3) Lulusan Program Studi yang memiliki gelar Sarjana Terapan Teknik, ditulis di belakang nama lulusan dengan mencantumkan huruf “S.Tr.T” (Bachelor of Applied Engineering),",
+      "offset_start": 7169,
+      "offset_end": 7341,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b689f28d2d43682e153b30c66cc0a050576adbddedee05dcd9e78301d371eac3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.106,
+        0.221,
+        0.89,
+        0.264
+      ],
+      "raw_text": "(4) Lulusan Program Studi yang memiliki gelar Sarjana Terapan Teknologi, ditulis di belakang nama lulusan dengan mencantumkan huruf “S.Tr.Kom” (Bachelor of Computer Engineering),",
+      "normalized_text": "(4) Lulusan Program Studi yang memiliki gelar Sarjana Terapan Teknologi, ditulis di belakang nama lulusan dengan mencantumkan huruf “S.Tr.Kom” (Bachelor of Computer Engineering),",
+      "offset_start": 7342,
+      "offset_end": 7520,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8bafb101b80d2aaa5f357b8bc8d55b42f39a39dea49da803a8f1494b20388c5e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.106,
+        0.263,
+        0.892,
+        0.305
+      ],
+      "raw_text": "(5) Lulusan Program Studi yang memiliki gelar Ahli Madya Teknik, ditulis di belakang nama lulusan dengan mencantumkan huruf “A.Md.T” (Advanced Diploma of Applied Engineering),",
+      "normalized_text": "(5) Lulusan Program Studi yang memiliki gelar Ahli Madya Teknik, ditulis di belakang nama lulusan dengan mencantumkan huruf “A.Md.T” (Advanced Diploma of Applied Engineering),",
+      "offset_start": 7521,
+      "offset_end": 7696,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8db0351e666e73a8c081155bc630686498018b744050dad50290405b01bf5fd6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 2"
+      ],
+      "bbox": [
+        0.106,
+        0.304,
+        0.892,
+        0.349
+      ],
+      "raw_text": "(6) Lulusan Program Studi yang memiliki gelar Ahli Madya Komputer, ditulis di belakang nama lulusan dengan mencantumkan huruf “A.Md.Kom” (Advanced Diploma of Computer Engineering).",
+      "normalized_text": "(6) Lulusan Program Studi yang memiliki gelar Ahli Madya Komputer, ditulis di belakang nama lulusan dengan mencantumkan huruf “A.Md.Kom” (Advanced Diploma of Computer Engineering).",
+      "offset_start": 7697,
+      "offset_end": 7877,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aa0406fdd910b0afbd385e1767375f99fb4a9277ff879e6d01dfd8a91dc8a0c1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.461,
+        0.374,
+        0.538,
+        0.388
+      ],
+      "raw_text": "Pasal 4",
+      "normalized_text": "Pasal 4",
+      "offset_start": 7878,
+      "offset_end": 7885,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b48981cf5f806667eff12b1792cc71fe2fa22d632f01239938585afe8d7c928",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 4"
+      ],
+      "bbox": [
+        0.105,
+        0.401,
+        0.893,
+        0.46
+      ],
+      "raw_text": "Penulisan Gelar untuk lulusan PENS dalam Bahasa Indonesia dan Bahasa Inggris serta penulisan nama Departemen dan Program Studi dalam Bahasa Ingrris, sebagaimana tercantum pada lampiran yang merupakan bagian tidak terpisahkan dari Peraturan direktur ini.",
+      "normalized_text": "Penulisan Gelar untuk lulusan PENS dalam Bahasa Indonesia dan Bahasa Inggris serta penulisan nama Departemen dan Program Studi dalam Bahasa Ingrris, sebagaimana tercantum pada lampiran yang merupakan bagian tidak terpisahkan dari Peraturan direktur ini.",
+      "offset_start": 7886,
+      "offset_end": 8139,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ebd6bddbe443f901bef8df99ed1c21d7194ba9c06e27e14ff919b4be057efcb0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.462,
+        0.485,
+        0.54,
+        0.499
+      ],
+      "raw_text": "Pasal 5",
+      "normalized_text": "Pasal 5",
+      "offset_start": 8140,
+      "offset_end": 8147,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "208bf996a0976bacea6f52c36bbc294b81e748a969b5b76c8e5edaa1b30c9699",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 5"
+      ],
+      "bbox": [
+        0.106,
+        0.509,
+        0.894,
+        0.553
+      ],
+      "raw_text": "Gelar diberikan kepada mahasiswa yang telah menyelesaikan semua persyaratan yang dibebankan dalam mengikuti suatu program studi dan dinyatakan lulus melalui proses yudisium.",
+      "normalized_text": "Gelar diberikan kepada mahasiswa yang telah menyelesaikan semua persyaratan yang dibebankan dalam mengikuti suatu program studi dan dinyatakan lulus melalui proses yudisium.",
+      "offset_start": 8148,
+      "offset_end": 8321,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "459a9577e830117eb56eb621e429efe23c54d855c6ad2937481b412961fadeff",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.464,
+        0.574,
+        0.539,
+        0.589
+      ],
+      "raw_text": "Pasal 6",
+      "normalized_text": "Pasal 6",
+      "offset_start": 8322,
+      "offset_end": 8329,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe478df467fbcaaf8a08070e6ece2acd9ab335a2b918f4fae434d28d5432abb9",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 6"
+      ],
+      "bbox": [
+        0.108,
+        0.601,
+        0.893,
+        0.632
+      ],
+      "raw_text": "Pada saat peraturan ini mulai berlaku, bahwa Gelar yang diberikan sebelum peraturan ini ditetapkan dinyatakan sah dan tetap berlaku.",
+      "normalized_text": "Pada saat peraturan ini mulai berlaku, bahwa Gelar yang diberikan sebelum peraturan ini ditetapkan dinyatakan sah dan tetap berlaku.",
+      "offset_start": 8330,
+      "offset_end": 8462,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5dd064e18babcbdfee1985be30a312f5d88db6e4b6a21955364d19bfaacc489",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.465,
+        0.657,
+        0.54,
+        0.672
+      ],
+      "raw_text": "Pasal 7",
+      "normalized_text": "Pasal 7",
+      "offset_start": 8463,
+      "offset_end": 8470,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c2de732dd7a5e94c16ab239497fcbdf058d0a737d416a9043d87208f469a2295",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.11,
+        0.685,
+        0.717,
+        0.701
+      ],
+      "raw_text": "Peraturan Direktur ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "Peraturan Direktur ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 8471,
+      "offset_end": 8532,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ac5d8c996081d177b86ed8f79afab3a00fe8702ff0bd197c7a60a9f47e6e8c6",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.269,
+        0.711,
+        0.448,
+        0.812
+      ],
+      "raw_text": "中\n1",
+      "normalized_text": "中 1",
+      "offset_start": 8533,
+      "offset_end": 8536,
+      "table": null,
+      "asset_refs": [
+        "4cffc84759500b969f8f9c9956e40541178dd966cad6eb722d55f65c4f94f98e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3109451fc71dbf1affe4a4409434bc76bc44006c01d44135cac7663072d2ac8e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.346,
+        0.727,
+        0.58,
+        0.741
+      ],
+      "raw_text": "Diretapkan di Surabaya",
+      "normalized_text": "Diretapkan di Surabaya",
+      "offset_start": 8537,
+      "offset_end": 8559,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ad329f83dc7c3e10e00d3521f8fea658fd25ee3fb6154af8d93e0242aec82af",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.435,
+        0.741,
+        0.648,
+        0.755
+      ],
+      "raw_text": "ggal 01 Agustus 2022",
+      "normalized_text": "ggal 01 Agustus 2022",
+      "offset_start": 8560,
+      "offset_end": 8580,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e46b8dfed4835bd1fc1d975b6fc029facfb26bd8114ea6184624cb7238c0800e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.328,
+        0.778,
+        0.408,
+        0.792
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 8581,
+      "offset_end": 8585,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fb01b74b6dcfb262c2639fba6d3d04e99905dfcf08e2afbe8564ed9c81451b01",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.444,
+        0.754,
+        0.892,
+        0.769
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 8586,
+      "offset_end": 8625,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b5efc7f5db5ea9fc897b59b595ba783a85eabfd6d541fb695309ee420f2ba5f5",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.341,
+        0.809,
+        0.569,
+        0.824
+      ],
+      "raw_text": "ALIRIDHO BARAKBAH",
+      "normalized_text": "ALIRIDHO BARAKBAH",
+      "offset_start": 8626,
+      "offset_end": 8643,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9913101da9505706f994283b86bda4c101d049f7e2019072f0d6bc42630f0a00",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.341,
+        0.823,
+        0.612,
+        0.838
+      ],
+      "raw_text": "NIP. 197308162001121001",
+      "normalized_text": "NIP. 197308162001121001",
+      "offset_start": 8644,
+      "offset_end": 8667,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eb6171917c295e935b0751714c12d05b37fb76949d11e6f6b050965aa959bca0",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "Pasal 7"
+      ],
+      "bbox": [
+        0.407,
+        0.025,
+        0.891,
+        0.129
+      ],
+      "raw_text": "LAMPIRAN PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nNOMOR 3 TAHUN 2022\nTANGGAL 1 AGUSTUS 2022\nTENTANG GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "LAMPIRAN PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022 TANGGAL 1 AGUSTUS 2022 TENTANG GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS DI LINGKUNGAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 8668,
+      "offset_end": 8904,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5ee8070aafdf94540046d2557535e0ddd113cf40c94f3187775d7ea828ba48eb",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.234,
+        0.14,
+        0.766,
+        0.166
+      ],
+      "raw_text": "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS",
+      "normalized_text": "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS",
+      "offset_start": 8905,
+      "offset_end": 8971,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f8ca745230ce2c0f51d0d837fec47d8059cf18fa9a3f9aca131e91aca22d06a3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.109,
+        0.185,
+        0.89,
+        0.869
+      ],
+      "raw_text": "<table><tr><td>No.</td><td>Nama Departemen/Program Studi dalam Bahasa Indonesia</td><td>Nama Departemen/Program Studi dalam Bahasa Ingris</td><td>Gelar Bahasa Indonesia</td><td>Singkatan</td><td>Gelar Bahasa Inggris</td></tr><tr><td>I.</td><td>Program Pasca Sarjana</td><td colspan=\"4\">Graduate Program</td></tr><tr><td>1</td><td>Program Studi Magister Terapan Teknik Elektro</td><td>Master Program of Applied Engineering in Electrical Engineering</td><td>Magister Terapan Teknik</td><td>M.Tr.T.</td><td>Master of Applied Engineering</td></tr><tr><td>2</td><td>Program Studi Magister Terapan Teknik Informatika Dan Komputer</td><td>Master Program of Applied Engineering in Informatics and Computer Engineering</td><td>Magister Terapan Komputer</td><td>M.Tr.Kom.</td><td>Master of Computer Engineering</td></tr><tr><td>II.</td><td>Departemen Teknik Elektro</td><td colspan=\"4\">Department of Electrical Engineering</td></tr><tr><td>3</td><td>Program Studi Sarjana Terapan Teknik Elektronika</td><td>Bachelor Program of Applied Engineering in Electronics Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>4</td><td>Program Studi Diploma Tiga (D3) Teknik Elektronika</td><td>Advanced Diploma Program of Applied Engineering in Electronics Engineering</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td><td>Advanced Diploma of Applied Engineering</td></tr><tr><td>5</td><td>Program Studi Sarjana Terapan Teknik Telekomunikasi</td><td>Bachelor Program of Applied Engineering in Telecommunications Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>6</td><td>Program Studi Diploma Tiga (D3) Teknik Telekomunikasi</td><td>Advanced Diploma Program of Applied Engineering in Telecommunications Engineering</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td><td>Advanced Diploma of Applied Engineering</td></tr><tr><td>7</td><td>Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi</td><td>Distance Learning Program for Bachelor Degree of Applied Engineering in Telecommunications Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>8</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Internet</td><td>Bachelor Program of Applied Engineering in Internet Engineering Technology</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>9</td><td>Program Studi Sarjana Terapan Teknik Elektro Industri</td><td>Bachelor Program of Applied Engineering in Industrial Electrical Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>10</td><td>Program Studi Diploma Tiga (D3) Teknik Elektro Industri</td><td>Advanced Diploma Program of Applied Engineering in Industrial Electrical Engineering</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td><td>Advanced Diploma of Applied Engineering</td></tr></table>",
+      "normalized_text": "No. Nama Departemen/Program Studi dalam Bahasa Indonesia Nama Departemen/Program Studi dalam Bahasa Ingris Gelar Bahasa Indonesia Singkatan Gelar Bahasa Inggris I. Program Pasca Sarjana Graduate Program 1 Program Studi Magister Terapan Teknik Elektro Master Program of Applied Engineering in Electrical Engineering Magister Terapan Teknik M.Tr.T. Master of Applied Engineering 2 Program Studi Magister Terapan Teknik Informatika Dan Komputer Master Program of Applied Engineering in Informatics and Computer Engineering Magister Terapan Komputer M.Tr.Kom. Master of Computer Engineering II. Departemen Teknik Elektro Department of Electrical Engineering 3 Program Studi Sarjana Terapan Teknik Elektronika Bachelor Program of Applied Engineering in Electronics Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering 4 Program Studi Diploma Tiga (D3) Teknik Elektronika Advanced Diploma Program of Applied Engineering in Electronics Engineering Ahli Madya Teknik A.Md.T. Advanced Diploma of Applied Engineering 5 Program Studi Sarjana Terapan Teknik Telekomunikasi Bachelor Program of Applied Engineering in Telecommunications Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering 6 Program Studi Diploma Tiga (D3) Teknik Telekomunikasi Advanced Diploma Program of Applied Engineering in Telecommunications Engineering Ahli Madya Teknik A.Md.T. Advanced Diploma of Applied Engineering 7 Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi Distance Learning Program for Bachelor Degree of Applied Engineering in Telecommunications Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering 8 Program Studi Sarjana Terapan Teknologi Rekayasa Internet Bachelor Program of Applied Engineering in Internet Engineering Technology Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering 9 Program Studi Sarjana Terapan Teknik Elektro Industri Bachelor Program of Applied Engineering in Industrial Electrical Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering 10 Program Studi Diploma Tiga (D3) Teknik Elektro Industri Advanced Diploma Program of Applied Engineering in Industrial Electrical Engineering Ahli Madya Teknik A.Md.T. Advanced Diploma of Applied Engineering",
+      "offset_start": 8972,
+      "offset_end": 11223,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama Departemen/Program Studi dalam Bahasa Indonesia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama Departemen/Program Studi dalam Bahasa Ingris",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Gelar Bahasa Indonesia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Singkatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Gelar Bahasa Inggris",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "I.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Pasca Sarjana",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Graduate Program",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Magister Terapan Teknik Elektro",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Master Program of Applied Engineering in Electrical Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Magister Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Master of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Magister Terapan Teknik Informatika Dan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Master Program of Applied Engineering in Informatics and Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Magister Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "M.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Master of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "II.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknik Elektro",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Department of Electrical Engineering",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Electronics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Electronics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Telecommunications Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Telecommunications Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Distance Learning Program for Bachelor Degree of Applied Engineering in Telecommunications Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknologi Rekayasa Internet",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Internet Engineering Technology",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Industrial Electrical Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Elektro Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Industrial Electrical Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>No.</td><td>Nama Departemen/Program Studi dalam Bahasa Indonesia</td><td>Nama Departemen/Program Studi dalam Bahasa Ingris</td><td>Gelar Bahasa Indonesia</td><td>Singkatan</td><td>Gelar Bahasa Inggris</td></tr><tr><td>I.</td><td>Program Pasca Sarjana</td><td colspan=\"4\">Graduate Program</td></tr><tr><td>1</td><td>Program Studi Magister Terapan Teknik Elektro</td><td>Master Program of Applied Engineering in Electrical Engineering</td><td>Magister Terapan Teknik</td><td>M.Tr.T.</td><td>Master of Applied Engineering</td></tr><tr><td>2</td><td>Program Studi Magister Terapan Teknik Informatika Dan Komputer</td><td>Master Program of Applied Engineering in Informatics and Computer Engineering</td><td>Magister Terapan Komputer</td><td>M.Tr.Kom.</td><td>Master of Computer Engineering</td></tr><tr><td>II.</td><td>Departemen Teknik Elektro</td><td colspan=\"4\">Department of Electrical Engineering</td></tr><tr><td>3</td><td>Program Studi Sarjana Terapan Teknik Elektronika</td><td>Bachelor Program of Applied Engineering in Electronics Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>4</td><td>Program Studi Diploma Tiga (D3) Teknik Elektronika</td><td>Advanced Diploma Program of Applied Engineering in Electronics Engineering</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td><td>Advanced Diploma of Applied Engineering</td></tr><tr><td>5</td><td>Program Studi Sarjana Terapan Teknik Telekomunikasi</td><td>Bachelor Program of Applied Engineering in Telecommunications Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>6</td><td>Program Studi Diploma Tiga (D3) Teknik Telekomunikasi</td><td>Advanced Diploma Program of Applied Engineering in Telecommunications Engineering</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td><td>Advanced Diploma of Applied Engineering</td></tr><tr><td>7</td><td>Program Studi Sarjana Terapan Pjj Teknik Telekomunikasi</td><td>Distance Learning Program for Bachelor Degree of Applied Engineering in Telecommunications Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>8</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Internet</td><td>Bachelor Program of Applied Engineering in Internet Engineering Technology</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>9</td><td>Program Studi Sarjana Terapan Teknik Elektro Industri</td><td>Bachelor Program of Applied Engineering in Industrial Electrical Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>10</td><td>Program Studi Diploma Tiga (D3) Teknik Elektro Industri</td><td>Advanced Diploma Program of Applied Engineering in Industrial Electrical Engineering</td><td>Ahli Madya Teknik</td><td>A.Md.T.</td><td>Advanced Diploma of Applied Engineering</td></tr></table>"
+      },
+      "asset_refs": [
+        "01c0aabcbcf07ad005e754c16263e813adbfe46bc5b31e7e648d8f8c9486ff01"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e132e6e024049f05dec696ceb34b7f4a539e1aea99aca200ba6722e026fc2a63",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "table",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.109,
+        0.036,
+        0.903,
+        0.853
+      ],
+      "raw_text": "<table><tr><td>No.</td><td>NamaDepartemen/Program Studi dalam Bahasa Indonesia</td><td>NamaDepartemen/Program Studi dalam Bahasa Ingris</td><td>Gelar Bahasa Indonesia</td><td>Singkatan</td><td>Gelar Bahasa Inggris</td></tr><tr><td>III.</td><td>Departemen TeknikInformatika dan Komputer</td><td colspan=\"4\">Department of Informatics and Computer Engineering</td></tr><tr><td>11</td><td>Program Studi Sarjana Terapan Teknik Informatika</td><td>Bachelor Program of Applied Engineering in Informatics Engineering</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>12</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika</td><td>Advanced Diploma Program of Applied Engineering in Informatics Engineering</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>13</td><td>Program Studi Diploma Tiga (D3) Pjj Teknik Informatika</td><td>Distance Learning Program for Advanced Diploma of Applied Engineering in Informatics Engineering</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>14</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan</td><td>Advanced Diploma Program of Applied Engineering in Informatics Engineering-Lamongan Campus</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>15</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep</td><td>Advanced Diploma Program of Applied Engineering in Informatics Engineering-Sumenep Campus</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>16</td><td>Program Studi Sarjana Terapan Sains Data</td><td>Bachelor Program of Applied Engineering in Applied Data Science</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>17</td><td>Program Studi Sarjana Terapan Teknik Komputer</td><td>Bachelor Program of Applied Engineering in Computer Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>IV.</td><td>Departemen Teknik Mekanika dan</td><td colspan=\"4\">Department of Mechanical and Energy Engineering</td></tr><tr><td>18</td><td>Program Studi Sarjana Terapan Teknik Mekatronika</td><td>Bachelor Program of Applied Engineering in Mechatronics Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>19</td><td>Program Studi Sarjana Terapan Sistem Pembangkit Energi</td><td>Bachelor Program of Applied Engineering in Energy System Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>V.</td><td>Departemen Teknologi Multimedia Kreatif</td><td colspan=\"4\">Department of Creative Multimedia Technology</td></tr><tr><td>20</td><td>Program Studi Sarjana Terapan Teknologi Game</td><td>Bachelor Program of Applied Engineering in Game Technology</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>21</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia</td><td>Bachelor Program of Applied Engineering in Multimedia Engineering Technology</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>22</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting</td><td>Advanced Diploma Program of Applied Engineering in Multimedia Broadcasting Technology</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr></table>",
+      "normalized_text": "No. NamaDepartemen/Program Studi dalam Bahasa Indonesia NamaDepartemen/Program Studi dalam Bahasa Ingris Gelar Bahasa Indonesia Singkatan Gelar Bahasa Inggris III. Departemen TeknikInformatika dan Komputer Department of Informatics and Computer Engineering 11 Program Studi Sarjana Terapan Teknik Informatika Bachelor Program of Applied Engineering in Informatics Engineering Sarjana Terapan Komputer S.Tr.Kom. Bachelor of Computer Engineering 12 Program Studi Diploma Tiga (D3) Teknik Informatika Advanced Diploma Program of Applied Engineering in Informatics Engineering Ahli Madya Komputer A.Md.Kom. Advanced Diploma of Computer Engineering 13 Program Studi Diploma Tiga (D3) Pjj Teknik Informatika Distance Learning Program for Advanced Diploma of Applied Engineering in Informatics Engineering Ahli Madya Komputer A.Md.Kom. Advanced Diploma of Computer Engineering 14 Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan Advanced Diploma Program of Applied Engineering in Informatics Engineering-Lamongan Campus Ahli Madya Komputer A.Md.Kom. Advanced Diploma of Computer Engineering 15 Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep Advanced Diploma Program of Applied Engineering in Informatics Engineering-Sumenep Campus Ahli Madya Komputer A.Md.Kom. Advanced Diploma of Computer Engineering 16 Program Studi Sarjana Terapan Sains Data Bachelor Program of Applied Engineering in Applied Data Science Sarjana Terapan Komputer S.Tr.Kom. Bachelor of Computer Engineering 17 Program Studi Sarjana Terapan Teknik Komputer Bachelor Program of Applied Engineering in Computer Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering IV. Departemen Teknik Mekanika dan Department of Mechanical and Energy Engineering 18 Program Studi Sarjana Terapan Teknik Mekatronika Bachelor Program of Applied Engineering in Mechatronics Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering 19 Program Studi Sarjana Terapan Sistem Pembangkit Energi Bachelor Program of Applied Engineering in Energy System Engineering Sarjana Terapan Teknik S.Tr.T. Bachelor of Applied Engineering V. Departemen Teknologi Multimedia Kreatif Department of Creative Multimedia Technology 20 Program Studi Sarjana Terapan Teknologi Game Bachelor Program of Applied Engineering in Game Technology Sarjana Terapan Komputer S.Tr.Kom. Bachelor of Computer Engineering 21 Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia Bachelor Program of Applied Engineering in Multimedia Engineering Technology Sarjana Terapan Komputer S.Tr.Kom. Bachelor of Computer Engineering 22 Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting Advanced Diploma Program of Applied Engineering in Multimedia Broadcasting Technology Ahli Madya Komputer A.Md.Kom. Advanced Diploma of Computer Engineering",
+      "offset_start": 11224,
+      "offset_end": 14060,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NamaDepartemen/Program Studi dalam Bahasa Indonesia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NamaDepartemen/Program Studi dalam Bahasa Ingris",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Gelar Bahasa Indonesia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Singkatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Gelar Bahasa Inggris",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "III.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen TeknikInformatika dan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Department of Informatics and Computer Engineering",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Informatics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "12",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Informatics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "13",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Pjj Teknik Informatika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Distance Learning Program for Advanced Diploma of Applied Engineering in Informatics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Informatics Engineering-Lamongan Campus",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Informatics Engineering-Sumenep Campus",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "16",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Sains Data",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Applied Data Science",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "17",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "IV.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknik Mekanika dan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Department of Mechanical and Energy Engineering",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknik Mekatronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Mechatronics Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "19",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Sistem Pembangkit Energi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Energy System Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Teknik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.T.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Applied Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "V.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Departemen Teknologi Multimedia Kreatif",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Department of Creative Multimedia Technology",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknologi Game",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Game Technology",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "21",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor Program of Applied Engineering in Multimedia Engineering Technology",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sarjana Terapan Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S.Tr.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bachelor of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma Program of Applied Engineering in Multimedia Broadcasting Technology",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ahli Madya Komputer",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A.Md.Kom.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Advanced Diploma of Computer Engineering",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>No.</td><td>NamaDepartemen/Program Studi dalam Bahasa Indonesia</td><td>NamaDepartemen/Program Studi dalam Bahasa Ingris</td><td>Gelar Bahasa Indonesia</td><td>Singkatan</td><td>Gelar Bahasa Inggris</td></tr><tr><td>III.</td><td>Departemen TeknikInformatika dan Komputer</td><td colspan=\"4\">Department of Informatics and Computer Engineering</td></tr><tr><td>11</td><td>Program Studi Sarjana Terapan Teknik Informatika</td><td>Bachelor Program of Applied Engineering in Informatics Engineering</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>12</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika</td><td>Advanced Diploma Program of Applied Engineering in Informatics Engineering</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>13</td><td>Program Studi Diploma Tiga (D3) Pjj Teknik Informatika</td><td>Distance Learning Program for Advanced Diploma of Applied Engineering in Informatics Engineering</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>14</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Lamongan</td><td>Advanced Diploma Program of Applied Engineering in Informatics Engineering-Lamongan Campus</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>15</td><td>Program Studi Diploma Tiga (D3) Teknik Informatika-Kampus Sumenep</td><td>Advanced Diploma Program of Applied Engineering in Informatics Engineering-Sumenep Campus</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr><tr><td>16</td><td>Program Studi Sarjana Terapan Sains Data</td><td>Bachelor Program of Applied Engineering in Applied Data Science</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>17</td><td>Program Studi Sarjana Terapan Teknik Komputer</td><td>Bachelor Program of Applied Engineering in Computer Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>IV.</td><td>Departemen Teknik Mekanika dan</td><td colspan=\"4\">Department of Mechanical and Energy Engineering</td></tr><tr><td>18</td><td>Program Studi Sarjana Terapan Teknik Mekatronika</td><td>Bachelor Program of Applied Engineering in Mechatronics Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>19</td><td>Program Studi Sarjana Terapan Sistem Pembangkit Energi</td><td>Bachelor Program of Applied Engineering in Energy System Engineering</td><td>Sarjana Terapan Teknik</td><td>S.Tr.T.</td><td>Bachelor of Applied Engineering</td></tr><tr><td>V.</td><td>Departemen Teknologi Multimedia Kreatif</td><td colspan=\"4\">Department of Creative Multimedia Technology</td></tr><tr><td>20</td><td>Program Studi Sarjana Terapan Teknologi Game</td><td>Bachelor Program of Applied Engineering in Game Technology</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>21</td><td>Program Studi Sarjana Terapan Teknologi Rekayasa Multimedia</td><td>Bachelor Program of Applied Engineering in Multimedia Engineering Technology</td><td>Sarjana Terapan Komputer</td><td>S.Tr.Kom.</td><td>Bachelor of Computer Engineering</td></tr><tr><td>22</td><td>Program Studi Diploma Tiga (D3) Teknologi Multimedia Broadcasting</td><td>Advanced Diploma Program of Applied Engineering in Multimedia Broadcasting Technology</td><td>Ahli Madya Komputer</td><td>A.Md.Kom.</td><td>Advanced Diploma of Computer Engineering</td></tr></table>"
+      },
+      "asset_refs": [
+        "7cda300c921940935102f619320d2182b94ec2075e5064b8e66bba0c1c13c16f"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "33ddfffeb0804463ae30e89c4e62f5c3a9d4a68be4031212d61408df4b032074",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "table",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.108,
+        0.046,
+        0.899,
+        0.279
+      ],
+      "raw_text": "| No. | NamaDepartemen/Program Studi dalam Bahasa Indonesia | NamaDepartemen/Program Studi dalam Bahasa Ingris | Gelar Bahasa Indonesia | Singkatan | Gelar Bahasa Inggris |\n| --- | --- | --- | --- | --- | --- |\n| 23 | Program StudiDiploma Tiga (D3)TeknologiMultimediaBroadcasting-KampusLamongan | Advanced DiplomaProgram of Applied Engineering in MultimediaBroadcasting Technology-Lamongan Campus | AhliMadya Komputer | A.Md.Kom. | Advanced Diploma of Computer Engineering |\n| 24 | Program StudiDiploma Tiga (D3)TeknologiMultimediaBroadcasting-Kampus Sumenep | Advanced DiplomaProgram of Applied Engineering in Multimedia Broadcasting Technology-Sumenep Campus | AhliMadya Komputer | A.Md.Kom. | Advanced Diploma of Computer Engineering |",
+      "normalized_text": "| No. | NamaDepartemen/Program Studi dalam Bahasa Indonesia | NamaDepartemen/Program Studi dalam Bahasa Ingris | Gelar Bahasa Indonesia | Singkatan | Gelar Bahasa Inggris | | --- | --- | --- | --- | --- | --- | | 23 | Program StudiDiploma Tiga (D3)TeknologiMultimediaBroadcasting-KampusLamongan | Advanced DiplomaProgram of Applied Engineering in MultimediaBroadcasting Technology-Lamongan Campus | AhliMadya Komputer | A.Md.Kom. | Advanced Diploma of Computer Engineering | | 24 | Program StudiDiploma Tiga (D3)TeknologiMultimediaBroadcasting-Kampus Sumenep | Advanced DiplomaProgram of Applied Engineering in Multimedia Broadcasting Technology-Sumenep Campus | AhliMadya Komputer | A.Md.Kom. | Advanced Diploma of Computer Engineering |",
+      "offset_start": 14061,
+      "offset_end": 14799,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "No.",
+              "NamaDepartemen/Program Studi dalam Bahasa Indonesia",
+              "NamaDepartemen/Program Studi dalam Bahasa Ingris",
+              "Gelar Bahasa Indonesia",
+              "Singkatan",
+              "Gelar Bahasa Inggris"
+            ]
+          },
+          {
+            "cells": [
+              "23",
+              "Program StudiDiploma Tiga (D3)TeknologiMultimediaBroadcasting-KampusLamongan",
+              "Advanced DiplomaProgram of Applied Engineering in MultimediaBroadcasting Technology-Lamongan Campus",
+              "AhliMadya Komputer",
+              "A.Md.Kom.",
+              "Advanced Diploma of Computer Engineering"
+            ]
+          },
+          {
+            "cells": [
+              "24",
+              "Program StudiDiploma Tiga (D3)TeknologiMultimediaBroadcasting-Kampus Sumenep",
+              "Advanced DiplomaProgram of Applied Engineering in Multimedia Broadcasting Technology-Sumenep Campus",
+              "AhliMadya Komputer",
+              "A.Md.Kom.",
+              "Advanced Diploma of Computer Engineering"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "79b2b085b891a15eafa8d1fcd53692a2cdaacdd4d4896efa77ae555a7a3ea032"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "17d1ab339f46b861897581f1e4a189da075be020263234ec95ae121a5aa0b7c9",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "image",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.29,
+        0.323,
+        0.473,
+        0.447
+      ],
+      "raw_text": "POLITEKNIKELEKTRONIKANEGERIAURABAYA\n6",
+      "normalized_text": "POLITEKNIKELEKTRONIKANEGERIAURABAYA 6",
+      "offset_start": 14800,
+      "offset_end": 14837,
+      "table": null,
+      "asset_refs": [
+        "8127f70b846f852df06afaae46a79dba2ac786132303d88f193bf8c83894ec62"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b6f22cacb1aebcb7378d5c9edcb95f2edb77ea4ec10c95e38ffe038ac61182f",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.338,
+        0.432,
+        0.609,
+        0.446
+      ],
+      "raw_text": "NIP. 197308162001121001",
+      "normalized_text": "NIP. 197308162001121001",
+      "offset_start": 14838,
+      "offset_end": 14861,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c76457d6c0cd7e30d8afa69e8a3d13d8b3f876ccba6024949cfb5e3ea0c143a",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.322,
+        0.418,
+        0.567,
+        0.432
+      ],
+      "raw_text": "ALIRIDHO BARAKBAH",
+      "normalized_text": "ALIRIDHO BARAKBAH",
+      "offset_start": 14862,
+      "offset_end": 14879,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ecb893b78c24ecb0925676e3de05ceabd2750bb0cdf0fb3a1ca0ffbdebc3ad23",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "PERATURAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR 3 TAHUN 2022",
+        "GELAR BAGI LULUSAN DAN PENAMAAN PROGRAM STUDI DALAM BAHASA INGGRIS"
+      ],
+      "bbox": [
+        0.446,
+        0.363,
+        0.889,
+        0.377
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 14880,
+      "offset_end": 14919,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

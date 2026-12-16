@@ -1,0 +1,359 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-274",
+  "source_path": "data/documents_extracted/output_09_formulir/permohonan-surat-keterangan-domisili-mahasiswa-pens.zip",
+  "source_sha256": "914213aa099708d663252497be0e206e139d0a6c28a7eefc0b4a39e70b356778",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "10423b3d6fc270a5c42a83b7f2f45bb46bfdf35117de939a68e539434e2179e8",
+      "member": "images/page_0_image_10.jpg",
+      "size": 70333,
+      "sha256": "8fc92ca8392d45ed4b6439146d77899473bbbbb4f1ac8eb8eb6f97e3ab5a3c30"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "366d99aa4de71f62b9990ea35eef3796984a94a84ebb70fe2d65e040bdf11833",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.079,
+        0.023,
+        0.225,
+        0.113
+      ],
+      "raw_text": "PENS",
+      "normalized_text": "PENS",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5697b0b230a50c03fe9b74d4ab2160ee5f23f0023d3769ea04b52e8c3fe74e3f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.314,
+        0.018,
+        0.872,
+        0.116
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN,\nRISET, DAN TEKNOLOGI\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nJalan Raya ITS, Sukolilo, Surabaya, 60111\nTelepon: +62-31-5947280 (hunting); Fax: +62-31-5946114\nLaman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN, KEBUDAYAAN, RISET, DAN TEKNOLOGI POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Jalan Raya ITS, Sukolilo, Surabaya, 60111 Telepon: +62-31-5947280 (hunting); Fax: +62-31-5946114 Laman: https://www.pens.ac.id; E-mail: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 252,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57fed84a4261b69e6deefe5a889dc5f4c09610ea2d355dec92fcfaa5ebd8e1cb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.754,
+        0.127,
+        0.896,
+        0.142
+      ],
+      "raw_text": "04 Februari 2022",
+      "normalized_text": "04 Februari 2022",
+      "offset_start": 253,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "87e3dd2f626060ec286201fb63caf36260f8ceea7fbb84a675e9d8e736181db5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.101,
+        0.141,
+        0.351,
+        0.156
+      ],
+      "raw_text": "Nomor : 1185/PL14/AK2022",
+      "normalized_text": "Nomor : 1185/PL14/AK2022",
+      "offset_start": 270,
+      "offset_end": 294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d2dcc4337016eeda79374a5b500761c41b6de148ad69684b77551c984921915",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.101,
+        0.155,
+        0.651,
+        0.171
+      ],
+      "raw_text": "Hal : Permohonan Surat Keterangan Domisili Mahasiswa PENS",
+      "normalized_text": "Hal : Permohonan Surat Keterangan Domisili Mahasiswa PENS",
+      "offset_start": 295,
+      "offset_end": 352,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5d6bc0b82dc21d4aec89ee4ef74a721dfd9c90da64c407a0b839656bb9e6f3c8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.102,
+        0.197,
+        0.552,
+        0.255
+      ],
+      "raw_text": "Yth.\nPemilik Kost/Rumah Sewa/Apartemen Wali Mahasiswa\nPoliteknik Elektronika Negeri Surabaya\ndi tempat",
+      "normalized_text": "Yth. Pemilik Kost/Rumah Sewa/Apartemen Wali Mahasiswa Politeknik Elektronika Negeri Surabaya di tempat",
+      "offset_start": 353,
+      "offset_end": 455,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6763b03a61c95c0034b4f86322c911275844c28c4fc7fb57c17e523889a1d5c7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.102,
+        0.278,
+        0.898,
+        0.334
+      ],
+      "raw_text": "Sehubungan dengan mulai diselenggarakannya Pembelajaran Tatap Muka (PTM) Terbatas pada semester genap 2021/2022 di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini kami sampaikan mohon kerjasamanya kepada pemilik kost/rumah sewa/apartemen yang di tempati oleh mahasiswa PENS.",
+      "normalized_text": "Sehubungan dengan mulai diselenggarakannya Pembelajaran Tatap Muka (PTM) Terbatas pada semester genap 2021/2022 di lingkungan Politeknik Elektronika Negeri Surabaya, bersama ini kami sampaikan mohon kerjasamanya kepada pemilik kost/rumah sewa/apartemen yang di tempati oleh mahasiswa PENS.",
+      "offset_start": 456,
+      "offset_end": 745,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2395f95ef444d90e7171025ba0392bb82dc8cb7f50d3ffc36b00fee6fc4cb2f4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.102,
+        0.333,
+        0.899,
+        0.377
+      ],
+      "raw_text": "PENS telah menyediakan blanko Permohonan Surat Keterangan Domisili dan telah diisi/dilengkapi oleh mahasiswa, selanjutnya mohon kerjasama pemilik kost/rumah sewa/apartemen untuk mengkoordinir penyelesaian pengurusan Surat Keterangan Domisili kepada pihak RT/RW setempat.",
+      "normalized_text": "PENS telah menyediakan blanko Permohonan Surat Keterangan Domisili dan telah diisi/dilengkapi oleh mahasiswa, selanjutnya mohon kerjasama pemilik kost/rumah sewa/apartemen untuk mengkoordinir penyelesaian pengurusan Surat Keterangan Domisili kepada pihak RT/RW setempat.",
+      "offset_start": 746,
+      "offset_end": 1016,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5458279622477e870a5247d481a4a2d6d3d3f01d67e47cf988f302aa7a5db203",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.103,
+        0.387,
+        0.79,
+        0.404
+      ],
+      "raw_text": "Demikian permohonan kami, atas perhatian dan kerjasamanya diucapkan terima kasih.",
+      "normalized_text": "Demikian permohonan kami, atas perhatian dan kerjasamanya diucapkan terima kasih.",
+      "offset_start": 1017,
+      "offset_end": 1098,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d0e8ccf861f56d24df70d4fbdc7dc581f683150a6c2d278c36bb79afa8c6d29",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.547,
+        0.441,
+        0.824,
+        0.457
+      ],
+      "raw_text": "WKNİrektur Bidang Akademik,",
+      "normalized_text": "WKNİrektur Bidang Akademik,",
+      "offset_start": 1099,
+      "offset_end": 1126,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9eae80869b4aff9eb3c744eafbff714863cdda9628c8111356a6d33a9888906",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.499,
+        0.427,
+        0.824,
+        0.541
+      ],
+      "raw_text": "POLTENKELERHNCektur Bidang Akadem\n1一Si\nC\n8\nNhan1 2120312STo.MSc\n7\n1",
+      "normalized_text": "POLTENKELERHNCektur Bidang Akadem 1一Si C 8 Nhan1 2120312STo.MSc 7 1",
+      "offset_start": 1127,
+      "offset_end": 1194,
+      "table": null,
+      "asset_refs": [
+        "10423b3d6fc270a5c42a83b7f2f45bb46bfdf35117de939a68e539434e2179e8"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9540a139da1fac02b5a292a537d2590f18a0ad7163b0a96fea9685b651d36f0d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.546,
+        0.496,
+        0.826,
+        0.511
+      ],
+      "raw_text": "Dr. Bambang Sumantri, ST., M.Sc.",
+      "normalized_text": "Dr. Bambang Sumantri, ST., M.Sc.",
+      "offset_start": 1195,
+      "offset_end": 1227,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eb7274f543b28efd385bf446d34123151e146960b69a30ced11cb4dfda823f9b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.544,
+        0.51,
+        0.786,
+        0.525
+      ],
+      "raw_text": "NIP. 197812/02003121002",
+      "normalized_text": "NIP. 197812/02003121002",
+      "offset_start": 1228,
+      "offset_end": 1251,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a814a8f44738cdbdee19469aae8a1d24c8f4ffc73992748ebc1af81dd06892e2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.105,
+        0.552,
+        0.368,
+        0.568
+      ],
+      "raw_text": "Tembusan disampaikan kepada :",
+      "normalized_text": "Tembusan disampaikan kepada :",
+      "offset_start": 1252,
+      "offset_end": 1281,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c51dfc49a9fac03557840b6fcc5b90e1b023d7bf29a341cd80e92be0f8415902",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.105,
+        0.567,
+        0.259,
+        0.581
+      ],
+      "raw_text": "Ketua RT dan RW",
+      "normalized_text": "Ketua RT dan RW",
+      "offset_start": 1282,
+      "offset_end": 1297,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "523852174dbd8c6f8e20317561a34ba37d543ca7825ae1428e1e07302e7a95d2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [],
+      "bbox": [
+        0.044,
+        0.883,
+        0.24,
+        0.901
+      ],
+      "raw_text": "Preland de la Future",
+      "normalized_text": "Preland de la Future",
+      "offset_start": 1298,
+      "offset_end": 1318,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

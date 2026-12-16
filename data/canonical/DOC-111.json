@@ -1,0 +1,296 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-111",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sertifikat-akreditasi-institusi-pens-2020-2025.zip",
+  "source_sha256": "c3cb1b656ffe37d2025c801ec4351d536f4a8871fb8e1e66732be2eafce7dab4",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "96c56667529bde1b3c549c0b937a0d05c425727bc74fc35c2e699d250956827a",
+      "member": "images/page_0_image_0.jpg",
+      "size": 27197,
+      "sha256": "bf65613cc45770e082d33837785afd3a69010a3cd1dde2843828bc0345aee929"
+    },
+    {
+      "id": "4c5b45ff882d5e0dcff52b5e0fae98b2671d434e43c9836bd97ab2f8def3e3b1",
+      "member": "images/page_0_image_6.jpg",
+      "size": 23868,
+      "sha256": "4d96fb15d83deab22b2bc64a3e772538f382b052280d03db73edadd58625f228"
+    },
+    {
+      "id": "e174830f74ad4c53e5ec0fe5af58e36fd291021035812b59394159283d734ec7",
+      "member": "images/page_0_image_7.jpg",
+      "size": 24211,
+      "sha256": "d688169b72edafeee10557efa043b178d3916e8a4d587b410088f194056212ef"
+    },
+    {
+      "id": "c7d68b733bf313f7e4dbffbfdab8dce5347865e30b8306e4922df91f3141f1f8",
+      "member": "images/page_0_image_9.jpg",
+      "size": 11123,
+      "sha256": "0ef461171da5ea309883d7398f9a27c31bb167799e5563b8a95301a0861be307"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6f689aafe0e0a21140da95837ab83adb650355742a277cda88de3b52e5e8d4b6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.431,
+        0.091,
+        0.567,
+        0.219
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "96c56667529bde1b3c549c0b937a0d05c425727bc74fc35c2e699d250956827a"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f52fdf9863025e743d42ab99026c5462a1fb092f682fd13caf07a09b84923aa6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.221,
+        0.54,
+        0.258
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bdf7080fecf80898a1dd6949672f56ce5d6bc802e55248197c46fa2f2db4460a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.264,
+        0.286,
+        0.735,
+        0.344
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 8,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1cfca30c645ba69a00e5dcf659ee18cf408fcd10394db9f565a52ff9f6ea8e81",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.181,
+        0.365,
+        0.811,
+        0.496
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi berdasarkan Keputusan BAN-PT No. 52/SK/BAN-PT/Ak-PPJ/PT/IV/2020, menyatakan bahwa **Politeknik Elektronika Negeri Surabaya, Kota Surabaya** memenuhi syarat peringkat",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi berdasarkan Keputusan BAN-PT No. 52/SK/BAN-PT/Ak-PPJ/PT/IV/2020, menyatakan bahwa **Politeknik Elektronika Negeri Surabaya, Kota Surabaya** memenuhi syarat peringkat",
+      "offset_start": 30,
+      "offset_end": 238,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d4545dcf27e2269782f5c292665ecf79d43d7b2c3ae3c319e51a67db691f8064",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.401,
+        0.502,
+        0.588,
+        0.551
+      ],
+      "raw_text": "Akreditasi A",
+      "normalized_text": "Akreditasi A",
+      "offset_start": 239,
+      "offset_end": 251,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9d836addb625dcf4273a28198be55212bb293cdb1db0d7c8745b5b0d4ead55ee",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.315,
+        0.556,
+        0.678,
+        0.609
+      ],
+      "raw_text": "Sertifikat akreditasi perguruan tinggi ini berlaku sejak tanggal 11 - April - 2020 sampai dengan 11 April 2025",
+      "normalized_text": "Sertifikat akreditasi perguruan tinggi ini berlaku sejak tanggal 11 - April - 2020 sampai dengan 11 April 2025",
+      "offset_start": 252,
+      "offset_end": 362,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "19eb2e6a7ebea78c2b0d9c08e6f10f9c353e1f315a81d8361493ff882d337d94",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.163,
+        0.725,
+        0.243,
+        0.885
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 363,
+      "offset_end": 363,
+      "table": null,
+      "asset_refs": [
+        "4c5b45ff882d5e0dcff52b5e0fae98b2671d434e43c9836bd97ab2f8def3e3b1"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9d5bd8587e9e7f5e5703d7cd03dd4cb80cc5e0a9d74f13f95e1e8516cb43be4a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.454,
+        0.719,
+        0.538,
+        0.839
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 364,
+      "offset_end": 364,
+      "table": null,
+      "asset_refs": [
+        "e174830f74ad4c53e5ec0fe5af58e36fd291021035812b59394159283d734ec7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1fa4c1c9cfbce1dab0985244d40ee0e5405b29bb00f9d9101a9a84a2ae3c1673",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.647,
+        0.707,
+        0.798,
+        0.733
+      ],
+      "raw_text": "Jakarta, 14 - April - 2020",
+      "normalized_text": "Jakarta, 14 - April - 2020",
+      "offset_start": 365,
+      "offset_end": 391,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "02cce27c9bd014bb6f5931f05d9c73abb50004041703d6547c99746524464a20",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.688,
+        0.738,
+        0.781,
+        0.813
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 392,
+      "offset_end": 392,
+      "table": null,
+      "asset_refs": [
+        "c7d68b733bf313f7e4dbffbfdab8dce5347865e30b8306e4922df91f3141f1f8"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9abb2f7d11e7fd7d1a3df18ea6f4c307b85eb9d0899de4a37ffa6f2af3a4d1d0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.639,
+        0.813,
+        0.824,
+        0.865
+      ],
+      "raw_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "normalized_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "offset_start": 393,
+      "offset_end": 437,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

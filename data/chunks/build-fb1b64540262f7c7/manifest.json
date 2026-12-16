@@ -1,0 +1,56 @@
+{
+  "build_id": "build-fb1b64540262f7c7",
+  "corpus_digest": "fb1b64540262f7c70fae7827440bd3d6d1cf9002721ec1e56c51070a5d3f849f",
+  "created_at": "2026-10-20T02:19:14.907917+00:00",
+  "frozen": true,
+  "corpus_role_filter": "none (all documents; review_status not used)",
+  "params": {
+    "recursive": {
+      "max_tokens": 400,
+      "min_tokens": 40
+    },
+    "hierarchical": {
+      "max_tokens": 900
+    },
+    "semantic": {
+      "threshold": 0.18,
+      "window": 3,
+      "fallback_tokens": 600
+    }
+  },
+  "strategies": {
+    "recursive": {
+      "docs": 330,
+      "chunks": 2485,
+      "tokens": 836997,
+      "empty_docs": 0,
+      "missing_provenance": 0,
+      "mean_tokens": 336.8,
+      "median_tokens": 383,
+      "p95_tokens": 400,
+      "max_tokens": 400
+    },
+    "hierarchical": {
+      "docs": 330,
+      "chunks": 17142,
+      "tokens": 836997,
+      "empty_docs": 0,
+      "missing_provenance": 0,
+      "mean_tokens": 48.8,
+      "median_tokens": 20,
+      "p95_tokens": 179,
+      "max_tokens": 900
+    },
+    "semantic": {
+      "docs": 330,
+      "chunks": 18062,
+      "tokens": 836997,
+      "empty_docs": 0,
+      "missing_provenance": 0,
+      "mean_tokens": 46.3,
+      "median_tokens": 13,
+      "p95_tokens": 222,
+      "max_tokens": 600
+    }
+  }
+}

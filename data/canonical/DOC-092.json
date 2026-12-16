@@ -1,0 +1,1296 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-092",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/0125_sertifikat-dan-sk-lam-teknik_str-teknik-elektro-industri-21-april-20-april-2030.zip",
+  "source_sha256": "b0236f9d668ca3d6dc3a8a10fc6bc0d0f1e21f96f60cdab366a5e889bd06d4d0",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "0d30039ddec1c4c0d052edbf4b4ac72b851091bd7d83e65f81a55d4080b044dc",
+      "member": "images/page_1_image_10.jpg",
+      "size": 10972,
+      "sha256": "aa886e993ac5d039559e1c2ebfbecf640a973f59dd6abd87bc95e4340485d244"
+    },
+    {
+      "id": "cbb68feea9787096515a7010acf341d0cdf3ad176882a495197b3e56ae5b820d",
+      "member": "images/page_1_image_11.jpg",
+      "size": 10652,
+      "sha256": "896b4a61388fcdfe759ab2c89800731cb57ce9d3dd0bf4b69576882ae52fc70d"
+    },
+    {
+      "id": "32ae52e7d27b8f98eb80788228f95fa80500ab691bb409425dc2399306e828c7",
+      "member": "images/page_2_image_11.jpg",
+      "size": 17065,
+      "sha256": "ef7e96bb1e6108d8058b772652f570a2e22bc34be3e56ecefeeca7ac82ada7b5"
+    },
+    {
+      "id": "a97a5d6a3b4a1b40f8eae94ae0e4a71b1a0d22915ee07cdfdd49c8b23156c50d",
+      "member": "images/page_2_image_12.jpg",
+      "size": 22230,
+      "sha256": "fa9defd3fc58b5b133cec61a6bd4ec74b6c9da3bc5a5f520ffa5af6962884386"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "8533d9b0941c12eeba2f8d3ec204a1d94cd9a115ece29a2fa41bc3d82fa3644f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.111,
+        0.032,
+        0.193,
+        0.111
+      ],
+      "raw_text": "PERSATUAN INSINYUR INDONESIA\nPII",
+      "normalized_text": "PERSATUAN INSINYUR INDONESIA PII",
+      "offset_start": 0,
+      "offset_end": 32,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "32076e464849b92fc6171afa75a23c23ce8adeb8d24592c7c36c05de7881785d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.201,
+        0.031,
+        0.531,
+        0.064
+      ],
+      "raw_text": "Persatuan Insinyur Indonesia  \nThe Institution of Engineers Indonesia",
+      "normalized_text": "Persatuan Insinyur Indonesia The Institution of Engineers Indonesia",
+      "offset_start": 33,
+      "offset_end": 100,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ed3a167b887db77701a655f6a52668b6d7d81efc42d27be56b3c1b7584004804",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.2,
+        0.072,
+        0.595,
+        0.095
+      ],
+      "raw_text": "BADAN TETAP AKREDITASI PROGRAM KETEKNIKAN PERMANENT BODY FOR ENGINEERING PROGRAM ACCREDITATION",
+      "normalized_text": "BADAN TETAP AKREDITASI PROGRAM KETEKNIKAN PERMANENT BODY FOR ENGINEERING PROGRAM ACCREDITATION",
+      "offset_start": 101,
+      "offset_end": 195,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1fbe680a048374c56bf727b5ac1e52ea1245c9530191d4653fc5f691f31d13ca",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.633,
+        0.03,
+        0.719,
+        0.091
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 196,
+      "offset_end": 196,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ff9f661da41c273deb36b19990b6c7d47a53d1c7bc507116f7b98e3faf6130b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.735,
+        0.03,
+        0.868,
+        0.093
+      ],
+      "raw_text": "LEMBAGA\nAKREDITASI\nMANDIRI\nPROGRAM STUDI\nKETEKNIKAN",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN",
+      "offset_start": 197,
+      "offset_end": 248,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ad3739beacea2911384c1c49222c24efc79ab371c6e86ed3cbc9fde396156055",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.635,
+        0.095,
+        0.716,
+        0.109
+      ],
+      "raw_text": "LAM TEKNIK",
+      "normalized_text": "LAM TEKNIK",
+      "offset_start": 249,
+      "offset_end": 259,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c643bab3f78d40ea67c302349a093adb95839b35257e026c2205234ee7aae0d7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025"
+      ],
+      "bbox": [
+        0.227,
+        0.142,
+        0.753,
+        0.206
+      ],
+      "raw_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+      "normalized_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+      "offset_start": 260,
+      "offset_end": 359,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "14d6f0a4cc7a3d54195e62f605bfb1b6aac5770ca383b9babd1d0f36eed76d7b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025"
+      ],
+      "bbox": [
+        0.447,
+        0.213,
+        0.534,
+        0.228
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 360,
+      "offset_end": 367,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f68374febeeefdaaa3f0d9b7fa1f97534a1799e41d533c4f958fdb59032b1ee9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA"
+      ],
+      "bbox": [
+        0.242,
+        0.243,
+        0.737,
+        0.314
+      ],
+      "raw_text": "AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA",
+      "offset_start": 368,
+      "offset_end": 494,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ff3ef88425d84fa1461576aeeecfde303933ad92302a549af25bc6fb8a580ed",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN"
+      ],
+      "bbox": [
+        0.226,
+        0.324,
+        0.753,
+        0.34
+      ],
+      "raw_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN",
+      "offset_start": 495,
+      "offset_end": 546,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "95ba93d729a35c4837ca16c4089b4c14b436d80c586f76e1d5d2f5caff356fb0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.11,
+        0.352,
+        0.204,
+        0.368
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 547,
+      "offset_end": 556,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08ce034d847fd01e783152464fa5ed0fa399a39001e8a2f4c3ad66c092786cdf",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.324,
+        0.352,
+        0.872,
+        0.47
+      ],
+      "raw_text": "bahwa untuk melaksanakan ketentuan Pasal 75 Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi, perlu menetapkan Keputusan Lembaga Akreditasi Mandiri Program Studi Keteknikan tentang Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya.",
+      "normalized_text": "bahwa untuk melaksanakan ketentuan Pasal 75 Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi, perlu menetapkan Keputusan Lembaga Akreditasi Mandiri Program Studi Keteknikan tentang Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya.",
+      "offset_start": 557,
+      "offset_end": 961,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e9fb26d138455baad2fe1d00c35b2935f5a5e47a3eb3dd4d80fc27bb5c3d5fbe",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.109,
+        0.483,
+        0.195,
+        0.5
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 962,
+      "offset_end": 971,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e1867ef3276a041271ba7420c744f987e7af9c79ad6d06f82c07060e0dbf09d1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.325,
+        0.482,
+        0.871,
+        0.549
+      ],
+      "raw_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "1. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 972,
+      "offset_end": 1149,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "896379c98b16bf18a49bd605cb96c187b2c91f3165b81cbce955bb9b48ee987b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.346,
+        0.553,
+        0.871,
+        0.636
+      ],
+      "raw_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran, Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "normalized_text": "2. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 7 Tahun 2020 tentang Pendirian, Perubahan, Pembubaran, Perguruan Tinggi Negeri, dan Pendirian, Perubahan, Pencabutan Izin Perguruan Tinggi Swasta (Berita Negara Republik Indonesia Tahun 2020 Nomor 52);",
+      "offset_start": 1150,
+      "offset_end": 1404,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e93f99f3228eeaa3dd8cb13e4afd6227b1c722ca86e9659b03766138e534f8c6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.346,
+        0.64,
+        0.871,
+        0.708
+      ],
+      "raw_text": "3. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2023 Nomor 638);",
+      "normalized_text": "3. Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan, Teknologi Republik Indonesia Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (Berita Negara Republik Indonesia Tahun 2023 Nomor 638);",
+      "offset_start": 1405,
+      "offset_end": 1609,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c89b327b31ef55c3a827ad3d05e741d357ee3f79e484a35b3fe9635fcf58ab80",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.346,
+        0.712,
+        0.871,
+        0.779
+      ],
+      "raw_text": "4. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 381/P/2023 tentang Pemberian Izin Lembaga Akreditasi Mandiri Teknik untuk Melaksanakan Akreditasi;",
+      "normalized_text": "4. Keputusan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia Nomor 381/P/2023 tentang Pemberian Izin Lembaga Akreditasi Mandiri Teknik untuk Melaksanakan Akreditasi;",
+      "offset_start": 1610,
+      "offset_end": 1799,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eb879f8f098a660b61abfa50926726b90434310120ff0341868454e81920243c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.346,
+        0.782,
+        0.871,
+        0.833
+      ],
+      "raw_text": "5. Peraturan BAN PT Nomor 9 Tahun 2020 tentang Kebijakan Pengalihan Akreditasi Program Studi dari Badan Akreditasi Nasional Perguruan Tinggi ke Lembaga Akreditasi Mandiri;",
+      "normalized_text": "5. Peraturan BAN PT Nomor 9 Tahun 2020 tentang Kebijakan Pengalihan Akreditasi Program Studi dari Badan Akreditasi Nasional Perguruan Tinggi ke Lembaga Akreditasi Mandiri;",
+      "offset_start": 1800,
+      "offset_end": 1971,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fae5cb30835d5a440b93aaade26899cae097edf43ed58a866098ab23f64f20fd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Mengingat"
+      ],
+      "bbox": [
+        0.345,
+        0.836,
+        0.87,
+        0.87
+      ],
+      "raw_text": "6. Peraturan BAN PT Nomor 19 Tahun 2022 tentang Cakupan Akreditasi Program Studi Pada Lembaga Akreditasi Mandiri.",
+      "normalized_text": "6. Peraturan BAN PT Nomor 19 Tahun 2022 tentang Cakupan Akreditasi Program Studi Pada Lembaga Akreditasi Mandiri.",
+      "offset_start": 1972,
+      "offset_end": 2085,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9c520de5683686000a767af5b99062aa57894bd50a206e38d1a34ad3ce04b63a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.112,
+        0.142,
+        0.21,
+        0.158
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 2086,
+      "offset_end": 2096,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6528ac79e28371891cc9343287ed59bde0816b1e5d7b5faebe607ccc2676c3bb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.111,
+        0.239,
+        0.198,
+        0.254
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 2097,
+      "offset_end": 2104,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d3aef74c30a694df94380f08c0fb11bbce815974ed08100edb0e32722a424759",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.559,
+        0.107,
+        0.684,
+        0.123
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2105,
+      "offset_end": 2115,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b10c0a141977bf6782cde98f8039c84dbfe7f205d1275f296a993a3b74219aa",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.37,
+        0.141,
+        0.872,
+        0.226
+      ],
+      "raw_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN TENTANG AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA.",
+      "normalized_text": "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN TENTANG AKREDITASI PROGRAM STUDI TEKNIK ELEKTRO INDUSTRI PADA PROGRAM SARJANA TERAPAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA, SURABAYA.",
+      "offset_start": 2116,
+      "offset_end": 2313,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "959aabfa146de3496c7e75ccaedc1aedd8c829c77e23411d62d22609061ad97e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.326,
+        0.239,
+        0.871,
+        0.29
+      ],
+      "raw_text": "Menetapkan Peringkat Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya,",
+      "normalized_text": "Menetapkan Peringkat Akreditasi Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya,",
+      "offset_start": 2314,
+      "offset_end": 2462,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf04cd706a884aa6a29e40f91df4928c6dbf40b66a93a16967566e1850b77551",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.111,
+        0.334,
+        0.175,
+        0.349
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2463,
+      "offset_end": 2468,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5ed501fccc7f2e3067e59a8653add3d6ad7c0f4ffb2d7c20b209fe1dc72b05c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.521,
+        0.3,
+        0.722,
+        0.317
+      ],
+      "raw_text": "Unggul dengan Nilai 363",
+      "normalized_text": "Unggul dengan Nilai 363",
+      "offset_start": 2469,
+      "offset_end": 2492,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "14dbebe2312b767ccb64db4753ed9d6d90c01d06a452f6ef6dcf66580b7481e5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.325,
+        0.334,
+        0.871,
+        0.385
+      ],
+      "raw_text": ": Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA berlaku mulai tanggal 21 April 2025 sampai dengan tanggal 20 April 2030",
+      "normalized_text": ": Peringkat Akreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA berlaku mulai tanggal 21 April 2025 sampai dengan tanggal 20 April 2030",
+      "offset_start": 2493,
+      "offset_end": 2643,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c249e033f015cc95e8a06955222730d9df303946bac6f9f6c98d16e0fde11021",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.372,
+        0.435,
+        0.538,
+        0.451
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 2644,
+      "offset_end": 2665,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cfef77d789bc02d4fbe1e72468f49f4d3464b8024a6e333c47f743ca16d99e90",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.371,
+        0.452,
+        0.581,
+        0.468
+      ],
+      "raw_text": "pada tanggal 21 April 2025",
+      "normalized_text": "pada tanggal 21 April 2025",
+      "offset_start": 2666,
+      "offset_end": 2692,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d59d2127d0b47253ef6e3838ac1b3610a8e2c8b1c5c0dd591eb31bec65b1d10c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.323,
+        0.466,
+        0.48,
+        0.536
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 2693,
+      "offset_end": 2693,
+      "table": null,
+      "asset_refs": [
+        "0d30039ddec1c4c0d052edbf4b4ac72b851091bd7d83e65f81a55d4080b044dc"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e7b8412803b11a00b1bdfc4f2ad3c766636e611bf85d407ae1ecde0ff8491385",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.594,
+        0.454,
+        0.672,
+        0.51
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 2694,
+      "offset_end": 2694,
+      "table": null,
+      "asset_refs": [
+        "cbb68feea9787096515a7010acf341d0cdf3ad176882a495197b3e56ae5b820d"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1e27da6db274575786dc445ffbbacc5f9066b42556fe497503570013e5bbff20",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.677,
+        0.454,
+        0.75,
+        0.466
+      ],
+      "raw_text": "LEMBAGA",
+      "normalized_text": "LEMBAGA",
+      "offset_start": 2695,
+      "offset_end": 2702,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c4e694a91c18669cdfc3456e5226ab07f402fa41e4953426329f0bc8b5ad8afe",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.677,
+        0.465,
+        0.764,
+        0.478
+      ],
+      "raw_text": "AKREDITASI",
+      "normalized_text": "AKREDITASI",
+      "offset_start": 2703,
+      "offset_end": 2713,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3d5e21c6a77afa8d2ad293af62700e34b4f726cea0a8ca38daa7e4e50cddd270",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.677,
+        0.476,
+        0.741,
+        0.488
+      ],
+      "raw_text": "MANDIRI",
+      "normalized_text": "MANDIRI",
+      "offset_start": 2714,
+      "offset_end": 2721,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ba736450ead7017af5859af197475342159046f1406a4dc84fa61c0ecfbfea7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.677,
+        0.487,
+        0.797,
+        0.5
+      ],
+      "raw_text": "PROGRAM STUDI",
+      "normalized_text": "PROGRAM STUDI",
+      "offset_start": 2722,
+      "offset_end": 2735,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dcb2d64acf148b4f25dd67d28d3f0fb4425710de2d687c731aaef570289757d6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.678,
+        0.499,
+        0.773,
+        0.511
+      ],
+      "raw_text": "KETEKNIKAN",
+      "normalized_text": "KETEKNIKAN",
+      "offset_start": 2736,
+      "offset_end": 2746,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7da12075f1b24885e568caa8eaba5dadf61a1002f180c2b74d93f1a150d43afa",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.371,
+        0.535,
+        0.825,
+        0.552
+      ],
+      "raw_text": "Prof. Dr.-Ing. Ir. Misri Gozan, M.Tech., IPU., ASEAN.Eng.",
+      "normalized_text": "Prof. Dr.-Ing. Ir. Misri Gozan, M.Tech., IPU., ASEAN.Eng.",
+      "offset_start": 2747,
+      "offset_end": 2804,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3604110b706f98ebdf1de0742c6debc6c69989613d620c4d9fb7451f21c9fd03",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.371,
+        0.553,
+        0.674,
+        0.569
+      ],
+      "raw_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "normalized_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "offset_start": 2805,
+      "offset_end": 2842,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "03a6a93acd52e90cf94510be8280638f65c9b5622030ae1cc66859b0b3f37165",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.111,
+        0.875,
+        0.226,
+        0.956
+      ],
+      "raw_text": "LAM TECHNIK",
+      "normalized_text": "LAM TECHNIK",
+      "offset_start": 2843,
+      "offset_end": 2854,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c902bd2a6ba3020ca4d72b0c986ba7e36cba5e65034466fc3736490210072e63",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.047,
+        0.825,
+        0.128,
+        0.941
+      ],
+      "raw_text": "LIAF TEKON",
+      "normalized_text": "LIAF TEKON",
+      "offset_start": 2855,
+      "offset_end": 2865,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f3490e69878944064569669e80a97d566f3643ef2ed3e455720cd03a22d4ee04",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.49,
+        0.079,
+        0.534,
+        0.156
+      ],
+      "raw_text": "LAM TEKNIR",
+      "normalized_text": "LAM TEKNIR",
+      "offset_start": 2866,
+      "offset_end": 2876,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "353054991c14b492a15d7f0ef1f0ef50e384872db168f2dd3904abd5c403143d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN NOMOR: 0125/SK/LAM Teknik/VST/IV/2025",
+        "Unggul dengan Nilai 363"
+      ],
+      "bbox": [
+        0.296,
+        0.17,
+        0.729,
+        0.24
+      ],
+      "raw_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN\nBADAN TETAP AKREDITASI PROGRAM KETEKNIKAN\nPERSATUAN INSINYUR INDONESIA",
+      "normalized_text": "LEMBAGA AKREDITASI MANDIRI PROGRAM STUDI KETEKNIKAN BADAN TETAP AKREDITASI PROGRAM KETEKNIKAN PERSATUAN INSINYUR INDONESIA",
+      "offset_start": 2877,
+      "offset_end": 2999,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4f5439f58ca259047fd079aa2d2cf7d82d5dc6fb9c89a6ed7760c6256e62f0ee",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.251,
+        0.279,
+        0.791,
+        0.34
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 3000,
+      "offset_end": 3021,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8419b8fc63c0ade24a1a2bf01ad6ec9f4bbbd02f133c17fc814c0d1b97d07923",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.176,
+        0.384,
+        0.84,
+        0.474
+      ],
+      "raw_text": "Berdasarkan Keputusan LAM Teknik No. 0125/SK/LAM Teknik/VST/IV/2025, menyatakan bahwa Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya",
+      "normalized_text": "Berdasarkan Keputusan LAM Teknik No. 0125/SK/LAM Teknik/VST/IV/2025, menyatakan bahwa Program Studi Teknik Elektro Industri pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Surabaya",
+      "offset_start": 3022,
+      "offset_end": 3223,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c5202622542903a65663e8ecf7be8074cdce97fa0612670bd5ddf0d4f81e4af",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.398,
+        0.488,
+        0.618,
+        0.52
+      ],
+      "raw_text": "terakreditasi dengan peringkat",
+      "normalized_text": "terakreditasi dengan peringkat",
+      "offset_start": 3224,
+      "offset_end": 3254,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "29bf1b82bda10973368ba0a0ac17b387e8ba4f5b4ea0165c42669cf14568a48a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.412,
+        0.551,
+        0.604,
+        0.61
+      ],
+      "raw_text": "UNGGUL",
+      "normalized_text": "UNGGUL",
+      "offset_start": 3255,
+      "offset_end": 3261,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0499d7d76cc561bddb2d2d95b9b365aba216e9b15197411b228084124320fc96",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.268,
+        0.639,
+        0.75,
+        0.673
+      ],
+      "raw_text": "Sertifikat ini berlaku mulai tanggal 21 April 2025 hingga 20 April 2030",
+      "normalized_text": "Sertifikat ini berlaku mulai tanggal 21 April 2025 hingga 20 April 2030",
+      "offset_start": 3262,
+      "offset_end": 3333,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "437fc75a32c1474731b4e2f16db0bf01cdccb931c70e5a783c34bb103a49229b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.466,
+        0.693,
+        0.552,
+        0.725
+      ],
+      "raw_text": "Ditetapkan",
+      "normalized_text": "Ditetapkan",
+      "offset_start": 3334,
+      "offset_end": 3344,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d9f41a70cb6846d5d9bac824664c2cd1c771bc55c760d6cbb7fe9c5d38140b1",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.434,
+        0.731,
+        0.585,
+        0.763
+      ],
+      "raw_text": "Jakarta, 21 April 2025",
+      "normalized_text": "Jakarta, 21 April 2025",
+      "offset_start": 3345,
+      "offset_end": 3367,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "81d98b7e392e613c9982a2ce1fbb5b519edf64baa85bf3d1236470c869ff63f2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.366,
+        0.774,
+        0.653,
+        0.803
+      ],
+      "raw_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "normalized_text": "Ketua Komite Eksekutif LAM Teknik PII",
+      "offset_start": 3368,
+      "offset_end": 3405,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c9e170e32f9b5d158672f9b8adae80746198aefc1bc6f948d36eb5bf0125ccb",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.366,
+        0.8,
+        0.534,
+        0.919
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3406,
+      "offset_end": 3406,
+      "table": null,
+      "asset_refs": [
+        "32ae52e7d27b8f98eb80788228f95fa80500ab691bb409425dc2399306e828c7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "79144f8742bafcec0ac5e3793a5caf2a07ced190e9f0428fdfccb8a6e781341a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.614,
+        0.807,
+        0.76,
+        0.914
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3407,
+      "offset_end": 3407,
+      "table": null,
+      "asset_refs": [
+        "a97a5d6a3b4a1b40f8eae94ae0e4a71b1a0d22915ee07cdfdd49c8b23156c50d"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca718c19d6f6cae02f3b45796abf3a89655e47f4340eac69b1ad77fe32c773ff",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "UNGGUL"
+      ],
+      "bbox": [
+        0.308,
+        0.918,
+        0.712,
+        0.949
+      ],
+      "raw_text": "Prof. Dr.-Ing. Ir. Misri Gozan, M.Tech., IPU., ASEAN.Eng.",
+      "normalized_text": "Prof. Dr.-Ing. Ir. Misri Gozan, M.Tech., IPU., ASEAN.Eng.",
+      "offset_start": 3408,
+      "offset_end": 3465,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

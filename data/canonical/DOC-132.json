@@ -1,0 +1,1934 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-132",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-d3-elin-4-mei-2006-4-mei-2011-2.zip",
+  "source_sha256": "71806c61710dfd6e972347be829b0e2c32a4f4c75ef5b411a32f8fe8e6f24568",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "025b9f43151c4334681a5ec42eec888a458338302388af9e288c861caad07b6f",
+      "member": "images/page_0_image_0.jpg",
+      "size": 47068,
+      "sha256": "f204db7e8f6b83028bd7630f488ff0d2dcbe26ed89789763b3f0499a4488b331"
+    },
+    {
+      "id": "7ada32582a9f5f41ee80a58a0ae1051583e6d69b3653fc753eeb048440b1c516",
+      "member": "images/page_2_table_0.jpg",
+      "size": 894698,
+      "sha256": "75d9a8b505e4cffd0ae36dcb5d8d0620ccbf74ce521d818caa303506bdbf7c50"
+    },
+    {
+      "id": "6bb47cda01340de94f64a6509884dbeccda7d1895e8c90d400686d16384785f6",
+      "member": "images/page_3_image_8.jpg",
+      "size": 59470,
+      "sha256": "55e692be6a68db57e697dc0a233cf1b0a5f526bfcafb6eaf52ad94460dab5e36"
+    },
+    {
+      "id": "e695a03adaddee6c0b65c0bb525d2eeb6901618c95d55fa53762b9ea4def464c",
+      "member": "images/page_4_image_5.jpg",
+      "size": 57132,
+      "sha256": "274edd6e7b3fcef98de9e7af77ba15cd6051c76bb78006d1c097bca9a134b297"
+    },
+    {
+      "id": "3a884df463e0d8e3de96ec9f8a6f9a547d355d2bfb38da028e641f19937ff87e",
+      "member": "images/page_4_table_3.jpg",
+      "size": 763987,
+      "sha256": "3ecbc70dd3218a682628b9c1e9ceacb050fe09d3e4ec461d8e2b2bea754c2d91"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "0e7d074fba91331c65246b688115da3c559ce864bee78da28504a4cb973ef257",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.359,
+        0.066,
+        0.533,
+        0.176
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "025b9f43151c4334681a5ec42eec888a458338302388af9e288c861caad07b6f"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "306688599b71af6ab1a664caa164ef8ffc0c5b482e4fc86d68472f449e4df0d2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.191,
+        0.231,
+        0.704,
+        0.318
+      ],
+      "raw_text": "KEPUTUSAN\nBADAN AKREDITASI NASIONAL PERGURUAN TINGGI\nDEPARTEMEN PENDIDIKAN NASIONAL\nREPUBLIK INDONESIA\nNOMOR : 001/BAN-PT/Ak-VI/Dpl-III/V/2006",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA NOMOR : 001/BAN-PT/Ak-VI/Dpl-III/V/2006",
+      "offset_start": 1,
+      "offset_end": 143,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e1f984403d9a8dadc7a3b35f9c195719f9f9a847a8fdc73ad8aa5db76f9a3657",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "TENTANG"
+      ],
+      "bbox": [
+        0.396,
+        0.354,
+        0.501,
+        0.374
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 144,
+      "offset_end": 151,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a1e290be6d253bf4afddd1599cdf86ef7c51fa47542181a679a2df5f61651e3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA (DIII) DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.268,
+        0.402,
+        0.629,
+        0.473
+      ],
+      "raw_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA (DIII) DI PERGURUAN TINGGI",
+      "normalized_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA (DIII) DI PERGURUAN TINGGI",
+      "offset_start": 152,
+      "offset_end": 245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4044b628fc34f88907998dc8d7dea07e28b0fb05b91c820dc91f85346426de29",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.077,
+        0.521,
+        0.187,
+        0.54
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 246,
+      "offset_end": 255,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f48320bf7eaad287d5aeea114a71c28013a7416fb453f5c7ea3d81c5287d83b3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.251,
+        0.517,
+        0.823,
+        0.572
+      ],
+      "raw_text": "a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan peringkat akreditasi program studi jenjang DIII pada berbagai perguruan tinggi;",
+      "normalized_text": "a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan peringkat akreditasi program studi jenjang DIII pada berbagai perguruan tinggi;",
+      "offset_start": 256,
+      "offset_end": 404,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6387a9144e45d128b987303059ebd0ec34e9bf3f36d483042385ec70e1484269",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.25,
+        0.583,
+        0.825,
+        0.687
+      ],
+      "raw_text": "b. Bahwa sebagai tindak lanjut penerimaan usulan tersebut dalam diktum (a) di atas Badan Akreditasi Nasional Perguruan Tinggi telah melakukan penilaian dan verifikasi terhadap data dan informasi, evaluasi diri, dan isian borang akreditasi program studi dimaksud melalui kunjungan pada perguruan tinggi sasaran;",
+      "normalized_text": "b. Bahwa sebagai tindak lanjut penerimaan usulan tersebut dalam diktum (a) di atas Badan Akreditasi Nasional Perguruan Tinggi telah melakukan penilaian dan verifikasi terhadap data dan informasi, evaluasi diri, dan isian borang akreditasi program studi dimaksud melalui kunjungan pada perguruan tinggi sasaran;",
+      "offset_start": 405,
+      "offset_end": 715,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a65dda0b79f6e60e955bf6c110011606e768f9283f1e39ad5f336eaeb76afece",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.252,
+        0.697,
+        0.826,
+        0.785
+      ],
+      "raw_text": "c. bahwa penilaian dan verifikasi sebagaimana tersebut dalam diktum (b) di atas adalah dalam rangka untuk menentukan akurasi data dan informasi evaluasi diri dan isian borang akreditasi dan untuk menentukan hasil dan peringkat akreditasinya;",
+      "normalized_text": "c. bahwa penilaian dan verifikasi sebagaimana tersebut dalam diktum (b) di atas adalah dalam rangka untuk menentukan akurasi data dan informasi evaluasi diri dan isian borang akreditasi dan untuk menentukan hasil dan peringkat akreditasinya;",
+      "offset_start": 716,
+      "offset_end": 957,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "54b890c78e150ed7d56e6a90fbf10da25f8dd9dbdbdbacf15fafff52352d83a8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.253,
+        0.795,
+        0.826,
+        0.849
+      ],
+      "raw_text": "d. bahwa berhubung dengan itu perlu ditetapkan hasil dan peringkat akreditasinya bagi program studi yang bersangkutan;",
+      "normalized_text": "d. bahwa berhubung dengan itu perlu ditetapkan hasil dan peringkat akreditasinya bagi program studi yang bersangkutan;",
+      "offset_start": 958,
+      "offset_end": 1076,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f39b3521fe618b1f44f9cd266915addc1e0a44ab1a5848300071f65b8739089e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.077,
+        0.075,
+        0.178,
+        0.095
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1077,
+      "offset_end": 1086,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e6120d3f60e34fcf1129fe5f808a5c883c8a49a353ca39882c06545eeaf9e6e7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.083,
+        0.485,
+        0.228,
+        0.504
+      ],
+      "raw_text": "Mempermatikan",
+      "normalized_text": "Mempermatikan",
+      "offset_start": 1087,
+      "offset_end": 1100,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f6997e7c03ab0514af1da9bb061bcb4a9f408d580f863f600dc68bb42556d89d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.086,
+        0.666,
+        0.167,
+        0.684
+      ],
+      "raw_text": "Pertama",
+      "normalized_text": "Pertama",
+      "offset_start": 1101,
+      "offset_end": 1108,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a28e5329f6fb3bf8190e45d0920783ce8a3b42386501132f2b9d343587daeccf",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.091,
+        0.784,
+        0.154,
+        0.801
+      ],
+      "raw_text": "Kedua",
+      "normalized_text": "Kedua",
+      "offset_start": 1109,
+      "offset_end": 1114,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2c32c5872ec71a4fb351d9a420a68494a0f3204896c64d208313db86f909a6fb",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.254,
+        0.068,
+        0.829,
+        0.108
+      ],
+      "raw_text": "1. Undang-Undang Nomor 20 Tahun 2003; tentang Sistem Pendidikan Nasional",
+      "normalized_text": "1. Undang-Undang Nomor 20 Tahun 2003; tentang Sistem Pendidikan Nasional",
+      "offset_start": 1115,
+      "offset_end": 1187,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f400aba24c95af74c8f5bd0d7d0710763ca1fafaec630c0b3cb0c72dbd09b892",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.253,
+        0.117,
+        0.829,
+        0.157
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 60 Tahun 1999 tentang Pendidikan Tinggi",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 60 Tahun 1999 tentang Pendidikan Tinggi",
+      "offset_start": 1188,
+      "offset_end": 1257,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f887f374135e9cb181dbc767b88ad104222a996217a73f63266cbea090704d9b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.255,
+        0.168,
+        0.657,
+        0.19
+      ],
+      "raw_text": "3. Keputusan Menteri Pendidikan Nasional :",
+      "normalized_text": "3. Keputusan Menteri Pendidikan Nasional :",
+      "offset_start": 1258,
+      "offset_end": 1300,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c3220bce42c2cc33b410be4633439ed417eb6826c9e3af98c6d52327cffb757",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.28,
+        0.199,
+        0.83,
+        0.236
+      ],
+      "raw_text": "a. Nomor 118/U/2003 Badan Akreditasi Nasional Perguruan Tinggi:",
+      "normalized_text": "a. Nomor 118/U/2003 Badan Akreditasi Nasional Perguruan Tinggi:",
+      "offset_start": 1301,
+      "offset_end": 1364,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "167cafc59f79aff96b37409dc72e44ebfdb083dc7e85f43c30e36597d7a5fad2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.281,
+        0.233,
+        0.83,
+        0.286
+      ],
+      "raw_text": "b. Nomor 119/P/2003 tentang Pengangkatan Ketua.\nSekretaris dan Anggota Badan Akreditasi Nasional\nPerguruan Tinggi:",
+      "normalized_text": "b. Nomor 119/P/2003 tentang Pengangkatan Ketua. Sekretaris dan Anggota Badan Akreditasi Nasional Perguruan Tinggi:",
+      "offset_start": 1365,
+      "offset_end": 1479,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ddde3323941f924c7ca2d6f24b85ef40e2c526fecffe9db87fc1835467f11a8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.283,
+        0.283,
+        0.831,
+        0.334
+      ],
+      "raw_text": "c. Nomor 184/U/2001 tentang Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana dan Pascasarjana di Perguruan Tinggi;",
+      "normalized_text": "c. Nomor 184/U/2001 tentang Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana dan Pascasarjana di Perguruan Tinggi;",
+      "offset_start": 1480,
+      "offset_end": 1616,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "482426fc2443806e3113d5e71dba09388bb678849aeb4a6d6ea94bf84dee309e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.283,
+        0.331,
+        0.831,
+        0.371
+      ],
+      "raw_text": "d. Nomor 004/U/2002 tentang Akreditasi Program Studi pada Perguruan Tinggi:",
+      "normalized_text": "d. Nomor 004/U/2002 tentang Akreditasi Program Studi pada Perguruan Tinggi:",
+      "offset_start": 1617,
+      "offset_end": 1692,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c0a42cccf111282b1b4f0904e652e595a8f46f41efcdf5b7333bcdf4c024b7f0",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.258,
+        0.38,
+        0.817,
+        0.417
+      ],
+      "raw_text": "Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 003/BAN-PT/II/2002 tentang Penilaian dan",
+      "normalized_text": "Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 003/BAN-PT/II/2002 tentang Penilaian dan",
+      "offset_start": 1693,
+      "offset_end": 1800,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edaf40341fd4c79967e0840502c21ec1c41ee4d5a2829bfc4c7f3e6bd0259c0f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.259,
+        0.414,
+        0.781,
+        0.436
+      ],
+      "raw_text": "Pemeringkatan Akreditasi Program Studi Jenjang Diploma.",
+      "normalized_text": "Pemeringkatan Akreditasi Program Studi Jenjang Diploma.",
+      "offset_start": 1801,
+      "offset_end": 1856,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ab6ed384c7dbaa6e0351642e1d7136e26789a50dfad8f212efa401d0fb80063",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.259,
+        0.478,
+        0.832,
+        0.519
+      ],
+      "raw_text": "Hasil Keputusan rapat Pleno anggota Badan Akreditasi Nasional Perguruan Tinggi tanggal 4 Mei 2006",
+      "normalized_text": "Hasil Keputusan rapat Pleno anggota Badan Akreditasi Nasional Perguruan Tinggi tanggal 4 Mei 2006",
+      "offset_start": 1857,
+      "offset_end": 1954,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b2b0c73d7bb3b9a379c665534fd9bd76e83710d0ddd71b6425aad9545434299b",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.382,
+        0.562,
+        0.535,
+        0.582
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 1955,
+      "offset_end": 1965,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0a7277705da9429e4fcee35dc9156ff59dde742b4dcc809729590b40545499f8",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.085,
+        0.617,
+        0.202,
+        0.636
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1966,
+      "offset_end": 1976,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7e2b1c78f5cb7437f1f399081077f8dab977b68d03c308c7d13e15f32b4363e7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.26,
+        0.659,
+        0.839,
+        0.733
+      ],
+      "raw_text": "Menetapkan program studi untuk program Diploma yang terakreditasi dan yang tidak terakreditasi dengan peringkat akreditasinya, sebagaimana tercantum pada lampiran I keputusan ini.",
+      "normalized_text": "Menetapkan program studi untuk program Diploma yang terakreditasi dan yang tidak terakreditasi dengan peringkat akreditasinya, sebagaimana tercantum pada lampiran I keputusan ini.",
+      "offset_start": 1977,
+      "offset_end": 2156,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ac0a88e21287a725db97476d172e404a706092ef2d19d97eb87d07066013ec94",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.26,
+        0.774,
+        0.842,
+        0.848
+      ],
+      "raw_text": "Ketentuan akreditasi ini berlaku selama 5 (lima) tahun untuk program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkannya keputusan ini.",
+      "normalized_text": "Ketentuan akreditasi ini berlaku selama 5 (lima) tahun untuk program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkannya keputusan ini.",
+      "offset_start": 2157,
+      "offset_end": 2353,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "25b24cb5c56cba0f178355b87cf8f9ac0600a689092759cbd27c0263f0736099",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.066,
+        0.075,
+        0.82,
+        0.779
+      ],
+      "raw_text": "| Ketiga | Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri |\n| --- | --- |\n| Keempat | Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku. |\n| Kelima | Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya. |\n| Keenam | a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkan keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasinya dapat dinyatakan gugur.b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang. |\n| Ketujuh | a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaian kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyatakan gugur. |",
+      "normalized_text": "| Ketiga | Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri | | --- | --- | | Keempat | Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku. | | Kelima | Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya. | | Keenam | a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkan keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasinya dapat dinyatakan gugur.b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang. | | Ketujuh | a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaian kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyatakan gugur. |",
+      "offset_start": 2354,
+      "offset_end": 3834,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "Ketiga",
+              "Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri"
+            ]
+          },
+          {
+            "cells": [
+              "Keempat",
+              "Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku."
+            ]
+          },
+          {
+            "cells": [
+              "Kelima",
+              "Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya."
+            ]
+          },
+          {
+            "cells": [
+              "Keenam",
+              "a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkan keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasinya dapat dinyatakan gugur.b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang."
+            ]
+          },
+          {
+            "cells": [
+              "Ketujuh",
+              "a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaian kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyatakan gugur."
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "7ada32582a9f5f41ee80a58a0ae1051583e6d69b3653fc753eeb048440b1c516"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6a8ef246660ae059eba5752da5f190f52dc84a9883e1c5844243b79dc97c8889",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.071,
+        0.067,
+        0.82,
+        0.154
+      ],
+      "raw_text": "Kedelapan : Pernyataan tentang status akreditasi program studi dalam berbagai brosur, katalog, penerbitan, bahan promosi harus disusun secara jelas dan benar, dengan memperhatikan kaidah-kaidah etika akademik, sehingga tidak dapat menimbulkan pengertian keliru pada masyarakat.",
+      "normalized_text": "Kedelapan : Pernyataan tentang status akreditasi program studi dalam berbagai brosur, katalog, penerbitan, bahan promosi harus disusun secara jelas dan benar, dengan memperhatikan kaidah-kaidah etika akademik, sehingga tidak dapat menimbulkan pengertian keliru pada masyarakat.",
+      "offset_start": 3835,
+      "offset_end": 4112,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1dfc1abcf1e47b270191934bd61894c275e64d9b8bb0d3d2003cc0c1f81a7cbb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.072,
+        0.165,
+        0.819,
+        0.201
+      ],
+      "raw_text": "Kesembilan : Hal-hal lain yang belum diatur dalam Surat Keputusan ini akan diatur lebih lanjut dalam ketentuan tersendiri.",
+      "normalized_text": "Kesembilan : Hal-hal lain yang belum diatur dalam Surat Keputusan ini akan diatur lebih lanjut dalam ketentuan tersendiri.",
+      "offset_start": 4113,
+      "offset_end": 4235,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6bcb57a23d418ce8ec0851c74be1df30ed521ba66fa64d7b8b18855854f05e45",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.072,
+        0.246,
+        0.818,
+        0.284
+      ],
+      "raw_text": "Kesepuluh : Jika ternyata terdapat kekeliruan dalam Keputusan ini diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "Kesepuluh : Jika ternyata terdapat kekeliruan dalam Keputusan ini diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 4236,
+      "offset_end": 4342,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8f2da11a85ce22034b1f9ea73e5c100e8dde2ff7c762cf81c17bb379178e386e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.072,
+        0.327,
+        0.718,
+        0.35
+      ],
+      "raw_text": "Kesebelas : Keputusan ini mulai berlaku pada tanggal ditetapkan",
+      "normalized_text": "Kesebelas : Keputusan ini mulai berlaku pada tanggal ditetapkan",
+      "offset_start": 4343,
+      "offset_end": 4406,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a4f765bd77e4abe587fc340e83d3dda81c81f2e14ed38c4df202746b4471cc78",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.511,
+        0.411,
+        0.707,
+        0.429
+      ],
+      "raw_text": "Ditetapkan di Jakarta",
+      "normalized_text": "Ditetapkan di Jakarta",
+      "offset_start": 4407,
+      "offset_end": 4428,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d4f41e261642a80f9411e341984cb1b895a2831104f626fef9238a09fd9b287",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.511,
+        0.428,
+        0.747,
+        0.445
+      ],
+      "raw_text": "Pada tanggal, 4 Mei 2006",
+      "normalized_text": "Pada tanggal, 4 Mei 2006",
+      "offset_start": 4429,
+      "offset_end": 4453,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "11940b0879f2b3531b609a8f47138fffbd6568e0c68912f0c3b4bb03022efb85",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.511,
+        0.444,
+        0.752,
+        0.461
+      ],
+      "raw_text": "Badan Akreditasi Nasional",
+      "normalized_text": "Badan Akreditasi Nasional",
+      "offset_start": 4454,
+      "offset_end": 4479,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ed687e65f565306c1f078d4f5bdd8ad3c65fc5365e362deca42f3b243ab77426",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.512,
+        0.461,
+        0.673,
+        0.479
+      ],
+      "raw_text": "Perguruan Tinggi",
+      "normalized_text": "Perguruan Tinggi",
+      "offset_start": 4480,
+      "offset_end": 4496,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b0a73b40c345fcfb7301c1ef7f591a23a6de0d3ef9446dcf669216098890ae93",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.439,
+        0.478,
+        0.613,
+        0.604
+      ],
+      "raw_text": "PARTEMENAENOIDIKAN NA",
+      "normalized_text": "PARTEMENAENOIDIKAN NA",
+      "offset_start": 4497,
+      "offset_end": 4518,
+      "table": null,
+      "asset_refs": [
+        "6bb47cda01340de94f64a6509884dbeccda7d1895e8c90d400686d16384785f6"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c7b38e97ea4a6f1e4b20f5dd1faa4e3bc5adb1ed22ed42cf3c1ab1930c0a144",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.5,
+        0.574,
+        0.717,
+        0.595
+      ],
+      "raw_text": "Prqk dr. M.K. Tadjudin",
+      "normalized_text": "Prqk dr. M.K. Tadjudin",
+      "offset_start": 4519,
+      "offset_end": 4541,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bb6d504d527e113f3b23db56f8fd840fc61cda8513a32df500cbca5a4d96d514",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.075,
+        0.625,
+        0.176,
+        0.642
+      ],
+      "raw_text": "Tembusan :",
+      "normalized_text": "Tembusan :",
+      "offset_start": 4542,
+      "offset_end": 4552,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a138910ac75aab5184b014fc2efefac0e94275bd4061cf32194b79fd48f995dc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.074,
+        0.654,
+        0.336,
+        0.67
+      ],
+      "raw_text": "1. Menteri Pendidikan Nasional",
+      "normalized_text": "1. Menteri Pendidikan Nasional",
+      "offset_start": 4553,
+      "offset_end": 4583,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d4048496bb5e72547d62882e60c45a0b5cc52d4e1322c61200369a2803be7083",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.073,
+        0.669,
+        0.539,
+        0.686
+      ],
+      "raw_text": "2. Sekretaris Jenderal Departemen Pendidikan Nasional",
+      "normalized_text": "2. Sekretaris Jenderal Departemen Pendidikan Nasional",
+      "offset_start": 4584,
+      "offset_end": 4637,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "be1afc6338f03adbb2d7ac39ab258f725bbfb975fea8254a3481fed444e22d06",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.074,
+        0.685,
+        0.533,
+        0.7
+      ],
+      "raw_text": "3. Inspektur Jenderal Departemen Pendidikan Nasional",
+      "normalized_text": "3. Inspektur Jenderal Departemen Pendidikan Nasional",
+      "offset_start": 4638,
+      "offset_end": 4690,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9fa9ecc81eb6118bd3f8baa6ec98a6b17a66d51f2e7a7f619f000b297e13c546",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.073,
+        0.699,
+        0.672,
+        0.715
+      ],
+      "raw_text": "4. Direktur Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "4. Direktur Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4691,
+      "offset_end": 4760,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e8d47d38f24601a5b518f718372a51a23d3d940c3ba626ca3014e6416bd768d1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.074,
+        0.714,
+        0.773,
+        0.73
+      ],
+      "raw_text": "5. Sekretaris Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "5. Sekretaris Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4761,
+      "offset_end": 4843,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bdcb45cf7db7c6f72d3a6ffeb33d2873da2e3f628efa06fd939962dcb1fb4f72",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.073,
+        0.729,
+        0.82,
+        0.76
+      ],
+      "raw_text": "6. Direktur Pembinaan Akademik dan Kemahasiswaan, Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "6. Direktur Pembinaan Akademik dan Kemahasiswaan, Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4844,
+      "offset_end": 4962,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b861ec4bca2ca2008d265255c7c325531e49c710fabdec707c75b7f8bba2197d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.073,
+        0.758,
+        0.82,
+        0.79
+      ],
+      "raw_text": "7. Semua Rektor Universitas/Institut, Ketua Sekolah Tinggi Negeri, Swasta, Agama dan Kedinasan",
+      "normalized_text": "7. Semua Rektor Universitas/Institut, Ketua Sekolah Tinggi Negeri, Swasta, Agama dan Kedinasan",
+      "offset_start": 4963,
+      "offset_end": 5057,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "135ea24d2aca12004d0d201dbde330d3514bfec9fe25fca18077e2cd8bef85d0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.074,
+        0.79,
+        0.467,
+        0.805
+      ],
+      "raw_text": "8. Asosiasi Perguruan Tinggi Swasta Indonesia",
+      "normalized_text": "8. Asosiasi Perguruan Tinggi Swasta Indonesia",
+      "offset_start": 5058,
+      "offset_end": 5103,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7854bc55148f0793d6cc87cc0cb22b7c4b277d2c3936703233d527c746424a2a",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.074,
+        0.804,
+        0.564,
+        0.821
+      ],
+      "raw_text": "9. Semua Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "normalized_text": "9. Semua Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "offset_start": 5104,
+      "offset_end": 5159,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "58baff7807604e6eb98b9d52f5edbdca5dfbc62e96d4e9b88645ef86067b58e0",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.075,
+        0.82,
+        0.263,
+        0.836
+      ],
+      "raw_text": "10. Komisi X DPR - RI",
+      "normalized_text": "10. Komisi X DPR - RI",
+      "offset_start": 5160,
+      "offset_end": 5181,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a20e1382bdcecb5ac9623f957c5e0a69725e76c51384fded2b651f2582c1ab3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.084,
+        0.06,
+        0.518,
+        0.087
+      ],
+      "raw_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor : 001/BAN-PT/Ak-VI/Dpl-III/V/2006",
+      "normalized_text": "Lampiran I: Keputusan Badan Akreditasi Nasional Perguruan Tinggi Nomor : 001/BAN-PT/Ak-VI/Dpl-III/V/2006",
+      "offset_start": 5182,
+      "offset_end": 5286,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9026e3526cf3889677d4d4b9587e6373ae65f48a423fd3047aa8eaf4557e2b00",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.167,
+        0.091,
+        0.31,
+        0.104
+      ],
+      "raw_text": "Tanggal : 4 Mei 2006",
+      "normalized_text": "Tanggal : 4 Mei 2006",
+      "offset_start": 5287,
+      "offset_end": 5307,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "36c36d14554321b24761cc80f394535d0f727f30d955e10e09d5617d9aaf99b6",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.081,
+        0.162,
+        0.863,
+        0.74
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>01</td><td>Akademi Teknologi Industri Immanuel, Medan</td><td>1</td><td>Teknik Elektronika</td><td>336</td><td>B</td><td>4-05-2011</td></tr><tr><td>2</td><td></td><td></td><td>2</td><td>Teknik Mesin Otomotif</td><td>278</td><td>C</td><td>4-05-2009</td></tr><tr><td>3</td><td></td><td>STIM Sukma Medan</td><td>1</td><td>Manajemen Perusahaan</td><td>230</td><td>C</td><td>4-05-2009</td></tr><tr><td>4</td><td></td><td>Univ. Darma Agung, Medan</td><td>1</td><td>Akuntansi</td><td>264</td><td>C</td><td>4-05-2009</td></tr><tr><td>5</td><td>03</td><td>Akademi Pimpinan Perusahaan</td><td>1</td><td>Manajemen Produksi</td><td>332</td><td>B</td><td>4-05-2011</td></tr><tr><td>6</td><td></td><td></td><td>2</td><td>Manajemen Sumberdaya Manusia</td><td>318</td><td>B</td><td>4-05-2011</td></tr><tr><td>7</td><td></td><td>STIE Ahmad Dahlan, Jakarta</td><td>1</td><td>Akuntansi</td><td>364</td><td>A</td><td>4-05-2011</td></tr><tr><td>8</td><td></td><td>Univ. Darma Persada, Jakarta</td><td>1</td><td>Bahasa Cina</td><td>252</td><td>C</td><td>4-05-2009</td></tr><tr><td>9</td><td></td><td>Univ. Al.- Azhar Indonesia, Jakarta</td><td>1</td><td>Sastra Cina</td><td>164</td><td>D</td><td>- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 1 01 Akademi Teknologi Industri Immanuel, Medan 1 Teknik Elektronika 336 B 4-05-2011 2   2 Teknik Mesin Otomotif 278 C 4-05-2009 3  STIM Sukma Medan 1 Manajemen Perusahaan 230 C 4-05-2009 4  Univ. Darma Agung, Medan 1 Akuntansi 264 C 4-05-2009 5 03 Akademi Pimpinan Perusahaan 1 Manajemen Produksi 332 B 4-05-2011 6   2 Manajemen Sumberdaya Manusia 318 B 4-05-2011 7  STIE Ahmad Dahlan, Jakarta 1 Akuntansi 364 A 4-05-2011 8  Univ. Darma Persada, Jakarta 1 Bahasa Cina 252 C 4-05-2009 9  Univ. Al.- Azhar Indonesia, Jakarta 1 Sastra Cina 164 D - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+      "offset_start": 5308,
+      "offset_end": 13455,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Teknologi Industri Immanuel, Medan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "336",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Mesin Otomotif",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "278",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "STIM Sukma Medan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Perusahaan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "230",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Darma Agung, Medan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akuntansi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "264",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Pimpinan Perusahaan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Produksi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "332",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Sumberdaya Manusia",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "318",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "STIE Ahmad Dahlan, Jakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akuntansi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "364",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Darma Persada, Jakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bahasa Cina",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "252",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4-05-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Al.- Azhar Indonesia, Jakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sastra Cina",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "164",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>01</td><td>Akademi Teknologi Industri Immanuel, Medan</td><td>1</td><td>Teknik Elektronika</td><td>336</td><td>B</td><td>4-05-2011</td></tr><tr><td>2</td><td></td><td></td><td>2</td><td>Teknik Mesin Otomotif</td><td>278</td><td>C</td><td>4-05-2009</td></tr><tr><td>3</td><td></td><td>STIM Sukma Medan</td><td>1</td><td>Manajemen Perusahaan</td><td>230</td><td>C</td><td>4-05-2009</td></tr><tr><td>4</td><td></td><td>Univ. Darma Agung, Medan</td><td>1</td><td>Akuntansi</td><td>264</td><td>C</td><td>4-05-2009</td></tr><tr><td>5</td><td>03</td><td>Akademi Pimpinan Perusahaan</td><td>1</td><td>Manajemen Produksi</td><td>332</td><td>B</td><td>4-05-2011</td></tr><tr><td>6</td><td></td><td></td><td>2</td><td>Manajemen Sumberdaya Manusia</td><td>318</td><td>B</td><td>4-05-2011</td></tr><tr><td>7</td><td></td><td>STIE Ahmad Dahlan, Jakarta</td><td>1</td><td>Akuntansi</td><td>364</td><td>A</td><td>4-05-2011</td></tr><tr><td>8</td><td></td><td>Univ. Darma Persada, Jakarta</td><td>1</td><td>Bahasa Cina</td><td>252</td><td>C</td><td>4-05-2009</td></tr><tr><td>9</td><td></td><td>Univ. Al.- Azhar Indonesia, Jakarta</td><td>1</td><td>Sastra Cina</td><td>164</td><td>D</td><td>- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</td></tr></table>"
+      },
+      "asset_refs": [
+        "3a884df463e0d8e3de96ec9f8a6f9a547d355d2bfb38da028e641f19937ff87e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c612e23a83ba03fb02d4b7c2c7d618e6b9a47340f77f7e2b5b1aec092fa3218",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.386,
+        0.752,
+        0.71,
+        0.766
+      ],
+      "raw_text": "—Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "—Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 13456,
+      "offset_end": 13499,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0c108ab6b60765356df3ae2ff69f96445a1d68082d74c327b474b39777e16d2a",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.31,
+        0.757,
+        0.482,
+        0.875
+      ],
+      "raw_text": "1\nPARTEMENDIDIYANNASION\nK",
+      "normalized_text": "1 PARTEMENDIDIYANNASION K",
+      "offset_start": 13500,
+      "offset_end": 13525,
+      "table": null,
+      "asset_refs": [
+        "e695a03adaddee6c0b65c0bb525d2eeb6901618c95d55fa53762b9ea4def464c"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e5167fabf36fc55f00253a21738d8b3a151f15198aa215091826085c127643c9",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "footer",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.08,
+        0.871,
+        0.632,
+        0.884
+      ],
+      "raw_text": "Catatan: A (Sangat Baik): 361-400; B (Baik): 301-360; C (Culup): 200-300; D (Tidak Terakreditasi): <200",
+      "normalized_text": "Catatan: A (Sangat Baik): 361-400; B (Baik): 301-360; C (Culup): 200-300; D (Tidak Terakreditasi): <200",
+      "offset_start": 13526,
+      "offset_end": 13629,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "50ef5a075742a104a4596e456712521043b6e837142b3ea7db267f8c33212e51",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.698,
+        0.87,
+        0.77,
+        0.883
+      ],
+      "raw_text": "Hal. 1 dari 1",
+      "normalized_text": "Hal. 1 dari 1",
+      "offset_start": 13630,
+      "offset_end": 13643,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

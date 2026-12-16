@@ -1,0 +1,209 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-101",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/2023-sertifikat-akreditasi-str-sains-data-terapan.zip",
+  "source_sha256": "664897fede871239c755e3f0d45e34bd3db3c5902188259474dcad620e980cba",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "3d746741ffb6c6e04e089ac451aea080617be50a4654d2d27ac91f14a627d4c7",
+      "member": "images/page_0_image_7.jpg",
+      "size": 41196,
+      "sha256": "132deac820664d8e4f5cad8893d7509bd8e7545f0227d599e3be42f22d945fa7"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b42ef8f91237d8e3a6301916e0fd435a8819527de7af2414bd312c067ac83852",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.443,
+        0.025,
+        0.542,
+        0.21
+      ],
+      "raw_text": "LAM INFOKOM",
+      "normalized_text": "LAM INFOKOM",
+      "offset_start": 0,
+      "offset_end": 11,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e1a97d1c29d2fa364b6ea80eb4cbafaec183d03e93de18087b77894ec0d1b3e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.27,
+        0.234,
+        0.756,
+        0.285
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 12,
+      "offset_end": 33,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2835be5dcce4768ce47e5942ab116917dba6a40c61cc2b48bcc72e71653fd9cd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.18,
+        0.293,
+        0.816,
+        0.335
+      ],
+      "raw_text": "Lembaga Akreditasi Mandiri Informatika dan Komputer",
+      "normalized_text": "Lembaga Akreditasi Mandiri Informatika dan Komputer",
+      "offset_start": 34,
+      "offset_end": 85,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "427c8cad017e3f08a8829f824500177717699d97ea4295ff11e99af9e9186cc7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.093,
+        0.356,
+        0.882,
+        0.461
+      ],
+      "raw_text": "berdasarkan Keputusan LAM INFOKOM No. 038/SK/LAM-INFOKOM/Ak.P/STr/XII/2023 menyatakan bahwa program studi Sains Data Terapan pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Kota Surabaya Memenuhi Syarat Peringkat",
+      "normalized_text": "berdasarkan Keputusan LAM INFOKOM No. 038/SK/LAM-INFOKOM/Ak.P/STr/XII/2023 menyatakan bahwa program studi Sains Data Terapan pada Program Sarjana Terapan Politeknik Elektronika Negeri Surabaya, Kota Surabaya Memenuhi Syarat Peringkat",
+      "offset_start": 86,
+      "offset_end": 319,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "52f84b5f664a3bd8fad179ea85042d92e46efe3b57865ea0747a8d6493aca620",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "AKREDITASI BAIK SEKALI"
+      ],
+      "bbox": [
+        0.312,
+        0.481,
+        0.664,
+        0.522
+      ],
+      "raw_text": "AKREDITASI BAIK SEKALI",
+      "normalized_text": "AKREDITASI BAIK SEKALI",
+      "offset_start": 320,
+      "offset_end": 342,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2a3191a294d38e965b92cd840369b67ff117af9248bc7f202e98232e788b87ad",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "AKREDITASI BAIK SEKALI"
+      ],
+      "bbox": [
+        0.242,
+        0.541,
+        0.734,
+        0.606
+      ],
+      "raw_text": "Sertifikat Akreditasi Program Studi ini berlaku sejak tanggal 15 Desember 2023 sampai dengan 15 Desember 2028",
+      "normalized_text": "Sertifikat Akreditasi Program Studi ini berlaku sejak tanggal 15 Desember 2023 sampai dengan 15 Desember 2028",
+      "offset_start": 343,
+      "offset_end": 452,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8edc2badab8ebf387fb06172a82475a659a05c8e8410fbe773160b13c52cfa58",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "AKREDITASI BAIK SEKALI"
+      ],
+      "bbox": [
+        0.665,
+        0.644,
+        0.853,
+        0.674
+      ],
+      "raw_text": "Jakarta, 15 Desember 2023",
+      "normalized_text": "Jakarta, 15 Desember 2023",
+      "offset_start": 453,
+      "offset_end": 478,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f20e810fef3f73f75eea0205b64b60467f70e4943fac3eaa8d1be6ab42b88fb6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI",
+        "AKREDITASI BAIK SEKALI"
+      ],
+      "bbox": [
+        0.706,
+        0.684,
+        0.808,
+        0.828
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 479,
+      "offset_end": 479,
+      "table": null,
+      "asset_refs": [
+        "3d746741ffb6c6e04e089ac451aea080617be50a4654d2d27ac91f14a627d4c7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

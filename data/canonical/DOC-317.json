@@ -1,0 +1,1003 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-317",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/perjanjian-kinerja-pens-ta-2024.zip",
+  "source_sha256": "03a0ad03a1b2e4c215efad25eb68a215fc236685430bd4bfa9f73a26cc2d802b",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "524fe2c9ba244ebd85ac301a0624683e1aa2e7d7c77656ddaa434a4d5ddadfe5",
+      "member": "images/page_0_image_11.jpg",
+      "size": 14414,
+      "sha256": "487aa737a99e038795e5ac685f9e4ec22b98f498153fd7600da11136b350baab"
+    },
+    {
+      "id": "ed3ac65898356e8ed47fd659860d777f52648fae389323c8d2014ac890c53c0e",
+      "member": "images/page_0_image_14.jpg",
+      "size": 14723,
+      "sha256": "f63d3b425d07b8775b62ffda6715959b01a8e35bb44dbb24515cb3a6e8100598"
+    },
+    {
+      "id": "a967c66037534a988c4974d8d4e5a46073fee94f6927ec3793668da456b5b3f8",
+      "member": "images/page_1_table_0.jpg",
+      "size": 533960,
+      "sha256": "5609de04892843a601d610c76e0d4350b3c38c97b599fe93d86e899db4e391ac"
+    },
+    {
+      "id": "2658ccdd100cc4a5dc0116b716cff5a425e2a3d6fe455816c3b92974aab7034e",
+      "member": "images/page_2_image_3.jpg",
+      "size": 14381,
+      "sha256": "32b85a102146c8f4e9f4f5277411b20c429a854bb403244eabb58c853a590324"
+    },
+    {
+      "id": "680beebbac61c67e8af1f484a4657597274c5dfa057e295f76ef4cb6fd36c5c7",
+      "member": "images/page_2_image_9.jpg",
+      "size": 14228,
+      "sha256": "e1e1e0ffcd1fcd890d69ef8241db8e5406da97e68eb1d423482276473aa4e72f"
+    },
+    {
+      "id": "69261f375bdfd0fa1f53b49303d054795ef001206617f23e37fcd463ca2a985e",
+      "member": "images/page_2_table_0.jpg",
+      "size": 80722,
+      "sha256": "ce99104cb5fe9ddd2d7b6e6e0fc332ef8356af09085cd3fce4ab383f9a8c7f7d"
+    },
+    {
+      "id": "28f0793ac1d283a2c53bc7855e2b6d1e8193b952b6e5f5e86be9c4b6d380dda1",
+      "member": "images/page_2_table_1.jpg",
+      "size": 135007,
+      "sha256": "d298018e746cc9781ead4e61b33ac5dc62211614bfd4fd7bcdd61171dda07265"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "77fa790f79d95fb86e0d8c0d7280ceed565ede6f64ef2c4414f72b8ec741b55f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.436,
+        0.056,
+        0.565,
+        0.147
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ccc133ca22b48ec2608a079cc808417a51fc716deec62dfd5b7dc68bd136d17b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.312,
+        0.162,
+        0.688,
+        0.219
+      ],
+      "raw_text": "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 1,
+      "offset_end": 121,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e6a38d34573c797e1c3c27e349ad3f95b133b3ac205d8c38caad7591e19b5743",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.067,
+        0.254,
+        0.931,
+        0.283
+      ],
+      "raw_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "normalized_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "offset_start": 122,
+      "offset_end": 276,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "856dd4202dadf48035e5c9736481a02238322a948ae4599e935516e17f5d84a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Aliridho Barakbah"
+      ],
+      "bbox": [
+        0.068,
+        0.296,
+        0.294,
+        0.31
+      ],
+      "raw_text": "Nama : Aliridho Barakbah",
+      "normalized_text": "Nama : Aliridho Barakbah",
+      "offset_start": 277,
+      "offset_end": 301,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6e0443e044670591297ccb84f0a9b3b70729b4bbd16551d780955bffdba45285",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Aliridho Barakbah"
+      ],
+      "bbox": [
+        0.068,
+        0.31,
+        0.527,
+        0.339
+      ],
+      "raw_text": "**Jabatan : Direktur Politeknik Elektronika Negeri Surabaya** untuk selanjutnya disebut PIHAK PERTAMA",
+      "normalized_text": "**Jabatan : Direktur Politeknik Elektronika Negeri Surabaya** untuk selanjutnya disebut PIHAK PERTAMA",
+      "offset_start": 302,
+      "offset_end": 403,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ad72a8f9f4d8b231fdbf33106899906b6ebb08c1236a116f82541e40a520147",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.068,
+        0.351,
+        0.237,
+        0.365
+      ],
+      "raw_text": "Nama : Kiki Yuliati",
+      "normalized_text": "Nama : Kiki Yuliati",
+      "offset_start": 404,
+      "offset_end": 423,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fdbda5121a5ad843e8089bcfb3fb036c6a9f926aeaa30635abe970c0dcd4bd56",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.068,
+        0.366,
+        0.548,
+        0.394
+      ],
+      "raw_text": "**Jabatan : Direktur Jenderal Pendidikan Vokasi** selaku atasan pihak pertama, selanjutnya disebut PIHAK KEDUA",
+      "normalized_text": "**Jabatan : Direktur Jenderal Pendidikan Vokasi** selaku atasan pihak pertama, selanjutnya disebut PIHAK KEDUA",
+      "offset_start": 424,
+      "offset_end": 534,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "10b39bad69f137165dad5d3093add16df05c6bf87f7e1062a311628b76c1a0a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.067,
+        0.407,
+        0.932,
+        0.452
+      ],
+      "raw_text": "PIHAK PERTAMA berjanji akan mewujudkan target kinerja sesuai lampiran Perjanjian Kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "normalized_text": "PIHAK PERTAMA berjanji akan mewujudkan target kinerja sesuai lampiran Perjanjian Kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "offset_start": 535,
+      "offset_end": 829,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c2a2d8353a6282930cab57fdaf2f6946a95a4ab11710ffcc27be0d7b2bab329",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.067,
+        0.462,
+        0.932,
+        0.508
+      ],
+      "raw_text": "PIHAK KEDUA akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari Perjanjian Kinerja ini dan mengambil tindakan yang diperlukan dalam rangka optimalisasi pencapaian target Perjanjian Kinerja tersebut, baik dalam bentuk penghargaan maupun teguran.",
+      "normalized_text": "PIHAK KEDUA akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari Perjanjian Kinerja ini dan mengambil tindakan yang diperlukan dalam rangka optimalisasi pencapaian target Perjanjian Kinerja tersebut, baik dalam bentuk penghargaan maupun teguran.",
+      "offset_start": 830,
+      "offset_end": 1123,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "be5cb44ebf54d76b03e0998aa41d2649fb3ea00ffd93c1f955c770a1e10a616d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.608,
+        0.542,
+        0.818,
+        0.558
+      ],
+      "raw_text": "Surabaya, 19 Februari 2024",
+      "normalized_text": "Surabaya, 19 Februari 2024",
+      "offset_start": 1124,
+      "offset_end": 1150,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "43e694d560a0a6be86a67b6c5514bc3ba6cd49d784b321e37563ea34e4b226cc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.074,
+        0.578,
+        0.348,
+        0.593
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi,",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi,",
+      "offset_start": 1151,
+      "offset_end": 1187,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "575a82a0116748d7b791e5cc49667f8e459979d3dfd29f5d0889bd2f011cb017",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.07,
+        0.613,
+        0.183,
+        0.696
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1188,
+      "offset_end": 1188,
+      "table": null,
+      "asset_refs": [
+        "524fe2c9ba244ebd85ac301a0624683e1aa2e7d7c77656ddaa434a4d5ddadfe5"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d07469f0f0cf491c8ef6b182e603ee0d878ad93eb41fee3c661c79e1f7fb230e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.194,
+        0.625,
+        0.383,
+        0.678
+      ],
+      "raw_text": "Ditandatangani secara elektronik oleh : Kiki Yuliati NIP -",
+      "normalized_text": "Ditandatangani secara elektronik oleh : Kiki Yuliati NIP -",
+      "offset_start": 1189,
+      "offset_end": 1247,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b9bafcad740c84ee8c928a32c4567882db387f2a4223d1dbf4dfc343bf9ad149",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.608,
+        0.569,
+        0.884,
+        0.603
+      ],
+      "raw_text": "Direktur Politeknik Elektronika Negeri Surabaya,",
+      "normalized_text": "Direktur Politeknik Elektronika Negeri Surabaya,",
+      "offset_start": 1248,
+      "offset_end": 1296,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e4f2768744d757e0e0877a0cdff06c854428636c76d15b326c5d3b5b81f2999c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.602,
+        0.612,
+        0.717,
+        0.698
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1297,
+      "offset_end": 1297,
+      "table": null,
+      "asset_refs": [
+        "ed3ac65898356e8ed47fd659860d777f52648fae389323c8d2014ac890c53c0e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "916e48ebb63971acc67590e53c265ea726f3f996cc1832f1b071ec98353cfd0c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.076,
+        0.922,
+        0.138,
+        0.963
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1298,
+      "offset_end": 1298,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cedcbc71f30abf49df43d3261b8f4afd66b229b1727dd340ebc92b6604ed6224",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.148,
+        0.928,
+        0.85,
+        0.961
+      ],
+      "raw_text": "Catatan 1. UU ITE No.11 Tahun 2008 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau hasil cetakannya merupakan alat bukti yang sah” 2. Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang ditertibkan oleh BSrE",
+      "normalized_text": "Catatan 1. UU ITE No.11 Tahun 2008 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau hasil cetakannya merupakan alat bukti yang sah” 2. Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang ditertibkan oleh BSrE",
+      "offset_start": 1299,
+      "offset_end": 1542,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fd9954c40f65ee067eeacf022b9854da7bacdc7618d11f9edf0b604998b24857",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.872,
+        0.925,
+        0.92,
+        0.96
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1543,
+      "offset_end": 1543,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bdabdc4ca0f57ff13623971241b84fcee519aceec7663b7ee5b13a4adbdd49ba",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.068,
+        0.052,
+        0.932,
+        0.868
+      ],
+      "raw_text": "| Sasaran (S/SK) | Indikator (IKU/IKK) | Target Perjanjian Kinerja 2024 |\n| --- | --- | --- |\n| [1.0] Meningkatnya kualitas lulusan pendidikan tinggi | [1.1] Persentase lulusan S1 dan D4/D3/D2/D1 yang berhasil memiliki pekerjaan; melanjutkan studi; atau menjadi wiraswasta | 60 |\n| [1.0] Meningkatnya kualitas lulusan pendidikan tinggi | [1.2] Persentase mahasiswa S1 dan D4/D3/D2/D1 yang menjalankan kegiatan pembelajaran di luar program studi; atau meraih prestasi | 30 |\n| [2.0] Meningkatnya kualitas dosen pendidikan tinggi | [2.1] Persentase dosen yang berkegiatan tridharma di perguruan tinggi lain, bekerja sebagai praktisi di dunia industri, atau membimbing mahasiswa berkegiatan di luar program studi | 30 |\n| [2.0] Meningkatnya kualitas dosen pendidikan tinggi | [2.2] Persentase dosen yang memiliki sertifikat kompetensi/profesi yang diakui oleh dunia usaha dan dunia industri atau persentase pengajar yang berasal dari kalangan praktisi profesional, dunia usaha, atau dunia industri | 50 |\n| [2.0] Meningkatnya kualitas dosen pendidikan tinggi | [2.3] Jumlah keluaran dosen yang berhasil mendapatkan rekognisi internasional atau diterapkan oleh masyarakat/industri/pemerintah per jumlah dosen | 100 |\n| [3.0] Meningkatnya kualitas kurikulum dan pembelajaran | [3.1] Jumlah kerjasama per program studi S1 dan D4/D3/D2/D1 | 100 |\n| [3.0] Meningkatnya kualitas kurikulum dan pembelajaran | [3.2] Persentase mata kuliah S1 dan D4/D3/D2/D1 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis project (team-based project) sebagai bagian dari bobot evaluasi | 40 |\n| [3.0] Meningkatnya kualitas kurikulum dan pembelajaran | [3.3] Persentase program studi S1 dan D4/D3 yang memiliki akreditasi atau sertifikasi internasional yang diakui pemerintah | 2.50 |\n| [4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri | [4.1] Predikat SAKIP | A |",
+      "normalized_text": "| Sasaran (S/SK) | Indikator (IKU/IKK) | Target Perjanjian Kinerja 2024 | | --- | --- | --- | | [1.0] Meningkatnya kualitas lulusan pendidikan tinggi | [1.1] Persentase lulusan S1 dan D4/D3/D2/D1 yang berhasil memiliki pekerjaan; melanjutkan studi; atau menjadi wiraswasta | 60 | | [1.0] Meningkatnya kualitas lulusan pendidikan tinggi | [1.2] Persentase mahasiswa S1 dan D4/D3/D2/D1 yang menjalankan kegiatan pembelajaran di luar program studi; atau meraih prestasi | 30 | | [2.0] Meningkatnya kualitas dosen pendidikan tinggi | [2.1] Persentase dosen yang berkegiatan tridharma di perguruan tinggi lain, bekerja sebagai praktisi di dunia industri, atau membimbing mahasiswa berkegiatan di luar program studi | 30 | | [2.0] Meningkatnya kualitas dosen pendidikan tinggi | [2.2] Persentase dosen yang memiliki sertifikat kompetensi/profesi yang diakui oleh dunia usaha dan dunia industri atau persentase pengajar yang berasal dari kalangan praktisi profesional, dunia usaha, atau dunia industri | 50 | | [2.0] Meningkatnya kualitas dosen pendidikan tinggi | [2.3] Jumlah keluaran dosen yang berhasil mendapatkan rekognisi internasional atau diterapkan oleh masyarakat/industri/pemerintah per jumlah dosen | 100 | | [3.0] Meningkatnya kualitas kurikulum dan pembelajaran | [3.1] Jumlah kerjasama per program studi S1 dan D4/D3/D2/D1 | 100 | | [3.0] Meningkatnya kualitas kurikulum dan pembelajaran | [3.2] Persentase mata kuliah S1 dan D4/D3/D2/D1 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis project (team-based project) sebagai bagian dari bobot evaluasi | 40 | | [3.0] Meningkatnya kualitas kurikulum dan pembelajaran | [3.3] Persentase program studi S1 dan D4/D3 yang memiliki akreditasi atau sertifikasi internasional yang diakui pemerintah | 2.50 | | [4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri | [4.1] Predikat SAKIP | A |",
+      "offset_start": 1544,
+      "offset_end": 3441,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "Sasaran (S/SK)",
+              "Indikator (IKU/IKK)",
+              "Target Perjanjian Kinerja 2024"
+            ]
+          },
+          {
+            "cells": [
+              "[1.0] Meningkatnya kualitas lulusan pendidikan tinggi",
+              "[1.1] Persentase lulusan S1 dan D4/D3/D2/D1 yang berhasil memiliki pekerjaan; melanjutkan studi; atau menjadi wiraswasta",
+              "60"
+            ]
+          },
+          {
+            "cells": [
+              "[1.0] Meningkatnya kualitas lulusan pendidikan tinggi",
+              "[1.2] Persentase mahasiswa S1 dan D4/D3/D2/D1 yang menjalankan kegiatan pembelajaran di luar program studi; atau meraih prestasi",
+              "30"
+            ]
+          },
+          {
+            "cells": [
+              "[2.0] Meningkatnya kualitas dosen pendidikan tinggi",
+              "[2.1] Persentase dosen yang berkegiatan tridharma di perguruan tinggi lain, bekerja sebagai praktisi di dunia industri, atau membimbing mahasiswa berkegiatan di luar program studi",
+              "30"
+            ]
+          },
+          {
+            "cells": [
+              "[2.0] Meningkatnya kualitas dosen pendidikan tinggi",
+              "[2.2] Persentase dosen yang memiliki sertifikat kompetensi/profesi yang diakui oleh dunia usaha dan dunia industri atau persentase pengajar yang berasal dari kalangan praktisi profesional, dunia usaha, atau dunia industri",
+              "50"
+            ]
+          },
+          {
+            "cells": [
+              "[2.0] Meningkatnya kualitas dosen pendidikan tinggi",
+              "[2.3] Jumlah keluaran dosen yang berhasil mendapatkan rekognisi internasional atau diterapkan oleh masyarakat/industri/pemerintah per jumlah dosen",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "[3.0] Meningkatnya kualitas kurikulum dan pembelajaran",
+              "[3.1] Jumlah kerjasama per program studi S1 dan D4/D3/D2/D1",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "[3.0] Meningkatnya kualitas kurikulum dan pembelajaran",
+              "[3.2] Persentase mata kuliah S1 dan D4/D3/D2/D1 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis project (team-based project) sebagai bagian dari bobot evaluasi",
+              "40"
+            ]
+          },
+          {
+            "cells": [
+              "[3.0] Meningkatnya kualitas kurikulum dan pembelajaran",
+              "[3.3] Persentase program studi S1 dan D4/D3 yang memiliki akreditasi atau sertifikasi internasional yang diakui pemerintah",
+              "2.50"
+            ]
+          },
+          {
+            "cells": [
+              "[4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri",
+              "[4.1] Predikat SAKIP",
+              "A"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "a967c66037534a988c4974d8d4e5a46073fee94f6927ec3793668da456b5b3f8"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4bc3181f9bd0e41176b00529a3c045dd69de3463fc8239fde4998d0fe7d78850",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.076,
+        0.921,
+        0.138,
+        0.963
+      ],
+      "raw_text": "K",
+      "normalized_text": "K",
+      "offset_start": 3442,
+      "offset_end": 3443,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a26e883d8abb312da96a51775deb907796e0b7d9da15550536435f3a46358595",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.148,
+        0.932,
+        0.851,
+        0.961
+      ],
+      "raw_text": "1. UU ITE No.11 Tahun 2008 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau hasil cetakannya merupakan alat bukti yang sah” 2. Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang ditertibkan oleh BSrE",
+      "normalized_text": "1. UU ITE No.11 Tahun 2008 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau hasil cetakannya merupakan alat bukti yang sah” 2. Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang ditertibkan oleh BSrE",
+      "offset_start": 3444,
+      "offset_end": 3679,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "60c29a1949d2b34de7972700adc2ac0283dffbd58bd2f611824ad772d593500c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.871,
+        0.925,
+        0.92,
+        0.961
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3680,
+      "offset_end": 3680,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59586dc60cdb3b7c0ac0a2cea3d0739a301194af8324cfa6178d392ba443962d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.069,
+        0.051,
+        0.932,
+        0.144
+      ],
+      "raw_text": "| [4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri | [4.2] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L | 92.50 |\n| --- | --- | --- |\n| [4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri | [4.3] Nilai evaluasi Zona Integritas hasil asesmen asesor Unit Utama minimal 75 | 75 |",
+      "normalized_text": "| [4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri | [4.2] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L | 92.50 | | --- | --- | --- | | [4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri | [4.3] Nilai evaluasi Zona Integritas hasil asesmen asesor Unit Utama minimal 75 | 75 |",
+      "offset_start": 3681,
+      "offset_end": 3969,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "[4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri",
+              "[4.2] Nilai Kinerja Anggaran atas Pelaksanaan RKA-K/L",
+              "92.50"
+            ]
+          },
+          {
+            "cells": [
+              "[4.0] Meningkatnya tata kelola Perguruan Tinggi Negeri",
+              "[4.3] Nilai evaluasi Zona Integritas hasil asesmen asesor Unit Utama minimal 75",
+              "75"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "69261f375bdfd0fa1f53b49303d054795ef001206617f23e37fcd463ca2a985e"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0e6865848b1e0f2d6707adf501d675db72679fdf3fe78fa7d5d546b54780a8db",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.068,
+        0.176,
+        0.932,
+        0.366
+      ],
+      "raw_text": "<table><tbody><tr><td>No</td><td>Kode</td><td>Nama Kegiatan</td><td>Alokasi</td></tr><tr><td>1.</td><td>4261</td><td>Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi</td><td>Rp. 50.953.375.000,-</td></tr><tr><td>2.</td><td>4466</td><td>Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td>Rp. 10.920.708.000,-</td></tr><tr><td>3.</td><td>4467</td><td>Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td>Rp. 35.321.940.000,-</td></tr><tr><td colspan=\"3\">Total Anggaran</td><td>Rp. 97.196.023.000,-</td></tr></tbody></table>",
+      "normalized_text": "No Kode Nama Kegiatan Alokasi 1. 4261 Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi Rp. 50.953.375.000,- 2. 4466 Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi Rp. 10.920.708.000,- 3. 4467 Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi Rp. 35.321.940.000,- Total Anggaran Rp. 97.196.023.000,-",
+      "offset_start": 3970,
+      "offset_end": 4329,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kode",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Nama Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Alokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4261",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp. 50.953.375.000,-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4466",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp. 10.920.708.000,-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "4467",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rp. 35.321.940.000,-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Total Anggaran",
+              "rowspan": 1,
+              "colspan": 3,
+              "header": false
+            },
+            {
+              "text": "Rp. 97.196.023.000,-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tbody><tr><td>No</td><td>Kode</td><td>Nama Kegiatan</td><td>Alokasi</td></tr><tr><td>1.</td><td>4261</td><td>Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi</td><td>Rp. 50.953.375.000,-</td></tr><tr><td>2.</td><td>4466</td><td>Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi</td><td>Rp. 10.920.708.000,-</td></tr><tr><td>3.</td><td>4467</td><td>Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi</td><td>Rp. 35.321.940.000,-</td></tr><tr><td colspan=\"3\">Total Anggaran</td><td>Rp. 97.196.023.000,-</td></tr></tbody></table>"
+      },
+      "asset_refs": [
+        "28f0793ac1d283a2c53bc7855e2b6d1e8193b952b6e5f5e86be9c4b6d380dda1"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "886cfc8e6eb1aace0a03fd4a0cc7bcfc404f080cec6768ee76819278192b74c9",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.075,
+        0.434,
+        0.348,
+        0.449
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi,",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi,",
+      "offset_start": 4330,
+      "offset_end": 4366,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e1c3bcd0f8d40aeaf6dd4473990218a955e22f7d4075cb66dabc4d3f380aaf78",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.07,
+        0.468,
+        0.183,
+        0.551
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4367,
+      "offset_end": 4367,
+      "table": null,
+      "asset_refs": [
+        "2658ccdd100cc4a5dc0116b716cff5a425e2a3d6fe455816c3b92974aab7034e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1842a5ece9cd9c306352e7ab454f52fa1287dc79f7ff0d89d30a32e1d7aa46a5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.602,
+        0.468,
+        0.717,
+        0.552
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4368,
+      "offset_end": 4368,
+      "table": null,
+      "asset_refs": [
+        "680beebbac61c67e8af1f484a4657597274c5dfa057e295f76ef4cb6fd36c5c7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc022068d82122113030fd29904f0450fb5d82e8884c5202c686e6b87c246a2e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.076,
+        0.922,
+        0.138,
+        0.963
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4369,
+      "offset_end": 4369,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f825bbb9229aed1771d1fc5cd32d645eaebe3a1a3bdc4d6aca4896f4f755eab6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.149,
+        0.932,
+        0.85,
+        0.96
+      ],
+      "raw_text": "1. UU ITE No.11 Tahun 2008 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau hasil cetakannya merupakan alat bukti yang sah” 2. Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang ditertibkan oleh BSrE",
+      "normalized_text": "1. UU ITE No.11 Tahun 2008 Pasal 5 Ayat 1 “Informasi Elektronik dan/atau hasil cetakannya merupakan alat bukti yang sah” 2. Dokumen ini telah ditandatangani secara elektronik menggunakan sertifikat elektronik yang ditertibkan oleh BSrE",
+      "offset_start": 4370,
+      "offset_end": 4605,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5814f9e3dd9af32ed9f0ec4e0aac19bfdc9e607613afcce19036d923fddc8c16",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "footer",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2024 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+        "Nama : Kiki Yuliati"
+      ],
+      "bbox": [
+        0.872,
+        0.925,
+        0.92,
+        0.96
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4606,
+      "offset_end": 4606,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

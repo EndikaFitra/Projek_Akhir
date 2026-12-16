@@ -1,0 +1,339 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-260",
+  "source_path": "data/documents_extracted/output_08_surat_keterangan_pernyataan_permohonan/surat-keterangan.zip",
+  "source_sha256": "2fbc2332bd7bdd48d4abe4dabb363259b62f1c423b0b047fb654cb077bc8cf04",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "d1ac4b519557d7b06823853634eaa6ef040a70e8c2b23d81845a39f6fa735c1e",
+      "member": "images/page_0_image_10.jpg",
+      "size": 36082,
+      "sha256": "c3373849d47c1451fca2db3b9d4dfc9559a18e36150d83c4c03fb5515cd55505"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "390c00f9437ae9f3e3de820d930eaa6d0e6a4b779f451634a28e757a11765588",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.108,
+        0.027,
+        0.262,
+        0.091
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 0,
+      "offset_end": 6,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "82e488ef8023689e9e10c9e8851ff991327468bd085d4be1406061868ce0d310",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.318,
+        0.036,
+        0.866,
+        0.081
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL\nPERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 7,
+      "offset_end": 49,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08a5a3e6e0035726946fbf6ef0fca4c4457ee353721e89dad688162c08e4946b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.317,
+        0.078,
+        0.868,
+        0.099
+      ],
+      "raw_text": "National Accreditation Agency for Higher Education",
+      "normalized_text": "National Accreditation Agency for Higher Education",
+      "offset_start": 50,
+      "offset_end": 100,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d5e613e0fb27d261dcba0369b5f78def0fade3aa51f60b1b4606f92facafe570",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.357,
+        0.115,
+        0.622,
+        0.142
+      ],
+      "raw_text": "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018",
+      "normalized_text": "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018",
+      "offset_start": 101,
+      "offset_end": 145,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f8d369022263425dcf4107d34115909a14b6821d7bcdbd234ac0b65e934c7ea",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.114,
+        0.162,
+        0.858,
+        0.218
+      ],
+      "raw_text": "Sehubungan dengan Surat Direktur Politeknik Elektronika Negeri Surabaya Nomor 5261/PL14/KP/2018 tanggal 28 September 2018 perihal Permohonan Keterangan Status Akreditasi Program Magister Terapan Politeknik Elektronika Negeri Surabaya, Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) menerangkan bahwa:",
+      "normalized_text": "Sehubungan dengan Surat Direktur Politeknik Elektronika Negeri Surabaya Nomor 5261/PL14/KP/2018 tanggal 28 September 2018 perihal Permohonan Keterangan Status Akreditasi Program Magister Terapan Politeknik Elektronika Negeri Surabaya, Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) menerangkan bahwa:",
+      "offset_start": 146,
+      "offset_end": 451,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0f2022a935f8feef06dda60ae92a16747413122009277ca02192255fd9bdb57",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.141,
+        0.224,
+        0.859,
+        0.278
+      ],
+      "raw_text": "1. Program Studi Teknik Informatika dan Komputer dan Program Studi Teknik Elektro pada Program Magister Politeknik Elektronika Negeri Surabaya dibuka pada tanggal 12 April 2012 sesuai dengan Keputusan Menteri Pendidikan dan Kebudayaan RI Nomor: 88/E/O/2013.",
+      "normalized_text": "1. Program Studi Teknik Informatika dan Komputer dan Program Studi Teknik Elektro pada Program Magister Politeknik Elektronika Negeri Surabaya dibuka pada tanggal 12 April 2012 sesuai dengan Keputusan Menteri Pendidikan dan Kebudayaan RI Nomor: 88/E/O/2013.",
+      "offset_start": 452,
+      "offset_end": 709,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f22506a8cce5f45963ea9e21d84b7e009f8d27ac13eea29fd46cdd9945699276",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.138,
+        0.275,
+        0.859,
+        0.303
+      ],
+      "raw_text": "2. Sesuai ketentuan Pasal 52, Permenristekdikti No. 32, Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi:",
+      "normalized_text": "2. Sesuai ketentuan Pasal 52, Permenristekdikti No. 32, Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi:",
+      "offset_start": 710,
+      "offset_end": 831,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e199d59d96ad8bc097689a803987e09b884d893363dd71b48658171c6d34f47d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.166,
+        0.302,
+        0.86,
+        0.341
+      ],
+      "raw_text": "a. Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya terakreditasi sejak tanggal 12 April 2012 sampai dengan 17 April 2017.",
+      "normalized_text": "a. Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronika Negeri Surabaya terakreditasi sejak tanggal 12 April 2012 sampai dengan 17 April 2017.",
+      "offset_start": 832,
+      "offset_end": 1012,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2d31a30e58ced30c8b9adbdc82db2d36f33344906a3763b2234d14a796f54bde",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.166,
+        0.339,
+        0.861,
+        0.379
+      ],
+      "raw_text": "b. Program Studi Teknik Elektro pada Program Magister Politeknik Elektronika Negeri Surabaya terakreditasi sejak tanggal 12 April 2012 sampai dengan tanggal 2 Januari 2018",
+      "normalized_text": "b. Program Studi Teknik Elektro pada Program Magister Politeknik Elektronika Negeri Surabaya terakreditasi sejak tanggal 12 April 2012 sampai dengan tanggal 2 Januari 2018",
+      "offset_start": 1013,
+      "offset_end": 1184,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "332866de20383a54e2753eb9b5de8654bd2e7fed27e2aa9266206de5092a9c1c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.105,
+        0.388,
+        0.771,
+        0.405
+      ],
+      "raw_text": "Demikian surat keterangan ini diterbitkan untuk digunakan sebagaimana mestinya.",
+      "normalized_text": "Demikian surat keterangan ini diterbitkan untuk digunakan sebagaimana mestinya.",
+      "offset_start": 1185,
+      "offset_end": 1264,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "91f0094226feae57bff5fb230f857b4ddb8689933fe10a3ee3451af0909b96e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.435,
+        0.439,
+        0.732,
+        0.514
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 1265,
+      "offset_end": 1265,
+      "table": null,
+      "asset_refs": [
+        "d1ac4b519557d7b06823853634eaa6ef040a70e8c2b23d81845a39f6fa735c1e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4d1443fbbc84e9fb28b715f68d2b3f8dbe18753ce2968e9ca7c458d101b76b52",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.582,
+        0.428,
+        0.805,
+        0.456
+      ],
+      "raw_text": "Jakarta, 05 Oktober 2018\nDirektur Dewan Eksekutif,",
+      "normalized_text": "Jakarta, 05 Oktober 2018 Direktur Dewan Eksekutif,",
+      "offset_start": 1266,
+      "offset_end": 1316,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "996670d2632dd50fba2b4bbad9ea8d653a246f429bb3fe2bc78fd1d6f45a1ef2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.584,
+        0.517,
+        0.749,
+        0.532
+      ],
+      "raw_text": "Prof. T. Basaruddin",
+      "normalized_text": "Prof. T. Basaruddin",
+      "offset_start": 1317,
+      "offset_end": 1336,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "796a8d72368c8e4a8db6788a55629b4ad646d705713574207215bba373505b32",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "SURAT KETERANGAN Nomor : 2042/BAN-PT/LL/2018"
+      ],
+      "bbox": [
+        0.119,
+        0.762,
+        0.844,
+        0.812
+      ],
+      "raw_text": "Gedung Badan Pengkajian dan Penerapan Teknologi (BPPT) II Lantai 17 - Kemristekdikti\nJI. MH. Thamrin No. 8, Kebon Sirih, Menteng, Jakarta Pusat 10340\nTelp. +62 21-3169609/3102062, Fax: +62 21-3102046 e-mail: sekretariat@banpt.or.id.\nURL http://banpt.or.id",
+      "normalized_text": "Gedung Badan Pengkajian dan Penerapan Teknologi (BPPT) II Lantai 17 - Kemristekdikti JI. MH. Thamrin No. 8, Kebon Sirih, Menteng, Jakarta Pusat 10340 Telp. +62 21-3169609/3102062, Fax: +62 21-3102046 e-mail: sekretariat@banpt.or.id. URL http://banpt.or.id",
+      "offset_start": 1337,
+      "offset_end": 1592,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,3062 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-290",
+  "source_path": "data/documents_extracted/output_10_jadwal_kalender_akademik/kalender-akademik-tahun-2020-2021.zip",
+  "source_sha256": "c0917dec1a5b528a62b68f41225af48954d537e3aa76002cce48cfcf7e979826",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "340a89c299deb94d1cecf5da46c1dd85aea754172efc8d80faa2b49273960662",
+      "member": "images/page_0_image_23.jpg",
+      "size": 42358,
+      "sha256": "3a9810c8acc9d630569178761f7de1334496ce5db691c38cb6305f8b83bf7f8e"
+    },
+    {
+      "id": "8c6c5c10ebe98b5cbe4c5f9f530147a74d53607a23d8546ce921202ae3c9d8d0",
+      "member": "images/page_1_table_5.jpg",
+      "size": 666213,
+      "sha256": "54721d5dd218663a035a4c1672e9a61344805c212b8877d444c20d2557674b14"
+    },
+    {
+      "id": "a50912bd1cb554c2decb1deb65c7dc85595f08046ac248fa00fd5717659a813b",
+      "member": "images/page_2_image_4.jpg",
+      "size": 45379,
+      "sha256": "7da2726657c3f89805f9280f2eafe454e7cf4c946c9fd387829c37d0a3327d89"
+    },
+    {
+      "id": "3e9130bf7ed6691a24be1f051268a72a21b5b0f19bfac876a11eaca3417af960",
+      "member": "images/page_2_table_3.jpg",
+      "size": 652242,
+      "sha256": "434482346affbeb9558e4cc95a6ce804614073c10fc6653949b3bc0107222845"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6d17421586add9258458c82509465c77426a9c2ce4b7de1a82e0e9d5c5746133",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.077,
+        0.027,
+        0.223,
+        0.132
+      ],
+      "raw_text": "pens",
+      "normalized_text": "pens",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ab7c8a24de732e394a478e81c4f51eb6b4acd142e7615493b402fcffb653b5e3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.279,
+        0.044,
+        0.896,
+        0.132
+      ],
+      "raw_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN\nPOLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nKampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111\nTelepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114\nLaman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "normalized_text": "KEMENTERIAN PENDIDIKAN DAN KEBUDAYAAN POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Kampus PENS, Jalan Raya ITS, Sukolilo, Surabaya 60111 Telepon: +62 (31) 594 7280 (hunting); Faksimile: +62 (31) 594 6114 Laman: http://www.pens.ac.id; Email: info@pens.ac.id",
+      "offset_start": 5,
+      "offset_end": 255,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "033b4a133aea176e3569cebea677ee6ad354fdc45f6ee242d53f6069359deaea",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.214,
+        0.159,
+        0.848,
+        0.249
+      ],
+      "raw_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 256,
+      "offset_end": 444,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e896c86491e60fd0aa037d1d7b5d779891290a75511b26a144a392e4735538f9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.27,
+        0.26,
+        0.791,
+        0.275
+      ],
+      "raw_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 445,
+      "offset_end": 492,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eddf2211de5ace8065110a5d9a4ea26ab1a571f7b0eb2e0bf8699b530e3b85b8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.09,
+        0.287,
+        0.927,
+        0.33
+      ],
+      "raw_text": "Menimbang : a. Bahwa memperhatikan Pengumuman Wakil Direktur Bidang Akademik nomor 1480/PL14/AK/2020, tanggal 01 April 2020, tentang Perubahan Kalender Akademik Semester Genap Tahun Akademik 2019/2020;",
+      "normalized_text": "Menimbang : a. Bahwa memperhatikan Pengumuman Wakil Direktur Bidang Akademik nomor 1480/PL14/AK/2020, tanggal 01 April 2020, tentang Perubahan Kalender Akademik Semester Genap Tahun Akademik 2019/2020;",
+      "offset_start": 493,
+      "offset_end": 694,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d5b7172c40bcc2d378059640b4ffb00639f9164186ef72b80ce12a7b88cdea4f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.203,
+        0.33,
+        0.927,
+        0.375
+      ],
+      "raw_text": "b. Bahwa sesuai huruf a dan huruf b, tersebut diatas perlu diterbitkan Keputusan Direktur PENS tentang Kalender Akademik Semester Gasal Tahun Akademik 2020/2021 Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "b. Bahwa sesuai huruf a dan huruf b, tersebut diatas perlu diterbitkan Keputusan Direktur PENS tentang Kalender Akademik Semester Gasal Tahun Akademik 2020/2021 Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 695,
+      "offset_end": 895,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a399ed612acc66f8b0dbcdb09fe30f9e9d1412b3814f58b08b9fa00853e86603",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.086,
+        0.385,
+        0.927,
+        0.414
+      ],
+      "raw_text": "Mengingat: 1. Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "normalized_text": "Mengingat: 1. Undang-Undang Republik Indonesia Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional;",
+      "offset_start": 896,
+      "offset_end": 998,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2710c3e63275a648b4e8d5e96f37945dec72fac35f536a2bb341f301e2196b4c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.19,
+        0.416,
+        0.727,
+        0.432
+      ],
+      "raw_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "normalized_text": "2. Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi;",
+      "offset_start": 999,
+      "offset_end": 1062,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4aa1823d9267e0e320e23d79a7a462c382e345e6ecd8cfd2a4a2606df5fb270a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.19,
+        0.433,
+        0.925,
+        0.462
+      ],
+      "raw_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan;",
+      "normalized_text": "3. Peraturan Pemerintah Republik Indonesia Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan;",
+      "offset_start": 1063,
+      "offset_end": 1162,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9508c02e32e72b35cf06c04c4efd775c025505af792d1293fc23a4976079efbc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.19,
+        0.463,
+        0.926,
+        0.493
+      ],
+      "raw_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 05 Tahun 2014 tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "4. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 05 Tahun 2014 tentang Organisasi Dan Tata Kerja Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1163,
+      "offset_end": 1303,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ec462c566b9fc857b6ad8999e436417dd9e05bbc49f6ebefaa75b31f2a92b284",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.19,
+        0.494,
+        0.925,
+        0.523
+      ],
+      "raw_text": "5. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 03 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "5. Peraturan Menteri Pendidikan dan Kebudayaan Nomor 03 Tahun 2020 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1304,
+      "offset_end": 1414,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "120984ca110931d708cbaf79e11f35c1d872cb5c80995bb376aeaef2dbc107dd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.19,
+        0.524,
+        0.926,
+        0.554
+      ],
+      "raw_text": "6. Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "normalized_text": "6. Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 246 Tahun 2017 tentang Pengangkatan Direktur Politeknik Elektronika Negeri Surabaya;",
+      "offset_start": 1415,
+      "offset_end": 1566,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e12d4bd7e7b9303b67f85eb6f22ce4fa90f85848892ff989abe5156cc35ddd59",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.19,
+        0.554,
+        0.927,
+        0.628
+      ],
+      "raw_text": "7. Keputusan Bersama Menteri Pendidikan dan Kebudayaan, Menteri Agama, Meneteri Kesehatan dan Menteri Dalam Negeri, No. 01/KB/2020, No. 516 Tahin 2020, No. HK.03.01/Menkes/363/2020, No. 440-882 Tahun 2020, Tentang Panduan Penyelenggaraan Pembelajaran pada Tahun Ajaran 2020/2021 dan Tahun Akademik 2020 di Masa Pandemi Corona Virus Disease 2019 (Covid-19) tanggal 15 Juni 2020.",
+      "normalized_text": "7. Keputusan Bersama Menteri Pendidikan dan Kebudayaan, Menteri Agama, Meneteri Kesehatan dan Menteri Dalam Negeri, No. 01/KB/2020, No. 516 Tahin 2020, No. HK.03.01/Menkes/363/2020, No. 440-882 Tahun 2020, Tentang Panduan Penyelenggaraan Pembelajaran pada Tahun Ajaran 2020/2021 dan Tahun Akademik 2020 di Masa Pandemi Corona Virus Disease 2019 (Covid-19) tanggal 15 Juni 2020.",
+      "offset_start": 1567,
+      "offset_end": 1944,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c2ce75dda8a6d0a96fba33896636661e53d8858b388454c732a38c75d6617195",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "MEMUTUSKAN :"
+      ],
+      "bbox": [
+        0.43,
+        0.64,
+        0.575,
+        0.655
+      ],
+      "raw_text": "MEMUTUSKAN :",
+      "normalized_text": "MEMUTUSKAN :",
+      "offset_start": 1945,
+      "offset_end": 1957,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c3adb3f6aca9166f4a09476cbed76d72004d5bad2814c4831385cb5bde81698",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.088,
+        0.668,
+        0.181,
+        0.684
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1958,
+      "offset_end": 1968,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5b8b06ca4fbd2eb1c3ea2d5c8a35d9e1329fe1cf713b96599abd8ee4841e24a3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.202,
+        0.667,
+        0.926,
+        0.712
+      ],
+      "raw_text": ": KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": ": KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 1969,
+      "offset_end": 2133,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ff9d9194342d2de16f18966bbbd74a36ae3a060b47bff15b8cd3d2cfafeefb28",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KESATU"
+      ],
+      "bbox": [
+        0.088,
+        0.713,
+        0.164,
+        0.728
+      ],
+      "raw_text": "KESATU",
+      "normalized_text": "KESATU",
+      "offset_start": 2134,
+      "offset_end": 2140,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ae4d35ea129980d0d935804856c4f601dbd789b65366c30e34c0630078c7af7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KESATU"
+      ],
+      "bbox": [
+        0.112,
+        0.713,
+        0.925,
+        0.744
+      ],
+      "raw_text": "ESATU : Menetapkan Kalender Akademik Semester Gasal Tahun Akademik 2020/2021 di lingkungan Politeknik Elektronika Negeri Surabaya sebagaimana dalam lampiran keputusan ini.",
+      "normalized_text": "ESATU : Menetapkan Kalender Akademik Semester Gasal Tahun Akademik 2020/2021 di lingkungan Politeknik Elektronika Negeri Surabaya sebagaimana dalam lampiran keputusan ini.",
+      "offset_start": 2141,
+      "offset_end": 2312,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a089cafef31a28053249888e2a9a9b48d0981c52fe9e37e2c1a3f1b0aefc1a5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.088,
+        0.745,
+        0.156,
+        0.76
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2313,
+      "offset_end": 2318,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "16bf40d3741fbe3b5ff09e27ba5396818b92284c9172c7b63bca371495dfcd48",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.202,
+        0.746,
+        0.925,
+        0.776
+      ],
+      "raw_text": ": Keputusan ini berlaku mulai tanggal ditetapkan dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "normalized_text": ": Keputusan ini berlaku mulai tanggal ditetapkan dengan ketentuan apabila dikemudian hari terdapat kekeliruan akan diadakan pembetulan sebagaimana mestinya.",
+      "offset_start": 2319,
+      "offset_end": 2475,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a9f012bf6e4aaf6816431c3e31fdae667ab4ab3f7ee2e495d9642cc37ef8f8f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.328,
+        0.803,
+        0.508,
+        0.819
+      ],
+      "raw_text": "Pitetapkan di Surabaya",
+      "normalized_text": "Pitetapkan di Surabaya",
+      "offset_start": 2476,
+      "offset_end": 2498,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "47e2251ee8e2477dbcb16497b2908ee4b21ba2682aeb99a30d6f870a50a660ad",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.331,
+        0.818,
+        0.531,
+        0.832
+      ],
+      "raw_text": "Data Tanggal 29 Juli 2020",
+      "normalized_text": "Data Tanggal 29 Juli 2020",
+      "offset_start": 2499,
+      "offset_end": 2524,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c17db43f609d1ae57ca80ef0e47066b79bcedcda2fc5d5c9d03f85d4d1bb6083",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.338,
+        0.831,
+        0.855,
+        0.847
+      ],
+      "raw_text": "TREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "normalized_text": "TREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA,",
+      "offset_start": 2525,
+      "offset_end": 2572,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ee92c67d8344a1754a59357ff283752673b794b0b94b188e723de43e8f728421",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.188,
+        0.785,
+        0.379,
+        0.912
+      ],
+      "raw_text": "POLITEKNIKELEKTRONIKANEGERSURABAYA\nFANE",
+      "normalized_text": "POLITEKNIKELEKTRONIKANEGERSURABAYA FANE",
+      "offset_start": 2573,
+      "offset_end": 2612,
+      "table": null,
+      "asset_refs": [
+        "340a89c299deb94d1cecf5da46c1dd85aea754172efc8d80faa2b49273960662"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "73f913110431eab84d0d22f4744d413ee025801a6971022359c3ef24a2f71d54",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "footer",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.33,
+        0.916,
+        0.572,
+        0.946
+      ],
+      "raw_text": "Dr. ZAINAL ARIEF, S.T., M.T.\nNIP. 19670128 199003 1 002",
+      "normalized_text": "Dr. ZAINAL ARIEF, S.T., M.T. NIP. 19670128 199003 1 002",
+      "offset_start": 2613,
+      "offset_end": 2668,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5acf5a3e6f017b43bb7004f8d50de45c259075cd4c22fb5e15fdc39eabfe82a5",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.528,
+        0.041,
+        0.894,
+        0.056
+      ],
+      "raw_text": "LAMPIRAN 1 : KEPUTUSAN DIREKTUR PENS",
+      "normalized_text": "LAMPIRAN 1 : KEPUTUSAN DIREKTUR PENS",
+      "offset_start": 2669,
+      "offset_end": 2705,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "142fb46b386ba60881f83cb36e3dab8d65aad4b3d2fea309b840d03f455a6026",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.528,
+        0.057,
+        0.826,
+        0.072
+      ],
+      "raw_text": "NOMOR : 0183/PL14/AK/2020",
+      "normalized_text": "NOMOR : 0183/PL14/AK/2020",
+      "offset_start": 2706,
+      "offset_end": 2731,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a8718fa13e7a8177ed7997023610cbaf9dae2baf199e60b25a816a7240333a90",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.528,
+        0.073,
+        0.766,
+        0.087
+      ],
+      "raw_text": "TANGGAL : 29 JULI 2020",
+      "normalized_text": "TANGGAL : 29 JULI 2020",
+      "offset_start": 2732,
+      "offset_end": 2754,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "aaf7c118c771747c828bd59b06bccabcf831ebcd722dc9be15b5a523f30901e6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.527,
+        0.089,
+        0.932,
+        0.103
+      ],
+      "raw_text": "TENTANG : KALENDER AKADEMIK SEMESTER",
+      "normalized_text": "TENTANG : KALENDER AKADEMIK SEMESTER",
+      "offset_start": 2755,
+      "offset_end": 2791,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c95fc08bdb0471aa0a26d62b20da3838653e3c5ec899f30d6b13913062b8cf27",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.302,
+        0.166,
+        0.695,
+        0.214
+      ],
+      "raw_text": "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 2792,
+      "offset_end": 2888,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "808eaabf73fcb912126e3ffbde6b2a4651ff5574d82436349a1f9ed2c0a9a5d7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.051,
+        0.228,
+        0.945,
+        0.845
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">JADWAL (BULAN/TANGGAL)</td><td colspan=\"6\">JENJANG</td><td rowspan=\"2\">KEGIATAN</td></tr><tr><td>D3</td><td>D4</td><td>PLN</td><td>D3 GMF</td><td>LJ</td><td>S2</td></tr><tr><td colspan=\"9\">SEMESTER GASAL 2020/2021</td></tr><tr><td rowspan=\"8\">1</td><td colspan=\"8\">AGUSTUS 2020</td></tr><tr><td>06 Juli sd \n14 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembayaran UKT dan Daftar ulang on line</td></tr><tr><td>03 Agustus sd \n31 Oktober 2020</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>KP 3 bulan D4 SPE dan semua D3</td></tr><tr><td>03 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembagian Raport</td></tr><tr><td>04 sd 05 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>FPC 2019</td></tr><tr><td>18 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Rabid 1 Yudisium</td></tr><tr><td>25 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Senat Yudisium</td></tr><tr><td>31 Agustus sd \n04 September 2020</td><td>✓</td><td>✓</td><td></td><td></td><td>✓</td><td>✓</td><td>IPMB (Daring)</td></tr><tr><td rowspan=\"3\">2</td><td colspan=\"8\">SEPTEMBER 2020</td></tr><tr><td>04 September 2020</td><td>✓</td><td>✓</td><td></td><td></td><td>✓</td><td>✓</td><td>Penerimaan Maba oleh Senat PENS (Daring)</td></tr><tr><td>07 September sd \n02 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 1-4 : Kuliah Teori dan Praktikum Full Daring</td></tr><tr><td rowspan=\"5\">3</td><td colspan=\"8\">OKTOBER 2020</td></tr><tr><td>03 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Wisuda PENS Ke 14</td></tr><tr><td>05 sd 23 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 5-7 : Kuliah Teori &amp; Praktikum Daring</td></tr><tr><td>26 sd 27 Oktober 2020</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>Sidang KP 3 bulan</td></tr><tr><td>26 - 27 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UTS Daring</td></tr><tr><td rowspan=\"7\">4</td><td colspan=\"8\">NOVEMBER 2020</td></tr><tr><td>2 - 3 November 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UTS Daring</td></tr><tr><td>04 sd 06 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 8 : Praktikum Daring</td></tr><tr><td>04 sd 06 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 8 : Persiapan Praktikum Offline dan Protokol Kesehatan</td></tr><tr><td>04 sd 26 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 1-7 Kuliah Semester Pendek Teori &amp; Praktikum Full Daring, &amp; Tatap Muka</td></tr><tr><td>09 November sd \n04 Desember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 9-12 : Kuliah Teori, Praktikum Full Daring, dan Tatap Muka</td></tr><tr><td>27 sd 28 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UTS Semester Pendek Daring</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) JENJANG KEGIATAN D3 D4 PLN D3 GMF LJ S2 SEMESTER GASAL 2020/2021 1 AGUSTUS 2020 06 Juli sd \n14 Agustus 2020 ✓ ✓ ✓  ✓ ✓ Pembayaran UKT dan Daftar ulang on line 03 Agustus sd \n31 Oktober 2020 ✓ ✓     KP 3 bulan D4 SPE dan semua D3 03 Agustus 2020 ✓ ✓ ✓  ✓ ✓ Pembagian Raport 04 sd 05 Agustus 2020 ✓ ✓ ✓ ✓ ✓ ✓ FPC 2019 18 Agustus 2020 ✓ ✓ ✓ ✓ ✓ ✓ Rabid 1 Yudisium 25 Agustus 2020 ✓ ✓ ✓ ✓ ✓ ✓ Senat Yudisium 31 Agustus sd \n04 September 2020 ✓ ✓   ✓ ✓ IPMB (Daring) 2 SEPTEMBER 2020 04 September 2020 ✓ ✓   ✓ ✓ Penerimaan Maba oleh Senat PENS (Daring) 07 September sd \n02 Oktober 2020 ✓ ✓ ✓  ✓ ✓ Pekan 1-4 : Kuliah Teori dan Praktikum Full Daring 3 OKTOBER 2020 03 Oktober 2020 ✓ ✓ ✓ ✓ ✓ ✓ Wisuda PENS Ke 14 05 sd 23 Oktober 2020 ✓ ✓ ✓  ✓ ✓ Pekan 5-7 : Kuliah Teori & Praktikum Daring 26 sd 27 Oktober 2020 ✓ ✓     Sidang KP 3 bulan 26 - 27 Oktober 2020 ✓ ✓ ✓  ✓ ✓ UTS Daring 4 NOVEMBER 2020 2 - 3 November 2020 ✓ ✓ ✓  ✓ ✓ UTS Daring 04 sd 06 \nNovember 2020 ✓ ✓ ✓  ✓ ✓ Pekan 8 : Praktikum Daring 04 sd 06 \nNovember 2020 ✓ ✓ ✓  ✓ ✓ Pekan 8 : Persiapan Praktikum Offline dan Protokol Kesehatan 04 sd 26 \nNovember 2020 ✓ ✓ ✓  ✓ ✓ Pekan 1-7 Kuliah Semester Pendek Teori & Praktikum Full Daring, & Tatap Muka 09 November sd \n04 Desember 2020 ✓ ✓ ✓  ✓ ✓ Pekan 9-12 : Kuliah Teori, Praktikum Full Daring, dan Tatap Muka 27 sd 28 \nNovember 2020 ✓ ✓ ✓  ✓ ✓ UTS Semester Pendek Daring",
+      "offset_start": 2889,
+      "offset_end": 4284,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JENJANG",
+              "rowspan": 1,
+              "colspan": 6,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3 GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "SEMESTER GASAL 2020/2021",
+              "rowspan": 1,
+              "colspan": 9,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 8,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "AGUSTUS 2020",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "06 Juli sd \n14 Agustus 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan Daftar ulang on line",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 Agustus sd \n31 Oktober 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "KP 3 bulan D4 SPE dan semua D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 Agustus 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembagian Raport",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 sd 05 Agustus 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FPC 2019",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Agustus 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid 1 Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 Agustus 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Senat Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "31 Agustus sd \n04 September 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "IPMB (Daring)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "SEPTEMBER 2020",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 September 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Penerimaan Maba oleh Senat PENS (Daring)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 September sd \n02 Oktober 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1-4 : Kuliah Teori dan Praktikum Full Daring",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 5,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "OKTOBER 2020",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "03 Oktober 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wisuda PENS Ke 14",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "05 sd 23 Oktober 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 5-7 : Kuliah Teori & Praktikum Daring",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 sd 27 Oktober 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sidang KP 3 bulan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 - 27 Oktober 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTS Daring",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "NOVEMBER 2020",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2 - 3 November 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTS Daring",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 sd 06 \nNovember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 8 : Praktikum Daring",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 sd 06 \nNovember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 8 : Persiapan Praktikum Offline dan Protokol Kesehatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 sd 26 \nNovember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1-7 Kuliah Semester Pendek Teori & Praktikum Full Daring, & Tatap Muka",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "09 November sd \n04 Desember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 9-12 : Kuliah Teori, Praktikum Full Daring, dan Tatap Muka",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "27 sd 28 \nNovember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UTS Semester Pendek Daring",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">JADWAL (BULAN/TANGGAL)</td><td colspan=\"6\">JENJANG</td><td rowspan=\"2\">KEGIATAN</td></tr><tr><td>D3</td><td>D4</td><td>PLN</td><td>D3 GMF</td><td>LJ</td><td>S2</td></tr><tr><td colspan=\"9\">SEMESTER GASAL 2020/2021</td></tr><tr><td rowspan=\"8\">1</td><td colspan=\"8\">AGUSTUS 2020</td></tr><tr><td>06 Juli sd \n14 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembayaran UKT dan Daftar ulang on line</td></tr><tr><td>03 Agustus sd \n31 Oktober 2020</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>KP 3 bulan D4 SPE dan semua D3</td></tr><tr><td>03 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembagian Raport</td></tr><tr><td>04 sd 05 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>FPC 2019</td></tr><tr><td>18 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Rabid 1 Yudisium</td></tr><tr><td>25 Agustus 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Senat Yudisium</td></tr><tr><td>31 Agustus sd \n04 September 2020</td><td>✓</td><td>✓</td><td></td><td></td><td>✓</td><td>✓</td><td>IPMB (Daring)</td></tr><tr><td rowspan=\"3\">2</td><td colspan=\"8\">SEPTEMBER 2020</td></tr><tr><td>04 September 2020</td><td>✓</td><td>✓</td><td></td><td></td><td>✓</td><td>✓</td><td>Penerimaan Maba oleh Senat PENS (Daring)</td></tr><tr><td>07 September sd \n02 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 1-4 : Kuliah Teori dan Praktikum Full Daring</td></tr><tr><td rowspan=\"5\">3</td><td colspan=\"8\">OKTOBER 2020</td></tr><tr><td>03 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>Wisuda PENS Ke 14</td></tr><tr><td>05 sd 23 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 5-7 : Kuliah Teori &amp; Praktikum Daring</td></tr><tr><td>26 sd 27 Oktober 2020</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>Sidang KP 3 bulan</td></tr><tr><td>26 - 27 Oktober 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UTS Daring</td></tr><tr><td rowspan=\"7\">4</td><td colspan=\"8\">NOVEMBER 2020</td></tr><tr><td>2 - 3 November 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UTS Daring</td></tr><tr><td>04 sd 06 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 8 : Praktikum Daring</td></tr><tr><td>04 sd 06 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 8 : Persiapan Praktikum Offline dan Protokol Kesehatan</td></tr><tr><td>04 sd 26 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 1-7 Kuliah Semester Pendek Teori &amp; Praktikum Full Daring, &amp; Tatap Muka</td></tr><tr><td>09 November sd \n04 Desember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 9-12 : Kuliah Teori, Praktikum Full Daring, dan Tatap Muka</td></tr><tr><td>27 sd 28 \nNovember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UTS Semester Pendek Daring</td></tr></table>"
+      },
+      "asset_refs": [
+        "8c6c5c10ebe98b5cbe4c5f9f530147a74d53607a23d8546ce921202ae3c9d8d0"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "127a0c0845a8096a01a491fcf7dbe15e3c01898e6af0cadb20081ca7babd1048",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.531,
+        0.045,
+        0.828,
+        0.06
+      ],
+      "raw_text": "NOMOR : 0183/PL14/AK/2020",
+      "normalized_text": "NOMOR : 0183/PL14/AK/2020",
+      "offset_start": 4285,
+      "offset_end": 4310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e99d839013c49bfc9aaf48a4e9ae0bf9244c1b62d9c070e2face454e3510fda8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.53,
+        0.061,
+        0.769,
+        0.075
+      ],
+      "raw_text": "TANGGAL : 29 JULI 2020",
+      "normalized_text": "TANGGAL : 29 JULI 2020",
+      "offset_start": 4311,
+      "offset_end": 4333,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9f6286e90dfdfbf8f67a87f8bbe068ef91837e2074703c6ef2d8777e5cb30c82",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.53,
+        0.076,
+        0.935,
+        0.122
+      ],
+      "raw_text": "TENTANG : KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "normalized_text": "TENTANG : KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+      "offset_start": 4334,
+      "offset_end": 4440,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b537584b2aad306a32a0bcfcb1c621e3a43815e4694d6e4234aa62077edec7d8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.054,
+        0.149,
+        0.948,
+        0.749
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">JADWAL (BULAN/TANGGAL)</td><td colspan=\"6\">JENJANG</td><td rowspan=\"2\">KEGIATAN</td></tr><tr><td>D3</td><td>D4</td><td>PLN</td><td>D3 GMF</td><td>LJ</td><td>S2</td></tr><tr><td rowspan=\"4\">5</td><td colspan=\"8\">DESEMBER 2020</td></tr><tr><td>07 sd 27 Desember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 13-15 : Kuliah Teori &amp; Praktikum Full Daring, &amp; Tatap Muka</td></tr><tr><td>30 November sd 23 Desember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 9-15 : Kuliah Semester Pendek Teori &amp; Praktikum Full Daring, &amp; Tatap Muka</td></tr><tr><td>24 Desember 2020 sd 01 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Libur Akademik</td></tr><tr><td rowspan=\"10\">6</td><td colspan=\"8\">JANUARI 2021</td></tr><tr><td>04 sd 08 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UAS Semester Gasal (Daring)</td></tr><tr><td>11 sd 15 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 16 : Post Test Praktikum Semester Pendek (Daring &amp; Tatap Muka)</td></tr><tr><td>11 sd 15 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UP/Ujian Perbaikan (Daring)</td></tr><tr><td>18 Januari sd 19 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembayaran UKT dan Daftar ulang on line</td></tr><tr><td>18 sd 19 Januari 2021</td><td></td><td></td><td></td><td></td><td>✓</td><td></td><td>Ujian Sidang Akhir PA2 D4-LJ</td></tr><tr><td>25 Januari sd 19 April 2021</td><td></td><td>✓</td><td></td><td></td><td></td><td></td><td>Kerja Praktek 3 Bulan (semua D4)</td></tr><tr><td>20 sd 22 Januari 2021</td><td></td><td></td><td></td><td></td><td></td><td>✓</td><td>Ujian Sidang Akhir &amp; Progres S2</td></tr><tr><td>25 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rabid. 1 : Kenaikan Kelas</td></tr><tr><td>26 - 27 Januari 2021</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>Ujian Susulan PA 2 (D3 dan D4)</td></tr><tr><td rowspan=\"7\">7</td><td colspan=\"8\">FEBRUARI 2021</td></tr><tr><td>01 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rapat Senat : Kenaikan Kelas</td></tr><tr><td>02 sd 05 Februari 2021</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>Sidang Progres PA 1 dan SPPA</td></tr><tr><td>08 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rabid. 1 : Yudisium</td></tr><tr><td>14 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembagian Raport Semester Gasal 2020/2021</td></tr><tr><td>15 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rapat Senat : Yudisium</td></tr><tr><td>22 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 1 : Awal Kuliah Semester Genap 2020/2021</td></tr><tr><td rowspan=\"2\">8</td><td colspan=\"8\">WISUDA 2021</td></tr><tr><td>20 Maret 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Wisuda PENS ke 15</td></tr></table>",
+      "normalized_text": "NO JADWAL (BULAN/TANGGAL) JENJANG KEGIATAN D3 D4 PLN D3 GMF LJ S2 5 DESEMBER 2020 07 sd 27 Desember 2020 ✓ ✓ ✓  ✓ ✓ Pekan 13-15 : Kuliah Teori & Praktikum Full Daring, & Tatap Muka 30 November sd 23 Desember 2020 ✓ ✓ ✓  ✓ ✓ Pekan 9-15 : Kuliah Semester Pendek Teori & Praktikum Full Daring, & Tatap Muka 24 Desember 2020 sd 01 Januari 2021 ✓ ✓ ✓  ✓ ✓ Libur Akademik 6 JANUARI 2021 04 sd 08 Januari 2021 ✓ ✓ ✓  ✓ ✓ UAS Semester Gasal (Daring) 11 sd 15 Januari 2021 ✓ ✓ ✓  ✓ ✓ Pekan 16 : Post Test Praktikum Semester Pendek (Daring & Tatap Muka) 11 sd 15 Januari 2021 ✓ ✓ ✓  ✓ ✓ UP/Ujian Perbaikan (Daring) 18 Januari sd 19 Februari 2021 ✓ ✓ ✓  ✓ ✓ Pembayaran UKT dan Daftar ulang on line 18 sd 19 Januari 2021     ✓  Ujian Sidang Akhir PA2 D4-LJ 25 Januari sd 19 April 2021  ✓     Kerja Praktek 3 Bulan (semua D4) 20 sd 22 Januari 2021      ✓ Ujian Sidang Akhir & Progres S2 25 Januari 2021 ✓ ✓ ✓  ✓ ✓ Rabid. 1 : Kenaikan Kelas 26 - 27 Januari 2021 ✓ ✓     Ujian Susulan PA 2 (D3 dan D4) 7 FEBRUARI 2021 01 Februari 2021 ✓ ✓ ✓  ✓ ✓ Rapat Senat : Kenaikan Kelas 02 sd 05 Februari 2021 ✓ ✓     Sidang Progres PA 1 dan SPPA 08 Februari 2021 ✓ ✓ ✓  ✓ ✓ Rabid. 1 : Yudisium 14 Februari 2021 ✓ ✓ ✓  ✓ ✓ Pembagian Raport Semester Gasal 2020/2021 15 Februari 2021 ✓ ✓ ✓  ✓ ✓ Rapat Senat : Yudisium 22 Februari 2021 ✓ ✓ ✓  ✓ ✓ Pekan 1 : Awal Kuliah Semester Genap 2020/2021 8 WISUDA 2021 20 Maret 2021 ✓ ✓ ✓  ✓ ✓ Wisuda PENS ke 15",
+      "offset_start": 4441,
+      "offset_end": 5861,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "NO",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JADWAL (BULAN/TANGGAL)",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JENJANG",
+              "rowspan": 1,
+              "colspan": 6,
+              "header": false
+            },
+            {
+              "text": "KEGIATAN",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "D3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "PLN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "D3 GMF",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 4,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "DESEMBER 2020",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "07 sd 27 Desember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 13-15 : Kuliah Teori & Praktikum Full Daring, & Tatap Muka",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "30 November sd 23 Desember 2020",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 9-15 : Kuliah Semester Pendek Teori & Praktikum Full Daring, & Tatap Muka",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "24 Desember 2020 sd 01 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Libur Akademik",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 10,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "JANUARI 2021",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "04 sd 08 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UAS Semester Gasal (Daring)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 sd 15 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 16 : Post Test Praktikum Semester Pendek (Daring & Tatap Muka)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "11 sd 15 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "UP/Ujian Perbaikan (Daring)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 Januari sd 19 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembayaran UKT dan Daftar ulang on line",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "18 sd 19 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Sidang Akhir PA2 D4-LJ",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 Januari sd 19 April 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kerja Praktek 3 Bulan (semua D4)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 sd 22 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Sidang Akhir & Progres S2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "25 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "26 - 27 Januari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Ujian Susulan PA 2 (D3 dan D4)",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 7,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FEBRUARI 2021",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "01 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Kenaikan Kelas",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "02 sd 05 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sidang Progres PA 1 dan SPPA",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "08 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rabid. 1 : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "14 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pembagian Raport Semester Gasal 2020/2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "15 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Rapat Senat : Yudisium",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "22 Februari 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Pekan 1 : Awal Kuliah Semester Genap 2020/2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "WISUDA 2021",
+              "rowspan": 1,
+              "colspan": 8,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "20 Maret 2021",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "✓",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wisuda PENS ke 15",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">NO</td><td rowspan=\"2\">JADWAL (BULAN/TANGGAL)</td><td colspan=\"6\">JENJANG</td><td rowspan=\"2\">KEGIATAN</td></tr><tr><td>D3</td><td>D4</td><td>PLN</td><td>D3 GMF</td><td>LJ</td><td>S2</td></tr><tr><td rowspan=\"4\">5</td><td colspan=\"8\">DESEMBER 2020</td></tr><tr><td>07 sd 27 Desember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 13-15 : Kuliah Teori &amp; Praktikum Full Daring, &amp; Tatap Muka</td></tr><tr><td>30 November sd 23 Desember 2020</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 9-15 : Kuliah Semester Pendek Teori &amp; Praktikum Full Daring, &amp; Tatap Muka</td></tr><tr><td>24 Desember 2020 sd 01 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Libur Akademik</td></tr><tr><td rowspan=\"10\">6</td><td colspan=\"8\">JANUARI 2021</td></tr><tr><td>04 sd 08 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UAS Semester Gasal (Daring)</td></tr><tr><td>11 sd 15 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 16 : Post Test Praktikum Semester Pendek (Daring &amp; Tatap Muka)</td></tr><tr><td>11 sd 15 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>UP/Ujian Perbaikan (Daring)</td></tr><tr><td>18 Januari sd 19 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembayaran UKT dan Daftar ulang on line</td></tr><tr><td>18 sd 19 Januari 2021</td><td></td><td></td><td></td><td></td><td>✓</td><td></td><td>Ujian Sidang Akhir PA2 D4-LJ</td></tr><tr><td>25 Januari sd 19 April 2021</td><td></td><td>✓</td><td></td><td></td><td></td><td></td><td>Kerja Praktek 3 Bulan (semua D4)</td></tr><tr><td>20 sd 22 Januari 2021</td><td></td><td></td><td></td><td></td><td></td><td>✓</td><td>Ujian Sidang Akhir &amp; Progres S2</td></tr><tr><td>25 Januari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rabid. 1 : Kenaikan Kelas</td></tr><tr><td>26 - 27 Januari 2021</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>Ujian Susulan PA 2 (D3 dan D4)</td></tr><tr><td rowspan=\"7\">7</td><td colspan=\"8\">FEBRUARI 2021</td></tr><tr><td>01 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rapat Senat : Kenaikan Kelas</td></tr><tr><td>02 sd 05 Februari 2021</td><td>✓</td><td>✓</td><td></td><td></td><td></td><td></td><td>Sidang Progres PA 1 dan SPPA</td></tr><tr><td>08 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rabid. 1 : Yudisium</td></tr><tr><td>14 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pembagian Raport Semester Gasal 2020/2021</td></tr><tr><td>15 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Rapat Senat : Yudisium</td></tr><tr><td>22 Februari 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Pekan 1 : Awal Kuliah Semester Genap 2020/2021</td></tr><tr><td rowspan=\"2\">8</td><td colspan=\"8\">WISUDA 2021</td></tr><tr><td>20 Maret 2021</td><td>✓</td><td>✓</td><td>✓</td><td></td><td>✓</td><td>✓</td><td>Wisuda PENS ke 15</td></tr></table>"
+      },
+      "asset_refs": [
+        "3e9130bf7ed6691a24be1f051268a72a21b5b0f19bfac876a11eaca3417af960"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2c514b57852bc53638a1e3bc819860378037ad3b58a6628af2da23297cc53e3a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN DIREKTUR POLITEKNIK ELEKTRONIKA NEGERI SURABAYA NOMOR : 0183/PL14/AK/2020 TENTANG KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA",
+        "KALENDER AKADEMIK SEMESTER GASAL TAHUN AKADEMIK 2020/2021 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA"
+      ],
+      "bbox": [
+        0.315,
+        0.786,
+        0.485,
+        0.905
+      ],
+      "raw_text": "POLTENKELEKTRONERISURABAN\nS\nDr. ZAN\nIM",
+      "normalized_text": "POLTENKELEKTRONERISURABAN S Dr. ZAN IM",
+      "offset_start": 5862,
+      "offset_end": 5900,
+      "table": null,
+      "asset_refs": [
+        "a50912bd1cb554c2decb1deb65c7dc85595f08046ac248fa00fd5717659a813b"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

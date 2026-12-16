@@ -1,0 +1,1105 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-230",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/pendirian_izin_programstudi/2011-perpanjangan-ijin-prodi-elin-d4.zip",
+  "source_sha256": "d2c53670f84445c1aee8bc1dac43ce2adfa6692abd9c6ae1412ca85f7c350bc0",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "ed85e8fc7957d37be7ed63c8b45964b2e8bff8822bb6cf9214bc1fdb1b58875f",
+      "member": "images/page_1_image_12.jpg",
+      "size": 130543,
+      "sha256": "5b24e4d1ffd7217be50a0dc55e459ce45db7c4c6b9ec672f41ee3392d19e97f1"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "cd1d2ae8694c1d452dd88d03b277cb0eababaff1d946d94d4fba7ae7cf0a70e4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.161,
+        0.046,
+        0.375,
+        0.132
+      ],
+      "raw_text": "iTS Institut Teknologi Sepuluh Nopember",
+      "normalized_text": "iTS Institut Teknologi Sepuluh Nopember",
+      "offset_start": 0,
+      "offset_end": 39,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0dfb899b302216a76bdbf6f6660a09224f883e3d5bb33e185457e5f9e483cc00",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.589,
+        0.061,
+        0.93,
+        0.134
+      ],
+      "raw_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA\nKampus ITS Sukolilo, Surabaya 60111\nTelp : +62-31-5947280 (hunting)\nFax : +62-31-5946114\ne-mail: pens@eepis-its.edu\nURL: http://www.eepis-its.edu",
+      "normalized_text": "POLITEKNIK ELEKTRONIKA NEGERI SURABAYA Kampus ITS Sukolilo, Surabaya 60111 Telp : +62-31-5947280 (hunting) Fax : +62-31-5946114 e-mail: pens@eepis-its.edu URL: http://www.eepis-its.edu",
+      "offset_start": 40,
+      "offset_end": 224,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5563a458b333fea3f788c2de0c63186282dd906be13b73982b6f151b63334c0",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.151,
+        0.172,
+        0.218,
+        0.189
+      ],
+      "raw_text": "Nomor",
+      "normalized_text": "Nomor",
+      "offset_start": 225,
+      "offset_end": 230,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "87466a0778b2ebdac4f6633b17e15e06c8d888f86234a217e965df51df613c00",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.151,
+        0.188,
+        0.221,
+        0.204
+      ],
+      "raw_text": "Perihal",
+      "normalized_text": "Perihal",
+      "offset_start": 231,
+      "offset_end": 238,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c5322a5412be0110a3abbdaeff1d0305e3553166cf6a311b38eb0bd36150983",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.28,
+        0.173,
+        0.461,
+        0.19
+      ],
+      "raw_text": ": 5365/D/T/K-N/2011",
+      "normalized_text": ": 5365/D/T/K-N/2011",
+      "offset_start": 239,
+      "offset_end": 258,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e9dafcd14f038d208bee470a96e6decff3fab96629f8c43740feafab900f3a06",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.279,
+        0.189,
+        0.742,
+        0.227
+      ],
+      "raw_text": ": Perpanjangan Ijin Program Studi Teknik Elektro Industri Jenjang D-4 di Politeknik Elektronik Negeri Surabaya",
+      "normalized_text": ": Perpanjangan Ijin Program Studi Teknik Elektro Industri Jenjang D-4 di Politeknik Elektronik Negeri Surabaya",
+      "offset_start": 259,
+      "offset_end": 369,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe108e0a65d3e3ccbede5f6d75f92ded481bc368260eac12b3d62682871d3dae",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi"
+      ],
+      "bbox": [
+        0.15,
+        0.255,
+        0.492,
+        0.274
+      ],
+      "raw_text": "Yang Terhormat Ketua Program Studi",
+      "normalized_text": "Yang Terhormat Ketua Program Studi",
+      "offset_start": 370,
+      "offset_end": 404,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ca66f08d862e2412fe6d820c5d7ce13ef915df331919bdbd25539ace8868a4d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi"
+      ],
+      "bbox": [
+        0.15,
+        0.273,
+        0.483,
+        0.292
+      ],
+      "raw_text": "Teknik Elektro Industri (Jenjang: D-4)",
+      "normalized_text": "Teknik Elektro Industri (Jenjang: D-4)",
+      "offset_start": 405,
+      "offset_end": 443,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7e2095a490f87ef22be37bd59ee6faf0b8b4199a9cba8f3cd1c9fe659f9833f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi"
+      ],
+      "bbox": [
+        0.147,
+        0.326,
+        0.877,
+        0.38
+      ],
+      "raw_text": "Bahwa berdasarkan Keputusan Menteri Pendidikan Nasional Nomor 176/O/2001, Direktorat Jenderal Pendidikan Tinggi mempunyai tugas merumuskan dan melaksanakan kebijakan dan standardisasi teknis di bidang pendidikan tinggi.",
+      "normalized_text": "Bahwa berdasarkan Keputusan Menteri Pendidikan Nasional Nomor 176/O/2001, Direktorat Jenderal Pendidikan Tinggi mempunyai tugas merumuskan dan melaksanakan kebijakan dan standardisasi teknis di bidang pendidikan tinggi.",
+      "offset_start": 444,
+      "offset_end": 663,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "40b50e9ed76a477f6bc854d16c41053e1a6dd0d9b1182b502c2c97397776bcec",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi"
+      ],
+      "bbox": [
+        0.147,
+        0.392,
+        0.856,
+        0.432
+      ],
+      "raw_text": "Bahwa pemerintah melakukan evaluasi dan pengawasan atas penyelenggaraan pendidikan tinggi dalam rangka pembinaan dan pengembangan perguruan tinggi di Indonesia.",
+      "normalized_text": "Bahwa pemerintah melakukan evaluasi dan pengawasan atas penyelenggaraan pendidikan tinggi dalam rangka pembinaan dan pengembangan perguruan tinggi di Indonesia.",
+      "offset_start": 664,
+      "offset_end": 824,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a0012a20a8eefc4a1e1357423cf2df3a800eaa926e6cdc32efbd5e6145b6c888",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.148,
+        0.443,
+        0.358,
+        0.459
+      ],
+      "raw_text": "A. Landasan Peraturan:",
+      "normalized_text": "A. Landasan Peraturan:",
+      "offset_start": 825,
+      "offset_end": 847,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe5102c04cad3182e1091bca9abdf606a09fe4f4aa482a1bc891c4ae7ea97a1d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.176,
+        0.46,
+        0.522,
+        0.478
+      ],
+      "raw_text": "1. Undang-Undang Nomor 20 Tahun 2003;",
+      "normalized_text": "1. Undang-Undang Nomor 20 Tahun 2003;",
+      "offset_start": 848,
+      "offset_end": 885,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "242815a52529f509627eaddfc21f8f5ba7c98073a256f27fb014d02a81dc7f38",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.175,
+        0.477,
+        0.716,
+        0.496
+      ],
+      "raw_text": "2. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010;",
+      "normalized_text": "2. Peraturan Pemerintah Republik Indonesia Nomor 17 Tahun 2010;",
+      "offset_start": 886,
+      "offset_end": 949,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eeae07692a150941113bc268f0703b81ac4382b4f70a5c4b6ad0aff7b7a9c253",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.176,
+        0.494,
+        0.525,
+        0.512
+      ],
+      "raw_text": "3. Keputusan Presiden Republik Indonesia :",
+      "normalized_text": "3. Keputusan Presiden Republik Indonesia :",
+      "offset_start": 950,
+      "offset_end": 992,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f4b546c154a68d2619cc38658b5412fafe18bc384231c23d3094445ece820449",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.189,
+        0.511,
+        0.425,
+        0.528
+      ],
+      "raw_text": "a. Nomor 85/M Tahun 1999;",
+      "normalized_text": "a. Nomor 85/M Tahun 1999;",
+      "offset_start": 993,
+      "offset_end": 1018,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3cf21e41e03c84a60c26d35239b85d7843c78c269253da611ce8cecb038b3e23",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.528,
+        0.825,
+        0.561
+      ],
+      "raw_text": "b. Nomor 136 Tahun 1999, sebagaimana telah diubah terakhir dengan keputusan Nomor 165 Tahun 2001;",
+      "normalized_text": "b. Nomor 136 Tahun 1999, sebagaimana telah diubah terakhir dengan keputusan Nomor 165 Tahun 2001;",
+      "offset_start": 1019,
+      "offset_end": 1116,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1047c89bf08a3d089de3f4a8724b880c459d1cdf71a76de91738b4402289720d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.562,
+        0.43,
+        0.579
+      ],
+      "raw_text": "c. Nomor 228/M Tahun 2001.",
+      "normalized_text": "c. Nomor 228/M Tahun 2001.",
+      "offset_start": 1117,
+      "offset_end": 1143,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e349b94d99d55142a372d0a86c9bb19ef2b5527110a1348c9fe1a340cbab5c59",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.175,
+        0.579,
+        0.524,
+        0.596
+      ],
+      "raw_text": "4. Keputusan Menteri Pendidikan Nasional:",
+      "normalized_text": "4. Keputusan Menteri Pendidikan Nasional:",
+      "offset_start": 1144,
+      "offset_end": 1185,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf126bc3b8fe4e166e92f97adb7c5f335760c84bfa297251e7535aeb0a727fd5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.596,
+        0.587,
+        0.614
+      ],
+      "raw_text": "a. Nomor 232/U/2000 tanggal 20 Desember 2000;",
+      "normalized_text": "a. Nomor 232/U/2000 tanggal 20 Desember 2000;",
+      "offset_start": 1186,
+      "offset_end": 1231,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92002fbce285d1611748de901d33a3003025c3475237488f89afd9c9498aaaf7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.613,
+        0.587,
+        0.631
+      ],
+      "raw_text": "b. Nomor 234/U/2000 tanggal 20 Desember 2000;",
+      "normalized_text": "b. Nomor 234/U/2000 tanggal 20 Desember 2000;",
+      "offset_start": 1232,
+      "offset_end": 1277,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7146d2d735b6f432dfbb956f6a85d9a566270bea53b7da54ececfbac97301bfe",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.63,
+        0.582,
+        0.648
+      ],
+      "raw_text": "c. Nomor 176/O/2001 tanggal 7 Nopember 2001;",
+      "normalized_text": "c. Nomor 176/O/2001 tanggal 7 Nopember 2001;",
+      "offset_start": 1278,
+      "offset_end": 1322,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cbccfa00a3ccdb63b46c58b68d804c05e41f164b8c023db19fde70fdc7aa40fd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.647,
+        0.59,
+        0.665
+      ],
+      "raw_text": "d. Nomor 184/U/2001 tanggal 23 Nopember 2001;",
+      "normalized_text": "d. Nomor 184/U/2001 tanggal 23 Nopember 2001;",
+      "offset_start": 1323,
+      "offset_end": 1368,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "69b2a831a0dcd3873485c6e504fdd32d3e8b943a83949d0ff1c031a1d02a7dce",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.188,
+        0.664,
+        0.539,
+        0.681
+      ],
+      "raw_text": "e. Nomor 045/U/2002 tanggal 2 April 2002.",
+      "normalized_text": "e. Nomor 045/U/2002 tanggal 2 April 2002.",
+      "offset_start": 1369,
+      "offset_end": 1410,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "087d81705b6628c360690d4c585e15666441d1ebf0c7b45b5c1e214f0b9eff12",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.175,
+        0.681,
+        0.579,
+        0.699
+      ],
+      "raw_text": "5. Keputusan Direktur Jenderal Pendidikan Tinggi:",
+      "normalized_text": "5. Keputusan Direktur Jenderal Pendidikan Tinggi:",
+      "offset_start": 1411,
+      "offset_end": 1460,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d5be3a12e911b1e8a61cee24a9e70238ad1abe11a615a11aa75d538fcf6619a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.187,
+        0.698,
+        0.624,
+        0.717
+      ],
+      "raw_text": "a. Nomor 108/DIKTI/Kep/2001 tanggal 30 April 2001;",
+      "normalized_text": "a. Nomor 108/DIKTI/Kep/2001 tanggal 30 April 2001;",
+      "offset_start": 1461,
+      "offset_end": 1511,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "671657c76e02e72c62cffb4fa934e46955dac0e230f912f912335716db81e633",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.187,
+        0.715,
+        0.595,
+        0.733
+      ],
+      "raw_text": "b. Nomor 34/DIKTI/Kep/2002 tanggal 3 Juli 2002;",
+      "normalized_text": "b. Nomor 34/DIKTI/Kep/2002 tanggal 3 Juli 2002;",
+      "offset_start": 1512,
+      "offset_end": 1559,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e5e7053da9fd369ded7c324a30f21420aa5f3d07548e01d05314bdf1d48233d9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "A. Landasan Peraturan:"
+      ],
+      "bbox": [
+        0.187,
+        0.732,
+        0.619,
+        0.751
+      ],
+      "raw_text": "c. Nomor 03/DIKTI/Kep/2010 tanggal 8 Januari 2010.",
+      "normalized_text": "c. Nomor 03/DIKTI/Kep/2010 tanggal 8 Januari 2010.",
+      "offset_start": 1560,
+      "offset_end": 1610,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5403026e0e32034e55c2c1b9102b9d3e682f6f043a8e97e5d379278c66e331a3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.145,
+        0.764,
+        0.315,
+        0.784
+      ],
+      "raw_text": "B. Memperhatikan:",
+      "normalized_text": "B. Memperhatikan:",
+      "offset_start": 1611,
+      "offset_end": 1628,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "680549542f084ffacf6bcc46235cb57f1cdcf9402034c20e7812ad56f91d8cc2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.179,
+        0.8,
+        0.791,
+        0.838
+      ],
+      "raw_text": "Hasil evaluasi akademik dan administrasi berdasarkan data Laporan Evaluasi Program Studi Berbasis Evaluasi Diri (EPSBED).",
+      "normalized_text": "Hasil evaluasi akademik dan administrasi berdasarkan data Laporan Evaluasi Program Studi Berbasis Evaluasi Diri (EPSBED).",
+      "offset_start": 1629,
+      "offset_end": 1750,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "63dc46b7955b058a32a61ae5256b67d78faab1b00a5fada65aae1cbfe04a1146",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.151,
+        0.188,
+        0.835,
+        0.21
+      ],
+      "raw_text": "Dengan ini memberikan perpanjangan ulang ijin penyelenggaraan Program Studi pada:",
+      "normalized_text": "Dengan ini memberikan perpanjangan ulang ijin penyelenggaraan Program Studi pada:",
+      "offset_start": 1751,
+      "offset_end": 1832,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1b42c531bfabc2da5bc0a02e67b008c985fe12a8223b9e373e4fe127f9260172",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.151,
+        0.233,
+        0.74,
+        0.255
+      ],
+      "raw_text": "Perguruan Tinggi : Politeknik Elektronik Negeri Surabaya (005018)",
+      "normalized_text": "Perguruan Tinggi : Politeknik Elektronik Negeri Surabaya (005018)",
+      "offset_start": 1833,
+      "offset_end": 1898,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "599498aca07ebf007f5c28d3742b898e760ef40a954b3c52c28af43554e9b70c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.151,
+        0.256,
+        0.611,
+        0.277
+      ],
+      "raw_text": "Program Studi : Teknik Elektro Industri (20303)",
+      "normalized_text": "Program Studi : Teknik Elektro Industri (20303)",
+      "offset_start": 1899,
+      "offset_end": 1946,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "688b3f2128893135cdbbb5ab4381384b1aa69d3112f3eb526435ab2948a2fc7f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.151,
+        0.278,
+        0.396,
+        0.299
+      ],
+      "raw_text": "Jenjang Program : D-4",
+      "normalized_text": "Jenjang Program : D-4",
+      "offset_start": 1947,
+      "offset_end": 1968,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6525bb48547044830147f31c5ab498c0d7bce38cf834a5b4ebde0d965fa1adce",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.151,
+        0.318,
+        0.447,
+        0.336
+      ],
+      "raw_text": "dengan ketentuan sebagai berikut:",
+      "normalized_text": "dengan ketentuan sebagai berikut:",
+      "offset_start": 1969,
+      "offset_end": 2002,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "962afd08f1a23c8322d9484a3d28ce80be21b8a108c6783215caef44cb270ae2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.152,
+        0.336,
+        0.745,
+        0.387
+      ],
+      "raw_text": "1. Perpanjangan ulang ijin penyelenggaraan program studi ini berlaku sejak berakhirnya Keputusan sebelumnya dan akan berlaku sampai dengan tanggal: 22 Maret 2015;",
+      "normalized_text": "1. Perpanjangan ulang ijin penyelenggaraan program studi ini berlaku sejak berakhirnya Keputusan sebelumnya dan akan berlaku sampai dengan tanggal: 22 Maret 2015;",
+      "offset_start": 2003,
+      "offset_end": 2165,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c8f8e21dd8b37421a845c8b6f915b2d6576f48c0c14e77bab2c1ef4a65d1d593",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.151,
+        0.387,
+        0.836,
+        0.422
+      ],
+      "raw_text": "2. Pimpinan Program Studi bertanggung jawab untuk menyelenggarakan program studi sesuai dengan peraturan yang berlaku;",
+      "normalized_text": "2. Pimpinan Program Studi bertanggung jawab untuk menyelenggarakan program studi sesuai dengan peraturan yang berlaku;",
+      "offset_start": 2166,
+      "offset_end": 2284,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "449dc7966592fa00105e588778e3f4732ff79c067053cad18d0d7a727ded5b18",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.146,
+        0.421,
+        0.848,
+        0.456
+      ],
+      "raw_text": ",3. Wajib melaporkan proses belajar-mengajar program studi sesuai dengan diktum kedua Keputusan Direktur Jenderal Pendidikan Tinggi Nomor 34/DIKTI/Kep/2002;",
+      "normalized_text": ",3. Wajib melaporkan proses belajar-mengajar program studi sesuai dengan diktum kedua Keputusan Direktur Jenderal Pendidikan Tinggi Nomor 34/DIKTI/Kep/2002;",
+      "offset_start": 2285,
+      "offset_end": 2441,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "07af8b69b76b23f8c2a5c703f9b49903b3c5168be41e96eb5a390d39bd6e6a4f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.15,
+        0.455,
+        0.87,
+        0.49
+      ],
+      "raw_text": "4. Perpanjangan ijin berikutnya dapat diajukan mulai 6 (enam) bulan sebelum masa berlaku perpanjangan ijin ini berakhir sebagaimana dimaksud pada diktum kesatu di atas;",
+      "normalized_text": "4. Perpanjangan ijin berikutnya dapat diajukan mulai 6 (enam) bulan sebelum masa berlaku perpanjangan ijin ini berakhir sebagaimana dimaksud pada diktum kesatu di atas;",
+      "offset_start": 2442,
+      "offset_end": 2610,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "68e472cf04e6d697896247a0a5601db4401672ac29be7c2b1291b08f56c11042",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.15,
+        0.488,
+        0.797,
+        0.522
+      ],
+      "raw_text": "5. Kelalaian untuk melaksanakan diktum kedua, ketiga, dan keempat di atas dapat menyebabkan dicabutnya ijin penyelenggaraan;",
+      "normalized_text": "5. Kelalaian untuk melaksanakan diktum kedua, ketiga, dan keempat di atas dapat menyebabkan dicabutnya ijin penyelenggaraan;",
+      "offset_start": 2611,
+      "offset_end": 2735,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fa3d8017ff8797dccaba5cd2572198ce7ec9574b2b49956ee9a5fbba2efa511f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.15,
+        0.522,
+        0.835,
+        0.557
+      ],
+      "raw_text": "6. Jika ternyata terdapat kekeliruan dalam keputusan ini maka akan diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "6. Jika ternyata terdapat kekeliruan dalam keputusan ini maka akan diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 2736,
+      "offset_end": 2843,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c870812711ef6101051c572e7ea67535eefb1cb8198647790d0bf1858d9dff01",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.469,
+        0.614,
+        0.914,
+        0.669
+      ],
+      "raw_text": "Surabaya, 31 Januari 2011\na.n Direktur Jenderal Pendidikan Tinggi\nDirektur POLITEKNIK ELEKTRONIKA NEGERI",
+      "normalized_text": "Surabaya, 31 Januari 2011 a.n Direktur Jenderal Pendidikan Tinggi Direktur POLITEKNIK ELEKTRONIKA NEGERI",
+      "offset_start": 2844,
+      "offset_end": 2948,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ba3346c66ff0ce81b2b4095a57659abde8f65c352a421517cc8618d3b7b45b6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "image",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.399,
+        0.612,
+        0.914,
+        0.782
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 2949,
+      "offset_end": 2949,
+      "table": null,
+      "asset_refs": [
+        "ed85e8fc7957d37be7ed63c8b45964b2e8bff8822bb6cf9214bc1fdb1b58875f"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0ee8ab72767fd1b807cc2ef4a7672b27ccb62fa0692a6835e8acb480e5c5b015",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.149,
+        0.79,
+        0.25,
+        0.807
+      ],
+      "raw_text": "Tembusan:",
+      "normalized_text": "Tembusan:",
+      "offset_start": 2950,
+      "offset_end": 2959,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0d4c44c1e65d7a4c74cc434b210f2e9181801b144e9261eccc941f388ccba338",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.149,
+        0.805,
+        0.461,
+        0.823
+      ],
+      "raw_text": "1. Direktur Jenderal Pendidikan Tinggi",
+      "normalized_text": "1. Direktur Jenderal Pendidikan Tinggi",
+      "offset_start": 2960,
+      "offset_end": 2998,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c3d2a7823612c305a24fc2b384130156a580561a3aec8dedd81941d9299e98f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.148,
+        0.821,
+        0.811,
+        0.84
+      ],
+      "raw_text": "2. Para Direktur dan Sekretaris di lingkungan Direktorat Jenderal Pendidikan Tinggi",
+      "normalized_text": "2. Para Direktur dan Sekretaris di lingkungan Direktorat Jenderal Pendidikan Tinggi",
+      "offset_start": 2999,
+      "offset_end": 3082,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "853f32dbed1ab0729c1127051b69141dcc533b979900ba327986305447001645",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "footer",
+      "heading_path": [
+        "Yang Terhormat Ketua Program Studi",
+        "B. Memperhatikan:"
+      ],
+      "bbox": [
+        0.472,
+        0.867,
+        0.802,
+        0.939
+      ],
+      "raw_text": "[1]",
+      "normalized_text": "[1]",
+      "offset_start": 3083,
+      "offset_end": 3086,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

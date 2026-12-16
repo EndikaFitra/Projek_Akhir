@@ -1,0 +1,2513 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-161",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sk-ban-pt-elka-d3-27-juli-2006-27-juli-2011-3.zip",
+  "source_sha256": "bb28c128756c2dbe75b0639788ead34fd2f7d65fa641e9c309981f3d312289cf",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "311987c266e737e8ef46d6d7ee863eb61130e21726442d2aded248450c2e86e4",
+      "member": "images/page_0_image_1.jpg",
+      "size": 40780,
+      "sha256": "4a45c546a68c452cbf73c297ca458221867e0e99e43e6ec0e1c753a497091aa1"
+    },
+    {
+      "id": "033aab268050168af071ad2a3133038866d08f4df8370e2cf8976e4183e1c44b",
+      "member": "images/page_2_table_0.jpg",
+      "size": 873892,
+      "sha256": "b3b30e389676374ce9533e8cc8ec432c960ec2030a87db9f0c43ad3606bb058f"
+    },
+    {
+      "id": "79735957bc6e7caba4b0acee826ccd21f9f5e7974ebd18e0ee18faca10e4406a",
+      "member": "images/page_3_image_5.jpg",
+      "size": 18513,
+      "sha256": "40a7485ca2940b4a67a797b84f5dbacf7361ea4e1486673c791960d566ce5ab5"
+    },
+    {
+      "id": "11a7bc3c87823dee466691ba8c15e03c66b128ed2a4ba91a0358d460f350393d",
+      "member": "images/page_4_image_4.jpg",
+      "size": 57035,
+      "sha256": "8d562b937abe0440d2a72164a7a70465f44020cb0ed04ba0aaa0c3c73d3faec2"
+    },
+    {
+      "id": "cf21b50caf498d49f91067ef2b4608ef52588e7a452255d786df39deda877e19",
+      "member": "images/page_4_table_2.jpg",
+      "size": 430677,
+      "sha256": "a241fa4b9a8bf1ff0489cf94f41d1e5c2d19785beb6cad725fcdb13019908fb9"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "6716b7f27958ac1bfde61325dbc4ef0ce1c2666bf067a59baf1cfd4a1ca95355",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "page_number",
+      "heading_path": [],
+      "bbox": [
+        0.899,
+        0.0,
+        0.947,
+        0.01
+      ],
+      "raw_text": "Eika",
+      "normalized_text": "Eika",
+      "offset_start": 0,
+      "offset_end": 4,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1ae4be114a8956206a20b65bc981c3471f24b789ed268d4eb355ceb26dd8442",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.37,
+        0.129,
+        0.532,
+        0.23
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 5,
+      "offset_end": 5,
+      "table": null,
+      "asset_refs": [
+        "311987c266e737e8ef46d6d7ee863eb61130e21726442d2aded248450c2e86e4"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "11370c61d3ffa060a301c2a2d80d71436abfa8f7831dd4d1b38b3b6a6c7c8f1c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.209,
+        0.282,
+        0.696,
+        0.366
+      ],
+      "raw_text": "KEPUTUSAN\nBADAN AKREDITASI NASIONAL PERGURUAN TINGGI\nDEPARTEMEN PENDIDIKAN NASIONAL\nREPUBLIK INDONESIA\n.NOMOR : 006/BAN-PT/Ak-VI/Dpl-III/VII/2006",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA .NOMOR : 006/BAN-PT/Ak-VI/Dpl-III/VII/2006",
+      "offset_start": 6,
+      "offset_end": 151,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3ed80d911bfe86a50048ff5e842256b14093600adbb30a67ec99a1ec722a6f29",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "TENTANG"
+      ],
+      "bbox": [
+        0.403,
+        0.397,
+        0.5,
+        0.417
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 152,
+      "offset_end": 159,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4caa4763402c1be1ab827931dddb8f3fedb62f4f696f94b71c855e73e074b8a2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA (DIII) DI PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.281,
+        0.443,
+        0.622,
+        0.51
+      ],
+      "raw_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA (DIII) DI PERGURUAN TINGGI",
+      "normalized_text": "HASIL DAN PERINGKAT AKREDITASI PROGRAM STUDI UNTUK PROGRAM DIPLOMA (DIII) DI PERGURUAN TINGGI",
+      "offset_start": 160,
+      "offset_end": 253,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7a223ee9d74aaca96c494a0fa58aa8721ff7c56c65800a9bbc3495af6713e3dd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.102,
+        0.554,
+        0.204,
+        0.572
+      ],
+      "raw_text": "Menimbang",
+      "normalized_text": "Menimbang",
+      "offset_start": 254,
+      "offset_end": 263,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b50fc92185aad36f8de76f4557ae3cefa7fdafaeadfef284b422275c474d080b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.246,
+        0.552,
+        0.804,
+        0.604
+      ],
+      "raw_text": ": ·a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan peringkat akreditasi program studi jenjang DIII pada berbagai perguruan tinggi;",
+      "normalized_text": ": ·a. bahwa Badan Akreditasi Nasional Perguruan Tinggi telah menetapkan peringkat akreditasi program studi jenjang DIII pada berbagai perguruan tinggi;",
+      "offset_start": 264,
+      "offset_end": 415,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4be7e4b6c914ea78beaec8167ed3a56ffc2383eeb85b0d9340190f528401cd8d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.265,
+        0.614,
+        0.803,
+        0.711
+      ],
+      "raw_text": "b. Bahwa sebagai tindak lanjut penerimaan usulan tersebut dalam diktum (a) di atas Badan Akreditasi Nasional Perguruan Tinggi telah melakukan penilaian dan verifikasi terhadap data dan informasi, evaluasi diri, dan isian borang akreditasi program studi dimaksud melalui kunjungan pada perguruan tinggi sasaran;",
+      "normalized_text": "b. Bahwa sebagai tindak lanjut penerimaan usulan tersebut dalam diktum (a) di atas Badan Akreditasi Nasional Perguruan Tinggi telah melakukan penilaian dan verifikasi terhadap data dan informasi, evaluasi diri, dan isian borang akreditasi program studi dimaksud melalui kunjungan pada perguruan tinggi sasaran;",
+      "offset_start": 416,
+      "offset_end": 726,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf1fc43dcb8ad589e0b2d4926fdadab419d6f4a0e183aea22578030fda828e3a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.265,
+        0.722,
+        0.803,
+        0.803
+      ],
+      "raw_text": "c. bahwa penilaian dan verifikasi sebagaimana tersebut dalam diktum (b) di atas adalah dalam rangka untuk menentukan akurasi data dan informasi evaluasi diri dan isian borang akreditasi dan untuk menentukan hasil dan peringkat akreditasinya;",
+      "normalized_text": "c. bahwa penilaian dan verifikasi sebagaimana tersebut dalam diktum (b) di atas adalah dalam rangka untuk menentukan akurasi data dan informasi evaluasi diri dan isian borang akreditasi dan untuk menentukan hasil dan peringkat akreditasinya;",
+      "offset_start": 727,
+      "offset_end": 968,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e9934d109562c896b8193f69149ac493ca6d6fdd0fe836d05d0a10f7ed633dfd",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.266,
+        0.814,
+        0.802,
+        0.834
+      ],
+      "raw_text": "d. bahwa berhubung dengan itu perlu ditetapkan hasil dan",
+      "normalized_text": "d. bahwa berhubung dengan itu perlu ditetapkan hasil dan",
+      "offset_start": 969,
+      "offset_end": 1025,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "423aef38d36d93f8b4f1ac1f3250f4e86e5a0aa460adafd2b5f74fab3f92b64e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.099,
+        0.147,
+        0.192,
+        0.166
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 1026,
+      "offset_end": 1035,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3fc66a91a5a3f0209704917dd7f049623f765be60e5e4f31bc3bd4c08277de27",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.1,
+        0.562,
+        0.232,
+        0.579
+      ],
+      "raw_text": "Memperhatikan",
+      "normalized_text": "Memperhatikan",
+      "offset_start": 1036,
+      "offset_end": 1049,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a172bdfc4bf2c96828d500bbc94a0677337e038d8144303aca73e241a2790616",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.1,
+        0.685,
+        0.207,
+        0.703
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 1050,
+      "offset_end": 1060,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c9b2932f4fc119875409a2c46ff7873286158db4e33f4ff45978228677fbe2f",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.292,
+        0.085,
+        0.797,
+        0.119
+      ],
+      "raw_text": "peringkat akreditasinya bagi program studi yang bersangkutan;",
+      "normalized_text": "peringkat akreditasinya bagi program studi yang bersangkutan;",
+      "offset_start": 1061,
+      "offset_end": 1122,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "456c416c0332229299f321e24603a5f3191b9bb4b060b094c6895e3dbac4b7ec",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.265,
+        0.146,
+        0.798,
+        0.18
+      ],
+      "raw_text": "1. Undang-Undang Nomor 20 Tahun 2003; tentang Sistem Pendidikan Nasional",
+      "normalized_text": "1. Undang-Undang Nomor 20 Tahun 2003; tentang Sistem Pendidikan Nasional",
+      "offset_start": 1123,
+      "offset_end": 1195,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9da8f1f2e4fb7985a47b199f45452422bc5e9f87ba6a1479e05e4545d783ec9c",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.264,
+        0.191,
+        0.798,
+        0.226
+      ],
+      "raw_text": "2. Peraturan Pemerintah Nomor 60 Tahun 1999 tentang Pendidikan Tinggi",
+      "normalized_text": "2. Peraturan Pemerintah Nomor 60 Tahun 1999 tentang Pendidikan Tinggi",
+      "offset_start": 1196,
+      "offset_end": 1265,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b81a2172b2808aa37187d4534f444d0bc87c2c86d6aaa7526e4ea75318d09727",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.264,
+        0.238,
+        0.633,
+        0.256
+      ],
+      "raw_text": "3. Keputusan Menteri Pendidikan Nasional :",
+      "normalized_text": "3. Keputusan Menteri Pendidikan Nasional :",
+      "offset_start": 1266,
+      "offset_end": 1308,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e794da439a74c5e9cd1a1854969b67f0fdb5331652c5b98e0c9ce4e06a1ce579",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.268,
+        0.268,
+        0.798,
+        0.301
+      ],
+      "raw_text": "a. Nomor 118/U/2003 Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "a. Nomor 118/U/2003 Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1309,
+      "offset_end": 1372,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2f5fe4722d0be6be9a3599cfff1e20e701845f1fc17161b10fd622ee4fb2f695",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.288,
+        0.3,
+        0.798,
+        0.348
+      ],
+      "raw_text": "b. Nomor 119/P/2003 tentang Pengangkatan Ketua. Sekretaris dan Anggota Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "b. Nomor 119/P/2003 tentang Pengangkatan Ketua. Sekretaris dan Anggota Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 1373,
+      "offset_end": 1487,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c2bf8d56072a7c9e8a5dca8e969a8794e752b17768b70cc4060e3e03aea41453",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.288,
+        0.346,
+        0.798,
+        0.394
+      ],
+      "raw_text": "c. Nomor 184/U/2001 tentang Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana dan Pascasarjana di Perguruan Tinggi;",
+      "normalized_text": "c. Nomor 184/U/2001 tentang Pedoman Pengawasan Pengendalian dan Pembinaan Program Diploma, Sarjana dan Pascasarjana di Perguruan Tinggi;",
+      "offset_start": 1488,
+      "offset_end": 1624,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "38a7ce48282ba7c7d88acb9aa4372758d3e363efd5fac6d3b3736d048ec63e6d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.289,
+        0.393,
+        0.798,
+        0.425
+      ],
+      "raw_text": "d. Nomor 004/U/2002 tentang Akreditasi Program Studi pada Perguruan Tinggi;",
+      "normalized_text": "d. Nomor 004/U/2002 tentang Akreditasi Program Studi pada Perguruan Tinggi;",
+      "offset_start": 1625,
+      "offset_end": 1700,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7740cc0dc3fcf6de7cb2224017b390b3068ab287af129da2ca8db1502db9eb3a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.286,
+        0.424,
+        0.795,
+        0.457
+      ],
+      "raw_text": "e. Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "e. Peraturan Menteri Pendidikan Nasional Nomor 28 tahun 2005 tentang Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 1701,
+      "offset_end": 1812,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "587f63c8a501b7473a5263cfbe922faf8fff17ecbb825f54bd1ffb7be8eb638a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.264,
+        0.469,
+        0.78,
+        0.519
+      ],
+      "raw_text": "Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 003/BAN-PT/II/2002 tentang Penilaian dan Pemeringkatan Akreditasi Program Studi Jenjang Diploma.",
+      "normalized_text": "Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 003/BAN-PT/II/2002 tentang Penilaian dan Pemeringkatan Akreditasi Program Studi Jenjang Diploma.",
+      "offset_start": 1813,
+      "offset_end": 1976,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "510d16599c841964f7f213af4dc5a83a8c2695aa0835277ddf9e4ce9002d0e76",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Menimbang"
+      ],
+      "bbox": [
+        0.257,
+        0.559,
+        0.802,
+        0.595
+      ],
+      "raw_text": "Hasil Keputusan rapat Pleno anggota Badan Akreditasi Nasional Perguruan Tinggi tanggal 27 Juli 2006",
+      "normalized_text": "Hasil Keputusan rapat Pleno anggota Badan Akreditasi Nasional Perguruan Tinggi tanggal 27 Juli 2006",
+      "offset_start": 1977,
+      "offset_end": 2076,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "da41203efbf0dd614e15926ce2eaaf8f54cce1f88e4e3d3bed662cd1e44e8160",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.381,
+        0.637,
+        0.519,
+        0.655
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2077,
+      "offset_end": 2087,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "244ab58938ea9805d2b28698ca98ee23245462c19b9aabcaf0f8a4db85637c26",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.101,
+        0.73,
+        0.8,
+        0.778
+      ],
+      "raw_text": "Pertama : Menetapkan program studi untuk program Diploma yang terakreditasi dan yang tidak terakreditasi dengan peringkat akreditasinya, sebagaiman",
+      "normalized_text": "Pertama : Menetapkan program studi untuk program Diploma yang terakreditasi dan yang tidak terakreditasi dengan peringkat akreditasinya, sebagaiman",
+      "offset_start": 2088,
+      "offset_end": 2235,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a473c977f5528a59c8ef860a2a4860c449ce92e5b9609bfc486260768f8b905a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.265,
+        0.777,
+        0.619,
+        0.795
+      ],
+      "raw_text": "a tercantum pada lampiran I keputusan ini.",
+      "normalized_text": "a tercantum pada lampiran I keputusan ini.",
+      "offset_start": 2236,
+      "offset_end": 2278,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "70f1d0ea53cb69b202d910a90c3bf9309f5207e5055ccdaf3068d3569d53f4ec",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.098,
+        0.837,
+        0.801,
+        0.857
+      ],
+      "raw_text": "Kedua : Ketentuan akreditasi ini berlaku selama 5 (lima) tahun untuk",
+      "normalized_text": "Kedua : Ketentuan akreditasi ini berlaku selama 5 (lima) tahun untuk",
+      "offset_start": 2279,
+      "offset_end": 2347,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "854e7480bbe472d3d1db2f6f3c8684fbd2b7b76f4b3c176ada465134e9c0c92a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.105,
+        0.087,
+        0.812,
+        0.816
+      ],
+      "raw_text": "|  | program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkannya keputusan ini. |\n| --- | --- |\n| Ketiga | : Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri |\n| Keempat | : Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku. |\n| Kelima | : Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya. |\n| Keenam | : a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkan keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasinya dapat dinyatakan gugur.b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang. |\n| Ketujuh | : a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaian kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyatakan gugur. |",
+      "normalized_text": "| | program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkannya keputusan ini. | | --- | --- | | Ketiga | : Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri | | Keempat | : Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku. | | Kelima | : Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya. | | Keenam | : a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkan keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasinya dapat dinyatakan gugur.b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang. | | Ketujuh | : a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaian kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyatakan gugur. |",
+      "offset_start": 2348,
+      "offset_end": 3980,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "",
+              "program studi yang berperingkat A dan B, dan 3 (tiga) tahun untuk program studi yang berperingkat C, sejak ditetapkannya keputusan ini."
+            ]
+          },
+          {
+            "cells": [
+              "Ketiga",
+              ": Program studi yang terakreditasi dapat melaksanakan proses belajar mengajar secara mandiri"
+            ]
+          },
+          {
+            "cells": [
+              "Keempat",
+              ": Pembinaan program studi hasil akreditasi ini dilaksanakan sesuai dengan peraturan perundangan yang berlaku."
+            ]
+          },
+          {
+            "cells": [
+              "Kelima",
+              ": Apabila nama-nama program studi yang tercantum dalam lampiran keputusan ini ternyata tidak sesuai lagi dengan kenyataan yang terakhir di masing-masing perguruan tinggi yang bersangkutan, maka nama-nama program studi tersebut akan diadakan perbaikan sebagaimana mestinya."
+            ]
+          },
+          {
+            "cells": [
+              "Keenam",
+              ": a. Jika terjadi penyampaian data dan informasi yang tidak benar pada evaluasi diri, borang dan/atau kepada asesor yang dapat dibuktikan setelah dikeluarkan keputusan ini, maka akan dilakukan penilaian ulang dan status akreditasinya dapat dinyatakan gugur.b. Status akreditasi baru akan diberikan berdasarkan penilaian ulang."
+            ]
+          },
+          {
+            "cells": [
+              "Ketujuh",
+              ": a. Jika kemudian program studi akan melakukan perubahan yang bermakna sehingga dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut, maka program studi harus mengajukan permohonan penilaian kembali kepada Badan Akreditasi Nasional Perguruan Tinggi.b. Perubahan bermakna yang dimaksud tercantum dalam lampiran II keputusan ini.c. Pada permohonan penilaian kembali perlu dilampirkan persetujuan Direktur Jenderal Pendidikan Tinggi untuk perubahan itu.d. Pelanggaran atas ketentuan di atas dapat berakibat status akreditasi yang telah diberikan dinyatakan gugur."
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "033aab268050168af071ad2a3133038866d08f4df8370e2cf8976e4183e1c44b"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f60d18173f08910a9cc94088c0c75d18b072aea70e1eb9b6f25b09bb9e8ddcc3",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.103,
+        0.092,
+        0.805,
+        0.175
+      ],
+      "raw_text": "Kedelapan : Pernyataan tentang status akreditasi program studi dalam berbagai brosur, katalog, penerbitan, bahan promosi harus disusun secara jelas dan benar, dengan memperhatikan kaidah-kaidah etika akademik, sehingga tidak dapat menimbulkan pengertian keliru pada masyarakat.",
+      "normalized_text": "Kedelapan : Pernyataan tentang status akreditasi program studi dalam berbagai brosur, katalog, penerbitan, bahan promosi harus disusun secara jelas dan benar, dengan memperhatikan kaidah-kaidah etika akademik, sehingga tidak dapat menimbulkan pengertian keliru pada masyarakat.",
+      "offset_start": 3981,
+      "offset_end": 4258,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe934c3860171d7fbc3aaff364a9c61b51a3ec6d38017a7c093009cf01293fcc",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.102,
+        0.183,
+        0.804,
+        0.219
+      ],
+      "raw_text": "Kesembilan : Hal-hal lain yang belum diatur dalam Surat Keputusan ini akan diatur lebih lanjut dalam ketentuan tersendiri.",
+      "normalized_text": "Kesembilan : Hal-hal lain yang belum diatur dalam Surat Keputusan ini akan diatur lebih lanjut dalam ketentuan tersendiri.",
+      "offset_start": 4259,
+      "offset_end": 4381,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "88529435698693afb8cc19a83c29df4d1164ff34946db166814b8285c39bdafb",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.103,
+        0.26,
+        0.804,
+        0.297
+      ],
+      "raw_text": "Kesepuluh : Jika ternyata terdapat kekeliruan dalam Keputusan ini diadakan perbaikan sebagaimana mestinya.",
+      "normalized_text": "Kesepuluh : Jika ternyata terdapat kekeliruan dalam Keputusan ini diadakan perbaikan sebagaimana mestinya.",
+      "offset_start": 4382,
+      "offset_end": 4488,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "01cd96ae2a06d7e3a73c18bf5f85a46bccdd981027b7993d39534cad260b1bb1",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.102,
+        0.337,
+        0.704,
+        0.36
+      ],
+      "raw_text": "Kesebelas : Keputusan ini mulai berlaku pada tanggal ditetapkan",
+      "normalized_text": "Kesebelas : Keputusan ini mulai berlaku pada tanggal ditetapkan",
+      "offset_start": 4489,
+      "offset_end": 4552,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "41c31a81791571f4b9ad16b5a6640b9e61d59995506a5ce7c86b819bbf80a283",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.513,
+        0.415,
+        0.74,
+        0.495
+      ],
+      "raw_text": "Ditetapkan di Jakarta\nPada tanggal, 27 Juli 2006\nBadan Akreditasi Nasional\nPerguruan Tinggi\nKetua,",
+      "normalized_text": "Ditetapkan di Jakarta Pada tanggal, 27 Juli 2006 Badan Akreditasi Nasional Perguruan Tinggi Ketua,",
+      "offset_start": 4553,
+      "offset_end": 4651,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "08cd6513f11f24ca31fca3b7bd0757b860ac099e1c58da1dd433e26718bf4ffe",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.514,
+        0.496,
+        0.701,
+        0.564
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4652,
+      "offset_end": 4652,
+      "table": null,
+      "asset_refs": [
+        "79735957bc6e7caba4b0acee826ccd21f9f5e7974ebd18e0ee18faca10e4406a"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20a311f23be301c1e18acfb6e91e30a585939988ce3738a2ce3f01a44684d228",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.512,
+        0.568,
+        0.704,
+        0.587
+      ],
+      "raw_text": "Prof. dr. M.K. Tadjudin",
+      "normalized_text": "Prof. dr. M.K. Tadjudin",
+      "offset_start": 4653,
+      "offset_end": 4676,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cf79f16513cb63f7d6c2e9e00123e08cdd9e190f546430e6421da4f0e4893568",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.102,
+        0.616,
+        0.199,
+        0.632
+      ],
+      "raw_text": "Tembusan :",
+      "normalized_text": "Tembusan :",
+      "offset_start": 4677,
+      "offset_end": 4687,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3e3325d74e33cbbe71d36349a6143b038fe7ea2716d03ab8160f37c1f6cd479e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.102,
+        0.643,
+        0.35,
+        0.659
+      ],
+      "raw_text": "1. Menteri Pendidikan Nasional",
+      "normalized_text": "1. Menteri Pendidikan Nasional",
+      "offset_start": 4688,
+      "offset_end": 4718,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1dbcdc040fa21d3568702b47da1e764f7f4b153a4b9cdd961ecb6ffdcbc6aa22",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.101,
+        0.658,
+        0.536,
+        0.674
+      ],
+      "raw_text": "2. Sekretaris Jenderal Departemen Pendidikan Nasional",
+      "normalized_text": "2. Sekretaris Jenderal Departemen Pendidikan Nasional",
+      "offset_start": 4719,
+      "offset_end": 4772,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4085b568c79eef3c8a75809706a66b7221c731aabd43cbca39994ae3a1fda615",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.102,
+        0.672,
+        0.53,
+        0.687
+      ],
+      "raw_text": "3. Inspektur Jenderal Departemen Pendidikan Nasional",
+      "normalized_text": "3. Inspektur Jenderal Departemen Pendidikan Nasional",
+      "offset_start": 4773,
+      "offset_end": 4825,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "64d0e8619e4f47f2e82edfd5c54fbc1a73fa0b35e9e3028eab2648ff75216c73",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.101,
+        0.686,
+        0.66,
+        0.702
+      ],
+      "raw_text": "4. Direktur Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "4. Direktur Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4826,
+      "offset_end": 4895,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2440a820843f984f087684297601cdf5a191d7a6138acefd2c6ad43bd14d88b4",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.102,
+        0.7,
+        0.753,
+        0.716
+      ],
+      "raw_text": "5. Sekretaris Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "5. Sekretaris Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4896,
+      "offset_end": 4978,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "acec23e01dc572e321b06e1b8e4ce57f4fbddae3070ef10e8c8d03da88861f72",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.101,
+        0.715,
+        0.803,
+        0.744
+      ],
+      "raw_text": "6. Direktur Pembinaan Akademik dan Kemahasiswaan, Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "normalized_text": "6. Direktur Pembinaan Akademik dan Kemahasiswaan, Direktorat Jenderal Pendidikan Tinggi Departemen Pendidikan Nasional",
+      "offset_start": 4979,
+      "offset_end": 5097,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d109f13933a403811a4795a2fae8e62394d0138d06706068c86062ea8b715ec",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.101,
+        0.742,
+        0.804,
+        0.771
+      ],
+      "raw_text": "7. Semua Rektor Universitas/Institut, Ketua Sekolah Tinggi Negeri, Swasta, Agama dan Kedinasan",
+      "normalized_text": "7. Semua Rektor Universitas/Institut, Ketua Sekolah Tinggi Negeri, Swasta, Agama dan Kedinasan",
+      "offset_start": 5098,
+      "offset_end": 5192,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f9cc4ff84fa7bcd2882ec7afda043ab595731edc26327b492097b419dc7514ce",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.102,
+        0.771,
+        0.469,
+        0.786
+      ],
+      "raw_text": "8. Asosiasi Perguruan Tinggi Swasta Indonesia",
+      "normalized_text": "8. Asosiasi Perguruan Tinggi Swasta Indonesia",
+      "offset_start": 5193,
+      "offset_end": 5238,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4b805466d4c5da54097ba668929886098d3380298e7ee308ccb124c03602dced",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.101,
+        0.785,
+        0.558,
+        0.801
+      ],
+      "raw_text": "9. Semua Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "normalized_text": "9. Semua Koordinator Koordinasi Perguruan Tinggi Swasta",
+      "offset_start": 5239,
+      "offset_end": 5294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fea823be4983eeeb2b62fbb5b85d7db27c84bac3e805fbe9486f9a80b1a74633",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.102,
+        0.8,
+        0.28,
+        0.816
+      ],
+      "raw_text": "10. Komisi X DPR - RI",
+      "normalized_text": "10. Komisi X DPR - RI",
+      "offset_start": 5295,
+      "offset_end": 5316,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8e284708cdb49674b14ca08f9f5410a5a9e840a4fc445e990c65db4289c5575b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.168,
+        0.15,
+        0.327,
+        0.165
+      ],
+      "raw_text": "Tanggal : 27 Juli 2006",
+      "normalized_text": "Tanggal : 27 Juli 2006",
+      "offset_start": 5317,
+      "offset_end": 5339,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7983527877888b5bbc76fb3235867988fafe8c4850e1a41ab84786ee50f4e1e4",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.084,
+        0.222,
+        0.893,
+        0.521
+      ],
+      "raw_text": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>03</td><td>Politeknik Negeri Jakarta</td><td>1</td><td>Teknik Elektronika Industri</td><td>326</td><td>B</td><td>27-07-2011</td></tr><tr><td>2</td><td>06</td><td>Univ. Negeri Semarang</td><td>1</td><td>Stasistika Terapan dan Komputasi</td><td>349</td><td>B</td><td>27-07-2011</td></tr><tr><td>3</td><td></td><td>Univ. Diponegoro</td><td>1</td><td>Desain Arsitektur</td><td>315</td><td>B</td><td>27-07-2011</td></tr><tr><td>4</td><td></td><td>Univ. Sebelas Maret Surakarta</td><td>1</td><td>Manajemen Industri</td><td>313</td><td>B</td><td>27-07-2011</td></tr><tr><td>5</td><td></td><td>Akademi Teknologi Warga Surakarta</td><td>1</td><td>Kimia Tekstil</td><td>322</td><td>B</td><td>27-07-2011</td></tr><tr><td>6</td><td></td><td></td><td>2</td><td>Teknik Tekstil</td><td>321</td><td>B</td><td>27-07-2011</td></tr><tr><td>7</td><td></td><td>Univ. Wijayakusuma Purwokerto</td><td>1</td><td>Teknik Elektronika</td><td>290</td><td>C</td><td>27-07-2009</td></tr><tr><td>8</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya</td><td>1</td><td>Teknik Elektronika</td><td>362</td><td>A</td><td>27-07-2011</td></tr><tr><td>9</td><td>11</td><td>Akademi Bahasa Asing Pontianak</td><td>1</td><td>Bahasa Inggris</td><td>328</td><td>B</td><td>27-07-2011</td></tr></table>",
+      "normalized_text": "No. Wilayah Perguruan Tinggi Program Studi Akreditasi Berlaku s/d Nilai Peringkat 1 03 Politeknik Negeri Jakarta 1 Teknik Elektronika Industri 326 B 27-07-2011 2 06 Univ. Negeri Semarang 1 Stasistika Terapan dan Komputasi 349 B 27-07-2011 3  Univ. Diponegoro 1 Desain Arsitektur 315 B 27-07-2011 4  Univ. Sebelas Maret Surakarta 1 Manajemen Industri 313 B 27-07-2011 5  Akademi Teknologi Warga Surakarta 1 Kimia Tekstil 322 B 27-07-2011 6   2 Teknik Tekstil 321 B 27-07-2011 7  Univ. Wijayakusuma Purwokerto 1 Teknik Elektronika 290 C 27-07-2009 8 07 Politeknik Elektronika Negeri Surabaya 1 Teknik Elektronika 362 A 27-07-2011 9 11 Akademi Bahasa Asing Pontianak 1 Bahasa Inggris 328 B 27-07-2011",
+      "offset_start": 5340,
+      "offset_end": 6037,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "No.",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Wilayah",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Perguruan Tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Program Studi",
+              "rowspan": 2,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Akreditasi",
+              "rowspan": 1,
+              "colspan": 2,
+              "header": false
+            },
+            {
+              "text": "Berlaku s/d",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Nilai",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Peringkat",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "03",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Negeri Jakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "326",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "06",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Negeri Semarang",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Stasistika Terapan dan Komputasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "349",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Diponegoro",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Desain Arsitektur",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "315",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Sebelas Maret Surakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Manajemen Industri",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "313",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Teknologi Warga Surakarta",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Kimia Tekstil",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "322",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "6",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Tekstil",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "321",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "7",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Univ. Wijayakusuma Purwokerto",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "290",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "C",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2009",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "8",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Politeknik Elektronika Negeri Surabaya",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Teknik Elektronika",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "362",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "9",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "11",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Akademi Bahasa Asing Pontianak",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Bahasa Inggris",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "328",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "B",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "27-07-2011",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"2\">No.</td><td rowspan=\"2\">Wilayah</td><td rowspan=\"2\">Perguruan Tinggi</td><td rowspan=\"2\" colspan=\"2\">Program Studi</td><td colspan=\"2\">Akreditasi</td><td rowspan=\"2\">Berlaku s/d</td></tr><tr><td>Nilai</td><td>Peringkat</td></tr><tr><td>1</td><td>03</td><td>Politeknik Negeri Jakarta</td><td>1</td><td>Teknik Elektronika Industri</td><td>326</td><td>B</td><td>27-07-2011</td></tr><tr><td>2</td><td>06</td><td>Univ. Negeri Semarang</td><td>1</td><td>Stasistika Terapan dan Komputasi</td><td>349</td><td>B</td><td>27-07-2011</td></tr><tr><td>3</td><td></td><td>Univ. Diponegoro</td><td>1</td><td>Desain Arsitektur</td><td>315</td><td>B</td><td>27-07-2011</td></tr><tr><td>4</td><td></td><td>Univ. Sebelas Maret Surakarta</td><td>1</td><td>Manajemen Industri</td><td>313</td><td>B</td><td>27-07-2011</td></tr><tr><td>5</td><td></td><td>Akademi Teknologi Warga Surakarta</td><td>1</td><td>Kimia Tekstil</td><td>322</td><td>B</td><td>27-07-2011</td></tr><tr><td>6</td><td></td><td></td><td>2</td><td>Teknik Tekstil</td><td>321</td><td>B</td><td>27-07-2011</td></tr><tr><td>7</td><td></td><td>Univ. Wijayakusuma Purwokerto</td><td>1</td><td>Teknik Elektronika</td><td>290</td><td>C</td><td>27-07-2009</td></tr><tr><td>8</td><td>07</td><td>Politeknik Elektronika Negeri Surabaya</td><td>1</td><td>Teknik Elektronika</td><td>362</td><td>A</td><td>27-07-2011</td></tr><tr><td>9</td><td>11</td><td>Akademi Bahasa Asing Pontianak</td><td>1</td><td>Bahasa Inggris</td><td>328</td><td>B</td><td>27-07-2011</td></tr></table>"
+      },
+      "asset_refs": [
+        "cf21b50caf498d49f91067ef2b4608ef52588e7a452255d786df39deda877e19"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "95cbd5eb12989b8a616f5817d0e7489576de21d22e0e21a3070f419f527935ae",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.417,
+        0.53,
+        0.743,
+        0.547
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 6038,
+      "offset_end": 6080,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a8adc7f71d94ab13d5c8f4aeffec025f5f685e83b8c34d897580b99bdf44797a",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.348,
+        0.512,
+        0.552,
+        0.63
+      ],
+      "raw_text": "2\nTKAkE\nEAIH\nM\nSNOIA",
+      "normalized_text": "2 TKAkE EAIH M SNOIA",
+      "offset_start": 6081,
+      "offset_end": 6101,
+      "table": null,
+      "asset_refs": [
+        "11a7bc3c87823dee466691ba8c15e03c66b128ed2a4ba91a0358d460f350393d"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5a6c549ff57db7480debf037bc7678a62c6e3aa879d09ac1c649cf603eee075",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.415,
+        0.606,
+        0.649,
+        0.622
+      ],
+      "raw_text": "Prof dr.M. K. Tadjudim",
+      "normalized_text": "Prof dr.M. K. Tadjudim",
+      "offset_start": 6102,
+      "offset_end": 6124,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6ac3d8e924ee2d910d9a5a18b64c9d234ca478edfe27c50a500d5165abbe86d3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "footer",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.089,
+        0.875,
+        0.666,
+        0.892
+      ],
+      "raw_text": "Catatan: A (Sangat Baik): 361-400; B (Baik): 301-360; C (Cukup): 200-300; D (Tidak Terakreditasi): <200",
+      "normalized_text": "Catatan: A (Sangat Baik): 361-400; B (Baik): 301-360; C (Cukup): 200-300; D (Tidak Terakreditasi): <200",
+      "offset_start": 6125,
+      "offset_end": 6228,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5abaa2b8faa7ed710939e22b395c8291dc36cfd703921fd89a15930d748b6458",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "page_number",
+      "heading_path": [
+        "TENTANG",
+        "Tembusan :"
+      ],
+      "bbox": [
+        0.735,
+        0.873,
+        0.812,
+        0.886
+      ],
+      "raw_text": "Hal. 1 dari 1",
+      "normalized_text": "Hal. 1 dari 1",
+      "offset_start": 6229,
+      "offset_end": 6242,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b0b0be216060e7e9c5847f04741981ac446c0ac36179ceb4951ffdea62949a9a",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Lampiran II Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 006/BAN-PT/Ak-VI/Dpl-III/VII/2006 tentang Hasil dan Peringkat Akreditasi Program Studi untuk Program Diploma ( DIII ) di Perguruan Tinggi."
+      ],
+      "bbox": [
+        0.109,
+        0.089,
+        0.811,
+        0.164
+      ],
+      "raw_text": "Lampiran II Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 006/BAN-PT/Ak-VI/Dpl-III/VII/2006 tentang Hasil dan Peringkat Akreditasi Program Studi untuk Program Diploma ( DIII ) di Perguruan Tinggi.",
+      "normalized_text": "Lampiran II Keputusan Ketua Badan Akreditasi Nasional Perguruan Tinggi Nomor : 006/BAN-PT/Ak-VI/Dpl-III/VII/2006 tentang Hasil dan Peringkat Akreditasi Program Studi untuk Program Diploma ( DIII ) di Perguruan Tinggi.",
+      "offset_start": 6243,
+      "offset_end": 6460,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "132b54bedc328a2140101a6c020b2e4ff9bc0d20b66aab12d3ba2d09ca4a6aeb",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Perubahan bermakna dalam program studi yang harus dilaporkan kepada"
+      ],
+      "bbox": [
+        0.109,
+        0.188,
+        0.718,
+        0.206
+      ],
+      "raw_text": "Perubahan bermakna dalam program studi yang harus dilaporkan kepada",
+      "normalized_text": "Perubahan bermakna dalam program studi yang harus dilaporkan kepada",
+      "offset_start": 6461,
+      "offset_end": 6528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a4d83aa7d4bf27ad04aff8fb513f6d7cb2c7c550df0379d75ecc4d8d21dc9958",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "Badan Akreditasi Nasional Perguruan Tinggi"
+      ],
+      "bbox": [
+        0.245,
+        0.217,
+        0.674,
+        0.236
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 6529,
+      "offset_end": 6571,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "57c944a6de1213f9152a616d6dcdd80d6e3d8fd7d3b3689452c47f954b93b26b",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "1. Pengertian"
+      ],
+      "bbox": [
+        0.11,
+        0.263,
+        0.24,
+        0.281
+      ],
+      "raw_text": "1. Pengertian",
+      "normalized_text": "1. Pengertian",
+      "offset_start": 6572,
+      "offset_end": 6585,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9ce0894637c10f04e7b1e51ce54f63197f75a797f3effddd32a1ee3e0810bacf",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "1. Pengertian"
+      ],
+      "bbox": [
+        0.135,
+        0.295,
+        0.809,
+        0.343
+      ],
+      "raw_text": "Perubahan bermakna pada perguruan tinggi adalah suatu perubahan yang dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut.",
+      "normalized_text": "Perubahan bermakna pada perguruan tinggi adalah suatu perubahan yang dapat mempengaruhi kualitas, tujuan, struktur, ruang lingkup, atau kendali program studi tersebut.",
+      "offset_start": 6586,
+      "offset_end": 6753,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4756728304157f015c297ce4079d68d07bf6087b62f78ba927ddfdb1f505c257",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "2. Kategori perubahan bermakna"
+      ],
+      "bbox": [
+        0.108,
+        0.371,
+        0.41,
+        0.389
+      ],
+      "raw_text": "2. Kategori perubahan bermakna",
+      "normalized_text": "2. Kategori perubahan bermakna",
+      "offset_start": 6754,
+      "offset_end": 6784,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b9716017ce40ea4819e02c2b3aaa976d27d153d252e64a52dda2557e245587b",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.135,
+        0.402,
+        0.613,
+        0.42
+      ],
+      "raw_text": "a. Berhubungan dengan program (program related).",
+      "normalized_text": "a. Berhubungan dengan program (program related).",
+      "offset_start": 6785,
+      "offset_end": 6833,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ba07990c4a4242e6cfd231d6cf12e06309962bb5b189c1c1e935fd2c6c5c3dd",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.162,
+        0.434,
+        0.659,
+        0.451
+      ],
+      "raw_text": "• Perubahan dalam visi, misi, tujuan dan sasaran program",
+      "normalized_text": "• Perubahan dalam visi, misi, tujuan dan sasaran program",
+      "offset_start": 6834,
+      "offset_end": 6890,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0a8a2713c5a0251fe38856b89e3b6fc11412351afc6850fbae2c20e8a53621e7",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.163,
+        0.452,
+        0.807,
+        0.482
+      ],
+      "raw_text": "\\- Perubahan dalam penyajian program, seperti diadakannya program ekstensi, kelas jarak jauh.",
+      "normalized_text": "\\- Perubahan dalam penyajian program, seperti diadakannya program ekstensi, kelas jarak jauh.",
+      "offset_start": 6891,
+      "offset_end": 6984,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0e143d9b28d0290e6882fd6ca85baa9e3632cd7c076edf1d47d5f122101edcf",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.162,
+        0.483,
+        0.807,
+        0.513
+      ],
+      "raw_text": "\\- Perubahan dalam sifat program seperti perubahan program DIII menjadi DIV atau DIV menjadi S1.",
+      "normalized_text": "\\- Perubahan dalam sifat program seperti perubahan program DIII menjadi DIV atau DIV menjadi S1.",
+      "offset_start": 6985,
+      "offset_end": 7081,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "21c35dfaa0cf87045e8b86d72436ce2d770253af98113e6a28c85e3b904fbcd8",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.162,
+        0.514,
+        0.431,
+        0.529
+      ],
+      "raw_text": "• Perubahan dalam kurikulum.",
+      "normalized_text": "• Perubahan dalam kurikulum.",
+      "offset_start": 7082,
+      "offset_end": 7110,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4530f725bf54ecfc2c0010a210e8cd9e9261cd6c294dae44fbfeac74239d76c0",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.162,
+        0.53,
+        0.806,
+        0.561
+      ],
+      "raw_text": "\\- Jumlah mahasiswa baru yang diterima bertambah lebih dari 25% daripada jumlah yang dilaporkan.",
+      "normalized_text": "\\- Jumlah mahasiswa baru yang diterima bertambah lebih dari 25% daripada jumlah yang dilaporkan.",
+      "offset_start": 7111,
+      "offset_end": 7207,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c3ddc4ab60c06a263fa504ce581143c1cf0e90e2ae4b7ad1dc36f4d06530701",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "a. Berhubungan dengan program (program related)."
+      ],
+      "bbox": [
+        0.161,
+        0.562,
+        0.502,
+        0.578
+      ],
+      "raw_text": "\\- Ada penerimaan mahasiswa transfer.",
+      "normalized_text": "\\- Ada penerimaan mahasiswa transfer.",
+      "offset_start": 7208,
+      "offset_end": 7245,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d94909c3df9062644f430ce90f3981a5b8658a8ef6049a2bc3fe8eee37e2480a",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.134,
+        0.607,
+        0.807,
+        0.64
+      ],
+      "raw_text": "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related).",
+      "normalized_text": "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related).",
+      "offset_start": 7246,
+      "offset_end": 7322,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "47199df133d6a0c7b0d58e728222396c9726d16d40e9f7ba47b47dd0af929d39",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.16,
+        0.654,
+        0.757,
+        0.671
+      ],
+      "raw_text": "\\- Pertanggungjawaban program studi pindah ke fakultas / jurusan lain.",
+      "normalized_text": "\\- Pertanggungjawaban program studi pindah ke fakultas / jurusan lain.",
+      "offset_start": 7323,
+      "offset_end": 7393,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "acd06ffadbf1996c64e6127cebae1e2284a1f9e3a713953d679c7ed3362b5e84",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.16,
+        0.671,
+        0.78,
+        0.687
+      ],
+      "raw_text": "• Dalam penyajian program lebih dari 50% kuliah diberikan di tempat lain.",
+      "normalized_text": "• Dalam penyajian program lebih dari 50% kuliah diberikan di tempat lain.",
+      "offset_start": 7394,
+      "offset_end": 7467,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d3747173a0ae7cc07ccce20bd2e22337b67e255b44920ae39ce8a8e988bb0189",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.16,
+        0.688,
+        0.717,
+        0.704
+      ],
+      "raw_text": "\\- Program studi menerima mahasiswa transfer dengan alih kredit.",
+      "normalized_text": "\\- Program studi menerima mahasiswa transfer dengan alih kredit.",
+      "offset_start": 7468,
+      "offset_end": 7532,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e01a0a961b4d475e19cd08d7eb0a6a0122c8c6e50063d230318d01a88bdc3c89",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.16,
+        0.704,
+        0.676,
+        0.72
+      ],
+      "raw_text": "• Perubahan status kepemilikan atau status hukum lembaga",
+      "normalized_text": "• Perubahan status kepemilikan atau status hukum lembaga",
+      "offset_start": 7533,
+      "offset_end": 7589,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d627a1c9d35d81622bc97a713fb5b67f82494d04f42e93c1d5dd253b13f438ed",
+      "page_idx": 5,
+      "display_page": 6,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.16,
+        0.721,
+        0.425,
+        0.737
+      ],
+      "raw_text": "• Program studi pindah lokasi",
+      "normalized_text": "• Program studi pindah lokasi",
+      "offset_start": 7590,
+      "offset_end": 7619,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b1ed81f7a3e80e75efb2f0b746140acb26e1d5c3f4038d4c09322f2332866158",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.558,
+        0.112,
+        0.655,
+        0.9
+      ],
+      "raw_text": "Sertifikat akreditasi program diploma III ini berlaku 5 (lima) tahun, sejak tanggal 27 Juli 2006 sampai dengan 27 Juli 2011\nperguruan tinggi penyelenggara program studi tersebut mempunyai wewenang dan kewajiban dalam penyelenggaran program studi,\nsesuai dengan peraturan perundang-undangan yang berlaku.",
+      "normalized_text": "Sertifikat akreditasi program diploma III ini berlaku 5 (lima) tahun, sejak tanggal 27 Juli 2006 sampai dengan 27 Juli 2011 perguruan tinggi penyelenggara program studi tersebut mempunyai wewenang dan kewajiban dalam penyelenggaran program studi, sesuai dengan peraturan perundang-undangan yang berlaku.",
+      "offset_start": 7620,
+      "offset_end": 7923,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c447cf45435a9fd05c28fec98a7b3789e153be643a7e915e906edf68677697a0",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.484,
+        0.445,
+        0.55,
+        0.569
+      ],
+      "raw_text": "Akreditasi A (Sangat Baik)",
+      "normalized_text": "Akreditasi A (Sangat Baik)",
+      "offset_start": 7924,
+      "offset_end": 7950,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a1ed40e59e80a8f408f772e8595f54c31db5d8e741fa7382dd961d0481574c5f",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.336,
+        0.391,
+        0.375,
+        0.604
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 7951,
+      "offset_end": 7972,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20e1e563b5c03a60b49448a26a2b3e0b7729e441f213731f57201b4cc03727f2",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.261,
+        0.274,
+        0.293,
+        0.717
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 7973,
+      "offset_end": 8015,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b046bfdee5d6fde8b9f7085e47942060c66f142863356fb120f73d8e09d44823",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.12,
+        0.098,
+        0.149,
+        0.429
+      ],
+      "raw_text": "Nomor : 00545/Ak-V/Dpl-III-006/PTSTEK/VII/2006",
+      "normalized_text": "Nomor : 00545/Ak-V/Dpl-III-006/PTSTEK/VII/2006",
+      "offset_start": 8016,
+      "offset_end": 8062,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1dec391b6f8852cdc26f1c18f97b916663e864c7b7d79956583d37a20f906dff",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.191,
+        0.342,
+        0.243,
+        0.655
+      ],
+      "raw_text": "DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA",
+      "normalized_text": "DEPARTEMEN PENDIDIKAN NASIONAL REPUBLIK INDONESIA",
+      "offset_start": 8063,
+      "offset_end": 8112,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1cb3599fdbffcc352eb0d2f0e7e2534a27d4f563a13f768946bfd3542b9b8a27",
+      "page_idx": 6,
+      "display_page": 7,
+      "block_type": "text",
+      "heading_path": [
+        "TENTANG",
+        "b. Berhubung dengan struktur organisasi dan pengelolaan (structure related)."
+      ],
+      "bbox": [
+        0.136,
+        0.842,
+        0.184,
+        0.93
+      ],
+      "raw_text": "★★★★★★",
+      "normalized_text": "★★★★★★",
+      "offset_start": 8113,
+      "offset_end": 8119,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

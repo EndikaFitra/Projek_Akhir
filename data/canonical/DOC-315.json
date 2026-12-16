@@ -1,0 +1,914 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-315",
+  "source_path": "data/documents_extracted/output_12_perencanaan_perjanjian_kinerja/perjanjian-kinerja-pens-ta-2022.zip",
+  "source_sha256": "389dfc4e33069bef2af1ed5a9d3062bda3b65bb8c2f791a535fed0ea72639928",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "8dcc5d576eed00ef20be25c778a251823a4ae32b364a53d52a514f37eb3dac40",
+      "member": "images/page_1_table_1.jpg",
+      "size": 674643,
+      "sha256": "aa5a2686a65d2482bc64664f6dace7ebf41abf32a866789356ca4ea13d0de8ff"
+    },
+    {
+      "id": "cc8d182edd7df21dffeb91c917d1905c55dd3da77f0cd09606010266ea5d3848",
+      "member": "images/page_2_table_0.jpg",
+      "size": 173000,
+      "sha256": "5da0b29490aa0b370fe381e8c39d440a0cecaf65a45ec07e5a4f4d8e39cd15a1"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "5307ec9a2b01a5f021564df41146977184174fc427fe85b7aea74f478d3c40f5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.426,
+        0.055,
+        0.558,
+        0.147
+      ],
+      "raw_text": "TUT WURI HANDAYANI",
+      "normalized_text": "TUT WURI HANDAYANI",
+      "offset_start": 0,
+      "offset_end": 18,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "865f7d10e4a9bf1a64dda0bd697c630ca1f1c7bce8525c9df80e50d50f392177",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.288,
+        0.158,
+        0.695,
+        0.221
+      ],
+      "raw_text": "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 19,
+      "offset_end": 139,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "348ddcdba13643af1e6aa734e16394712077c36b88293da78f393b2834dcecac",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.083,
+        0.246,
+        0.899,
+        0.278
+      ],
+      "raw_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "normalized_text": "Dalam rangka mewujudkan kinerja pemerintahan yang efektif, transparan, dan akuntabel serta berorientasi pada hasil, kami yang bertandatangan di bawah ini:",
+      "offset_start": 140,
+      "offset_end": 294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4112d7fd86f3ec8186186ff5f09280c3f4c2f50ac2a8d02c27fa5b7cadd62462",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.083,
+        0.289,
+        0.325,
+        0.305
+      ],
+      "raw_text": "Nama : Aliridho Barakbah",
+      "normalized_text": "Nama : Aliridho Barakbah",
+      "offset_start": 295,
+      "offset_end": 319,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fc970a159eb5a3fec06ad3982712760c4bfb035960710ee406d709eda1aafef1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.083,
+        0.317,
+        0.577,
+        0.334
+      ],
+      "raw_text": "Jabatan : Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Jabatan : Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 320,
+      "offset_end": 377,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4a51e13e731cf736e8d4279c3cd47853462baa78cd2ce09ef0fb3a9dd4cb263b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.084,
+        0.346,
+        0.408,
+        0.362
+      ],
+      "raw_text": "untuk selanjutnya disebut PIHAK PERTAMA",
+      "normalized_text": "untuk selanjutnya disebut PIHAK PERTAMA",
+      "offset_start": 378,
+      "offset_end": 417,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6d98ac5f3021d2d0db071a4848a4eaa85da479a3db3269e01edee124deeec338",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.084,
+        0.374,
+        0.313,
+        0.39
+      ],
+      "raw_text": "Nama : Wikan Sakarinto",
+      "normalized_text": "Nama : Wikan Sakarinto",
+      "offset_start": 418,
+      "offset_end": 440,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8257109a716499c70a37d7b1728d9f4b3a4efb8453ccc313837d0a8e49ad2982",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.083,
+        0.402,
+        0.478,
+        0.418
+      ],
+      "raw_text": "Jabatan : Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Jabatan : Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 441,
+      "offset_end": 486,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e03f32a535e6d2cb5282d40960ca9bb5892cdd52d5d9e6270e35111704baddd8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.084,
+        0.431,
+        0.566,
+        0.447
+      ],
+      "raw_text": "selaku atasan pihak pertama, selanjutnya disebut PIHAK KEDUA",
+      "normalized_text": "selaku atasan pihak pertama, selanjutnya disebut PIHAK KEDUA",
+      "offset_start": 487,
+      "offset_end": 547,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1c2309ab283448b6f54fbeed1d0a3745ea101e10715a5ab623e2c230bd3e273b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.083,
+        0.458,
+        0.9,
+        0.521
+      ],
+      "raw_text": "PIHAK PERTAMA berjanji akan mewujudkan target kinerja yang seharusnya sesuai lampiran perjanjian kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "normalized_text": "PIHAK PERTAMA berjanji akan mewujudkan target kinerja yang seharusnya sesuai lampiran perjanjian kinerja ini, dalam rangka mencapai target kinerja jangka menengah seperti yang telah ditetapkan dalam dokumen perencanaan. Keberhasilan dan kegagalan pencapaian target kinerja tersebut menjadi tanggung jawab kami.",
+      "offset_start": 548,
+      "offset_end": 858,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23bdee3b983d70cf7319e522daf001378090f2a42e88c06e58b960987df11365",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.083,
+        0.533,
+        0.9,
+        0.581
+      ],
+      "raw_text": "PIHAK KEDUA akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari perjanjian kinerja ini dan mengambil tindakan yang diperlukan dalam rangka optimalisasi pencapaian target Perjanjian Kinerja tersebut, baik dalam bentuk penghargaan maupun teguran.",
+      "normalized_text": "PIHAK KEDUA akan melakukan supervisi yang diperlukan serta akan melakukan evaluasi terhadap capaian kinerja dari perjanjian kinerja ini dan mengambil tindakan yang diperlukan dalam rangka optimalisasi pencapaian target Perjanjian Kinerja tersebut, baik dalam bentuk penghargaan maupun teguran.",
+      "offset_start": 859,
+      "offset_end": 1152,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c9be0536e887b11888d36d617bd150fca7a19b0ac8d97cc4f6f7f5d5d9318e18",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.534,
+        0.623,
+        0.742,
+        0.64
+      ],
+      "raw_text": "Surabaya,22 Februari 2022",
+      "normalized_text": "Surabaya,22 Februari 2022",
+      "offset_start": 1153,
+      "offset_end": 1178,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "46ca27b5505d869c3f18440e276b69db2ee1788463f039cf11301cbe5aeab201",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.12,
+        0.664,
+        0.429,
+        0.681
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 1179,
+      "offset_end": 1214,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3b8a0133057458cbe65dca544497bc185a2dce9493be23ca82787f3ea6d11897",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.484,
+        0.664,
+        0.808,
+        0.696
+      ],
+      "raw_text": "Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 1215,
+      "offset_end": 1262,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c91423c24caedd01e4af69e55eb14aed7ea28664a9152137f19f13adf36f824e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.131,
+        0.714,
+        0.423,
+        0.764
+      ],
+      "raw_text": "——###",
+      "normalized_text": "——###",
+      "offset_start": 1263,
+      "offset_end": 1268,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3bf6a07778dbe7d20af81ce5921e6a8654e6f63fbd4239b1c1da5d7c8d910999",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.618,
+        0.721,
+        0.756,
+        0.787
+      ],
+      "raw_text": "R:M",
+      "normalized_text": "R:M",
+      "offset_start": 1269,
+      "offset_end": 1272,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2b22d2ecfad636cb3b027c9d4c5b338e01e0cf9645a14f5e242787452234eedc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.202,
+        0.806,
+        0.347,
+        0.822
+      ],
+      "raw_text": "Wikan Sakarinto",
+      "normalized_text": "Wikan Sakarinto",
+      "offset_start": 1273,
+      "offset_end": 1288,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dc15bed442646bf8731bf1a2236442e3fa6f03815b4916cd8cfaba215c57858b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.568,
+        0.806,
+        0.724,
+        0.823
+      ],
+      "raw_text": "Aliridho Barakbah",
+      "normalized_text": "Aliridho Barakbah",
+      "offset_start": 1289,
+      "offset_end": 1306,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e747985f9691d3eeb8c03ed7f3ff267adcee47abecdb408a0cc4eb95df779e91",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.095,
+        0.082,
+        0.905,
+        0.834
+      ],
+      "raw_text": "<table><tr><td>#</td><td>Sasaran Kegiatan</td><td>Indikator Kinerja Kegiatan</td><td>Target Perjanjian Kinerja 2022</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">[S 1] Meningkatnya kualitas lulusan pendidikan tinggi</td><td>[IKU 1.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.</td><td>55</td></tr><tr><td>[IKU 1.2] Persentase mahasiswa S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>10</td></tr><tr><td rowspan=\"3\">2</td><td rowspan=\"3\">[S 2] Meningkatnya kualitas dosen pendidikan tinggi</td><td>[IKU 2.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.</td><td>40</td></tr><tr><td>[IKU 2.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.</td><td>60</td></tr><tr><td>[IKU 2.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.</td><td>1</td></tr><tr><td rowspan=\"3\">3</td><td rowspan=\"3\">[S 3] Meningkatnya kualitas kurikulum dan pembelajaran</td><td>[IKU 3.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.</td><td>70</td></tr><tr><td>[IKU 3.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>42</td></tr><tr><td>[IKU 3.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>2.5</td></tr><tr><td rowspan=\"2\">4</td><td rowspan=\"2\">[S 4] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[IKU 4.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>A</td></tr><tr><td>[IKU 4.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr></table>",
+      "normalized_text": "# Sasaran Kegiatan Indikator Kinerja Kegiatan Target Perjanjian Kinerja 2022 1 [S 1] Meningkatnya kualitas lulusan pendidikan tinggi [IKU 1.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta. 55 [IKU 1.2] Persentase mahasiswa S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional. 10 2 [S 2] Meningkatnya kualitas dosen pendidikan tinggi [IKU 2.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir. 40 [IKU 2.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja. 60 [IKU 2.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen. 1 3 [S 3] Meningkatnya kualitas kurikulum dan pembelajaran [IKU 3.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra. 70 [IKU 3.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi. 42 [IKU 3.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah. 2.5 4 [S 4] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi [IKU 4.1] Rata-rata Predikat SAKIP Satker minimal BB A [IKU 4.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93 93.5",
+      "offset_start": 1307,
+      "offset_end": 3207,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "#",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Sasaran Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Indikator Kinerja Kegiatan",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Target Perjanjian Kinerja 2022",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "1",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[S 1] Meningkatnya kualitas lulusan pendidikan tinggi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 1.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "55",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 1.2] Persentase mahasiswa S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "10",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "2",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[S 2] Meningkatnya kualitas dosen pendidikan tinggi",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 2.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "40",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 2.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "60",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 2.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "1",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "3",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[S 3] Meningkatnya kualitas kurikulum dan pembelajaran",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 3.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "70",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 3.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "42",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 3.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "2.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "4",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[S 4] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "[IKU 4.1] Rata-rata Predikat SAKIP Satker minimal BB",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "A",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "[IKU 4.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "93.5",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td>#</td><td>Sasaran Kegiatan</td><td>Indikator Kinerja Kegiatan</td><td>Target Perjanjian Kinerja 2022</td></tr><tr><td rowspan=\"2\">1</td><td rowspan=\"2\">[S 1] Meningkatnya kualitas lulusan pendidikan tinggi</td><td>[IKU 1.1] Persentase lulusan S1 dan D4/D3/D2 yang berhasil mendapat pekerjaan; melanjutkan studi; atau menjadi wiraswasta.</td><td>55</td></tr><tr><td>[IKU 1.2] Persentase mahasiswa S1 dan D4/D3/D2 yang menghabiskan paling sedikit 20 (dua puluh) sks di luar kampus; atau meraih prestasi paling rendah tingkat nasional.</td><td>10</td></tr><tr><td rowspan=\"3\">2</td><td rowspan=\"3\">[S 2] Meningkatnya kualitas dosen pendidikan tinggi</td><td>[IKU 2.1] Persentase dosen yang berkegiatan tridarma di kampus lain, di QS100 berdasarkan bidang ilmu (QS100 by subject), bekerja sebagai praktisi di dunia industri, atau membina mahasiswa yang berhasil meraih prestasi paling rendah tingkat nasional dalam 5 (lima) tahun terakhir.</td><td>40</td></tr><tr><td>[IKU 2.2] Persentase dosen tetap berkualifikasi akademik S3; memiliki sertifikat kompetensi/profesi yang diakui oleh industri dan dunia kerja; atau berasal dari kalangan praktisi profesional, dunia industri, atau dunia kerja.</td><td>60</td></tr><tr><td>[IKU 2.3] Jumlah keluaran penelitian dan pengabdian kepada masyarakat yang berhasil mendapat rekognisi internasional atau diterapkan oleh masyarakat per jumlah dosen.</td><td>1</td></tr><tr><td rowspan=\"3\">3</td><td rowspan=\"3\">[S 3] Meningkatnya kualitas kurikulum dan pembelajaran</td><td>[IKU 3.1] Persentase program studi S1 dan D4/D3/D2 yang melaksanakan kerja sama dengan mitra.</td><td>70</td></tr><tr><td>[IKU 3.2] Persentase mata kuliah S1 dan D4/D3/D2 yang menggunakan metode pembelajaran pemecahan kasus (case method) atau pembelajaran kelompok berbasis projek (team-based project) sebagai sebagian bobot evaluasi.</td><td>42</td></tr><tr><td>[IKU 3.3] Persentase program studi S1 dan D4/D3/D2 yang memiliki akreditasi atau sertifikat internasional yang diakui pemerintah.</td><td>2.5</td></tr><tr><td rowspan=\"2\">4</td><td rowspan=\"2\">[S 4] Meningkatnya tata kelola satuan kerja di lingkungan Ditjen Pendidikan Vokasi</td><td>[IKU 4.1] Rata-rata Predikat SAKIP Satker minimal BB</td><td>A</td></tr><tr><td>[IKU 4.2] Rata-rata Nilai Kinerja Anggaran atas pelaksanaan RKA-K/L Satker minimal 93</td><td>93.5</td></tr></table>"
+      },
+      "asset_refs": [
+        "8dcc5d576eed00ef20be25c778a251823a4ae32b364a53d52a514f37eb3dac40"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f2fc98f6543c78889e47fc742f6890ad7a9292f742d9d7c0fcb183f0f4554594",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "table",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.079,
+        0.056,
+        0.886,
+        0.251
+      ],
+      "raw_text": "| No | Kode | Nama Kegiatan | Alokasi |\n| --- | --- | --- | --- |\n| 1 | 4261 | Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi | Rp. 45.055.755.000 |\n| 2 | 4466 | Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi | Rp. 11.574.216.000 |\n| 3 | 4467 | Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi | Rp. 75.629.419.000 |\n|  |  | TOTAL | Rp. 132.259.390.000 |",
+      "normalized_text": "| No | Kode | Nama Kegiatan | Alokasi | | --- | --- | --- | --- | | 1 | 4261 | Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi | Rp. 45.055.755.000 | | 2 | 4466 | Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi | Rp. 11.574.216.000 | | 3 | 4467 | Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi | Rp. 75.629.419.000 | | | | TOTAL | Rp. 132.259.390.000 |",
+      "offset_start": 3208,
+      "offset_end": 3624,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "No",
+              "Kode",
+              "Nama Kegiatan",
+              "Alokasi"
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "4261",
+              "Dukungan Manajemen dan Pelaksanaan Tugas Teknis Lainnya Ditjen Pendidikan Vokasi",
+              "Rp. 45.055.755.000"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "4466",
+              "Penyediaan Dana Bantuan Operasional Perguruan Tinggi Negeri Vokasi",
+              "Rp. 11.574.216.000"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "4467",
+              "Peningkatan Kualitas dan Kapasitas Perguruan Tinggi Vokasi",
+              "Rp. 75.629.419.000"
+            ]
+          },
+          {
+            "cells": [
+              "",
+              "",
+              "TOTAL",
+              "Rp. 132.259.390.000"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "cc8d182edd7df21dffeb91c917d1905c55dd3da77f0cd09606010266ea5d3848"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3a9032457a80cb8dc4869882d34a2a46f1bf7c859a972bed7429e268b3d81f95",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.533,
+        0.283,
+        0.741,
+        0.3
+      ],
+      "raw_text": "Surabaya,22 Februari 2022",
+      "normalized_text": "Surabaya,22 Februari 2022",
+      "offset_start": 3625,
+      "offset_end": 3650,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e792adad7d02a329572d8ab9a024eed036c9ca5313d23cc3c594ffdd265cb8ed",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.112,
+        0.324,
+        0.421,
+        0.342
+      ],
+      "raw_text": "Direktur Jenderal Pendidikan Vokasi",
+      "normalized_text": "Direktur Jenderal Pendidikan Vokasi",
+      "offset_start": 3651,
+      "offset_end": 3686,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8ab680ce7f53f3d977abde37f2dfe1f42477f48bf2730444904d8114d4c2b8f5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.136,
+        0.374,
+        0.427,
+        0.425
+      ],
+      "raw_text": "——###",
+      "normalized_text": "——###",
+      "offset_start": 3687,
+      "offset_end": 3692,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f1a35b55b72678a0e6088ebe74b34a46fabae97ae77a69c77ec970c2409e57b8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.194,
+        0.466,
+        0.339,
+        0.483
+      ],
+      "raw_text": "Wikan Sakarinto",
+      "normalized_text": "Wikan Sakarinto",
+      "offset_start": 3693,
+      "offset_end": 3708,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "803cc89544eb1f051dd8b2eeac4cff16aa3d8c2a97d745f385ae937d5da07f90",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.475,
+        0.323,
+        0.8,
+        0.356
+      ],
+      "raw_text": "Direktur Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Direktur Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 3709,
+      "offset_end": 3756,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "21979e5580c0d887981818715a16bf3b32d38cb4de8b2c13ec5de2114fc01590",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.618,
+        0.374,
+        0.772,
+        0.455
+      ],
+      "raw_text": "R.M",
+      "normalized_text": "R.M",
+      "offset_start": 3757,
+      "offset_end": 3760,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "21f252bf20064b07a48a2ee9398e97742da6e3e33645c201422c3497e35fd203",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "Perjanjian Kinerja Tahun 2022 Direktur Politeknik Elektronika Negeri Surabaya Dengan Direktur Jenderal Pendidikan Vokasi"
+      ],
+      "bbox": [
+        0.56,
+        0.465,
+        0.716,
+        0.483
+      ],
+      "raw_text": "Aliridho Barakbah",
+      "normalized_text": "Aliridho Barakbah",
+      "offset_start": 3761,
+      "offset_end": 3778,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

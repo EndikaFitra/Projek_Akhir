@@ -1,0 +1,1511 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-303",
+  "source_path": "data/documents_extracted/output_11_panduan_pedoman/panduan-wisuda-online-pens-15.zip",
+  "source_sha256": "91237e8b7b4845a66d6637af67ceaa7421ea99fb389c23dd4cf0a7a13ab002b7",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "1cc3f63c43b562427aac886bda8c2c3f745617aa5330beecd28a5d4b58390fbf",
+      "member": "images/page_1_table_5.jpg",
+      "size": 239222,
+      "sha256": "05488ddb0b6e0b200fd09191adc2d87b6ef26433620588cb354dcd23e60ab16a"
+    },
+    {
+      "id": "c4fa7871efba4dc8d5e3a94ca25ab1cd35ad78d877c5382119460200cebac9c7",
+      "member": "images/page_2_image_12.jpg",
+      "size": 56212,
+      "sha256": "2e8dc27b0e82a8e8e3dc869dc375e6b20a40f64b8d7449714a3a8af276cfa865"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "895997d2a9c8af5541229cb0b22e4bb69249abff82fc96649a091b4baf8cb1f9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020"
+      ],
+      "bbox": [
+        0.23,
+        0.036,
+        0.791,
+        0.085
+      ],
+      "raw_text": "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+      "normalized_text": "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+      "offset_start": 0,
+      "offset_end": 77,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b8975473730f0650dd9039ec027eed540f95925353c0691edce00105d035876b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.127,
+        0.126,
+        0.281,
+        0.14
+      ],
+      "raw_text": "A. PERSIAPAN",
+      "normalized_text": "A. PERSIAPAN",
+      "offset_start": 78,
+      "offset_end": 90,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "60dc1197f7f9317a21c2d97ddf4d66a4c5f2099aea5fefd5d3c3f8056cb25675",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.161,
+        0.14,
+        0.895,
+        0.168
+      ],
+      "raw_text": "1. Wisuda online dilaksanakan dengan menggunakan Aplikasi Zoom dengan Virtual Background sesuai ketentuan;",
+      "normalized_text": "1. Wisuda online dilaksanakan dengan menggunakan Aplikasi Zoom dengan Virtual Background sesuai ketentuan;",
+      "offset_start": 91,
+      "offset_end": 197,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2972d45d3f11a980e42c01de18ccabb7248b3d8f251fdc931b21c81783e1271",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.161,
+        0.168,
+        0.874,
+        0.182
+      ],
+      "raw_text": "2. Calon wisudawan di mohon untuk download Aplikasi Zoom melalui laptop/handpone;",
+      "normalized_text": "2. Calon wisudawan di mohon untuk download Aplikasi Zoom melalui laptop/handpone;",
+      "offset_start": 198,
+      "offset_end": 279,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8b1a0eca2688cd16ddc1b300538ad780cea5ee151710660f51bbdf7ce07255a3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.161,
+        0.181,
+        0.894,
+        0.236
+      ],
+      "raw_text": "3. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu Nomor urut wisudawan, Nama, dan NRP Contoh : Departemen Teknik Elektro,\n20-Nizar Hibatullah-1110161017",
+      "normalized_text": "3. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu Nomor urut wisudawan, Nama, dan NRP Contoh : Departemen Teknik Elektro, 20-Nizar Hibatullah-1110161017",
+      "offset_start": 280,
+      "offset_end": 508,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "119614869effa0afa548981230a5601abbd8172649443cf7ced42b012db8d40a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.161,
+        0.249,
+        0.895,
+        0.292
+      ],
+      "raw_text": "4. Calon wisudawan di mohon untuk mengikuti pelaksanaan Gladi Bersih Online dengan Virtual Background dan bergabung 30 menit sebelum pelaksanaan di mulai, dengan mengenakan pakaian toga sesuai jadwal sebagai berikut :",
+      "normalized_text": "4. Calon wisudawan di mohon untuk mengikuti pelaksanaan Gladi Bersih Online dengan Virtual Background dan bergabung 30 menit sebelum pelaksanaan di mulai, dengan mengenakan pakaian toga sesuai jadwal sebagai berikut :",
+      "offset_start": 509,
+      "offset_end": 726,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "518f7eacf94e4276fbb808fec8355a209ed52041d63d232bde01eeda8141b500",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.185,
+        0.291,
+        0.374,
+        0.305
+      ],
+      "raw_text": "Hari : Kamis",
+      "normalized_text": "Hari : Kamis",
+      "offset_start": 727,
+      "offset_end": 739,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "20cc066378ec9f872b4dac3ffe2fc6ea0c9aac7842de31ed385626ab3a46968a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.186,
+        0.305,
+        0.455,
+        0.319
+      ],
+      "raw_text": "Tanggal : 15 Oktober 2020",
+      "normalized_text": "Tanggal : 15 Oktober 2020",
+      "offset_start": 740,
+      "offset_end": 765,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7be7c1334e183b9794a4e7bfbfb4fe0aede1b09bc8ad6f996c6424a6b1fab8bc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.186,
+        0.318,
+        0.431,
+        0.332
+      ],
+      "raw_text": "Waktu : Pk. 10.00 wib",
+      "normalized_text": "Waktu : Pk. 10.00 wib",
+      "offset_start": 766,
+      "offset_end": 787,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "55e4a3c09108422c2d9620984c1d03e00913d2b723c8c3c5695cca98cd9bdcc9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.182,
+        0.332,
+        0.895,
+        0.429
+      ],
+      "raw_text": "Link Zoom : informasi via https://www.pens.ac.id/dokumen/#899-wpfd-akademik dan pens student sebagai berikut :\nhttp://bit.ly/gladibersih-wisuda15-pasca\nhttp://bit.ly/gladibersih-wisuda15-dte\nhttp://bit.ly/gladibersih-wisuda15-dtik\nhttp://bit.ly/gladibersih-wisuda15-dtme\nhttp://bit.ly/gladibersih-wisuda15-dtmk",
+      "normalized_text": "Link Zoom : informasi via https://www.pens.ac.id/dokumen/#899-wpfd-akademik dan pens student sebagai berikut : http://bit.ly/gladibersih-wisuda15-pasca http://bit.ly/gladibersih-wisuda15-dte http://bit.ly/gladibersih-wisuda15-dtik http://bit.ly/gladibersih-wisuda15-dtme http://bit.ly/gladibersih-wisuda15-dtmk",
+      "offset_start": 788,
+      "offset_end": 1098,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "62efe4fe84377d40780c8ce47191c72e1f9d2e711f5c8a9109586c566315ff94",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.163,
+        0.441,
+        0.895,
+        0.47
+      ],
+      "raw_text": "5. Perwakilan Wisudawan mengikuti pelaksanaan Gladi Bersih Offline dan hadir 30 menit sebelum pelaksanaan di mulai, dengan mengenakan pakaian sopan dan rapi sesuai jadwal,",
+      "normalized_text": "5. Perwakilan Wisudawan mengikuti pelaksanaan Gladi Bersih Offline dan hadir 30 menit sebelum pelaksanaan di mulai, dengan mengenakan pakaian sopan dan rapi sesuai jadwal,",
+      "offset_start": 1099,
+      "offset_end": 1270,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "74cd051763813b6f84645b828f8c2916338ef72c15a174efebb4e12a2d4707ba",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.186,
+        0.469,
+        0.374,
+        0.482
+      ],
+      "raw_text": "Hari : Kamis",
+      "normalized_text": "Hari : Kamis",
+      "offset_start": 1271,
+      "offset_end": 1283,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b84d18071027bce9f97dfc879d77a2ca792d753a0ecf037a985c047d8e347d25",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.186,
+        0.482,
+        0.454,
+        0.495
+      ],
+      "raw_text": "Tanggal : 15 Oktober 2020",
+      "normalized_text": "Tanggal : 15 Oktober 2020",
+      "offset_start": 1284,
+      "offset_end": 1309,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9199cf99880ac173f7cbe989a7717924dd62ef9b262f833c806f4d92196a7aef",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.186,
+        0.495,
+        0.519,
+        0.509
+      ],
+      "raw_text": "Waktu : Pk. 10.00 wib s.d. selesai",
+      "normalized_text": "Waktu : Pk. 10.00 wib s.d. selesai",
+      "offset_start": 1310,
+      "offset_end": 1344,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5124c8249fa41622278d7440cfe2bc39b06b1a2e6d6046ec9fa73b4cd976507f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "A. PERSIAPAN"
+      ],
+      "bbox": [
+        0.186,
+        0.509,
+        0.655,
+        0.524
+      ],
+      "raw_text": "Ruang : Auditorium Gedung Pascasarjana Lantai 6",
+      "normalized_text": "Ruang : Auditorium Gedung Pascasarjana Lantai 6",
+      "offset_start": 1345,
+      "offset_end": 1392,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d2223c5c75232594c50933f14da31e1210c3e89a3684b9d7fd81b93ee2528597",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.129,
+        0.55,
+        0.321,
+        0.563
+      ],
+      "raw_text": "B. PELAKSANAAN",
+      "normalized_text": "B. PELAKSANAAN",
+      "offset_start": 1393,
+      "offset_end": 1407,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dac7050568ee66de36d7b8ba68555d03e0aa39a603eacd781821c4a4527dac2b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.165,
+        0.563,
+        0.895,
+        0.591
+      ],
+      "raw_text": "1. Wisuda Online Politeknik Elektronika Negeri Surabaya Ke - 15 dengan Virtual Background sesuai ketentuan dan dilaksanakan pada;",
+      "normalized_text": "1. Wisuda Online Politeknik Elektronika Negeri Surabaya Ke - 15 dengan Virtual Background sesuai ketentuan dan dilaksanakan pada;",
+      "offset_start": 1408,
+      "offset_end": 1537,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9bfc3379829262d760fdd274efe98ccf2c5238b1075275f7aea403e5062548bb",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.185,
+        0.591,
+        0.368,
+        0.605
+      ],
+      "raw_text": "Hari : Sabtu",
+      "normalized_text": "Hari : Sabtu",
+      "offset_start": 1538,
+      "offset_end": 1550,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4c0ca14fc6201fb3ea6fbfbeec1f30b880d64a8b8ec45fb92e7ed5e5ee7a6502",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.186,
+        0.605,
+        0.455,
+        0.619
+      ],
+      "raw_text": "Tanggal : 17 Oktober 2020",
+      "normalized_text": "Tanggal : 17 Oktober 2020",
+      "offset_start": 1551,
+      "offset_end": 1576,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9b7840328ce197bd909b97162fdfe95825151a27dc3b598fa55a33b375db22c3",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.186,
+        0.618,
+        0.881,
+        0.633
+      ],
+      "raw_text": "Waktu : Pk. 07.00 wib s.d. selesai (bergabung 30 menit sebelum acara di mulai)",
+      "normalized_text": "Waktu : Pk. 07.00 wib s.d. selesai (bergabung 30 menit sebelum acara di mulai)",
+      "offset_start": 1577,
+      "offset_end": 1655,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "946a71b895a901eca2b60564089ac79fbfab256afe392aa7dfe1b0819d0aef3d",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.186,
+        0.632,
+        0.895,
+        0.66
+      ],
+      "raw_text": "Link Zoom : informasi via https://www.pens.ac.id/dokumen/#899-wpfd-akademik dan pens student sebagai berikut :",
+      "normalized_text": "Link Zoom : informasi via https://www.pens.ac.id/dokumen/#899-wpfd-akademik dan pens student sebagai berikut :",
+      "offset_start": 1656,
+      "offset_end": 1766,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d1d58e26d33d68455218a329544a225a5b075b05252afb68cf52882b5fa3e5a9",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.314,
+        0.66,
+        0.592,
+        0.674
+      ],
+      "raw_text": "http://bit.ly/wisuda15pens-pasca",
+      "normalized_text": "http://bit.ly/wisuda15pens-pasca",
+      "offset_start": 1767,
+      "offset_end": 1799,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4df10e22ce73778c6fd63f1253696dbf1a7a54ad83585b338fa65c0454ac73ab",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.314,
+        0.673,
+        0.58,
+        0.687
+      ],
+      "raw_text": "http://bit.ly/wisuda15pens-dtik",
+      "normalized_text": "http://bit.ly/wisuda15pens-dtik",
+      "offset_start": 1800,
+      "offset_end": 1831,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6678b3b0dc172fd1abb7b82e290b47f78a14506d7e104de2a1bd78a090be7602",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.314,
+        0.687,
+        0.575,
+        0.701
+      ],
+      "raw_text": "http://bit.ly/wisuda15pens-dte",
+      "normalized_text": "http://bit.ly/wisuda15pens-dte",
+      "offset_start": 1832,
+      "offset_end": 1862,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "83d9dad6dbac3d2910c560d611a12d0f32835189438628fdef5c9c514cfe6c50",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.314,
+        0.7,
+        0.589,
+        0.714
+      ],
+      "raw_text": "http://bit.ly/wisuda15pens-dtme",
+      "normalized_text": "http://bit.ly/wisuda15pens-dtme",
+      "offset_start": 1863,
+      "offset_end": 1894,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "9fad9c22c4ca577b4fecb8d11f3cb543f8862f76ea7bc2f1b9ab1c91396e8943",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.313,
+        0.714,
+        0.59,
+        0.729
+      ],
+      "raw_text": "http://bit.ly/wisuda15pens-dtmk",
+      "normalized_text": "http://bit.ly/wisuda15pens-dtmk",
+      "offset_start": 1895,
+      "offset_end": 1926,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a8d4cbd99be18df481559dddbee3c0e0e903fce9b48b17a6656697ec1281f23a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.161,
+        0.036,
+        0.871,
+        0.109
+      ],
+      "raw_text": "2. Perwakilan Wisudawan Offline hadir di Politeknik Elektronika Negeri Surabaya pada;\nHari : Sabtu\nTanggal : 17 Oktober 2020\nWaktu : Pk. 06.30 wib s.d. selesai\nRuang : Auditorium Gedung Pascasarjana Lantai 6",
+      "normalized_text": "2. Perwakilan Wisudawan Offline hadir di Politeknik Elektronika Negeri Surabaya pada; Hari : Sabtu Tanggal : 17 Oktober 2020 Waktu : Pk. 06.30 wib s.d. selesai Ruang : Auditorium Gedung Pascasarjana Lantai 6",
+      "offset_start": 1927,
+      "offset_end": 2134,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bfd6ba9b125e68f165f1b7a740513bb12e7b62db790275f2992f25e4e89515fc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.161,
+        0.119,
+        0.894,
+        0.174
+      ],
+      "raw_text": "3. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu Nomor urut wisudawan, Nama, dan NRP.\nContoh : Departemen Teknik Elektro,\n20-Nizar Hibatullah-1110161017",
+      "normalized_text": "3. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu Nomor urut wisudawan, Nama, dan NRP. Contoh : Departemen Teknik Elektro, 20-Nizar Hibatullah-1110161017",
+      "offset_start": 2135,
+      "offset_end": 2364,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f3c8cfa864c44265a5fcc89e0d31bcb233f8355a56c39db8fe5698f04e7d51b3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.161,
+        0.188,
+        0.894,
+        0.216
+      ],
+      "raw_text": "4. Wisudawan mengenakan baju toga lengkap dan orang tua/keluarga mengenakan pakaian Batik/Nasional;",
+      "normalized_text": "4. Wisudawan mengenakan baju toga lengkap dan orang tua/keluarga mengenakan pakaian Batik/Nasional;",
+      "offset_start": 2365,
+      "offset_end": 2464,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "30ea72e1a4e9f5fd68dc0cbc6f39fd7cbbc406f5be8c514d3f52acbe0cc60e53",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.162,
+        0.216,
+        0.894,
+        0.244
+      ],
+      "raw_text": "5. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "normalized_text": "5. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "offset_start": 2465,
+      "offset_end": 2566,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5e2916a3c960a9ff9eca7c8380b1877e6e3b08ef4cde6ed1b5424d97a5a386e2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.162,
+        0.244,
+        0.499,
+        0.258
+      ],
+      "raw_text": "6. Susunan acara wisuda sebagai berikut :",
+      "normalized_text": "6. Susunan acara wisuda sebagai berikut :",
+      "offset_start": 2567,
+      "offset_end": 2608,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "72ffbd2c9a2c99d9c8dbce6bf4da030be4281b9204e6b12b105459df54f91110",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "table",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "B. PELAKSANAAN"
+      ],
+      "bbox": [
+        0.173,
+        0.268,
+        0.892,
+        0.47
+      ],
+      "raw_text": "| NO. | WAKTU | SUSUNAN ACARA |\n| --- | --- | --- |\n| 1. | 07.30 - 08.00 wib | Persiapan Link Zoom/Daring dan Persiapan Prosesi Wisuda |\n| 2. | 08.00 - 08.40 wib | Pembukaan Upacara |\n| 3. | 08.40 - 08.50 wib | Pengukuhan Wisudawan oleh Direktur |\n| 4. | 08.50 – 11.00 wib | Pembacaan nama-nama Wisudawan |\n| 5. | 11.00 - 11.10 wib | Pengucapan Janji |\n| 6. | 11.10 - 11.25 wib | Sambutan Direktur |\n| 7. | 11.25 - 11.35 wib | Testimoni dari Guru sekolah asal Mahasiswa Berprestasi |\n| 8. | 11.35 - 11.50 wib | 1. Penyerahan Wisudawan oleh Direktur PENS kepada Ketua IKA PENS;2. Motivasi dan testimoni dari Alumni PENS |\n| 9. | 11.50 - 12.00 wib | Pembacaan Do’a |\n| 10. | 12.00 - 12.10 wib | Penutupan |\n| 11. | 12.10 - 12.20 wib | Prosesi Selesai |",
+      "normalized_text": "| NO. | WAKTU | SUSUNAN ACARA | | --- | --- | --- | | 1. | 07.30 - 08.00 wib | Persiapan Link Zoom/Daring dan Persiapan Prosesi Wisuda | | 2. | 08.00 - 08.40 wib | Pembukaan Upacara | | 3. | 08.40 - 08.50 wib | Pengukuhan Wisudawan oleh Direktur | | 4. | 08.50 – 11.00 wib | Pembacaan nama-nama Wisudawan | | 5. | 11.00 - 11.10 wib | Pengucapan Janji | | 6. | 11.10 - 11.25 wib | Sambutan Direktur | | 7. | 11.25 - 11.35 wib | Testimoni dari Guru sekolah asal Mahasiswa Berprestasi | | 8. | 11.35 - 11.50 wib | 1. Penyerahan Wisudawan oleh Direktur PENS kepada Ketua IKA PENS;2. Motivasi dan testimoni dari Alumni PENS | | 9. | 11.50 - 12.00 wib | Pembacaan Do’a | | 10. | 12.00 - 12.10 wib | Penutupan | | 11. | 12.10 - 12.20 wib | Prosesi Selesai |",
+      "offset_start": 2609,
+      "offset_end": 3359,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "NO.",
+              "WAKTU",
+              "SUSUNAN ACARA"
+            ]
+          },
+          {
+            "cells": [
+              "1.",
+              "07.30 - 08.00 wib",
+              "Persiapan Link Zoom/Daring dan Persiapan Prosesi Wisuda"
+            ]
+          },
+          {
+            "cells": [
+              "2.",
+              "08.00 - 08.40 wib",
+              "Pembukaan Upacara"
+            ]
+          },
+          {
+            "cells": [
+              "3.",
+              "08.40 - 08.50 wib",
+              "Pengukuhan Wisudawan oleh Direktur"
+            ]
+          },
+          {
+            "cells": [
+              "4.",
+              "08.50 – 11.00 wib",
+              "Pembacaan nama-nama Wisudawan"
+            ]
+          },
+          {
+            "cells": [
+              "5.",
+              "11.00 - 11.10 wib",
+              "Pengucapan Janji"
+            ]
+          },
+          {
+            "cells": [
+              "6.",
+              "11.10 - 11.25 wib",
+              "Sambutan Direktur"
+            ]
+          },
+          {
+            "cells": [
+              "7.",
+              "11.25 - 11.35 wib",
+              "Testimoni dari Guru sekolah asal Mahasiswa Berprestasi"
+            ]
+          },
+          {
+            "cells": [
+              "8.",
+              "11.35 - 11.50 wib",
+              "1. Penyerahan Wisudawan oleh Direktur PENS kepada Ketua IKA PENS;2. Motivasi dan testimoni dari Alumni PENS"
+            ]
+          },
+          {
+            "cells": [
+              "9.",
+              "11.50 - 12.00 wib",
+              "Pembacaan Do’a"
+            ]
+          },
+          {
+            "cells": [
+              "10.",
+              "12.00 - 12.10 wib",
+              "Penutupan"
+            ]
+          },
+          {
+            "cells": [
+              "11.",
+              "12.10 - 12.20 wib",
+              "Prosesi Selesai"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "1cc3f63c43b562427aac886bda8c2c3f745617aa5330beecd28a5d4b58390fbf"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "434eb4c0332be320bdda14aa17cbb40f680d6201ddeb2942035d2ba96cb5b181",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.127,
+        0.497,
+        0.304,
+        0.511
+      ],
+      "raw_text": "C. TATA TERTIB",
+      "normalized_text": "C. TATA TERTIB",
+      "offset_start": 3360,
+      "offset_end": 3374,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3f7a11df1a5525bde2c16e82352854ac95dda234089623f2e6f2f2cc1a28c79d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.161,
+        0.511,
+        0.893,
+        0.539
+      ],
+      "raw_text": "1. Wisudawan harus Login pada pukul 06.30 wib di akun link zoom yang telah disediakan dengan Virtual Background yg telah di tentukan;",
+      "normalized_text": "1. Wisudawan harus Login pada pukul 06.30 wib di akun link zoom yang telah disediakan dengan Virtual Background yg telah di tentukan;",
+      "offset_start": 3375,
+      "offset_end": 3508,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "23eaba5afa300c0af2e4490e650a2784f17f20c464d02dec4b144e90237f809e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.161,
+        0.539,
+        0.539,
+        0.553
+      ],
+      "raw_text": "2. Wisudawan mengenakan baju toga lengkap;",
+      "normalized_text": "2. Wisudawan mengenakan baju toga lengkap;",
+      "offset_start": 3509,
+      "offset_end": 3551,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fd3d2fec9d2e5e73c03a6902b994050e46418e3d9e40651708e214842002fdd9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.161,
+        0.552,
+        0.894,
+        0.58
+      ],
+      "raw_text": "3. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "normalized_text": "3. Wisudawan mempersiapkan paket data yang cukup, baterai laptop/HP yang cukup, dan charge laptop/HP;",
+      "offset_start": 3552,
+      "offset_end": 3653,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "59a55b692370a6c7b0e2201cf893efd0b091367d8fbc2ee7dc5d76ab92a8038a",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.161,
+        0.58,
+        0.893,
+        0.621
+      ],
+      "raw_text": "4. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu Nomor Urut Wisudawan, Nama, dan NRP Contoh : Departemen Teknik Elektro,",
+      "normalized_text": "4. Calon wisudawan untuk merename/mengganti akun id zoom sesuai dengan ketentuan yang telah ditetapkan sesuai lampiran, yaitu Nomor Urut Wisudawan, Nama, dan NRP Contoh : Departemen Teknik Elektro,",
+      "offset_start": 3654,
+      "offset_end": 3851,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "898cf5cf0ec5d21b853fa8a69dc005231c029fac73dd62f3ed42a7999776e7d7",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.265,
+        0.621,
+        0.769,
+        0.635
+      ],
+      "raw_text": "\\- Nomor urut wisudawan : 20-Nizar Hibatullah-1110161017",
+      "normalized_text": "\\- Nomor urut wisudawan : 20-Nizar Hibatullah-1110161017",
+      "offset_start": 3852,
+      "offset_end": 3908,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5bac9e69bbe961aea94cc175d28feadaabd2e3baa5fa9e294f8725a9eff4f50d",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.162,
+        0.634,
+        0.894,
+        0.648
+      ],
+      "raw_text": "5. Selama pelaksanaan upacara wisuda berlangsung wisudawan menon-aktifkan/mute-audio;",
+      "normalized_text": "5. Selama pelaksanaan upacara wisuda berlangsung wisudawan menon-aktifkan/mute-audio;",
+      "offset_start": 3909,
+      "offset_end": 3994,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6bbca406702529a44443b980f6d3c0ceec2870702e52509c08b2bc66174e0120",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.162,
+        0.648,
+        0.518,
+        0.661
+      ],
+      "raw_text": "6. Wisudawan wajib mengaktifkan kamera;",
+      "normalized_text": "6. Wisudawan wajib mengaktifkan kamera;",
+      "offset_start": 3995,
+      "offset_end": 4034,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "53279291c2ec9c6199f36752c01de756093d6f2756b6c1c3e032462af970c842",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.162,
+        0.661,
+        0.894,
+        0.689
+      ],
+      "raw_text": "7. Selama pelaksanaan upacara wisuda berlangsung wisudawan tetap berada dalam layar aplikasi zoom dan tidak diperkenankan menggunakan gambar diam;",
+      "normalized_text": "7. Selama pelaksanaan upacara wisuda berlangsung wisudawan tetap berada dalam layar aplikasi zoom dan tidak diperkenankan menggunakan gambar diam;",
+      "offset_start": 4035,
+      "offset_end": 4181,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1a7cb77b309fb3633b5e58e481207175ba5a7150b81cef0ff3208791807f9ca9",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.162,
+        0.689,
+        0.893,
+        0.717
+      ],
+      "raw_text": "8. Selama pelaksanaan upacara wisuda, wisudawan berada dalam ruangan yang tenang, nyaman, dan tanpa adanya gangguan dari pihak manapun (audio maupun visual);",
+      "normalized_text": "8. Selama pelaksanaan upacara wisuda, wisudawan berada dalam ruangan yang tenang, nyaman, dan tanpa adanya gangguan dari pihak manapun (audio maupun visual);",
+      "offset_start": 4182,
+      "offset_end": 4339,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5e3afa180ab42b784b32ec836e1ccc39b61ebc8629c5023882f08873cbcc510",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.161,
+        0.716,
+        0.894,
+        0.745
+      ],
+      "raw_text": "9. Wisudawan diperkenankan (yang berkeinginan) untuk screen shoot saat namanya dipanggil (sebagai dokumentasi pribadi);",
+      "normalized_text": "9. Wisudawan diperkenankan (yang berkeinginan) untuk screen shoot saat namanya dipanggil (sebagai dokumentasi pribadi);",
+      "offset_start": 4340,
+      "offset_end": 4459,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7f89e31f6992cd0e7da455a4f3281922efa25ab7dabbb75b3e4e374ce931c59b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.163,
+        0.036,
+        0.894,
+        0.065
+      ],
+      "raw_text": "10. Selama prosesi wisuda daring posisi wisudawan adalah duduk dengan tegap terutama saat pelaksanaan :",
+      "normalized_text": "10. Selama prosesi wisuda daring posisi wisudawan adalah duduk dengan tegap terutama saat pelaksanaan :",
+      "offset_start": 4460,
+      "offset_end": 4563,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a3aa6bb3545a511d2c7aa93c9a028521882f704080fe24775e44a8fca079ef22",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.198,
+        0.065,
+        0.521,
+        0.079
+      ],
+      "raw_text": "10.1. Pembukaan Sidang Senat Wisuda;",
+      "normalized_text": "10.1. Pembukaan Sidang Senat Wisuda;",
+      "offset_start": 4564,
+      "offset_end": 4600,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "92b75044dccd50dd7c2a87b7c9fddb7002da442e47adead52b496b1316874563",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.198,
+        0.079,
+        0.631,
+        0.094
+      ],
+      "raw_text": "10.2. Menyanyikan lagu Kebangsaan Indonesia Raya;",
+      "normalized_text": "10.2. Menyanyikan lagu Kebangsaan Indonesia Raya;",
+      "offset_start": 4601,
+      "offset_end": 4650,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ca5608462ee76bb6d67cdc3b9803f6a6e0171d6cad4f7a74ee04b2f7b36f95f3",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.199,
+        0.092,
+        0.368,
+        0.106
+      ],
+      "raw_text": "10.3. Hymne PENS;",
+      "normalized_text": "10.3. Hymne PENS;",
+      "offset_start": 4651,
+      "offset_end": 4668,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5db37588dba4c0522ad89a16cc3e69c1521bdbc0e42187030d7438eb94549bac",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.199,
+        0.107,
+        0.895,
+        0.175
+      ],
+      "raw_text": "10.4. Direktur PENS menyebutkan :\n\"Dengan ini secara resmi saya kukuhkan anda sebagai wisudawan PENS, semoga Allah Swt. meridhoi\"\nSecara bersamaan wisudawan memindahkan tali topi toga dari sebelah kiri ke sebelah kanan;",
+      "normalized_text": "10.4. Direktur PENS menyebutkan : \"Dengan ini secara resmi saya kukuhkan anda sebagai wisudawan PENS, semoga Allah Swt. meridhoi\" Secara bersamaan wisudawan memindahkan tali topi toga dari sebelah kiri ke sebelah kanan;",
+      "offset_start": 4669,
+      "offset_end": 4888,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3f2c549ec44657ba569c752c6a6b8b030f40f147e601548e18eb322c227949db",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.198,
+        0.175,
+        0.895,
+        0.203
+      ],
+      "raw_text": "10.5. Pengucapan Janji Wisudawan oleh 2 perwakilan wisudawan yang diikuti oleh semua wisudawan dan tetap mematikan Mute;",
+      "normalized_text": "10.5. Pengucapan Janji Wisudawan oleh 2 perwakilan wisudawan yang diikuti oleh semua wisudawan dan tetap mematikan Mute;",
+      "offset_start": 4889,
+      "offset_end": 5009,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cad97d431959fa240430e05b193ce580c1d92bc163aa2d653229ab52bebb318c",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.199,
+        0.202,
+        0.514,
+        0.217
+      ],
+      "raw_text": "10.6. Penutupan Sidang Senat Wisuda;",
+      "normalized_text": "10.6. Penutupan Sidang Senat Wisuda;",
+      "offset_start": 5010,
+      "offset_end": 5046,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "186696bc8219e0f1e726ab4c5a05dcea74298fecd79279217fd96c9f00031bfd",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.164,
+        0.229,
+        0.895,
+        0.259
+      ],
+      "raw_text": "11. Wisudawan tidak diperkenankan meninggalkan tempat dan mengikuti upacara prosesi wisuda secara khidmat dan tertib mulai awal sampai dengan berakhirnya prosesi.",
+      "normalized_text": "11. Wisudawan tidak diperkenankan meninggalkan tempat dan mengikuti upacara prosesi wisuda secara khidmat dan tertib mulai awal sampai dengan berakhirnya prosesi.",
+      "offset_start": 5047,
+      "offset_end": 5209,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "36b2f565eb6d5c6fbff999aa927475a375dc84b9ee3d962d54e85eb1f76f3cd8",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.256,
+        0.316,
+        0.828,
+        0.368
+      ],
+      "raw_text": "Kami mengucapkan selamat kepada calon wisudawan yang telah menyelesaikan studinya di kampus tercinta Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Kami mengucapkan selamat kepada calon wisudawan yang telah menyelesaikan studinya di kampus tercinta Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 5210,
+      "offset_end": 5349,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "84387c9eb1c3192a308303762b2d74dc56977d7f86ef11ba86502b456753282a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.216,
+        0.383,
+        0.869,
+        0.468
+      ],
+      "raw_text": "Mudah-mudahan ilmu yang telah didapatkan bermanfaat untuk kemajuan karir Saudara terutama kebanggan bagi kedua orang tua, dan kami berharap Saudara bisa membawa nama baik almamater PENS di dunia kerja atau sebagai simbol kebanggaan menjadi alumni Politeknik Elektronika Negeri Surabaya",
+      "normalized_text": "Mudah-mudahan ilmu yang telah didapatkan bermanfaat untuk kemajuan karir Saudara terutama kebanggan bagi kedua orang tua, dan kami berharap Saudara bisa membawa nama baik almamater PENS di dunia kerja atau sebagai simbol kebanggaan menjadi alumni Politeknik Elektronika Negeri Surabaya",
+      "offset_start": 5350,
+      "offset_end": 5635,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bfcf1cc5dfa70f27d1ea68ee49e92413029abc113fa315b8437699370bd3e9e5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.454,
+        0.547,
+        0.729,
+        0.562
+      ],
+      "raw_text": "Surabaya, 12 Oktober 2020",
+      "normalized_text": "Surabaya, 12 Oktober 2020",
+      "offset_start": 5636,
+      "offset_end": 5661,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bbffb73c41149287a019631a286ba4cb743ab32686b4f069126d88ac6b33d667",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.454,
+        0.562,
+        0.784,
+        0.578
+      ],
+      "raw_text": "Wakif Direktur Bidang Akademik,",
+      "normalized_text": "Wakif Direktur Bidang Akademik,",
+      "offset_start": 5662,
+      "offset_end": 5693,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bba66c7988fc3cd73098fae3a4b06fe1ae453bff0a0871977f76725c4865996b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.445,
+        0.543,
+        0.663,
+        0.693
+      ],
+      "raw_text": "POLIEKNKELERETEAREGE\nBidar\n2\n80\nPendra\nC\ndiis\nNI",
+      "normalized_text": "POLIEKNKELERETEAREGE Bidar 2 80 Pendra C diis NI",
+      "offset_start": 5694,
+      "offset_end": 5742,
+      "table": null,
+      "asset_refs": [
+        "c4fa7871efba4dc8d5e3a94ca25ab1cd35ad78d877c5382119460200cebac9c7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "83e1beb8185ba5d947c2deb1600da57ec484511dae159f9d932c8ae3c7a6acb2",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.428,
+        0.628,
+        0.868,
+        0.649
+      ],
+      "raw_text": "Dr.Eng. Indra Adji Sulistijono, ST., M.Eng.",
+      "normalized_text": "Dr.Eng. Indra Adji Sulistijono, ST., M.Eng.",
+      "offset_start": 5743,
+      "offset_end": 5786,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "67c93752c80fe46bc5febd7d3537de2849969d2f4fc9d3afc874b27fdad8b571",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "PANDUAN WISUDA ONLINE KE 15 POLITEKNIK ELEKTRONIKA NEGERI SURABAYA TAHUN 2020",
+        "C. TATA TERTIB"
+      ],
+      "bbox": [
+        0.454,
+        0.646,
+        0.727,
+        0.66
+      ],
+      "raw_text": "NIP: 196705271994031018",
+      "normalized_text": "NIP: 196705271994031018",
+      "offset_start": 5787,
+      "offset_end": 5810,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

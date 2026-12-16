@@ -1,0 +1,149 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-266",
+  "source_path": "data/documents_extracted/output_09_formulir/form-cuti.zip",
+  "source_sha256": "5034e9af482687f7021ae66ee92c7e7eaddeee3ae6adb58f3ab32b2ed67e1c96",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "e52afb78a9cfd26aa1cdf5c30fd906077563c1ad9b128864e8d020aabee60616",
+      "member": "images/page_0_table_0.jpg",
+      "size": 495180,
+      "sha256": "5b85cdd1788ce7641a48ecdf2516b39918469b7a0340e6017520d139a63970b5"
+    },
+    {
+      "id": "072a45266f2f2efc700459d6c86cf64e7738eee7bd430d955c6f4dc8468508a0",
+      "member": "images/page_0_table_image_0_1.jpg",
+      "size": 6645,
+      "sha256": "fe5508226695ca3f2c27684f0a0fc13bb59790aff41e220a2b2e8bc71b9fef25"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "700e5a7846fa9a56248467271b448f0d38e13d0ee0b40bdd6b760eb1589550dc",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "table",
+      "heading_path": [],
+      "bbox": [
+        0.086,
+        0.05,
+        0.906,
+        0.932
+      ],
+      "raw_text": "<table><tr><td rowspan=\"3\"><img src=\"images/page_0_table_image_0_1.jpg\"/></td><td>FORM 07SUB BAGIANAKADEMIK DAN KEMAHASISWAAN</td><td>No.Identifikasi</td><td>FM.BAK 07</td></tr><tr><td rowspan=\"2\">PENGAJUAN SURAT BERHENTISTUDI SEMENTARA/CUTI</td><td>No. Revisi</td><td>01</td></tr><tr><td>Tanggal Terbit</td><td>01-10-2018</td></tr><tr><td>FM.BAK-07.Rev.01</td><td>Area : Departemen Dan Program Studi</td><td>Halaman</td><td>-</td></tr><tr><td colspan=\"4\">Yth.Direktur PENSJalan Raya ITS, SukoliloSurabayaYang bertanda tangan di bawah ini :Nama :............NRP :............Jurusan/Prodi :............Alamat lengkap :............Nomor Telp/HP :............Hasil prestasi belajar sampai saat ini adalah telah lulus pada semester ........Pernah berhenti studi sementara :Dengan ijin pada :............Tanpa ijin pada :............Dengan ini mohon dengan hormat untuk dapat dijinkan berhenti studi sementara pada semester gasal/genap*) tahun akademik ......../........ sampai dengan semester gasal/genap*) tahun akademik ......../........Permohonan tersebut saya ajukan karena :............Dan jika pada Semester Gasal/Genap ........tidak daftar ulang/registrasi, maka dianggap mengundurkan diri.Demikian surat permohonan ini, terima kasih atas perhatian dan kebijaksanaannya.Pertimbangan Kadep/Kaprodi : Hormat saya,Disetujui/ditolak *)(............) (............)NIP. ........NRP. ........Tembusan :1. Wakil Direktur Bidang Akademik2. Koordinator Akademik Dan Kemahasiswaan*) coret yang tidak diperlukan</td></tr></table>",
+      "normalized_text": " FORM 07SUB BAGIANAKADEMIK DAN KEMAHASISWAAN No.Identifikasi FM.BAK 07 PENGAJUAN SURAT BERHENTISTUDI SEMENTARA/CUTI No. Revisi 01 Tanggal Terbit 01-10-2018 FM.BAK-07.Rev.01 Area : Departemen Dan Program Studi Halaman - Yth.Direktur PENSJalan Raya ITS, SukoliloSurabayaYang bertanda tangan di bawah ini :Nama :............NRP :............Jurusan/Prodi :............Alamat lengkap :............Nomor Telp/HP :............Hasil prestasi belajar sampai saat ini adalah telah lulus pada semester ........Pernah berhenti studi sementara :Dengan ijin pada :............Tanpa ijin pada :............Dengan ini mohon dengan hormat untuk dapat dijinkan berhenti studi sementara pada semester gasal/genap*) tahun akademik ......../........ sampai dengan semester gasal/genap*) tahun akademik ......../........Permohonan tersebut saya ajukan karena :............Dan jika pada Semester Gasal/Genap ........tidak daftar ulang/registrasi, maka dianggap mengundurkan diri.Demikian surat permohonan ini, terima kasih atas perhatian dan kebijaksanaannya.Pertimbangan Kadep/Kaprodi : Hormat saya,Disetujui/ditolak *)(............) (............)NIP. ........NRP. ........Tembusan :1. Wakil Direktur Bidang Akademik2. Koordinator Akademik Dan Kemahasiswaan*) coret yang tidak diperlukan",
+      "offset_start": 0,
+      "offset_end": 1267,
+      "table": {
+        "format": "html",
+        "rows": [
+          [
+            {
+              "text": "",
+              "rowspan": 3,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FORM 07SUB BAGIANAKADEMIK DAN KEMAHASISWAAN",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No.Identifikasi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "FM.BAK 07",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "PENGAJUAN SURAT BERHENTISTUDI SEMENTARA/CUTI",
+              "rowspan": 2,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "No. Revisi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Tanggal Terbit",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "01-10-2018",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "FM.BAK-07.Rev.01",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Area : Departemen Dan Program Studi",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "Halaman",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            },
+            {
+              "text": "-",
+              "rowspan": 1,
+              "colspan": 1,
+              "header": false
+            }
+          ],
+          [
+            {
+              "text": "Yth.Direktur PENSJalan Raya ITS, SukoliloSurabayaYang bertanda tangan di bawah ini :Nama :............NRP :............Jurusan/Prodi :............Alamat lengkap :............Nomor Telp/HP :............Hasil prestasi belajar sampai saat ini adalah telah lulus pada semester ........Pernah berhenti studi sementara :Dengan ijin pada :............Tanpa ijin pada :............Dengan ini mohon dengan hormat untuk dapat dijinkan berhenti studi sementara pada semester gasal/genap*) tahun akademik ......../........ sampai dengan semester gasal/genap*) tahun akademik ......../........Permohonan tersebut saya ajukan karena :............Dan jika pada Semester Gasal/Genap ........tidak daftar ulang/registrasi, maka dianggap mengundurkan diri.Demikian surat permohonan ini, terima kasih atas perhatian dan kebijaksanaannya.Pertimbangan Kadep/Kaprodi : Hormat saya,Disetujui/ditolak *)(............) (............)NIP. ........NRP. ........Tembusan :1. Wakil Direktur Bidang Akademik2. Koordinator Akademik Dan Kemahasiswaan*) coret yang tidak diperlukan",
+              "rowspan": 1,
+              "colspan": 4,
+              "header": false
+            }
+          ]
+        ],
+        "sanitized_html": "<table><tr><td rowspan=\"3\"></td><td>FORM 07SUB BAGIANAKADEMIK DAN KEMAHASISWAAN</td><td>No.Identifikasi</td><td>FM.BAK 07</td></tr><tr><td rowspan=\"2\">PENGAJUAN SURAT BERHENTISTUDI SEMENTARA/CUTI</td><td>No. Revisi</td><td>01</td></tr><tr><td>Tanggal Terbit</td><td>01-10-2018</td></tr><tr><td>FM.BAK-07.Rev.01</td><td>Area : Departemen Dan Program Studi</td><td>Halaman</td><td>-</td></tr><tr><td colspan=\"4\">Yth.Direktur PENSJalan Raya ITS, SukoliloSurabayaYang bertanda tangan di bawah ini :Nama :............NRP :............Jurusan/Prodi :............Alamat lengkap :............Nomor Telp/HP :............Hasil prestasi belajar sampai saat ini adalah telah lulus pada semester ........Pernah berhenti studi sementara :Dengan ijin pada :............Tanpa ijin pada :............Dengan ini mohon dengan hormat untuk dapat dijinkan berhenti studi sementara pada semester gasal/genap*) tahun akademik ......../........ sampai dengan semester gasal/genap*) tahun akademik ......../........Permohonan tersebut saya ajukan karena :............Dan jika pada Semester Gasal/Genap ........tidak daftar ulang/registrasi, maka dianggap mengundurkan diri.Demikian surat permohonan ini, terima kasih atas perhatian dan kebijaksanaannya.Pertimbangan Kadep/Kaprodi : Hormat saya,Disetujui/ditolak *)(............) (............)NIP. ........NRP. ........Tembusan :1. Wakil Direktur Bidang Akademik2. Koordinator Akademik Dan Kemahasiswaan*) coret yang tidak diperlukan</td></tr></table>"
+      },
+      "asset_refs": [
+        "e52afb78a9cfd26aa1cdf5c30fd906077563c1ad9b128864e8d020aabee60616"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

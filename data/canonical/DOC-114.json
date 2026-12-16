@@ -1,0 +1,342 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-114",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sertifikat-akreditasi-prodi-sarjana-terapan-teknik-informatika-2020-2025.zip",
+  "source_sha256": "b5558e61ff7baaf10c94aafc9cea59f78ce4acef44c928b6fe5250d6b24d2575",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "e682c9cf6eed1db15ec4becf189e09b3cfc3dd4f8e5273c07a3267f26536df6c",
+      "member": "images/page_0_image_0.jpg",
+      "size": 27197,
+      "sha256": "bf65613cc45770e082d33837785afd3a69010a3cd1dde2843828bc0345aee929"
+    },
+    {
+      "id": "7fd0ca6e74e0d17bc50d1d084798ccac1b65dd4baf166998bd519a00bff3f66c",
+      "member": "images/page_0_image_11.jpg",
+      "size": 10867,
+      "sha256": "657997396a6523e36eabd92adc700a78192bfcd8a95e8247d54d600b2b02e624"
+    },
+    {
+      "id": "7d6045e35d6b91bf66c4fcbd158b8ea2ef2cdf45e06b71d35293b51d179854d8",
+      "member": "images/page_0_image_8.jpg",
+      "size": 23647,
+      "sha256": "3130cd4ee199b68942d02ec1c429616e920c96ab42117db962f9c647c12cb851"
+    },
+    {
+      "id": "0e8b99c2046d9996b9eefc9919c62c461bc4ba6127f83638a86e8bf99a5d41e1",
+      "member": "images/page_0_image_9.jpg",
+      "size": 24451,
+      "sha256": "85303ed63962f1f8a85975fdf2c3e7978301b1e880546d196a374ef75013e0aa"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "d1b31ac6acf76a6d7974c250f813c868a469b8fafe42c3c968c7e1d52ea9a940",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.431,
+        0.091,
+        0.567,
+        0.219
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "e682c9cf6eed1db15ec4becf189e09b3cfc3dd4f8e5273c07a3267f26536df6c"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dff64bf17615f0d3a5bf0204d2cfa7fb60d953cee74b5c53c733883739138b02",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.22,
+        0.54,
+        0.258
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6505fba5f3db57390937b6064b01abb3affdb33bd4a586f1cbf0ba8da14a8716",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.263,
+        0.285,
+        0.735,
+        0.345
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 8,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c008d540a51850e9227d56158360dcc1787171947adbc2377a5c139725773dd4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.275,
+        0.365,
+        0.718,
+        0.404
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 30,
+      "offset_end": 72,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d7c6ba02959b25b2c121d54312eb44370bedb63b5586322ce5ab5eb04d37e5d5",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.099,
+        0.403,
+        0.894,
+        0.466
+      ],
+      "raw_text": "berdasarkan Keputusan BAN-PT No. 5229/SK/BAN-PT/Ak-PPJ/ST/IX/2020, menyatakan bahwa Program Studi **Teknik Informatika**, Pada Program Sarjana Terapan **Politeknik Elektronik Negeri Surabaya,**",
+      "normalized_text": "berdasarkan Keputusan BAN-PT No. 5229/SK/BAN-PT/Ak-PPJ/ST/IX/2020, menyatakan bahwa Program Studi **Teknik Informatika**, Pada Program Sarjana Terapan **Politeknik Elektronik Negeri Surabaya,**",
+      "offset_start": 73,
+      "offset_end": 266,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c73ad1e8ee935f50f8f06dd131bbe68d85a6cec7df42b1006d8d1f3d8c284c6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.41,
+        0.464,
+        0.582,
+        0.521
+      ],
+      "raw_text": "**Kota Surabaya** memenuhi syarat peringkat",
+      "normalized_text": "**Kota Surabaya** memenuhi syarat peringkat",
+      "offset_start": 267,
+      "offset_end": 310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d0ec709d4a704df2ed08f22ad2f05f6434d1af8f109b4fe0d32792ef9aba33c4",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.4,
+        0.535,
+        0.589,
+        0.585
+      ],
+      "raw_text": "Akreditasi A",
+      "normalized_text": "Akreditasi A",
+      "offset_start": 311,
+      "offset_end": 323,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bedae5bb99dc385acc469dc0b414368401cbf93e310174536e286973c1baf0e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.284,
+        0.599,
+        0.708,
+        0.652
+      ],
+      "raw_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 4 - September - 2020 sampai dengan 4 September 2025",
+      "normalized_text": "Sertifikat akreditasi program studi ini berlaku sejak tanggal 4 - September - 2020 sampai dengan 4 September 2025",
+      "offset_start": 324,
+      "offset_end": 437,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1079a6ba2a8ae30b3ffc0bfe82c513faf6f4688ee55b851519135d424f04387f",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.163,
+        0.724,
+        0.242,
+        0.885
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 438,
+      "offset_end": 438,
+      "table": null,
+      "asset_refs": [
+        "7d6045e35d6b91bf66c4fcbd158b8ea2ef2cdf45e06b71d35293b51d179854d8"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dac9b101ae0610033cdce05eda692ccdfdf0fe699f3b0d0a344a6400a38fbe80",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.454,
+        0.718,
+        0.539,
+        0.84
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 439,
+      "offset_end": 439,
+      "table": null,
+      "asset_refs": [
+        "0e8b99c2046d9996b9eefc9919c62c461bc4ba6127f83638a86e8bf99a5d41e1"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e5a28167ba91c07fda272eb76923ffaf99b4b2cb1435b5ff32a0e9751e3acdb6",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.647,
+        0.707,
+        0.829,
+        0.734
+      ],
+      "raw_text": "Jakarta, 8 - September - 2020",
+      "normalized_text": "Jakarta, 8 - September - 2020",
+      "offset_start": 440,
+      "offset_end": 469,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "b3ba5eb7f279f0890446173c92b2e312b9d3fc20289c0ddfb1d6c81b9a4dee7c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.69,
+        0.738,
+        0.781,
+        0.811
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 470,
+      "offset_end": 470,
+      "table": null,
+      "asset_refs": [
+        "7fd0ca6e74e0d17bc50d1d084798ccac1b65dd4baf166998bd519a00bff3f66c"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fe4ee54631e5571271e0cb050334fcf65a54ba04e1021398de2c541f4942336a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.639,
+        0.813,
+        0.824,
+        0.866
+      ],
+      "raw_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "normalized_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "offset_start": 471,
+      "offset_end": 515,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,342 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-107",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/sertifikat-akreditasi-institusi-2023-2025.zip",
+  "source_sha256": "d8489ee5ec6d2688faa09797567aaebfdeea8ff558df15da58770cd7793b92a4",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "03cb0eca19c53c276f5c949a70a5d8eda0c46796876cce39a15335a350685b4e",
+      "member": "images/page_0_image_0.jpg",
+      "size": 26406,
+      "sha256": "4ed5b92ba662aeeb4608aae3232cd7dc1751eccbab3f444946549c659977bd0e"
+    },
+    {
+      "id": "fcb2807e8b3b150a7edd9437eec76f4c0c0203132c83586e826c1afd5c39cab7",
+      "member": "images/page_0_image_11.jpg",
+      "size": 8627,
+      "sha256": "5a41952d54f806ddd70e8035d617e828ea45b6a9c44bed81711cb380615ebba6"
+    },
+    {
+      "id": "595d182568c77e09643968259e665ce45275ad84d0d78ea07b3ec43622160310",
+      "member": "images/page_0_image_8.jpg",
+      "size": 22747,
+      "sha256": "af40080cacaadd9f9484e2e0ded4095c1072a2352fa0a8b1914b16bc267a04fb"
+    },
+    {
+      "id": "d759c828cb97b3de7a196d5a7ea691c92f047816a92baf94349bf9471b103746",
+      "member": "images/page_0_image_9.jpg",
+      "size": 23968,
+      "sha256": "689dd6f3b82002972ba9155b049c4d7ee3f4070855009779322eeb40073df671"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "ec6151e24e0bb6fed709c725755bfb8f019544041003e2ac7d42040ddf4ad547",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [],
+      "bbox": [
+        0.431,
+        0.091,
+        0.567,
+        0.219
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [
+        "03cb0eca19c53c276f5c949a70a5d8eda0c46796876cce39a15335a350685b4e"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "210280311f9601b6573c47177bc15b242904316893285644facfecd5b5b8e958",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [],
+      "bbox": [
+        0.46,
+        0.221,
+        0.54,
+        0.258
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "760108f6ed7543716d1418795201290cac15f1b188ce6f12cad4e57373143e57",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.264,
+        0.286,
+        0.735,
+        0.344
+      ],
+      "raw_text": "SERTIFIKAT AKREDITASI",
+      "normalized_text": "SERTIFIKAT AKREDITASI",
+      "offset_start": 8,
+      "offset_end": 29,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "282d40a46345129d8e3f94e959ef4a878b985bcc4cb56cc7cd8bfe16d55ed892",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.092,
+        0.365,
+        0.901,
+        0.461
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi berdasarkan Surat Keputusan Direktur Dewan Eksekutif BAN-PT No. 613/SK/BAN-PT/Ak.KP/PT/IX/2023, menyatakan bahwa",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi berdasarkan Surat Keputusan Direktur Dewan Eksekutif BAN-PT No. 613/SK/BAN-PT/Ak.KP/PT/IX/2023, menyatakan bahwa",
+      "offset_start": 30,
+      "offset_end": 185,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "716d3f27475e066bf1d7a42fee1af5816be7b71ef56e5aab30c497beeb3a90e8",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.226,
+        0.464,
+        0.766,
+        0.499
+      ],
+      "raw_text": "**Politeknik Elektronika Negeri Surabaya, Kota Surabaya**",
+      "normalized_text": "**Politeknik Elektronika Negeri Surabaya, Kota Surabaya**",
+      "offset_start": 186,
+      "offset_end": 243,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1bb29e0cf07f318a58b7c6e9c70c5d7fbd219c87b79d9f900e99a8675b18d048",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.41,
+        0.499,
+        0.583,
+        0.525
+      ],
+      "raw_text": "memenuhi syarat peringkat",
+      "normalized_text": "memenuhi syarat peringkat",
+      "offset_start": 244,
+      "offset_end": 269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "45be0de805d0517c4d89b151caf9640b7b2749ab3ebbe73915d839594bb2a215",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.359,
+        0.53,
+        0.63,
+        0.583
+      ],
+      "raw_text": "Akreditasi Unggul",
+      "normalized_text": "Akreditasi Unggul",
+      "offset_start": 270,
+      "offset_end": 287,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bc7861211382365e6ff00ed4f1231493abc7a8bc2cc4333e6355cc7af5d14eea",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.287,
+        0.586,
+        0.705,
+        0.638
+      ],
+      "raw_text": "Sertifikat akreditasi perguruan tinggi ini berlaku sejak tanggal 12 - September - 2023 sampai dengan 11 - April - 2025",
+      "normalized_text": "Sertifikat akreditasi perguruan tinggi ini berlaku sejak tanggal 12 - September - 2023 sampai dengan 11 - April - 2025",
+      "offset_start": 288,
+      "offset_end": 406,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bbfb80afb912fb5b17fd42115bb2b61548f2f3141565dd4d1eaa9827db11c22e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.164,
+        0.725,
+        0.242,
+        0.885
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 407,
+      "offset_end": 407,
+      "table": null,
+      "asset_refs": [
+        "595d182568c77e09643968259e665ce45275ad84d0d78ea07b3ec43622160310"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5a8c9476d3458cfdebf26284da5f81f7b469cfdc09431c2dbcf9d7474e0375e2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.454,
+        0.695,
+        0.538,
+        0.816
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 408,
+      "offset_end": 408,
+      "table": null,
+      "asset_refs": [
+        "d759c828cb97b3de7a196d5a7ea691c92f047816a92baf94349bf9471b103746"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8d869541cfed45d08be85d1d16fae47a01e921a19792b6b5ed7f4d7c858e5a72",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.647,
+        0.683,
+        0.836,
+        0.709
+      ],
+      "raw_text": "Jakarta, 12 - September - 2023",
+      "normalized_text": "Jakarta, 12 - September - 2023",
+      "offset_start": 409,
+      "offset_end": 439,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4918f56356cd957b292a845eb81a69f1e334a32ecae1fa34d895f3a33ecb41b7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "image",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.69,
+        0.712,
+        0.785,
+        0.804
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 440,
+      "offset_end": 440,
+      "table": null,
+      "asset_refs": [
+        "fcb2807e8b3b150a7edd9437eec76f4c0c0203132c83586e826c1afd5c39cab7"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7c6cbb3606602df5e4143ea6acb0c4f7f7424e34b2192caccdfa74b19cd14940",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "SERTIFIKAT AKREDITASI"
+      ],
+      "bbox": [
+        0.64,
+        0.808,
+        0.823,
+        0.865
+      ],
+      "raw_text": "Prof. Ari Purbayanto, Ph.D. Direktur Dewan Eksekutif",
+      "normalized_text": "Prof. Ari Purbayanto, Ph.D. Direktur Dewan Eksekutif",
+      "offset_start": 441,
+      "offset_end": 493,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}

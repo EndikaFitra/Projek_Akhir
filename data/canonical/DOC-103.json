@@ -1,0 +1,1673 @@
+{
+  "schema_version": "canonical-v1",
+  "id": "DOC-103",
+  "source_path": "data/documents_extracted/output_05_surat_keputusan/akreditasi/akreditasi-s2-teknik-informatika-dan-komputer.zip",
+  "source_sha256": "f30b1349c85b2e5824fee6eaf1a5fd625a0f5f4db9a81c59fc093ff0f62952dd",
+  "review_status": "pending_review",
+  "applicability_status": "unknown",
+  "mode": "structured_content",
+  "page_mapping": "extraction_page_idx_unverified",
+  "assets": [
+    {
+      "id": "b5d44ab72b3bbfd26ab3c8105ab66e651ece1864edbf7a74622834d24aff9b15",
+      "member": "images/page_2_image_5.jpg",
+      "size": 34949,
+      "sha256": "aa39a75075f8bea13d66fae8c0dd53ed44ea3bf5449a441be6eb1ad36f7a49ea"
+    },
+    {
+      "id": "97c0e9913741b2d718a7844abf474342f67c1540f709d83f5a1c692708ef1063",
+      "member": "images/page_3_image_1.jpg",
+      "size": 29029,
+      "sha256": "60232e06fb3658653f3228b51180153e3f94cd3adda9dc63f0d69d3dad0d36e2"
+    },
+    {
+      "id": "81fa1788367cd513e61fab27292042ab943fbb0fb54bb718ddc0f458e6788fe5",
+      "member": "images/page_3_image_9.jpg",
+      "size": 8733,
+      "sha256": "ad5b343c669ab25162618456a337dff63eec6fc76b4c88601cffceab87d95a84"
+    },
+    {
+      "id": "f98e7adf059b34dd1604c1c2e6591dc87171239a73f0637169dfe2a0eacd4203",
+      "member": "images/page_4_image_10.jpg",
+      "size": 37841,
+      "sha256": "3b8ad608e3c66cb2478638c3d363b393d649ee48072f35b4cf971d21f7da0293"
+    },
+    {
+      "id": "dbb0181e6607d6ac9609b608f37ea453853df7a768b7c51f0022307cea630ac0",
+      "member": "images/page_4_table_6.jpg",
+      "size": 111086,
+      "sha256": "f65a1be51ad0a2bd994930b45180df403f7e9f0bec9bbf9870a9eb94ca13b6f0"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "71fe836f844bc1ef8f06fb334b4460825898eef02e29bf261ad0ff38f0386d6c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.427,
+        0.058,
+        0.579,
+        0.117
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 0,
+      "offset_end": 0,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d18b59d83151ff6ee42a5a8a6a4556ed23f2d411e3496e4975ea59c17e864ce2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "header",
+      "heading_path": [],
+      "bbox": [
+        0.446,
+        0.12,
+        0.561,
+        0.144
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 1,
+      "offset_end": 7,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5c20d89cd05506b0d2db531cb9671fd9a8f01c61579529871ada153e07430b75",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "aside_text",
+      "heading_path": [],
+      "bbox": [
+        0.137,
+        0.741,
+        0.225,
+        0.759
+      ],
+      "raw_text": "Mengingat",
+      "normalized_text": "Mengingat",
+      "offset_start": 8,
+      "offset_end": 17,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5cb9b00e7c3c84a711afc0127cbd6917d46b5f9abfcd767ad7786b4c57391a40",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "doc_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.252,
+        0.169,
+        0.744,
+        0.203
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 18,
+      "offset_end": 70,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2be25612606f511259b8bf81da7847daab4e1ecfb98d8062fccd96870551c61c",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "NOMOR : 1184/SK/BAN-PT/Akred/M/IV/2017"
+      ],
+      "bbox": [
+        0.307,
+        0.215,
+        0.689,
+        0.233
+      ],
+      "raw_text": "NOMOR : 1184/SK/BAN-PT/Akred/M/IV/2017",
+      "normalized_text": "NOMOR : 1184/SK/BAN-PT/Akred/M/IV/2017",
+      "offset_start": 71,
+      "offset_end": 109,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "102e56b44661e979a4114fca297c9c935aee2155c9e42bf3e017e4c1f73768d7",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "TENTANG"
+      ],
+      "bbox": [
+        0.449,
+        0.241,
+        0.546,
+        0.258
+      ],
+      "raw_text": "TENTANG",
+      "normalized_text": "TENTANG",
+      "offset_start": 110,
+      "offset_end": 117,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c4f941e9d9a487e6721ef4704a267a03fc2158e7e67797bc2417bb13e246549a",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA"
+      ],
+      "bbox": [
+        0.134,
+        0.267,
+        0.862,
+        0.313
+      ],
+      "raw_text": "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "offset_start": 118,
+      "offset_end": 279,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "eef5ea346aedafe75c46852ac6baba260aad3e5e5837b753fe950ffda19b3a85",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.249,
+        0.325,
+        0.741,
+        0.342
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+      "offset_start": 280,
+      "offset_end": 322,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bd8055b41250f14b914c0ae59939f34b3b673ab3c11591fc43ed2b3c49872a7b",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.325,
+        0.357,
+        0.854,
+        0.422
+      ],
+      "raw_text": "a. bahwa sesuai ketentuan Pasal 33 ayat (6) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, program studi wajib diakreditasi ulang pada saat jangka waktu akreditasinya berakhir;",
+      "normalized_text": "a. bahwa sesuai ketentuan Pasal 33 ayat (6) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, program studi wajib diakreditasi ulang pada saat jangka waktu akreditasinya berakhir;",
+      "offset_start": 323,
+      "offset_end": 532,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "ffef4606213f4cc0d875f8e26ad05eb3b0236222a425d46b38aa11e310904595",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.342,
+        0.433,
+        0.853,
+        0.512
+      ],
+      "raw_text": "b. bahwa sesuai ketentuan Pasal 55 ayat (5) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, akreditasi program studi sebagai bentuk akuntabilitas publik dilakukan oleh lembaga akreditasi mandiri;",
+      "normalized_text": "b. bahwa sesuai ketentuan Pasal 55 ayat (5) Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, akreditasi program studi sebagai bentuk akuntabilitas publik dilakukan oleh lembaga akreditasi mandiri;",
+      "offset_start": 533,
+      "offset_end": 760,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "48506f1868d4c3ba8686c8e6feb93dfec88f06f19267d692782af105dce67b0e",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.341,
+        0.526,
+        0.852,
+        0.606
+      ],
+      "raw_text": "c. bahwa sesuai ketentuan Pasal 95 Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, sebelum terbentuknya lembaga akreditasi mandiri, akreditasi program studi dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "normalized_text": "c. bahwa sesuai ketentuan Pasal 95 Undang-Undang Republik Indonesia Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, sebelum terbentuknya lembaga akreditasi mandiri, akreditasi program studi dilakukan oleh Badan Akreditasi Nasional Perguruan Tinggi;",
+      "offset_start": 761,
+      "offset_end": 1008,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "863f71faae94cee947e2f862281b32f0ebbc4e57006d2f4a496d0fb787aa44f1",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.34,
+        0.618,
+        0.851,
+        0.729
+      ],
+      "raw_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya.",
+      "normalized_text": "d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c perlu menetapkan Keputusan Badan Akreditasi Nasional Perguruan Tinggi tentang Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya.",
+      "offset_start": 1009,
+      "offset_end": 1339,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "cffdc6b27dd6f7ae91d33d96f1245fe3d85cf957c74939299f1dd68899c868d2",
+      "page_idx": 0,
+      "display_page": 1,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.318,
+        0.741,
+        0.85,
+        0.806
+      ],
+      "raw_text": "1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "normalized_text": "1. Undang-undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5336);",
+      "offset_start": 1340,
+      "offset_end": 1517,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8871b4960ae47e8d9583a0679c5833fff2173fb8a8663f8a116ec00b4039283e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.49,
+        0.041,
+        0.507,
+        0.055
+      ],
+      "raw_text": "-2-",
+      "normalized_text": "-2-",
+      "offset_start": 1518,
+      "offset_end": 1521,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "5a40a080c3f633773fa1f430e2cdf952296ee74ab2451c55edefc7beeb0b8b07",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "aside_text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.139,
+        0.671,
+        0.215,
+        0.688
+      ],
+      "raw_text": "KETIGA",
+      "normalized_text": "KETIGA",
+      "offset_start": 1522,
+      "offset_end": 1528,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "67d32648e72ae1a8ec605ac80e1a9adff2da440f744123d9b0959656b392b1ae",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.346,
+        0.071,
+        0.854,
+        0.122
+      ],
+      "raw_text": "2. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "normalized_text": "2. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 44 Tahun 2015 tentang Standar Nasional Pendidikan Tinggi;",
+      "offset_start": 1529,
+      "offset_end": 1672,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "76c6b54d749799a54efc377fa83a5c7d9cf00280a61677d1324e9296bcba9a77",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.345,
+        0.133,
+        0.854,
+        0.185
+      ],
+      "raw_text": "3. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 32 Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "normalized_text": "3. Peraturan Menteri Riset, Teknologi, dan Pendidikan Tinggi Republik Indonesia Nomor 32 Tahun 2016 tentang Akreditasi Program Studi dan Perguruan Tinggi;",
+      "offset_start": 1673,
+      "offset_end": 1827,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "bf8e9b542bc6f3fe107b361cb10ce144f684999128ab6779c8008d0e783673fc",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.345,
+        0.195,
+        0.855,
+        0.26
+      ],
+      "raw_text": "4. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 328/M/KPT/2016 tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "normalized_text": "4. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 328/M/KPT/2016 tentang Anggota Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021;",
+      "offset_start": 1828,
+      "offset_end": 2005,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c700546c9ecd03cc5ec67cc1ec1926f8dbe689fed8403c9a20194770eacceea3",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI"
+      ],
+      "bbox": [
+        0.344,
+        0.272,
+        0.854,
+        0.354
+      ],
+      "raw_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "normalized_text": "5. Keputusan Menteri Riset, Teknologi dan Pendidikan Tinggi No 344/M/KPT/2016 tentang Pengangkatan Ketua dan Sekretaris Majelis Akreditasi serta Direktur dan Sekretaris Dewan Eksekutif Badan Akreditasi Nasional Perguruan Tinggi Periode Tahun 2016-2021.",
+      "offset_start": 2006,
+      "offset_end": 2258,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "49167e9fb595b792dc6a20b5f6dd0266565c646e056afb0f8ac59a261c8fc790",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "MEMUTUSKAN"
+      ],
+      "bbox": [
+        0.546,
+        0.365,
+        0.691,
+        0.382
+      ],
+      "raw_text": "MEMUTUSKAN",
+      "normalized_text": "MEMUTUSKAN",
+      "offset_start": 2259,
+      "offset_end": 2269,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f82480dddc69a9aa3d627436ff106253b5c147a2758bc637609ccb2ad2756e79",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.14,
+        0.396,
+        0.24,
+        0.414
+      ],
+      "raw_text": "Menetapkan",
+      "normalized_text": "Menetapkan",
+      "offset_start": 2270,
+      "offset_end": 2280,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8068fdb5fa63ae2b0f44dec5ea62a4fd27f63611d1c9540d074a97659d981fd2",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "Menetapkan"
+      ],
+      "bbox": [
+        0.383,
+        0.395,
+        0.852,
+        0.49
+      ],
+      "raw_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGÜRUAN TINGGI TENTANG STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "normalized_text": "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGÜRUAN TINGGI TENTANG STATUS AKREDITASI DAN PERINGKAT TERAKREDITASI PROGRAM STUDI TEKNIK INFORMATIKA DAN KOMPUTER PADA PROGRAM MAGISTER POLITEKNIK ELEKTRONIK NEGERI SURABAYA, SURABAYA",
+      "offset_start": 2281,
+      "offset_end": 2503,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "83b9c7c756c40cd87ceeff2a7cfd7ced1e9eaeb539892137129dd8530eae9329",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.139,
+        0.501,
+        0.236,
+        0.518
+      ],
+      "raw_text": "PERTAMA",
+      "normalized_text": "PERTAMA",
+      "offset_start": 2504,
+      "offset_end": 2511,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "70b8411708233c5ff525ca64a2593c71812e7b6e29d3ff929f6573d8d7bfd876",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.322,
+        0.501,
+        0.851,
+        0.565
+      ],
+      "raw_text": ": Menetapkan Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya sebagai berikut:",
+      "normalized_text": ": Menetapkan Status Akreditasi dan Peringkat Terakreditasi Program Studi Teknik Informatika dan Komputer pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya sebagai berikut:",
+      "offset_start": 2512,
+      "offset_end": 2703,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f164ffbf543fcf2afce8712bb2ffc6ac9e006feafb8b5b4938f995d98a3bc541",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.385,
+        0.564,
+        0.715,
+        0.58
+      ],
+      "raw_text": "a. Status Akreditasi : Terakreditasi;",
+      "normalized_text": "a. Status Akreditasi : Terakreditasi;",
+      "offset_start": 2704,
+      "offset_end": 2741,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a2b7a9c10ade169b28b164d3d233a3ab759333ebd8d30462a3c7dbac593573c6",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "PERTAMA"
+      ],
+      "bbox": [
+        0.385,
+        0.579,
+        0.762,
+        0.598
+      ],
+      "raw_text": "b. Peringkat Terakreditasi : B dengan Nilai 351.",
+      "normalized_text": "b. Peringkat Terakreditasi : B dengan Nilai 351.",
+      "offset_start": 2742,
+      "offset_end": 2790,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8faefad6f4ca5c3ac786faf7b24f42ce5e748b1e1a6eb7c8d483cae06321a591",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.139,
+        0.609,
+        0.211,
+        0.627
+      ],
+      "raw_text": "KEDUA",
+      "normalized_text": "KEDUA",
+      "offset_start": 2791,
+      "offset_end": 2796,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7bcf406534eca96a8fa8754530613651216235b8dc6953471a36eea7e699ce8e",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.323,
+        0.61,
+        0.85,
+        0.66
+      ],
+      "raw_text": ": Status Akreditasi dan Peringkat Terakreditasi sebagaimana dimaksud dalam diktum PERTAMA berlaku selama 5 (lima) tahun terhitung mulai tanggal Keputusan ini ditetapkan.",
+      "normalized_text": ": Status Akreditasi dan Peringkat Terakreditasi sebagaimana dimaksud dalam diktum PERTAMA berlaku selama 5 (lima) tahun terhitung mulai tanggal Keputusan ini ditetapkan.",
+      "offset_start": 2797,
+      "offset_end": 2966,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "edeb115c435f96b00b7ad0e97cf7d1810a18c9c7d69121ca98a73bdc007cda94",
+      "page_idx": 1,
+      "display_page": 2,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.323,
+        0.671,
+        0.852,
+        0.752
+      ],
+      "raw_text": ": Status Akreditasi dan Peringkat Terakreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi tersebut terbukti tidak lagi memenuhi syarat Status Akreditasi dan Peringkat Terakreditasi.",
+      "normalized_text": ": Status Akreditasi dan Peringkat Terakreditasi Program Studi sebagaimana dimaksud dalam diktum PERTAMA dapat dicabut sebelum masa berlakunya berakhir, apabila Program Studi tersebut terbukti tidak lagi memenuhi syarat Status Akreditasi dan Peringkat Terakreditasi.",
+      "offset_start": 2967,
+      "offset_end": 3232,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "746571576af5c849299f7e344a0295c5772a120b4d21af76fb308aad63d6596b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "page_number",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.493,
+        0.042,
+        0.509,
+        0.055
+      ],
+      "raw_text": "-3-",
+      "normalized_text": "-3-",
+      "offset_start": 3233,
+      "offset_end": 3236,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "45e9bb774915b43e5929476391ab192db3e17757538e2202032ffd52a1bdeeec",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.144,
+        0.102,
+        0.24,
+        0.118
+      ],
+      "raw_text": "KEEMPAT",
+      "normalized_text": "KEEMPAT",
+      "offset_start": 3237,
+      "offset_end": 3244,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "8e8fcbe5c665f6fda28cad345051fd2eb21bb0971497739f4c63ebf1419e9dc6",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.39,
+        0.102,
+        0.805,
+        0.123
+      ],
+      "raw_text": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "normalized_text": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+      "offset_start": 3245,
+      "offset_end": 3297,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "516775bfbd208af05a2062c448515ccd1850801fc0482f72dafc5c9135b26b3b",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.391,
+        0.134,
+        0.609,
+        0.169
+      ],
+      "raw_text": "Ditetapkan di Jakarta pada tanggal 18 April 2017",
+      "normalized_text": "Ditetapkan di Jakarta pada tanggal 18 April 2017",
+      "offset_start": 3298,
+      "offset_end": 3346,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4b00bc6a78c04d5b2d230c433e110fd7f325ff35b95312f5d22595c4af69fd2d",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.391,
+        0.18,
+        0.839,
+        0.212
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI DIREKTUR DEWAN EKSEKUTIF,",
+      "offset_start": 3347,
+      "offset_end": 3415,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "98509640150160717b380da477c5f460a530942b5207a68b367c84c41c603e2a",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.279,
+        0.212,
+        0.528,
+        0.304
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3416,
+      "offset_end": 3416,
+      "table": null,
+      "asset_refs": [
+        "b5d44ab72b3bbfd26ab3c8105ab66e651ece1864edbf7a74622834d24aff9b15"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "85cdd115e1f1dbfa3e279803eb5dbfb0f55f60345b34ad383db7f373636d9f69",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.161,
+        0.316,
+        0.427,
+        0.334
+      ],
+      "raw_text": "Salinan disampaikan kepada Yth;",
+      "normalized_text": "Salinan disampaikan kepada Yth;",
+      "offset_start": 3417,
+      "offset_end": 3448,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "66aac14137c16b99c409e755dad2fabfd3269fdebe0a43ab70f1118581448841",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.161,
+        0.342,
+        0.577,
+        0.361
+      ],
+      "raw_text": "1. Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "1. Menteri Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3449,
+      "offset_end": 3499,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "6c56cb1330a7c382bc2756f2fee0371d3373476921e68e8f9088cc9f302258d5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.16,
+        0.364,
+        0.71,
+        0.383
+      ],
+      "raw_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "normalized_text": "2. Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+      "offset_start": 3500,
+      "offset_end": 3564,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "451310961010cc5fa560dd31c9b023d4b4523ce3aaefc6beb5494edab83279af",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.16,
+        0.386,
+        0.478,
+        0.405
+      ],
+      "raw_text": "3. Kepala Badan Kepegawaian Negara",
+      "normalized_text": "3. Kepala Badan Kepegawaian Negara",
+      "offset_start": 3565,
+      "offset_end": 3599,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "3c8f782c4a1b35e232b2ad310bd9d2cd5dfd503d387f30c891b70cb2172d793e",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.159,
+        0.408,
+        0.866,
+        0.441
+      ],
+      "raw_text": "4. Direktur Jenderal Pembelajaran dan Kemahasiswaan - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "4. Direktur Jenderal Pembelajaran dan Kemahasiswaan - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3600,
+      "offset_end": 3705,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "961faa953af6bcf96a2965cd90413cb5b5d82cc11b834dbfa6a69325c79a6f75",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.159,
+        0.445,
+        0.867,
+        0.48
+      ],
+      "raw_text": "5. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "normalized_text": "5. Direktur Jenderal Kelembagaan Ilmu Pengetahuan, Teknologi, dan Pendidikan Tinggi - Kementerian Riset, Teknologi, dan Pendidikan Tinggi",
+      "offset_start": 3706,
+      "offset_end": 3843,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "c53a977dea890feb5c760a6a2553a49690b72e67a46c61dc7e059293a2366a01",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.159,
+        0.482,
+        0.797,
+        0.502
+      ],
+      "raw_text": "6. Koordinator Koordinasi Perguruan Tinggi Swasta Wilayah yang bersangkutan",
+      "normalized_text": "6. Koordinator Koordinasi Perguruan Tinggi Swasta Wilayah yang bersangkutan",
+      "offset_start": 3844,
+      "offset_end": 3919,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4d6b3d28d67d64f90b3f0576c9d5ef5fbd650f6199bddd77f16e11792bc70df5",
+      "page_idx": 2,
+      "display_page": 3,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.159,
+        0.504,
+        0.661,
+        0.523
+      ],
+      "raw_text": "7. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "normalized_text": "7. Rektor/Ketua/Direktur Perguruan Tinggi yang bersangkutan",
+      "offset_start": 3920,
+      "offset_end": 3979,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "f0be5f3a3b9d0ed5b9e06edf5c36a995584a33333f931943744081e343c2fc11",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "header",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.099,
+        0.121,
+        0.199,
+        0.148
+      ],
+      "raw_text": "SPM: 003421",
+      "normalized_text": "SPM: 003421",
+      "offset_start": 3980,
+      "offset_end": 3991,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1ca7df878fa7953372e7b2046d4f55d408e8533b5e9ffff82d253ba35a1a38db",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.429,
+        0.138,
+        0.576,
+        0.252
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 3992,
+      "offset_end": 3992,
+      "table": null,
+      "asset_refs": [
+        "97c0e9913741b2d718a7844abf474342f67c1540f709d83f5a1c692708ef1063"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "56b221f6bb39d01f50a3903c159ed06d6cc53480d35a1c22b410673b3dbd7a11",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "KEPUTUSAN BADAN AKREDITASI NASIONAL PERGURUAN TINGGI",
+        "KEDUA"
+      ],
+      "bbox": [
+        0.455,
+        0.26,
+        0.551,
+        0.295
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 3993,
+      "offset_end": 3999,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "efb986a0c50966bacbbf7e7dcbc052ffb753c51e3e045e810785dfbe30b0d85d",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "doc_title",
+      "heading_path": [
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.289,
+        0.298,
+        0.706,
+        0.354
+      ],
+      "raw_text": "Sertifikat Akreditasi",
+      "normalized_text": "Sertifikat Akreditasi",
+      "offset_start": 4000,
+      "offset_end": 4021,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1aeee45c76093232a8f175ca9407807690350a5883786ed1a4b6e0d6a2d38629",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.286,
+        0.36,
+        0.707,
+        0.394
+      ],
+      "raw_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "normalized_text": "Badan Akreditasi Nasional Perguruan Tinggi",
+      "offset_start": 4022,
+      "offset_end": 4064,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "2db2d3d286bd730f2857340311efa91b1d78cb45b75fbaa4ebfd6ee3244fc6ac",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Sertifikat Akreditasi"
+      ],
+      "bbox": [
+        0.108,
+        0.398,
+        0.893,
+        0.475
+      ],
+      "raw_text": "berdasarkan Keputusan BAN-PT No. 1184/SK/BAN-PT/Akred/M/IV/2017, menyatakan bahwa Program Studi Teknik Informatika dan Komputer, Pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya terakreditasi dengan peringkat",
+      "normalized_text": "berdasarkan Keputusan BAN-PT No. 1184/SK/BAN-PT/Akred/M/IV/2017, menyatakan bahwa Program Studi Teknik Informatika dan Komputer, Pada Program Magister Politeknik Elektronik Negeri Surabaya, Surabaya terakreditasi dengan peringkat",
+      "offset_start": 4065,
+      "offset_end": 4294,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "934683555cb63b8c3d58eca7ab9ed234551daeb711341d4dada0172e62195632",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.387,
+        0.489,
+        0.588,
+        0.528
+      ],
+      "raw_text": "Terakreditasi B",
+      "normalized_text": "Terakreditasi B",
+      "offset_start": 4295,
+      "offset_end": 4310,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "7646f74078c86fca1e6e0b227461cd1ad31eca3ebb26c6be57601b48c97f0ecf",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.266,
+        0.555,
+        0.69,
+        0.607
+      ],
+      "raw_text": "Sertifikat akreditasi ini berlaku 5 (lima) tahun sejak tanggal 18 - April - 2017 sampai dengan 18 - April - 2022.",
+      "normalized_text": "Sertifikat akreditasi ini berlaku 5 (lima) tahun sejak tanggal 18 - April - 2017 sampai dengan 18 - April - 2022.",
+      "offset_start": 4311,
+      "offset_end": 4424,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "e71ac453a71b122a4656be7b3a997b4a5252dbb13a9e9f8e02ef520b2ad7990e",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.666,
+        0.643,
+        0.835,
+        0.67
+      ],
+      "raw_text": "Jakarta, 18 - April - 2017",
+      "normalized_text": "Jakarta, 18 - April - 2017",
+      "offset_start": 4425,
+      "offset_end": 4451,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "250cb8cbfe2ebf8f3407749e419c2db411825d8e79d986e232101ed85b0356fd",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "image",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.697,
+        0.68,
+        0.771,
+        0.752
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 4452,
+      "offset_end": 4452,
+      "table": null,
+      "asset_refs": [
+        "81fa1788367cd513e61fab27292042ab943fbb0fb54bb718ddc0f458e6788fe5"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d2ad935307c1d0cccfb68d06260bfcfab9d27542ed92d0e7c5e8ae28340565de",
+      "page_idx": 3,
+      "display_page": 4,
+      "block_type": "text",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.666,
+        0.754,
+        0.846,
+        0.806
+      ],
+      "raw_text": "Prof. T. Basaruddin\nDirektur Dewan Eksekutif",
+      "normalized_text": "Prof. T. Basaruddin Direktur Dewan Eksekutif",
+      "offset_start": 4453,
+      "offset_end": 4497,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "d448ca7c31baf2b3be2373ce8b6e9cb6c09b440d4cedee833c550b882a32242a",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.757,
+        0.014,
+        0.967,
+        0.04
+      ],
+      "raw_text": "y/o asli suoah 8 hurim",
+      "normalized_text": "y/o asli suoah 8 hurim",
+      "offset_start": 4498,
+      "offset_end": 4520,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "fd52d3756eb8ade69bbc6f10a701cac87c00c0c25586c7c95d19b25ebefe6910",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.121,
+        0.028,
+        0.276,
+        0.117
+      ],
+      "raw_text": "BAN-PT",
+      "normalized_text": "BAN-PT",
+      "offset_start": 4521,
+      "offset_end": 4527,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "1319a97fb6233090f11091a98982e71f086fbeb809d36f784f2b5a3d333f346b",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "header",
+      "heading_path": [
+        "Sertifikat Akreditasi",
+        "Terakreditasi B"
+      ],
+      "bbox": [
+        0.327,
+        0.044,
+        0.872,
+        0.121
+      ],
+      "raw_text": "BADAN AKREDITASI NASIONAL\nPERGURUAN TINGGI\nNational Accreditation Agency for Higher Education",
+      "normalized_text": "BADAN AKREDITASI NASIONAL PERGURUAN TINGGI National Accreditation Agency for Higher Education",
+      "offset_start": 4528,
+      "offset_end": 4621,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "a5d6733482184dfd571bac9b6daea8b9ff0d5a53e791a2a3f26468b49aaf48e3",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "doc_title",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI"
+      ],
+      "bbox": [
+        0.172,
+        0.146,
+        0.82,
+        0.193
+      ],
+      "raw_text": "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+      "normalized_text": "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+      "offset_start": 4622,
+      "offset_end": 4690,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "77babd0dc98a8cdba5a018e0958f703dfee482e20c31e90717c8b625cfc43737",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI"
+      ],
+      "bbox": [
+        0.099,
+        0.246,
+        0.849,
+        0.284
+      ],
+      "raw_text": "Bersama ini Sekretariat BAN-PT menyerahkan surat keputusan dan sertifikat akreditasi program studi pada : Politeknik Elektronik Negeri Surabaya, Surabaya",
+      "normalized_text": "Bersama ini Sekretariat BAN-PT menyerahkan surat keputusan dan sertifikat akreditasi program studi pada : Politeknik Elektronik Negeri Surabaya, Surabaya",
+      "offset_start": 4691,
+      "offset_end": 4844,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dd00337f3b3c6b80068e55c9b90112f193278ccfb40d33783283124315080f09",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "paragraph_title",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.101,
+        0.298,
+        0.36,
+        0.316
+      ],
+      "raw_text": "Untuk program studi berikut :",
+      "normalized_text": "Untuk program studi berikut :",
+      "offset_start": 4845,
+      "offset_end": 4874,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "0fb6db613f9513e24d0e87be3b4baca620b2fd983d6c2b92b809bc0acf86a817",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "table",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.095,
+        0.324,
+        0.975,
+        0.556
+      ],
+      "raw_text": "| No. | Program Studi | Jenjang | No. SK | No. Sertifikat | Tanggal SK |\n| --- | --- | --- | --- | --- | --- |\n| 1 | Teknik Informatika dan Komputer | Magister | 1184/SK/BAN-PT/Akred/M/IV/2017 | SPM : 003421 | 18 April 2017 |\n|  |  |  |  |  |  |\n|  |  |  |  |  |  |",
+      "normalized_text": "| No. | Program Studi | Jenjang | No. SK | No. Sertifikat | Tanggal SK | | --- | --- | --- | --- | --- | --- | | 1 | Teknik Informatika dan Komputer | Magister | 1184/SK/BAN-PT/Akred/M/IV/2017 | SPM : 003421 | 18 April 2017 | | | | | | | | | | | | | | |",
+      "offset_start": 4875,
+      "offset_end": 5128,
+      "table": {
+        "format": "markdown",
+        "rows": [
+          {
+            "cells": [
+              "No.",
+              "Program Studi",
+              "Jenjang",
+              "No. SK",
+              "No. Sertifikat",
+              "Tanggal SK"
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "Teknik Informatika dan Komputer",
+              "Magister",
+              "1184/SK/BAN-PT/Akred/M/IV/2017",
+              "SPM : 003421",
+              "18 April 2017"
+            ]
+          }
+        ],
+        "sanitized_html": null
+      },
+      "asset_refs": [
+        "dbb0181e6607d6ac9609b608f37ea453853df7a768b7c51f0022307cea630ac0"
+      ],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "93a6db5110fd59f9b74703c9cdbcca35a2665e730c4bef740c2351720107fcaf",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.103,
+        0.556,
+        0.882,
+        0.594
+      ],
+      "raw_text": "Demikian tanda terima ini dibuat sebagai bukti serah terima surat keputusan dan sertifikat akreditasi program studi di atas.",
+      "normalized_text": "Demikian tanda terima ini dibuat sebagai bukti serah terima surat keputusan dan sertifikat akreditasi program studi di atas.",
+      "offset_start": 5129,
+      "offset_end": 5253,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "72106f3d91da0619a31d644153d1a4f4907d92c4d5548f7b076bccf14f0da014",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.014,
+        0.667,
+        0.304,
+        0.768
+      ],
+      "raw_text": "Yang Menyerahkan\nBADAN AKREDITASI NASIONAL\nPERGURUAN TIMOGI",
+      "normalized_text": "Yang Menyerahkan BADAN AKREDITASI NASIONAL PERGURUAN TIMOGI",
+      "offset_start": 5254,
+      "offset_end": 5313,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "dbd78a952827e9fc5c260a84ef4dfe296335d2994d46a83b998f73671d8e5a8d",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.61,
+        0.623,
+        0.894,
+        0.65
+      ],
+      "raw_text": "Surabaya, 13 Juni 2017",
+      "normalized_text": "Surabaya, 13 Juni 2017",
+      "offset_start": 5314,
+      "offset_end": 5336,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "4ac32e19abbf11c18320ef70983a5307e9b3ca0106bc1c5fd6a9364c0e6e4d02",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "image",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.602,
+        0.649,
+        0.859,
+        0.781
+      ],
+      "raw_text": "",
+      "normalized_text": "",
+      "offset_start": 5337,
+      "offset_end": 5337,
+      "table": null,
+      "asset_refs": [
+        "f98e7adf059b34dd1604c1c2e6591dc87171239a73f0637169dfe2a0eacd4203"
+      ],
+      "requires_visual_review": true,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "27bdeccd04b97848054e923318c7edfca898bfb5296f352bcfc62eaa649fa09c",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "text",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.107,
+        0.783,
+        0.871,
+        0.823
+      ],
+      "raw_text": "Catatan : Mohon copy tanda terima ini dikirim kembali ke alamat Şekretariat BAN-PT",
+      "normalized_text": "Catatan : Mohon copy tanda terima ini dikirim kembali ke alamat Şekretariat BAN-PT",
+      "offset_start": 5338,
+      "offset_end": 5420,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    },
+    {
+      "id": "318080cd740bb4bf2b465d83665dd53a14c0d19f9e43790ab37f0f176b5a59f1",
+      "page_idx": 4,
+      "display_page": 5,
+      "block_type": "footer",
+      "heading_path": [
+        "TANDA TERIMA SURAT KEPUTUSAN DAN SERTIFIKAT AKREDITASI PROGRAM STUDI",
+        "Untuk program studi berikut :"
+      ],
+      "bbox": [
+        0.165,
+        0.922,
+        0.834,
+        0.974
+      ],
+      "raw_text": "Gedung Badan Pengkajian dan Penerapan Teknologi (BPPT) Il Lantai 17 - Kemristekdikti JI. MH. Thamrin No. 8, Kebon Sirih, Menteng, Jakarta Pusat 10340\nTelp. +62 21-3169609/3102062, Fax : +62 21-3102046 e-mail: sekretariat@banpt.or.id,",
+      "normalized_text": "Gedung Badan Pengkajian dan Penerapan Teknologi (BPPT) Il Lantai 17 - Kemristekdikti JI. MH. Thamrin No. 8, Kebon Sirih, Menteng, Jakarta Pusat 10340 Telp. +62 21-3169609/3102062, Fax : +62 21-3102046 e-mail: sekretariat@banpt.or.id,",
+      "offset_start": 5421,
+      "offset_end": 5654,
+      "table": null,
+      "asset_refs": [],
+      "requires_visual_review": false,
+      "extraction_source": "structured_content"
+    }
+  ],
+  "issues": []
+}
