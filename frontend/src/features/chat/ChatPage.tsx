@@ -43,11 +43,14 @@ export default function ChatPage() {
 
   useEffect(() => {
     if (!sessionId) {
+      stop()
       loadedSession.current = null
       setMessages([])
-      return
     }
-    if (!sessionQuery.data) return
+  }, [sessionId, stop])
+
+  useEffect(() => {
+    if (!sessionId || !sessionQuery.data) return
     if (loadedSession.current !== sessionId) {
       loadedSession.current = sessionId
       setMessages(toChatMessages(sessionQuery.data.messages ?? []))
@@ -58,6 +61,7 @@ export default function ChatPage() {
     if (serverMessages.length === 0) return
     const byId = new Map(serverMessages.map((item) => [item.id, item]))
     setMessages((current) => {
+      if (current.length === 0) return toChatMessages(serverMessages)
       let changed = false
       const next = current.map((message) => {
         const server = byId.get(message.id)

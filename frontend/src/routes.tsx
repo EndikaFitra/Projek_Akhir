@@ -24,8 +24,7 @@ export default function AppRoutes() {
 
       <Route element={<RequireAuth />}>
         <Route path="/chat" element={<ChatLayout />}>
-          <Route index element={<ChatPage />} />
-          <Route path=":sessionId" element={<ChatPage />} />
+          <Route path=":sessionId?" element={<ChatPage />} />
         </Route>
       </Route>
 

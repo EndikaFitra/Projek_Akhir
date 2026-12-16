@@ -115,4 +115,51 @@ describe('route guards', () => {
     expect(await screen.findByRole('heading', { name: 'Percakapan baru' })).toBeInTheDocument()
     await waitFor(() => expect(window.location.pathname).toBe('/chat'))
   })
+
+  it('keeps ChatPage mounted and renders streamed answer when creating a session from /chat', async () => {
+    window.localStorage.setItem('pens-rag.refresh-token', 'refresh-user')
+    const created = {
+      id: 'sess-live-1',
+      title: 'Percakapan baru',
+      created_at: '2026-12-16T06:00:00Z',
+      updated_at: '2026-12-16T06:00:00Z',
+    }
+    server.use(
+      http.post('*/api/v1/auth/refresh', () => HttpResponse.json(tokenResponse('user'))),
+      http.post('*/api/v1/chat/sessions', () => HttpResponse.json(created, { status: 201 })),
+      http.get('*/api/v1/chat/sessions/sess-live-1', () =>
+        HttpResponse.json({ ...created, messages: [] }),
+      ),
+      http.post('*/api/v1/chat/sessions/sess-live-1/messages', () => {
+        const frames: Array<[string, Record<string, unknown>]> = [
+          ['start', { message_id: 'msg-1', session_id: 'sess-live-1' }],
+          ['token', { delta: 'Jawaban langsung tampil.' }],
+          ['citations', { citations: [] }],
+          ['done', { message_id: 'msg-1', latency_ms: { total: 250 } }],
+        ]
+        const encoder = new TextEncoder()
+        const stream = new ReadableStream<Uint8Array>({
+          start(controller) {
+            for (const [event, data] of frames) {
+              controller.enqueue(
+                encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`),
+              )
+            }
+            controller.close()
+          },
+        })
+        return new HttpResponse(stream, { headers: { 'Content-Type': 'text/event-stream' } })
+      }),
+    )
+    const user = userEvent.setup()
+    renderAt('/chat')
+
+    expect(await screen.findByText('Ada yang ingin ditanyakan?')).toBeInTheDocument()
+    await user.type(screen.getByLabelText('Pertanyaan'), 'Apa syarat kelulusan?')
+    await user.keyboard('{Enter}')
+
+    expect(await screen.findByText('Jawaban langsung tampil.')).toBeInTheDocument()
+    expect(screen.queryByText('Ada yang ingin ditanyakan?')).not.toBeInTheDocument()
+    await waitFor(() => expect(window.location.pathname).toBe('/chat/sess-live-1'))
+  })
 })

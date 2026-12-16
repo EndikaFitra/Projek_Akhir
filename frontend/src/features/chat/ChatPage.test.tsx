@@ -64,16 +64,18 @@ afterEach(() => {
 })
 afterAll(() => server.close())
 
-function renderChatPage() {
+function renderChatPage(initialPath = '/chat/session-1') {
   const queryClient = new QueryClient({
     defaultOptions: { queries: { retry: false }, mutations: { retry: false } },
   })
   return render(
     <QueryClientProvider client={queryClient}>
       <ToastProvider>
-        <MemoryRouter initialEntries={['/chat/session-1']}>
+        <MemoryRouter initialEntries={[initialPath]}>
           <Routes>
-            <Route path="/chat/:sessionId" element={<ChatPage />} />
+            <Route path="/chat">
+              <Route path=":sessionId?" element={<ChatPage />} />
+            </Route>
           </Routes>
         </MemoryRouter>
       </ToastProvider>
@@ -236,5 +238,90 @@ describe('ChatPage streaming', () => {
     await user.click(trigger)
     expect(await screen.findByText('Penulisan ulang query')).toBeInTheDocument()
     expect(screen.getByText('1,4 dtk')).toBeInTheDocument()
+  })
+
+  it('creates a session from /chat and renders the streamed answer without reload', async () => {
+    const user = userEvent.setup()
+    let messageSaved = false
+    const createdSession = {
+      id: 'session-new',
+      title: 'Percakapan baru',
+      created_at: '2026-12-16T06:00:00Z',
+      updated_at: '2026-12-16T06:00:00Z',
+    }
+    server.use(
+      http.post('*/api/v1/chat/sessions', () => HttpResponse.json(createdSession, { status: 201 })),
+      http.get('*/api/v1/chat/sessions/session-new', () =>
+        HttpResponse.json({
+          ...createdSession,
+          title: 'Kapan jadwal ujian PA?',
+          messages: messageSaved
+            ? [
+                {
+                  id: 'msg-u1',
+                  role: 'user',
+                  content: 'Kapan jadwal ujian PA?',
+                  status: 'complete',
+                  rewritten_query: null,
+                  citations: [],
+                  chunking_method: null,
+                  model: null,
+                  latency_ms: null,
+                  created_at: '2026-12-16T06:00:01Z',
+                  feedback: null,
+                },
+                {
+                  id: 'msg-a1',
+                  role: 'assistant',
+                  content: 'Jadwal ujian PA pada 11-15 Januari 2027 [1].',
+                  status: 'complete',
+                  rewritten_query: null,
+                  citations: [citation],
+                  chunking_method: 'hierarchical',
+                  model: 'gpt-4o-mini',
+                  latency_ms: { retrieval: 150, generation: 900, total: 1050 },
+                  created_at: '2026-12-16T06:00:02Z',
+                  feedback: null,
+                },
+              ]
+            : [],
+        }),
+      ),
+      http.post('*/api/v1/chat/sessions/session-new/messages', () => {
+        messageSaved = true
+        const frames: Array<[string, Record<string, unknown>]> = [
+          ['start', { message_id: 'msg-a1', session_id: 'session-new' }],
+          ['token', { delta: 'Jadwal ujian PA ' }],
+          ['token', { delta: 'pada 11-15 Januari 2027 [1].' }],
+          ['citations', { citations: [citation] }],
+          [
+            'done',
+            { message_id: 'msg-a1', latency_ms: { retrieval: 150, generation: 900, total: 1050 } },
+          ],
+        ]
+        const encoder = new TextEncoder()
+        const stream = new ReadableStream<Uint8Array>({
+          start(controller) {
+            for (const [event, data] of frames) {
+              controller.enqueue(
+                encoder.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`),
+              )
+            }
+            controller.close()
+          },
+        })
+        return new HttpResponse(stream, { headers: { 'Content-Type': 'text/event-stream' } })
+      }),
+    )
+
+    renderChatPage('/chat')
+
+    expect(await screen.findByText('Ada yang ingin ditanyakan?')).toBeInTheDocument()
+    await user.type(screen.getByLabelText('Pertanyaan'), 'Kapan jadwal ujian PA?')
+    await user.keyboard('{Enter}')
+
+    expect(await screen.findByText(/Jadwal ujian PA pada 11-15 Januari 2027/)).toBeInTheDocument()
+    expect(screen.queryByText('Ada yang ingin ditanyakan?')).not.toBeInTheDocument()
+    expect(await screen.findByRole('button', { name: 'Lihat sumber 1' })).toBeInTheDocument()
   })
 })
