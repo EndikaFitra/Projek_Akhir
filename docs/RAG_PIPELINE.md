@@ -37,9 +37,9 @@ Registrasi via `rag/chunking/registry.py` → `get_chunker(name, config)`.
 - Input: markdown ternormalisasi **tanpa** memanfaatkan heading sebagai batas.
 - Metadata hierarki (`bab/pasal`) diisi **pasca-hoc** dari posisi offset karakter chunk terhadap peta heading dokumen (untuk sitasi saja; tidak memengaruhi pemotongan).
 
-### 2.2 Hierarchical — LlamaParse + `MarkdownHeaderTextSplitter`
+### 2.2 Hierarchical — MinerU + Header-based Splitting
 - `headers_to_split_on=[("#","bab"),("##","bagian"),("###","paragraf"),("####","pasal")]`, `strip_headers=False`.
-- Korpus awal sudah markdown → lewati LlamaParse; PDF unggahan baru → LlamaParse (`result_type="markdown"`) → normalisasi yang sama.
+- Korpus awal sudah markdown (hasil ekstraksi MinerU) → lewati parsing; PDF unggahan baru → MinerU Cloud API v4 (`model_version="vlm"`, `language="auto"`, output ZIP → Markdown) → normalisasi yang sama.
 - Segmen > 512 token dipecah lagi dengan Recursive splitter (chunk_size 512, overlap 64) dengan **metadata induk diwariskan**; segmen < 32 token digabung ke segmen berikutnya dalam induk yang sama.
 - **Contextual header**: teks yang di-embed diawali `"{title} > {bab} > {pasal}\n"` agar setiap chunk membawa konteks induk.
 - Ayat diambil dari baris `(n)` pertama di chunk untuk metadata `ayat`.

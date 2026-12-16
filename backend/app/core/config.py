@@ -52,7 +52,11 @@ class Settings(BaseSettings):
     LLM_MAX_RETRIES: int = 2
     EMBEDDING_MODEL: str = "BAAI/bge-m3"
     EMBEDDING_DEVICE: str = "cpu"
-    LLAMA_CLOUD_API_KEY: SecretStr = SecretStr("")
+    MINERU_API_KEY: SecretStr = SecretStr("")
+    MINERU_API_BASE_URL: str = "https://mineru.net/api/v4"
+    MINERU_MODEL_VERSION: str = "vlm"
+    MINERU_LANGUAGE: str = "auto"
+    MINERU_VERIFY_DOWNLOAD_SSL: bool = True
 
     # Documents
     UPLOAD_DIR: Path = Path("../artifacts/uploads")

@@ -25,7 +25,7 @@ flowchart LR
   end
   subgraph BE["Backend — FastAPI"]
     AUTH[Auth JWT + RBAC]
-    ING[Ingestion: upload → LlamaParse → chunk]
+    ING[Ingestion: upload → MinerU → chunk]
     RAG[RAG orchestrator]
     EVAL[Evaluasi online]
   end
@@ -40,7 +40,7 @@ flowchart LR
   RAG --> CH & BM & PG
 ```
 
-- **Ingestion** (admin): PDF/`.md` → LlamaParse (PDF) → normalisasi markdown →
+- **Ingestion** (admin): PDF/`.md` → MinerU Cloud API (PDF) → normalisasi markdown →
   chunking → embedding `BAAI/bge-m3` → ChromaDB + BM25 + metadata PostgreSQL.
 - **Query** (pengguna): dense top-20 + sparse top-20 → Reciprocal Rank Fusion →
   5 chunk → prompt → LLM streaming (SSE) → jawaban + sitasi.

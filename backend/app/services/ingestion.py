@@ -32,7 +32,7 @@ from rag.config import RAGConfig
 from rag.corpus.normalizer import normalize_markdown
 from rag.corpus.types import CorpusDocument
 from rag.embedding.embedder import Embedder, get_embedder
-from rag.parsing.llamaparse import parse_pdf
+from rag.parsing.mineru import parse_pdf
 from rag.stores.bm25_store import BM25Index, build_index
 from rag.stores.chroma_store import ChromaStore
 
@@ -65,7 +65,7 @@ class IngestionDeps:
 
 
 def default_deps(settings: Settings | None = None) -> IngestionDeps:
-    """Dependencies wired to the real models, Chroma server and LlamaParse."""
+    """Dependencies wired to the real models, Chroma server and MinerU Cloud API."""
     cfg_settings = settings or get_settings()
     config = RAGConfig(
         embedding_model=cfg_settings.EMBEDDING_MODEL,
@@ -79,7 +79,14 @@ def default_deps(settings: Settings | None = None) -> IngestionDeps:
         return get_chunker(method, config)
 
     async def pdf_parser(path: Path) -> str:
-        return await parse_pdf(path, api_key=cfg_settings.LLAMA_CLOUD_API_KEY.get_secret_value())
+        return await parse_pdf(
+            path,
+            api_key=cfg_settings.MINERU_API_KEY.get_secret_value(),
+            base_url=cfg_settings.MINERU_API_BASE_URL,
+            model_version=cfg_settings.MINERU_MODEL_VERSION,
+            language=cfg_settings.MINERU_LANGUAGE,
+            verify_download_ssl=cfg_settings.MINERU_VERIFY_DOWNLOAD_SSL,
+        )
 
     return IngestionDeps(
         config=config,

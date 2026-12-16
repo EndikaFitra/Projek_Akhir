@@ -20,7 +20,7 @@ flowchart TB
     CH[(ChromaDB — dense)]
     BM[(BM25 index — sparse)]
   end
-  EXT1[[LlamaParse API]]
+  EXT1[[MinerU Cloud API]]
   EXT2[[LLM API]]
 
   AD -- REST --> AUTH & DOC & USR & EVAL
@@ -37,7 +37,7 @@ flowchart TB
 ### 2.1 Ingestion (sisi Admin, Proposal Gambar 3.1)
 
 ```
-PDF upload ─► LlamaParse ─► Markdown ─┐
+PDF upload ─► MinerU Cloud API ─► Markdown ─┐
 MD (korpus awal) ─────────────────────┴─► Normalisasi heading ─► Chunking (recursive|hierarchical|semantic)
         ├─► Embedding (bge-m3) ─► ChromaDB collection  chunks_{method}
         ├─► BM25 indexing     ─► artifacts/bm25/{method}.pkl
@@ -82,7 +82,7 @@ PROJEK_AKHIR/
 │   ├── rag/                   # library RAG murni — TIDAK boleh import dari app/
 │   │   ├── config.py          # RAGConfig (pydantic) — single source parameter
 │   │   ├── corpus/            # loader, normalizer, metadata (manifest.json)
-│   │   ├── parsing/           # llamaparse client
+│   │   ├── parsing/           # mineru client (Cloud API v4)
 │   │   ├── chunking/          # base.py, recursive.py, hierarchical.py, semantic.py, registry.py
 │   │   ├── embedding/         # embedder.py (singleton, batch)
 │   │   ├── stores/            # chroma_store.py, bm25_store.py

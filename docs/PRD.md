@@ -107,8 +107,8 @@
 
 ## 8. Asumsi
 
-- Akses API LLM (OpenAI-compatible) dan LlamaParse (Llama Cloud) tersedia melalui API key.
-- Korpus `.md` sudah merupakan hasil parsing berkualitas; LlamaParse hanya dipakai untuk unggahan PDF baru di produk.
+- Akses API LLM (OpenAI-compatible) dan MinerU Cloud API tersedia melalui API key.
+- Korpus `.md` sudah merupakan hasil parsing berkualitas (MinerU); MinerU Cloud API hanya dipakai untuk unggahan PDF baru di produk.
 - Dataset uji disusun (LLM-assisted) lalu **divalidasi manual** oleh peneliti.
 
 ## 9. Keputusan Terbuka

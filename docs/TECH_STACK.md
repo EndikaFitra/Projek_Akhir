@@ -11,7 +11,7 @@
 | Relational DB | PostgreSQL 16 | Ditetapkan proposal |
 | Vector DB | ChromaDB (server mode) | Ditetapkan proposal |
 | Sparse index | `rank-bm25` (BM25Okapi) | Ringan, cukup untuk ± 20 rb chunk |
-| Parsing PDF | LlamaParse (`llama-cloud-services`) | Ditetapkan proposal; output markdown berheader |
+| Parsing PDF | MinerU Cloud API v4 (`httpx`) | Selaras dengan korpus awal (hasil MinerU); menggantikan `llama-cloud-services` (*deprecated*) |
 | Chunking | LangChain text splitters | Ditetapkan proposal |
 | Embedding | `BAAI/bge-m3` via `sentence-transformers` | Multibahasa, kuat untuk Indonesia, konteks 8k token |
 | LLM | API OpenAI-compatible (default `gpt-4o-mini`) | Dapat diganti via env |
@@ -26,7 +26,7 @@
 |---|---|---|
 | Web | `fastapi[standard]`, `uvicorn` | `fastapi dev` untuk dev |
 | Config | `pydantic>=2`, `pydantic-settings`, `python-dotenv` | Semua config dari env; `python-dotenv` dipakai entry point `rag`/`eval` yang tidak memuat Settings |
-| ORM / migrasi | `sqlalchemy>=2` (async), `asyncpg`, `alembic` | |
+| ORM / migrasi | `sqlalchemy[asyncio]>=2`, `asyncpg`, `alembic` | |
 | Auth | `pyjwt`, `pwdlib[argon2]` | Hindari `python-jose`/`passlib` (tidak terawat) |
 | Upload | `python-multipart` | |
 | Rate limit | `slowapi` | Login & chat |
@@ -35,11 +35,11 @@
 | Vector | `chromadb` (client) | `HttpClient` ke server |
 | Embedding | `sentence-transformers`, `torch` | `torch-backend = "auto"`: wheel CUDA bila driver NVIDIA terdeteksi, CPU bila tidak; `EMBEDDING_DEVICE` menimpa deteksi |
 | Sparse | `rank-bm25` | |
-| Parsing | `llama-cloud-services` (LlamaParse) | Butuh `LLAMA_CLOUD_API_KEY` |
+| Parsing | MinerU Cloud API v4 (`httpx`) | Butuh `MINERU_API_KEY`; *presigned batch upload* → ZIP → Markdown |
 | Tokenizer | `tiktoken` | Hitung token untuk ukuran chunk & biaya |
 | Evaluasi | `ragas`, `datasets`, `pandas`, `scipy`, `matplotlib` | Grup dependency `eval` |
 | Logging | `structlog` | JSON log |
-| Dev | `ruff`, `mypy`, `pytest`, `pytest-asyncio`, `pytest-cov`, `httpx`, `factory-boy` | |
+| Dev | `ruff`, `mypy`, `pytest`, `pytest-asyncio`, `pytest-cov`, `factory-boy` | |
 
 Package manager: **uv**. Background job: `FastAPI BackgroundTasks` + tabel status job (cukup untuk skala PA). Jika butuh antrean tahan-restart, opsi lanjutan: `arq` + Redis (catat dulu di sini sebelum menambah).
 
@@ -102,7 +102,10 @@ LLM_MODEL=gpt-4o-mini
 LLM_TEMPERATURE=0
 EMBEDDING_MODEL=BAAI/bge-m3
 EMBEDDING_DEVICE=cpu
-LLAMA_CLOUD_API_KEY=
+MINERU_API_KEY=
+MINERU_API_BASE_URL=https://mineru.net/api/v4
+MINERU_MODEL_VERSION=vlm
+MINERU_LANGUAGE=auto
 
 # RAG
 ACTIVE_CHUNKING_METHOD=hierarchical   # diisi metode terbaik setelah eksperimen
@@ -129,3 +132,4 @@ EVAL_LLM_MODEL=gpt-4o
 | 2026-10-22 | Frontend terkunci (TASK-00): react 19.3.1, vite 8.3.5, typescript 6.0.3, tailwindcss 4.3.3, react-router 7.18.4 (dipin `^7`; default pnpm sudah v8), vitest 5.0.5, zod 4.6.7, eslint 10 | React Router v7 sesuai spesifikasi |
 | 2026-10-22 | shadcn CLI v4 menambah `shadcn` (runtime: `index.css` meng-import `shadcn/tailwind.css`), `radix-ui`, `tw-animate-css`, `@fontsource-variable/geist`, `class-variance-authority`, `clsx`, `tailwind-merge` | Dependensi bawaan shadcn/ui; preset `nova`, base `radix`, warna `neutral` |
 | 2026-10-22 | `openapi-typescript` 7.13 hanya mendeklarasikan peer `typescript ^5` | Hanya peringatan peer; `gen:api` tidak terdampak |
+| 2026-12-15 | Ganti `llama-cloud-services` → MinerU Cloud API v4 (`httpx` dipindah ke runtime deps); `sqlalchemy>=2` → `sqlalchemy[asyncio]>=2` | `llama-cloud-services` sudah *deprecated* dan korpus awal memang hasil ekstraksi MinerU; memakai MinerU Cloud API v4 via `httpx` menyatukan parser korpus & unggahan PDF tanpa SDK tambahan. Extra `[asyncio]` (`greenlet`) dieksplisitkan karena sebelumnya hanya terbawa transitif oleh `llama-index-core`. |

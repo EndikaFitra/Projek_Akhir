@@ -13,7 +13,7 @@ dependencies = [
     "pydantic>=2",
     "pydantic-settings>=2",
     # ORM / migrations
-    "sqlalchemy>=2",
+    "sqlalchemy[asyncio]>=2",
     "asyncpg>=0.30",
     "alembic>=1.14",
     # Auth
@@ -34,8 +34,8 @@ dependencies = [
     "sentence-transformers>=3.3",
     "torch>=2.4",
     "rank-bm25>=0.2.2",
-    # Parsing / tokenizer / logging
-    "llama-cloud-services>=0.6",
+    # Parsing / HTTP / tokenizer / logging
+    "httpx>=0.28",
     "tiktoken>=0.8",
     "structlog>=24.4",
     "python-dotenv>=1.0",
@@ -55,7 +55,6 @@ dev = [
     "pytest>=8.3",
     "pytest-asyncio>=0.24",
     "pytest-cov>=6",
-    "httpx>=0.28",
     "factory-boy>=3.3",
 ]
 
